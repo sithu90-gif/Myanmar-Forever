@@ -1,0 +1,40 @@
+{
+  "version": "1.2.27",
+  "date": "2026-12-04",
+  "scope": "Restore only the previously held1274 opening offer with explicitly gated sir/madam runtime support;0newquestrecords.",
+  "rows": [],
+  "drafts": {},
+  "overrides": {
+    "1274": {
+      "detail": "ခွင့်ပြုပါဦး၊ <sir/madam>။ နူးညံ့သိမ်မွေ့စွာ ကိုင်တွယ်ရမယ့် ကိစ္စတစ်ခုမှာ ကူညီနိုင်မယ့် စွန့်စားသူတွေကို ချဉ်းကပ်ဖို့ Bishop DeLavey (ဘစ်ရှပ် ဒဲလေဗီ) က ကျွန်တော့်ကို မှာထားပါတယ်။\n\nအဆင်ပြေသမျှ အမြန်ဆုံး Stormwind Keep (စတော်မ်ဝင်းဒ် ကီးပ်) ကို တိတ်တဆိတ်သွားပြီး သူနဲ့ စကားပြောပေးမယ်ဆိုရင် ခင်ဗျားရဲ့ အကူအညီကို သူ ကျေးဇူးတင်မှာ သေချာပါတယ်။ ထပ်ပြောပါရစေ၊ သိုသိုသိပ်သိပ် လုပ်ပေးပါ။ အရေးကြီးတဲ့ ကိစ္စတစ်ခုပါ။"
+    }
+  },
+  "pronunciations": {
+    "Bishop DeLavey": "ဘစ်ရှပ် ဒဲလေဗီ",
+    "Stormwind Keep": "စတော်မ်ဝင်းဒ် ကီးပ်",
+    "Sir": "ဆာ",
+    "Madam": "မက်ဒမ်"
+  },
+  "annotationExceptions": {
+    "1274": {
+      "detail": {
+        "sir": "Only the exact source <sir/madam> placeholder; manifest-gated runtime inserts the reviewed whole Sir label and phonetic. Not a literal unannotated name.",
+        "madam": "Only the exact source <sir/madam> placeholder; manifest-gated runtime inserts the reviewed whole Madam label and phonetic. Not a literal unannotated name."
+      }
+    }
+  },
+  "heldFields": [],
+  "excludedQuestIDs": [],
+  "resolvedHeldFields": [
+    {
+      "id": 1274,
+      "field": "detail",
+      "priorReason": "Current source contains <sir/madam> gender branch, unsupported by QuestBridge/TermIntroductions runtime (supports name/class/race/priest/priestess only). Field held; no one-gender or neutral normalization enabled.",
+      "resolution": "Manifest-gated sirMadamOpeningV1 and reviewed honorific labels; safe runtime choosesUnitSex2/3 only, unknown/error/secret preserves English fallback.",
+      "englishSHA256": "761534bfc152e3fa9f2572af8a9bdcbc5583166bb93ec1e57260a648364e7af6",
+      "finalMyanmarSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6",
+      "nativeMyanmarProofreading": "pending",
+      "currentLiveVerification": "not tested"
+    }
+  ]
+}

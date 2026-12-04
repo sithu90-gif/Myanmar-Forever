@@ -1,0 +1,145 @@
+{
+  "result": "CHANGES_REQUIRED",
+  "reviewType": "Additional independent forward-compatibility integration review",
+  "reviewedAtUTC": "2026-12-04T06:05:26.113460+00:00",
+  "initialReview": "code.json remains historical PASS for frozen1.2.27 candidate; this additional gate finds a standing-workflow regression.",
+  "findings": [
+    {
+      "priority": "P1",
+      "file": "tools/honorific_runtime.py",
+      "start": 95,
+      "end": 115,
+      "problem": "Unconditional1.2.26+repair pack equality and full catalog equality reject every later manifest that retains the necessary sirMadamOpeningV1 capability and appends a reviewed daily quest batch. Disabling the capability also fails because the enabled scoped marker and repair pack require it.",
+      "impact": "The next authorized50quest daily batch cannot compose, so the frozen change is not forward compatible with the standing workflow.",
+      "evidence": {
+        "case": "actual frozen helper: v1.2.28 appends 50 reviewed-shape fixture records",
+        "observed": "REJECT",
+        "expected": "REJECT",
+        "error": "Opening release may only append its repair pack"
+      }
+    }
+  ],
+  "proposedNarrowFix": {
+    "minimumVersion": "Reject opt-in before stable1.2.27; validate numeric major.minor.patch before integer tuple comparison.",
+    "exact1.2.27": "Retain exact prior-packs plus repair list,0newrecords, identical prior rows/aliases and all prior field values except pinned1274.detail null->reviewed hash.",
+    "laterStableVersions": "Require unchanged1.2.26+repair pack prefix, same one1274.detail marker and exact source/Myanmar hashes, reviewed labels/provenance and repair-pack constraints. Allow appended reviewed packs and later field overrides through existing generic collision/source/review/placeholder/exact-prior-hash controls.",
+    "preserve": [
+      "Historical feature-off transforms remain byte no-ops.",
+      "Current exact five-field Forge guard remains unchanged.",
+      "Never allow another marker location, duplicate, deleted/case-changed marker, or changed pinned opening English/Myanmar."
+    ],
+    "note": "In-memory proposed function is a feasibility probe only; no implementation file was edited. Existing versionless direct-helper unit fixtures will need version1.2.27 where capability composition is tested."
+  },
+  "actualFrozenReproduction": {
+    "case": "actual frozen helper: v1.2.28 appends 50 reviewed-shape fixture records",
+    "observed": "REJECT",
+    "expected": "REJECT",
+    "error": "Opening release may only append its repair pack"
+  },
+  "inMemoryProposedBehaviorCases": [
+    {
+      "case": "proposed: unchanged1.2.27 still passes",
+      "observed": "PASS",
+      "expected": "PASS",
+      "questIDs": 2186
+    },
+    {
+      "case": "proposed: v1.2.28 with 50 appended fixture records passes complete composer",
+      "observed": "PASS",
+      "expected": "PASS",
+      "questIDs": 2236
+    },
+    {
+      "case": "proposed rejects old/unstable opt-in 1.2.26",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires1.2.27 or later"
+    },
+    {
+      "case": "proposed rejects old/unstable opt-in 0.6.2",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires1.2.27 or later"
+    },
+    {
+      "case": "proposed rejects old/unstable opt-in 1.2.28-beta",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "proposed rejects old/unstable opt-in 1.02.28",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "proposed keeps1.2.27 zero-new-record restriction",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Opening release may only append its repair pack"
+    },
+    {
+      "case": "proposed keeps1.2.27 full prior-field conservation",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Opening release changed earlier quest fields"
+    },
+    {
+      "case": "future extra marker is rejected",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific marker must occur exactly once at1274.detail"
+    },
+    {
+      "case": "future changed marker case is rejected",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific marker must occur exactly once at1274.detail"
+    },
+    {
+      "case": "future changed pinned opening translation is rejected",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Opening fill differs from exact reviewed Myanmar hash"
+    },
+    {
+      "case": "future reordered historical prefix is rejected",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific release must preserve unchanged1.2.26 plus repair prefix"
+    },
+    {
+      "case": "future removed repair prefix is rejected",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific release must preserve unchanged1.2.26 plus repair prefix"
+    },
+    {
+      "case": "future changed pinned opening English is rejected",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Pinned opening English changed"
+    },
+    {
+      "case": "future changed old field without exact prior hash is rejected by generic composer",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "('7', 'detail', 'Override requires the exact prior translation hash')"
+    },
+    {
+      "case": "future separately reviewed old field with exact prior hash passes generic composer",
+      "observed": "PASS",
+      "expected": "PASS",
+      "questIDs": 2236
+    }
+  ],
+  "inMemoryProposedFunctionSHA256": "09bbb87993a76904413ac526c6e63d26054c6f2b3e5f0a27fe7527e5210addf5",
+  "frozenSourceSHA256": {
+    "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+    "tools/test_build_release.py": "a460bae52e90b0303392dedcd2692c8f57959258dd8f0be82c46138f69da6f37",
+    "tools/honorific_runtime.py": "f3ec057ee21b65db4c93ebc64c42923bf9ad8260d9af93d5dc5556c9c5c57cc6",
+    "tools/honorific_tests.lua": "70986f79704aaabfe8d0d8d18b7b80f9b8147b47bff4f35d27af6d0e4dd70b9d"
+  },
+  "claims": "Synthetic fixtures establish composer compatibility only, not translation quality or live-client verification."
+}

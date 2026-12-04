@@ -1,0 +1,34 @@
+{
+  "addon": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-11-29\\build-v1.2.26\\Myanmar_Forever_NorthshireTest",
+  "suiteSHA256": "74ee71e5e60d9f8d01c3de2873ed14309ccc2ab0e0495697986ba4674f000927",
+  "scope": "Actual Lua5.1 runtime modules with synthetic NPC APIs; no live-client claim",
+  "tests": [
+    {
+      "mode": "actual",
+      "result": "FAIL",
+      "error": "[string \"<python>\"]:122: Quest1274 opening reader remains hidden because detail is held/nil\nstack traceback:\n\t[string \"<python>\"]:141: in main chunk\n\t[string \"<python>\"]:122: in function 'opening'\n\t[C]: in function 'assert'",
+      "logs": [
+        "Myanmar debug: ON",
+        "Myanmar debug: OFF"
+      ]
+    },
+    {
+      "mode": "marker_male",
+      "result": "FAIL",
+      "error": "[string \"<python>\"]:123: Correct encoded honorific missing from actual NPC offer path\nstack traceback:\n\t[string \"<python>\"]:141: in main chunk\n\t[string \"<python>\"]:123: in function 'opening'\n\t[C]: in function 'assert'",
+      "logs": [
+        "Myanmar debug: ON",
+        "Myanmar debug: OFF"
+      ]
+    },
+    {
+      "mode": "marker_female",
+      "result": "FAIL",
+      "error": "[string \"<python>\"]:123: Correct encoded honorific missing from actual NPC offer path\nstack traceback:\n\t[string \"<python>\"]:140: in main chunk\n\t[string \"<python>\"]:123: in function 'opening'\n\t[C]: in function 'assert'",
+      "logs": [
+        "Myanmar debug: ON",
+        "Myanmar debug: OFF"
+      ]
+    }
+  ]
+}

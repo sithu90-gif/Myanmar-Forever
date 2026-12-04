@@ -21,10 +21,15 @@ import sys
 import xml.etree.ElementTree as ET
 import zipfile
 
+from honorific_runtime import (enabled as honorific_enabled, load_labels as load_honorific_labels,
+    validate_composition as validate_honorific_composition, patched_builder_source,
+    patched_bridge_source, patched_term_source, expected_labels,
+    reviewed_honorific_release_test_source)
+
 ROOT=Path(__file__).resolve().parents[1]
 BASE=ROOT/'Myanmar_Forever_NorthshireTest'
 FIELDS={'title','detail','objective','progress','complete'}
-TOKENS=re.compile(r'<(?:name|class|race|priest/priestess)>',re.I)
+TOKENS=re.compile(r'<(?:name|class|race|priest/priestess|sir/madam)>',re.I)
 
 def release_version(manifest):
     version=manifest['version']
@@ -81,6 +86,7 @@ def validate_fields(qid,fields,source,review,holds):
 
 
 def compose(manifest):
+    honorific_enabled(manifest)
     baseline=read(BASE/'BuildSource/drafts.json')
     drafts=json.loads(json.dumps(baseline))
     rows=read(BASE/'BuildSource/worklist.json')
@@ -160,6 +166,7 @@ def compose(manifest):
         counts={field:sum(bool(sources[qid]['english'].get(field)) for qid in expected) for field in FIELDS}
         assert counts==inventory['englishFieldCounts'],'Tirisfal English inventory is stale'
         assert sum(counts.values())==inventory['englishFieldsTotal']
+    validate_honorific_composition(manifest,drafts,rows,compose)
     return drafts,rows,baseline,overrides,pack_reports,all_holds
 
 
@@ -225,7 +232,8 @@ def reviewed_term_test_source(source_text, drafts):
     return source_text
 
 
-def patch_runtime(addon):
+def patch_runtime(addon,manifest=None):
+    manifest=manifest or {}
     bridge=addon/'QuestBridge.lua'
     text=bridge.read_text(encoding='utf8')
     anchor='  local record=token and labels[token]\n'
@@ -240,7 +248,9 @@ def patch_runtime(addon):
   end
 ''')
     text=text.replace('Myanmar | Draft translation','Myanmar | Translation')
-    bridge.write_text(text,encoding='utf8')
+    bridge.write_bytes(patched_bridge_source(text.encode('utf8'),manifest))
+    term=addon/'TermIntroductions.lua'
+    term.write_bytes(patched_term_source(term.read_bytes(),manifest))
     renderer=addon/'Renderer.lua'
     renderer.write_text(renderer.read_text(encoding='utf8').replace('Myanmar font loaded | Draft quest catalog','Myanmar font loaded | Quest catalog'),encoding='utf8')
 
@@ -272,7 +282,10 @@ def verify(addon,drafts,baseline,overrides,manifest,pack_reports,holds):
     lua.globals().BINDING_ACTIONS=lua.table_from([(b.text or '').strip() for b in bindings])
     logs=[];lua.globals().print=lambda *a:logs.append(' '.join(map(str,a)))
     scripts=[addon/'BuildSource/tests.lua',addon/'BuildSource/term_tests.lua',ROOT/'tools/release_tests.lua']
-    lua.execute('\n'.join(p.read_text(encoding='utf8') for p in scripts))
+    script_sources=[p.read_text(encoding='utf8') for p in scripts]
+    script_sources[-1]=reviewed_honorific_release_test_source(script_sources[-1],drafts,manifest)
+    if honorific_enabled(manifest):script_sources.append((ROOT/'tools/honorific_tests.lua').read_text(encoding='utf8'))
+    lua.execute('\n'.join(script_sources))
     a=lua.table();lua.execute((addon/'Catalogs/Northshire.lua').read_text(encoding='ascii'),BASE.name,a)
     reverse={chr(v):k for k,v in read(addon/'BuildSource/clusters.json')['map'].items()}
     cmap=TTFont(addon/'fonts/NorthshireShaped.ttf').getBestCmap()
@@ -286,6 +299,12 @@ def verify(addon,drafts,baseline,overrides,manifest,pack_reports,holds):
                 assert ''.join(reverse.get(c,c) for c in actual)==text,(qid,field,'Round trip')
                 assert all(ord(c) in cmap for c in actual if c not in '\n\r\t'),(qid,field,'Missing glyph')
                 count+=1
+    unicode_labels=expected_labels((BASE/'BuildSource/build.py').read_bytes(),manifest)
+    assert {key for key,_ in a.labels.items()}==set(unicode_labels), 'Unexpected runtime labels'
+    for key,text in unicode_labels.items():
+        actual=a.labels[key]
+        assert ''.join(reverse.get(c,c) for c in actual)==text,(key,'Label round trip')
+        assert all(ord(c) in cmap for c in actual if c not in '\n\r\t'),(key,'Label missing glyph')
     for _,kind in a.identityLabels.items():
         for _,record in kind.items():
             for field in ('full','intro'):assert all(ord(c) in cmap for c in record[field])
@@ -297,13 +316,21 @@ def verify(addon,drafts,baseline,overrides,manifest,pack_reports,holds):
     assert read(addon/'BuildSource/term-glossary-v0.6.2.json')['version']==version
     assert v['dynamicIdentityLabels']==18 and v['firstIntroductionTerms']==46
     for file,key in [('fonts/NorthshireShaped.ttf','fontSHA256'),('Catalogs/Northshire.lua','catalogSHA256')]:assert sha(addon/file)==v[key]
-    for name in ('Controls.lua','Bindings.xml','TermIntroductions.lua'):assert sha(addon/name)==sha(BASE/name)
+    for name in ('Controls.lua','Bindings.xml'):assert sha(addon/name)==sha(BASE/name)
+    base_term=(BASE/'TermIntroductions.lua').read_bytes()
+    expected_term=patched_term_source(base_term,manifest)
+    assert (addon/'TermIntroductions.lua').read_bytes()==expected_term, 'Term runtime differs from exact manifest transform'
     for toc in addon.glob('*.toc'):
         text=toc.read_text(encoding='utf8');assert f'## Version: {version}' in text.splitlines() and '## Title: MyanmarForever' in text.splitlines() and 'beta' not in text.lower() and 'candidate' not in text.lower()
     baseline_holds=read(BASE/'BuildSource/release-spec.json')['heldFields']
     active_holds,resolved_holds=classify_source_holds(drafts,baseline_holds+holds)
     active_pack_holds,_=classify_source_holds(drafts,holds)
     report={'version':version,'result':'PASS','date':manifest['date'],'questIDs':len(drafts),'translatedFields':count,'dialogueStates':states,'absentOrHeldDialogueStates':3*len(drafts)-states,'preservedBaselineQuestRecords':len(baseline),'baselineFieldOverrides':[{'id':int(k[0]),'field':k[1]} for k in overrides],'packs':pack_reports,'heldFields':active_holds,'resolvedHeldFields':resolved_holds,'addedHeldFields':active_pack_holds,'fontSHA256':v['fontSHA256'],'catalogSHA256':v['catalogSHA256'],'dynamicIdentityLabels':18,'firstIntroductionTerms':46,'luaRegressionGroups':[s.replace('17 preshaped','18 preshaped').replace('all 17 class/race','all 18 class/race') for s in logs if s.startswith('PASS:')],'capture':'Automatic local capture preserved; missing live-captured states checked','nativeMyanmarProofreading':'pending','currentLiveSkyborneClient':'not tested','controllerHardware':'not tested'}
+    report['termRuntimeHashes']={'baseSHA256':hashlib.sha256(base_term).hexdigest(),'expectedSHA256':hashlib.sha256(expected_term).hexdigest(),'runtimeSHA256':sha(addon/'TermIntroductions.lua')}
+    if honorific_enabled(manifest):
+        report['honorificLabels']=2
+        report['runtimeFeatures']={'sirMadamOpeningV1':True}
+        report['honorificBuildHashes']={'helperSHA256':sha(ROOT/'tools/honorific_runtime.py'),'baseBuilderSHA256':sha(BASE/'BuildSource/build.py'),'generatedBuilderSHA256':sha(addon/'BuildSource/build.py'),'bridgeSHA256':sha(addon/'QuestBridge.lua')}
     if 'translations/undead-tirisfal-v1.1.0' in manifest['packs']:
         report['currentLiveUndeadClient']='not tested'
     return report
@@ -330,9 +357,9 @@ def build(output,manifest_path):
     write(source/'release-spec.json',spec)
     builder=source/'build.py'
     text=builder.read_text(encoding='utf8');old="VERSION='0.6.2-beta-candidate'";assert text.count(old)==1
-    builder.write_text(text.replace(old,f'VERSION={version!r}'),encoding='utf8')
+    builder.write_bytes(patched_builder_source(text.replace(old,f'VERSION={version!r}').encode('utf8'),manifest))
     subprocess.run([sys.executable,'-X','utf8',str(builder)],check=True)
-    patch_runtime(addon)
+    patch_runtime(addon,manifest)
     snapshot_tests=source/'tests.lua'
     snapshot_tests.write_text(reviewed_hold_test_source(snapshot_tests.read_text(encoding='utf8'),drafts),encoding='utf8')
     term_tests=source/'term_tests.lua'

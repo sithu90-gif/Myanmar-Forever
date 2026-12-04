@@ -1,0 +1,204 @@
+{
+  "result": "PASS",
+  "reviewType": "Independent affected forward-compatibility review of actual corrected code",
+  "reviewedAtUTC": "2026-12-04T06:17:13.740234+00:00",
+  "fixtureOnly": "Synthetic sources and review records are in memory; they are not translation or live evidence.",
+  "cases": [
+    {
+      "case": "actual corrected1.2.27 unchanged repair",
+      "observed": "PASS",
+      "expected": "PASS",
+      "questIDs": 2186
+    },
+    {
+      "case": "actual corrected1.2.28 complete composer appends50 reviewed-shape records",
+      "observed": "PASS",
+      "expected": "PASS",
+      "questIDs": 2236
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected: None",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected: 1",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected: 1.2.26",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires1.2.27 or later"
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected: 0.6.2",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires1.2.27 or later"
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected: 1.02.28",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected: 1.2.28-beta",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected: 1.2",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected:  1.2.27",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "older/unstable/invalid opt-in rejected: 1.2.27 ",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific capability requires stable numeric release version"
+    },
+    {
+      "case": "numeric future version remains supported: 1.10.0",
+      "observed": "PASS",
+      "expected": "PASS",
+      "questIDs": 2236
+    },
+    {
+      "case": "numeric future version remains supported: 2.0.0",
+      "observed": "PASS",
+      "expected": "PASS",
+      "questIDs": 2236
+    },
+    {
+      "case": "exact1.2.27 retains zero-addition pack restriction",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Opening release may only append its repair pack"
+    },
+    {
+      "case": "exact1.2.27 conserves every prior field",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Opening release changed earlier quest fields"
+    },
+    {
+      "case": "exact1.2.27 conserves rows and aliases",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Opening repair changed catalog keys/aliases"
+    },
+    {
+      "case": "exact1.2.27 rejects directly added record",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Opening release changed earlier quest fields"
+    },
+    {
+      "case": "future unchanged prefix: reorder",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific release must preserve unchanged1.2.26 plus repair prefix"
+    },
+    {
+      "case": "future unchanged prefix: remove_repair",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific release must preserve unchanged1.2.26 plus repair prefix"
+    },
+    {
+      "case": "future unchanged prefix: remove_old",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific release must preserve unchanged1.2.26 plus repair prefix"
+    },
+    {
+      "case": "future pinned marker/final: extra",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific marker must occur exactly once at1274.detail"
+    },
+    {
+      "case": "future pinned marker/final: case",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific marker must occur exactly once at1274.detail"
+    },
+    {
+      "case": "future pinned marker/final: deleted",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific marker must occur exactly once at1274.detail"
+    },
+    {
+      "case": "future pinned marker/final: duplicate",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific marker must occur exactly once at1274.detail"
+    },
+    {
+      "case": "future pinned marker/final: final",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Opening fill differs from exact reviewed Myanmar hash"
+    },
+    {
+      "case": "future pinned evidence: english",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Pinned opening English changed"
+    },
+    {
+      "case": "future pinned evidence: label_hash",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific final label hash changed"
+    },
+    {
+      "case": "complete future composer rejects source/review-matched out-of-scope marker",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "Honorific marker must occur exactly once at1274.detail"
+    },
+    {
+      "case": "future old-field override without prior hash",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "('7', 'detail', 'Override requires the exact prior translation hash')"
+    },
+    {
+      "case": "future old-field override incorrect prior hash",
+      "observed": "REJECT",
+      "expected": "REJECT",
+      "error": "('7', 'detail', 'Override requires the exact prior translation hash')"
+    },
+    {
+      "case": "future old-field override exact prior hash and source/review",
+      "observed": "PASS",
+      "expected": "PASS",
+      "questIDs": 2236
+    }
+  ],
+  "casesCount": 31,
+  "futureSyntheticQuestIDs": 2236,
+  "newSyntheticRecords": 50,
+  "sourceSHA256": {
+    "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+    "tools/test_build_release.py": "3b45b30d5f8a6cc7fb058777a08c14cb1aff28ccb68e92bff969e8b4265d8f86",
+    "tools/honorific_runtime.py": "45d74a47b44b79d6d16aad88bba2d3384479797f0c6ee6ddefc95ad50b907db8",
+    "tools/honorific_tests.lua": "70986f79704aaabfe8d0d8d18b7b80f9b8147b47bff4f35d27af6d0e4dd70b9d"
+  },
+  "resolvedFinding": "P1 in historical code-review-forward-compatibility.json: the actual corrected composer now permits the next reviewed batch and exact-prior-hash corrections without relaxing exact1.2.27 or marker/source/prefix/label guards."
+}

@@ -1,0 +1,215 @@
+{
+  "result": "PASS",
+  "reviewType": "Independent code and integration review",
+  "independence": "Reviewer did not implement; no addon source, translation input, manifest, Git state, installation, download or automation-state writes were made.",
+  "reviewedAtUTC": "2026-12-04T06:02:10.819120+00:00",
+  "baseCommit": "bb5750a69c0fdcd01cff6cd3f230b297ce06a5f6",
+  "frozenImplementationSHA256": "a0068577289b9e7930ef62b57810b711dd84e8469f6e2e7c2156954072acc123",
+  "candidateZipSHA256": "f52945ff036b4369c6b073e04008215a50c8a92b0d32cfc1abcc03ad6fa0557c",
+  "candidateValidationSHA256": "1107afce5b74c7e88d0ce48cafda1af5c514e8a38b0483fa194f4a10ee812a03",
+  "sourceSHA256": {
+    "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+    "tools/test_build_release.py": "a460bae52e90b0303392dedcd2692c8f57959258dd8f0be82c46138f69da6f37",
+    "tools/honorific_runtime.py": "f3ec057ee21b65db4c93ebc64c42923bf9ad8260d9af93d5dc5556c9c5c57cc6",
+    "tools/honorific_tests.lua": "70986f79704aaabfe8d0d8d18b7b80f9b8147b47bff4f35d27af6d0e4dd70b9d"
+  },
+  "findings": [],
+  "requiredChanges": [],
+  "reviewedControls": [
+    {
+      "control": "Explicit strict boolean capability; pinned one-field fill and conservation of every prior row, alias and field.",
+      "evidence": [
+        "tools/honorific_runtime.py:27-31",
+        "tools/honorific_runtime.py:83-116",
+        "tools/build_release.py:86-170"
+      ],
+      "observed": "All 10,930 prior field slots and 2,186 rows compared;only1274.detail null->b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6.9,974 -> 9,975 translated fields; 0 new quest records."
+    },
+    {
+      "control": "Genuine two-label request/response/index mapping, reviewed final hashes, exactly four scoped pronunciation keys and two scoped marker exceptions.",
+      "evidence": [
+        "tools/honorific_runtime.py:37-81",
+        "tools/honorific_runtime.py:99-109",
+        "translations/diplomat-opening-v1.2.27/honorific-labels.json",
+        "translations/diplomat-opening-v1.2.27/evidence/honorific-deepl-request.json",
+        "translations/diplomat-opening-v1.2.27/evidence/honorific-deepl-response.json"
+      ],
+      "observed": "Sir/Madam EN->MY evidence cardinalities/hashes/mappings verified; DeepL ignored context is explicitly present in original response. Final labels remain source-assisted/native-pending."
+    },
+    {
+      "control": "Generated-only exact-anchor transforms and complete encoded-label round-trip/cmap checks.",
+      "evidence": [
+        "tools/honorific_runtime.py:118-163",
+        "tools/honorific_runtime.py:165-226",
+        "tools/build_release.py:302-322",
+        "tools/build_release.py:358-362"
+      ],
+      "observed": "Candidate builder, QuestBridge and TermIntroductions bytes independently equal exact transforms; all five A.labels checked; 18 identity labels and 46 first-introduction terms retained."
+    },
+    {
+      "control": "Guarded one-read identity snapshot, scoped preflight before Restore/history, no default male for unknown sex, refusal captures and narrow recovery.",
+      "evidence": [
+        "tools/honorific_runtime.py:140-163",
+        "tools/honorific_runtime.py:176-225",
+        "implementation/build-v1.2.27-candidate/Myanmar_Forever_NorthshireTest/QuestBridge.lua:9-17",
+        "implementation/build-v1.2.27-candidate/Myanmar_Forever_NorthshireTest/QuestBridge.lua:78-98",
+        "implementation/build-v1.2.27-candidate/Myanmar_Forever_NorthshireTest/QuestBridge.lua:128-143",
+        "implementation/build-v1.2.27-candidate/Myanmar_Forever_NorthshireTest/QuestBridge.lua:151-167",
+        "implementation/build-v1.2.27-candidate/Myanmar_Forever_NorthshireTest/QuestBridge.lua:186-195"
+      ],
+      "observed": "Known 2/3 resolve Sir/Madam; unknown/missing/throwing/secret identity and missing labels refuse; changing getter uses one event table; original NPC texts remain unchanged by runtime; no added identity SavedVariables keys."
+    },
+    {
+      "control": "Historical guards and title/ID/phase/supersession/dismiss/auto/preview/font/history lifecycle retained.",
+      "evidence": [
+        "tools/honorific_runtime.py:228-234",
+        "tools/honorific_tests.lua",
+        "tools/test_build_release.py:129-328",
+        "tools/release_tests.lua",
+        "tools/build_release.py:183-232"
+      ],
+      "observed": "Historical release_tests.lua Git canonical SHA a6e011c0c2bd3ab5ea142d83e459c30f5d532664102f5c6cf80e7cd55eecd0bd unchanged; raw CRLF difference is checkout-only. All 176 frozen BASE files preserved; Forge 86776 five-field mutation guards unchanged. 1241 same-title/unknown sex shows; all 17 IDs route 42 shown + 9 held/absent fixture states."
+    }
+  ],
+  "freshVerification": {
+    "pythonUnitTests": 36,
+    "candidateLuaRegressionGroups": 71,
+    "historicalLuaRegressionGroups": 66,
+    "redCasesObservedFailingOnUntouched26": 3,
+    "greenSuiteObservedPassing": true,
+    "additionalIntegrationCases": [
+      "unavailable-to-known identity snapshot",
+      "known-to-unavailable identity snapshot",
+      "missing male label refusal",
+      "missing female label refusal",
+      "manual title precedence",
+      "manual held-field precedence"
+    ],
+    "packageEntriesCompared": 16,
+    "checks": {
+      "freezeAndPreservation": {
+        "result": "PASS",
+        "freezeSHA256": "a0068577289b9e7930ef62b57810b711dd84e8469f6e2e7c2156954072acc123",
+        "sourceSHA256": {
+          "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+          "tools/test_build_release.py": "a460bae52e90b0303392dedcd2692c8f57959258dd8f0be82c46138f69da6f37",
+          "tools/honorific_runtime.py": "f3ec057ee21b65db4c93ebc64c42923bf9ad8260d9af93d5dc5556c9c5c57cc6",
+          "tools/honorific_tests.lua": "70986f79704aaabfe8d0d8d18b7b80f9b8147b47bff4f35d27af6d0e4dd70b9d"
+        },
+        "frozenReleaseInputs": 19,
+        "preservedBASEFiles": 176,
+        "trackedDiff": [
+          "tools/build_release.py",
+          "tools/test_build_release.py"
+        ],
+        "historicalReleaseTestsCanonicalSHA256": "a6e011c0c2bd3ab5ea142d83e459c30f5d532664102f5c6cf80e7cd55eecd0bd",
+        "historicalReleaseTestsRawSHA256": "6d39756dcf502fdb85daec5f9a1bc9315c8d5565a986b871b4610b1f6a37667a"
+      },
+      "composition": {
+        "result": "PASS",
+        "questIDs": 2186,
+        "identicalRowsAndAliases": 2186,
+        "comparedPriorFields": 10930,
+        "onlyChanges": [
+          {
+            "id": 1274,
+            "field": "detail",
+            "beforeSHA256": null,
+            "afterSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6"
+          }
+        ],
+        "translatedFieldsBefore": 9974,
+        "translatedFieldsAfter": 9975,
+        "honorificLabels": {
+          "sir": "Sir (ဆာ)",
+          "madam": "Madam (မက်ဒမ်)"
+        },
+        "pronunciationKeys": [
+          "Bishop DeLavey",
+          "Stormwind Keep",
+          "Sir",
+          "Madam"
+        ]
+      },
+      "candidatePackage": {
+        "result": "PASS",
+        "validationSHA256": "1107afce5b74c7e88d0ce48cafda1af5c514e8a38b0483fa194f4a10ee812a03",
+        "zipSHA256": "f52945ff036b4369c6b073e04008215a50c8a92b0d32cfc1abcc03ad6fa0557c",
+        "zipBytes": 1331431,
+        "entries": 16,
+        "exactGeneratedBuilderAndBridgeAndTermTransforms": true
+      },
+      "pythonUnitTests": {
+        "result": "PASS",
+        "receipt": "code-review-python-tests.json",
+        "stderr": "....................................\n----------------------------------------------------------------------\nRan 36 tests in 3.977s\n\nOK\n"
+      },
+      "fullVerifier1.2.27": {
+        "result": "PASS",
+        "questIDs": 2186,
+        "translatedFields": 9975,
+        "dialogueStates": 5715,
+        "luaRegressionGroups": 71,
+        "receipt": "code-review-verify-1.2.27.json",
+        "termRuntimeHashes": {
+          "baseSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+          "expectedSHA256": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68",
+          "runtimeSHA256": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68"
+        }
+      },
+      "fullVerifier1.2.26": {
+        "result": "PASS",
+        "questIDs": 2186,
+        "translatedFields": 9974,
+        "dialogueStates": 5714,
+        "luaRegressionGroups": 66,
+        "receipt": "code-review-verify-1.2.26.json",
+        "termRuntimeHashes": {
+          "baseSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+          "expectedSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+          "runtimeSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab"
+        }
+      },
+      "featuregreen": {
+        "result": "PASS",
+        "observedExitCode": 0,
+        "cases": 1,
+        "receipt": "code-review-feature-green.json"
+      },
+      "featurered": {
+        "result": "PASS",
+        "observedExitCode": 1,
+        "cases": 3,
+        "receipt": "code-review-feature-red.json"
+      },
+      "independentNegativeIntegration": {
+        "result": "PASS",
+        "receipt": "code-review-extra-integration.json",
+        "cases": [
+          "unavailable-to-known identity snapshot",
+          "known-to-unavailable identity snapshot",
+          "missing male label refusal",
+          "missing female label refusal",
+          "manual title precedence",
+          "manual held-field precedence"
+        ]
+      }
+    }
+  },
+  "reviewScriptAndReceipts": {
+    "code-review-checks.json": "47ae0f8e5d24b3f3b1e9346b38b5026d8067810d95a44a057a85dbb1a973c7d4",
+    "code-review-checks.py": "48345572ecec606dac484127fab6652a3330af4555fdb73795a400dd28671aab",
+    "code-review-extra-integration.json": "b4e103c9911e7f49b6569428bcba88bbf82fd5d92b3d2d147726c93055f7b901",
+    "code-review-feature-green.json": "4384a5cc687ac6e1cf3566013dc42389709c6bdd50c5710665db1bbfa37f1215",
+    "code-review-feature-red.json": "eb03c0711f5528e811ad816bdd78b49e2ceac8a118ea823aca5547f45531343e",
+    "code-review-python-tests.json": "eddf9da4e7ea4a16dfc58215166194bdda207d777dbb22d736a575130bf2ddd3",
+    "code-review-verify-1.2.26.json": "139baf541a81a029a49fa3413cf9a74a76e288a53c28b9323d8e8874b96e9b11",
+    "code-review-verify-1.2.27.json": "c6520790c8e082d3e11e03431d4690055310282ad7db02f97c52f3750aa63f1e"
+  },
+  "claimBoundary": "Code/integration PASS for the frozen narrow1274 opening repair and source/machine verification only. This is not current live-client verification and does not prove the user-reported whole-chain/no-reader session is fixed.",
+  "remainingVerification": [
+    "Independent source-aware bilingual review is a separate gate.",
+    "Native Myanmar proofreading of opening and new whole-label phonetics remains pending.",
+    "Current live Forever NPC/client and controller hardware verification remain not tested."
+  ]
+}

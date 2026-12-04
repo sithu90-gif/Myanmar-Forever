@@ -1,0 +1,387 @@
+{
+  "result": "PASS",
+  "reviewType": "Fresh independent source-aware assisted English/Myanmar review",
+  "reviewedAtUTC": "2026-12-04T05:59:13.459932+00:00",
+  "reviewerIndependence": {
+    "authorOfReviewedInputs": false,
+    "workAssignment": "Independent reviewer; root authored frozen pack and labels",
+    "reviewedInputsMutated": false,
+    "reviewedRuntimeOrPackageCertified": false
+  },
+  "scope": {
+    "release": "1.2.27",
+    "newQuestRecords": 0,
+    "changedExistingFields": [
+      "1274.detail"
+    ],
+    "newHonorificLabels": [
+      "sir",
+      "madam"
+    ],
+    "groupQuestIDs": [
+      1274,
+      1241,
+      1242,
+      1243,
+      1244
+    ],
+    "fieldSlotsActuallyRead": 25,
+    "nonnullFieldTextsActuallyRead": 24,
+    "explicitAbsentSourceStatesReviewed": 1,
+    "allOtherTextPreserved": true
+  },
+  "decision": {
+    "translationSourceAssisted": "PASS",
+    "independentAssisted": "PASS",
+    "correctionRequired": false,
+    "fullFieldReplacementProposal": null,
+    "labelReplacementProposal": null,
+    "releaseConditions": "This PASS covers the exact frozen text and provenance only. Separate runtime, font, package and publication evidence must pass before release; it does not certify the reported live whole-chain/no-reader session."
+  },
+  "frozenInputs": {
+    "manifest": "work/diplomat-opening-2026-12-04/author-frozen-inputs.json",
+    "manifestSHA256": "e1eb6e5016df5d51668df8e2b16c6e2dc9a839465f46c67673a5f344aa5f855b",
+    "fileCount": 17,
+    "verifiedBeforeAndAfter": true,
+    "unchanged": true,
+    "sha256": {
+      "english-sources.json": "1ab20fe9867d803530e6d99f03f7fecb579f1ded4ab4ed2be809cba9c7974d2d",
+      "evidence/author-review.json": "63708bc2eb2eb703eb6eb067b64cfb16a65bb4d22ace90eb98c34c7fcd4f33ec",
+      "evidence/comparison-provenance.json": "58dcffcb5c4317515892246130e5cdde17610a73f01294742472856bc828beb4",
+      "evidence/current-source-reference.json": "925c5291aefcfd400a9ee3c64584e556b4e5451396870cbdc740f411d933b51d",
+      "evidence/glossary-check.json": "7f1f8fe3f096df4331246ef05d9697998f48e0dc801ad677ba99760eed2bc1ed",
+      "evidence/historical-held-field.json": "134eab8081b4a8f0338153b3cdf737860fd889fa63acec2cb5a971a04c02de31",
+      "evidence/honorific-deepl-index.json": "cecb50798d21d8ba1d45ceea270b0446788ff766b464c1097016f33bdfb85ab6",
+      "evidence/honorific-deepl-request.json": "6f974e5b1c0b1a099036050bbc4249aa71425cf9e928926f37c5d23303d852e8",
+      "evidence/honorific-deepl-response.json": "f31222e07aa616235f0439dfb29f8bf40702a6097d7279f168c77db29e29e4c2",
+      "evidence/metadata-reference.json": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a",
+      "evidence/opening-original-index.json": "b4c3d09a4217e93c2c0604b4f2c0f3b4801fd1627ba0c86340f0a019da16c30f",
+      "evidence/opening-original-request.json": "144c5d9eb031b8671c2cf0690ef7362202d7de046bb2b5c274d155822564793d",
+      "evidence/opening-original-response.json": "2899403d0cea64402b7de6d3062475c9f9d07fb6615aa806a7f8ec745c45b277",
+      "evidence/upstream-reference.json": "da4127b84c3499a8aedeff871e1e39e35d2bf3f4b2ad8155dd094c78bcf83d2d",
+      "honorific-labels.json": "3f44c3b9debcb2a58db64904264360710e0dcf8cf33a76fb15fa69c633d4802b",
+      "pack.json": "464600204b92c93f8b2cc5bcba642f5e7ebbe197e4e357b85f9c69efb5e60488",
+      "review-audit.json": "39521af8817d95fe5748b4e899a69c3b74004c573181dc49362950d0ebcd7fc1"
+    }
+  },
+  "instructionsRead": [
+    "AGENTS.md",
+    "work/Myanmar-Forever-v1.2.27/AGENTS.md",
+    "work/Myanmar-Forever-v1.2.27/Myanmar_Forever_NorthshireTest/BuildSource/STYLE-GUIDE.md",
+    ".summer/plans/2026-12-04-diplomat-opening-reader.md",
+    "C:/Users/edwar/.codex/plugins/cache/openai-curated-remote/app-6a4df46ad864819185a140122a0f835d/1.0.2/skills/translation-rules/SKILL.md"
+  ],
+  "changedField": {
+    "id": 1274,
+    "field": "detail",
+    "englishTitle": "The Missing Diplomat",
+    "priorComposedValue": null,
+    "overridePriorSHA256": "Absent as required for a verified null prior field",
+    "englishSHA256": "761534bfc152e3fa9f2572af8a9bdcbc5583166bb93ec1e57260a648364e7af6",
+    "finalMyanmarSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6",
+    "historicalEditedProposalConserved": true,
+    "englishActuallyRead": "Excuse me, <sir/madam>. Bishop DeLavey asked me to approach adventurers that might be able to help him with a delicate matter.\n\nIf you could quietly head to Stormwind Keep and speak to him at your earliest convenience, I'm sure he would appreciate your help. Again, please be discreet. It is a matter of some importance.",
+    "myanmarActuallyRead": "ခွင့်ပြုပါဦး၊ <sir/madam>။ နူးညံ့သိမ်မွေ့စွာ ကိုင်တွယ်ရမယ့် ကိစ္စတစ်ခုမှာ ကူညီနိုင်မယ့် စွန့်စားသူတွေကို ချဉ်းကပ်ဖို့ Bishop DeLavey (ဘစ်ရှပ် ဒဲလေဗီ) က ကျွန်တော့်ကို မှာထားပါတယ်။\n\nအဆင်ပြေသမျှ အမြန်ဆုံး Stormwind Keep (စတော်မ်ဝင်းဒ် ကီးပ်) ကို တိတ်တဆိတ်သွားပြီး သူနဲ့ စကားပြောပေးမယ်ဆိုရင် ခင်ဗျားရဲ့ အကူအညီကို သူ ကျေးဇူးတင်မှာ သေချာပါတယ်။ ထပ်ပြောပါရစေ၊ သိုသိုသိပ်သိပ် လုပ်ပေးပါ။ အရေးကြီးတဲ့ ကိစ္စတစ်ခုပါ။",
+    "resolvedFormsActuallyRead": {
+      "sir": "ခွင့်ပြုပါဦး၊ Sir (ဆာ)။ နူးညံ့သိမ်မွေ့စွာ ကိုင်တွယ်ရမယ့် ကိစ္စတစ်ခုမှာ ကူညီနိုင်မယ့် စွန့်စားသူတွေကို ချဉ်းကပ်ဖို့ Bishop DeLavey (ဘစ်ရှပ် ဒဲလေဗီ) က ကျွန်တော့်ကို မှာထားပါတယ်။\n\nအဆင်ပြေသမျှ အမြန်ဆုံး Stormwind Keep (စတော်မ်ဝင်းဒ် ကီးပ်) ကို တိတ်တဆိတ်သွားပြီး သူနဲ့ စကားပြောပေးမယ်ဆိုရင် ခင်ဗျားရဲ့ အကူအညီကို သူ ကျေးဇူးတင်မှာ သေချာပါတယ်။ ထပ်ပြောပါရစေ၊ သိုသိုသိပ်သိပ် လုပ်ပေးပါ။ အရေးကြီးတဲ့ ကိစ္စတစ်ခုပါ။",
+      "madam": "ခွင့်ပြုပါဦး၊ Madam (မက်ဒမ်)။ နူးညံ့သိမ်မွေ့စွာ ကိုင်တွယ်ရမယ့် ကိစ္စတစ်ခုမှာ ကူညီနိုင်မယ့် စွန့်စားသူတွေကို ချဉ်းကပ်ဖို့ Bishop DeLavey (ဘစ်ရှပ် ဒဲလေဗီ) က ကျွန်တော့်ကို မှာထားပါတယ်။\n\nအဆင်ပြေသမျှ အမြန်ဆုံး Stormwind Keep (စတော်မ်ဝင်းဒ် ကီးပ်) ကို တိတ်တဆိတ်သွားပြီး သူနဲ့ စကားပြောပေးမယ်ဆိုရင် ခင်ဗျားရဲ့ အကူအညီကို သူ ကျေးဇူးတင်မှာ သေချာပါတယ်။ ထပ်ပြောပါရစေ၊ သိုသိုသိပ်သိပ် လုပ်ပေးပါ။ အရေးကြီးတဲ့ ကိစ္စတစ်ခုပါ။"
+    },
+    "resolvedFormSHA256": {
+      "sir": "55c6b10e5e3f70b6b02ab3f75cfbb941beacbd9230516ae3e4ccc839ab8a01a9",
+      "madam": "05df26251076c16c5b5124c8fc334d29af749306ad597943d8a8b63a05fe9f1f"
+    },
+    "sourceReview": {
+      "currentPrimary": "Saved current Wowhead Forever HTML reparsed using repository parser and inspected at Description/Completion boundaries; exact all-five-state agreement with pinned source",
+      "secondary": "Saved 60.tools detail agrees after its display-only spaced sir / madam normalization",
+      "currentEnglishUnchangedFromHistorical": true,
+      "progressState": "Absent in current English; no invented progress text",
+      "paragraphs": 2,
+      "literalMarker": "Exactly one unchanged <sir/madam>; no one-gender normalization"
+    },
+    "bilingualFindings": [
+      "The opening courtesy and approach remain Thomas speaking to the adventurer; the text does not assign the Bishop speech to Thomas.",
+      "The potentially helpful adventurers and delicate handling remain a request, followed by a conditional trip and conversation.",
+      "အဆင်ပြေသမျှ အမြန်ဆုံး preserves earliest convenience with urgency; no invented clock time, deadline, duration or task is added.",
+      "တိတ်တဆိတ် and သိုသိုသိပ်သိပ် preserve quiet travel and discretion without inventing a new secret or reason.",
+      "Bishop DeLavey (ဘစ်ရှပ် ဒဲလေဗီ) and Stormwind Keep (စတော်မ်ဝင်းဒ် ကီးပ်) are whole identifying labels with the maintained core spellings.",
+      "Both Sir and Madam full rendered paragraphs were read. The unchanged ခင်ဗျား pronoun is acceptable for this male speaker's courteous practical register with either address; no opposite address, royal meaning or additional gender assumption appears."
+    ]
+  },
+  "honorificReview": {
+    "result": "PASS assisted; proposed pronunciations remain native-pending",
+    "actualDeepLInputs": [
+      "Sir",
+      "Madam"
+    ],
+    "targetLanguage": "MY",
+    "detectedSourceLanguages": [
+      "EN",
+      "EN"
+    ],
+    "requestResponseIndexCardinality": 2,
+    "requestResponseFilesAndEveryFileTextHashVerified": true,
+    "rawSir": "မင်းကြီး",
+    "rawSirDisposition": "Correctly rejected as conveying a royal title; the source marker is polite address. Final Sir (ဆာ) retains recognizable English plus a proposed whole-label phonetic, with no king definition.",
+    "rawMadam": "မဒမ်",
+    "finalMadamDisposition": "Madam (မက်ဒမ်) retains recognizable English plus a proposed whole-label phonetic; no semantic role, spouse relationship or lore is added.",
+    "labels": {
+      "sir": {
+        "english": "Sir",
+        "rawDeepL": "မင်းကြီး",
+        "proposedFinal": "Sir (ဆာ)",
+        "englishSHA256": "31bc41c1dbb7212df18845ac71f9669bbbc89695f061553fc164fee66912cd4b",
+        "rawDeepLSHA256": "bb05a7220f9b1b7c067a70fe242c5ea09297551121059c66e3ce5a6118a6e76b",
+        "finalLabelSHA256": "e7139c9d3cf6beb9b0b01907d4ec8408e55b07a54b86456afef1b43782a8990c",
+        "resolvedBodySHA256": "55c6b10e5e3f70b6b02ab3f75cfbb941beacbd9230516ae3e4ccc839ab8a01a9",
+        "detectedSourceLanguage": "EN"
+      },
+      "madam": {
+        "english": "Madam",
+        "rawDeepL": "မဒမ်",
+        "proposedFinal": "Madam (မက်ဒမ်)",
+        "englishSHA256": "026486846129ede4c959b03b699cf53e1dc92ab0953f0d8b7d47ce90851f5ba0",
+        "rawDeepLSHA256": "43bf9436c5011608065f8f0019f74dc5f6417c215d3d367fba420cbca1165641",
+        "finalLabelSHA256": "eb655da92d2b8b76e0e9fd6d4ad67a5f8affc58b091754594f2190adeebe6997",
+        "resolvedBodySHA256": "05df26251076c16c5b5124c8fc334d29af749306ad597943d8a8b63a05fe9f1f",
+        "detectedSourceLanguage": "EN"
+      }
+    },
+    "glossary": "Actual list-glossaries attempt returned pro_required on DeepL Free. No cloud glossary was applied or changed; the maintained local name map was consulted only for existing names.",
+    "context": "The exact surrounding first paragraph was sent as context; the genuine response explicitly says the Free plan ignored context. No claim that context was applied.",
+    "style": "No beginner-term meanings, introductions or learning-history entries are requested for these address labels."
+  },
+  "historicalRawReview": {
+    "englishSHA256": "761534bfc152e3fa9f2572af8a9bdcbc5583166bb93ec1e57260a648364e7af6",
+    "rawDeepLSHA256": "319a59f7d7176482023040f103d03e75895a829b9dc772b800055eb6db7f810c",
+    "finalMyanmarSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6",
+    "originalFileSHA256": {
+      "request": "144c5d9eb031b8671c2cf0690ef7362202d7de046bb2b5c274d155822564793d",
+      "response": "2899403d0cea64402b7de6d3062475c9f9d07fb6615aa806a7f8ec745c45b277",
+      "index": "b4c3d09a4217e93c2c0604b4f2c0f3b4801fd1627ba0c86340f0a019da16c30f"
+    },
+    "requestResponseIndex": 15,
+    "responseTargetIndex": 0,
+    "cardinality": 27,
+    "allIndexInputsAndLanguageVerified": true,
+    "historicalHoldReasonPreserved": "Current source contains <sir/madam> gender branch, unsupported by QuestBridge/TermIntroductions runtime (supports name/class/race/priest/priestess only). Field held; no one-gender or neutral normalization enabled."
+  },
+  "connectedGroupReview": {
+    "actualReadNotes": {
+      "1274": "Read title, restored Thomas offer, Bishop objective and Bishop completion against English; reviewed explicit absent progress. Thomas approaches a potentially able helper politely; Bishop asks for secrecy and explains his own lack of time in completion. The offer adds no deadline and does not import completion text.",
+      "1241": "Read all five English/Myanmar fields. The Bishop reports non-arrival in Theramore, suspects Defias involvement without certainty, and directs the player to Jorgen in the Valley of Heroes; Jorgen remains brusque and reluctant. Note handoff and secrecy remain in the correct steps.",
+      "1242": "Read all five English/Myanmar fields. Jorgen orders delivery to Elling Trias, polite waiting and silence; Trias cheese-shop location and Elling commercial greeting precede his letter-opening response. The sealed-note identity, recipient and Stormwind destination remain recognizable; prior text conserved.",
+      "1243": "Read all five English/Myanmar fields. Elling irritation, Twisting Nether wish and coin-saving motive remain distinct from Watcher Backus warning/humor. Directions remain Darkshire in Duskwood, north road just outside town; objective note delivery is distinct from the next evidence-recovery step.",
+      "1244": "Read all five English/Myanmar fields. Backus treats Defias as a threat, recalls an odd sighting about two weeks earlier, tentatively infers a significant event, directs a search at Addle's Stead south of the Westfall road upon entering Duskwood, then allows that the docket could be a decoy. No certainty, quantity or direction correction identified."
+    },
+    "sourceAndFinalMyanmarHashes": {
+      "1274": {
+        "title": {
+          "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+          "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "detail": {
+          "englishSHA256": "761534bfc152e3fa9f2572af8a9bdcbc5583166bb93ec1e57260a648364e7af6",
+          "myanmarSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6",
+          "conservedFromPrior": false,
+          "disposition": "reviewed null-to-text fill"
+        },
+        "objective": {
+          "englishSHA256": "bb6982cfdaab546efcdf1e962e714e853586a21680fd1d2e74e0201e8d8ac9a3",
+          "myanmarSHA256": "9df422282aaac3f02ce3bb5bd09befc784f46d17538bedecf45935f2ab8c89bc",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "myanmarSHA256": null,
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "complete": {
+          "englishSHA256": "cfc651aca1796804133faeef42c3dbe180627570a46b1ccf252e9cdb5bc1089f",
+          "myanmarSHA256": "a5d7d5f09981217ca7c98e0473ecfdf10543b162d688b0d5542c4943b264950e",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        }
+      },
+      "1241": {
+        "title": {
+          "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+          "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "detail": {
+          "englishSHA256": "1c3d82908bd455359bebf32255af73b0771e774b7507c8a4b9bb50595026b274",
+          "myanmarSHA256": "38fae71490b57fbac75fdbe227a5c7a459f3c2cb59be11dafe84fa2c1d97a3f6",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "objective": {
+          "englishSHA256": "877ffe408719cc632582b68471d23f0ee0208800ac909b8e940208ca7b7d6cd7",
+          "myanmarSHA256": "ff7acf9ec738a24d5fe2a788b49cf25d16fe832f39eb187641dadeafc2ade1a5",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "progress": {
+          "englishSHA256": "4a0f4f8e517ede42b5e1db7759c4b459e3759978da45c1ea9636a69c27521546",
+          "myanmarSHA256": "3e3a648f41a6d6db8bff2520423f0e110cbb962023dc2e66b0552a01de8cef5a",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "complete": {
+          "englishSHA256": "2aaf8d23bb7f8ae1f6839bbaf71f748ea3a23b1f71e4a390f0cdb75d27423d08",
+          "myanmarSHA256": "c6c419c51f8fa6f8651fa64e51ed901f24aa10a2d15572815c8901754a52e31e",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        }
+      },
+      "1242": {
+        "title": {
+          "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+          "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "detail": {
+          "englishSHA256": "2f904d9c1d9182155d1fa7dbcec876a57d4162ba7e6ff75b7f2c314d4d947428",
+          "myanmarSHA256": "c35c369325fd61fd59738736ad707fc6981301c681068e5cf5314c718c7f356c",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "objective": {
+          "englishSHA256": "920c33c1808fd28398dca79ae17302b7b4f7308a5b0b62b183210fdfab9d5947",
+          "myanmarSHA256": "0b8b794224636b08e119fd65c68838506486050a57b1b81fa3094157d3b0e282",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "progress": {
+          "englishSHA256": "feb83a6ded5610bb0e7afe33bab14504b6fd2187c0220f727a0413c1575d0b79",
+          "myanmarSHA256": "883b8023f5cbe2617d866ec3eee15c9007c3fbc7ed6deb5222e402cf1b31cad3",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "complete": {
+          "englishSHA256": "9867d6a7bf29fa8664cc8a7886497e75537704049932298ba97c94dc542acb6b",
+          "myanmarSHA256": "2ce9df1022c19e5c7a78c54fe1350c51afa18b365e119103fb8f3b9bf2916fe0",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        }
+      },
+      "1243": {
+        "title": {
+          "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+          "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "detail": {
+          "englishSHA256": "919c3199ac525979bab75642d2723e1047ba321fee458971bc7a8cf210c46da2",
+          "myanmarSHA256": "b9380296c7d770f5c948b8bfdfc9d5493781a2a76b4443f87fd9019eb894d90a",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "objective": {
+          "englishSHA256": "1ba30b5ed17d700f38356a9d965986f2fabacba96933bbbcfbcc5acffa28c57e",
+          "myanmarSHA256": "cbb7f4da10fddae97cf54a6a577d471d162e4f9e1ea09bf70c27fc4e58125398",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "progress": {
+          "englishSHA256": "2bcc7d060bd113c66983a785174a26dbe5e32a2cf38f52a075827e60f7ac9a83",
+          "myanmarSHA256": "bbb982d00ab11250a8dd12511f60ca522eda25cb13f30437adf22673fa3af9e2",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "complete": {
+          "englishSHA256": "9223d1323031e6d617d5895d7116c9aaa595fca501c10eeb57dfa6984d2eafe8",
+          "myanmarSHA256": "a4e5b66285384e7db6642e914d123a9ec2687a451298107cdfdd3ccc7ebf8655",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        }
+      },
+      "1244": {
+        "title": {
+          "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+          "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "detail": {
+          "englishSHA256": "a2eb90e74fa94dc905740c8088c118c755fcfa4ce11d84fc682455807fe22aa0",
+          "myanmarSHA256": "7c13076aebc78db064b312a2aea05d4782052b26119c0226ea3023bd99bc8075",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "objective": {
+          "englishSHA256": "3aa82d234add756e6f8697ba3765dda6da6b147500479ee952ef73b8338c0ab4",
+          "myanmarSHA256": "9233e99d554e2c1881f77b00437736a011ed3b8c014bb91876b0dcf3eab03cdf",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "progress": {
+          "englishSHA256": "2a6819febad4f3d4f9751db80f6cf5f523de4e861304783d28d9511ecc92de4a",
+          "myanmarSHA256": "34fa9dbafcda24c3fd66b0936c2624420d57bdf99d0230c39ee838c3c1e24017",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        },
+        "complete": {
+          "englishSHA256": "271196102bc3858379dfa10c21717840a2a74cfae73113def726baa9c4bd5b05",
+          "myanmarSHA256": "7eb9bf7b79b7cf057a238be1a4e13993f785ea69a3a36577d80d5a73aa5c47ff",
+          "conservedFromPrior": true,
+          "disposition": "prior text conserved"
+        }
+      }
+    },
+    "sameTitleSteps": "All five IDs independently checked against exact English The Missing Diplomat; no title alias or quest identity changes.",
+    "quantitiesPlaceholdersDirections": "Read in English/Myanmar across every available state; restored field has no quantities and preserves its one marker. Existing <name> markers, letter handoffs, north/south directions, uncertainty and the two-weeks recollection remain in their proper steps.",
+    "corrections": "None identified within the reviewed restoration/labels; all other field text conserved."
+  },
+  "machineChecks": {
+    "receipt": "translation-review-machine-receipt.json",
+    "receiptSHA256": "795b6e5a30fe359b958f584ae3a08a0675ea71202084762023aefc993cdb0cf9",
+    "script": "translation-review-checks.py",
+    "scriptSHA256": "073c244667f8405469e9edb4945861a6bfe894b3528a0a514b87529f637795c8",
+    "result": "PASS",
+    "actualLinguisticLintIssues": 0,
+    "exceptionScope": "Only lower-case sir and madam tokens inside the one exact 1274.detail source marker; actual final text hash and marker inventory verified. Both resolved forms also pass lint with no exceptions. They are dynamically inserted complete font-encoded labels, not permitted literal unannotated words. Runtime safety itself requires separate green evidence.",
+    "allPriorFieldTextConservedExceptNullFill": true,
+    "questCount": 2186,
+    "enabledFieldsBefore": 9974,
+    "enabledFieldsAfter": 9975,
+    "existing17ChainRecordFieldsBefore": 75,
+    "existing17ChainRecordFieldsAfter": 76,
+    "fixtureBodyStatesBefore": 41,
+    "fixtureBodyStatesAfter": 42,
+    "fixtureNullBodyStatesBefore": 10,
+    "fixtureNullBodyStatesAfter": 9,
+    "countsClaimLimit": "Composed-data/fixture inventory only; not current live or controller coverage."
+  },
+  "upstreamPinConsulted": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.1.4",
+    "commit": "bbc2f57fa04215a2c852b2e74c7428011e6cb6d5",
+    "tagObject": "82abf1cfd08a3723913cc7e9476515785e5d6cf0",
+    "checkedAt": "2026-12-04T05:37:41.033Z",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.1.4",
+    "publishedAtUTC": "2026-11-29T03:12:33Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.1.4/UA_Forever-1.1.4.zip",
+    "assetSHA256": "dd6ebe3d655b1e10d942a3db32746cab19cc414192176799c20d35b140ee500f",
+    "catalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2",
+    "independentNetworkRefreshByThisReviewer": false,
+    "note": "Parent release evidence supplies refreshed official UA pin; this review checked its frozen file integrity, not a separate online release refresh."
+  },
+  "pendingVerification": {
+    "nativeMyanmarProofreading": "pending",
+    "newPronunciationApproval": "pending",
+    "currentLiveForeverVerification": "not tested",
+    "controllerHardwareVerification": "not tested",
+    "runtimeSafetyAndShapingPackageReview": "Separate green engineer/reviewer evidence required",
+    "reportedWholeChainNoReaderIssue": "Not reproduced by this translation review; no current sanitized live capture was among these frozen inputs. Restoring the confirmed 1274 offer limitation cannot establish a whole-chain live fix."
+  },
+  "findings": [],
+  "proposedChanges": [],
+  "nextStep": "Integrate this exact-hash independent translation PASS with separate passing source/runtime/font/package reviews. Preserve pending native/pronunciation/live/controller status in release reporting."
+}

@@ -157,3 +157,21 @@ translations/scheduled-routes-v1.2.26/** -text whitespace=cr-at-eol,-blank-at-eo
 releases/1.2.26.json -text whitespace=cr-at-eol
 
 docs/validation/v1.2.26-2026-12-04.json -text whitespace=cr-at-eol
+
+tools/build_release.py -text whitespace=cr-at-eol
+
+tools/test_build_release.py -text whitespace=cr-at-eol
+
+tools/honorific_runtime.py -text whitespace=cr-at-eol
+
+tools/honorific_tests.lua -text whitespace=cr-at-eol
+
+translations/diplomat-opening-v1.2.27/** -text whitespace=cr-at-eol,-blank-at-eof
+
+releases/1.2.27.json -text whitespace=cr-at-eol
+
+docs/validation/v1.2.27-2026-12-04.json -text whitespace=cr-at-eol
+
+# Preserve reviewed release-note and captured red-log bytes exactly.
+releases/1.2.27-NOTES.md -text whitespace=cr-at-eol,-blank-at-eof
+translations/diplomat-opening-v1.2.27/evidence/forward-compatibility-red.txt -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

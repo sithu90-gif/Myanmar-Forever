@@ -1,0 +1,186 @@
+test_exact_opening_release_still_rejects_new_records_and_other_field_edits (test_build_release.HonorificFutureReleaseTests.test_exact_opening_release_still_rejects_new_records_and_other_field_edits) ... ok
+test_future_daily_batch50_passes_complete_composer (test_build_release.HonorificFutureReleaseTests.test_future_daily_batch50_passes_complete_composer) ... FAIL
+test_future_override_still_requires_exact_prior_hash (test_build_release.HonorificFutureReleaseTests.test_future_override_still_requires_exact_prior_hash) ... FAIL
+test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker) ... 
+  test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker) (mutation='reorder') ... FAIL
+  test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker) (mutation='remove_repair') ... FAIL
+  test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker) (mutation='remove_old') ... FAIL
+test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker) ... FAIL
+test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) ... 
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version=None) ... FAIL
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version=1) ... FAIL
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.2.26') ... FAIL
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='0.6.2') ... FAIL
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.02.28') ... FAIL
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.2.28-beta') ... FAIL
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.2') ... FAIL
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version=' 1.2.27') ... FAIL
+  test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.2.27 ') ... FAIL
+
+======================================================================
+FAIL: test_future_daily_batch50_passes_complete_composer (test_build_release.HonorificFutureReleaseTests.test_future_daily_batch50_passes_complete_composer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 363, in test_future_daily_batch50_passes_complete_composer
+    old,oldrows,*_=b.compose(opening);new,newrows,*_=b.compose(future)
+                                                     ~~~~~~~~~^^^^^^^^
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\build_release.py", line 169, in compose
+    validate_honorific_composition(manifest,drafts,rows,compose)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\honorific_runtime.py", line 95, in validate_composition
+    assert manifest['packs']==prior['packs']+[PACK], 'Opening release may only append its repair pack'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Opening release may only append its repair pack
+
+======================================================================
+FAIL: test_future_override_still_requires_exact_prior_hash (test_build_release.HonorificFutureReleaseTests.test_future_override_still_requires_exact_prior_hash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 381, in test_future_override_still_requires_exact_prior_hash
+    result=b.compose(future)[0]
+           ~~~~~~~~~^^^^^^^^
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\build_release.py", line 169, in compose
+    validate_honorific_composition(manifest,drafts,rows,compose)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\honorific_runtime.py", line 95, in validate_composition
+    assert manifest['packs']==prior['packs']+[PACK], 'Opening release may only append its repair pack'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Opening release may only append its repair pack
+
+======================================================================
+FAIL: test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker) (mutation='reorder')
+----------------------------------------------------------------------
+AssertionError: Opening release may only append its repair pack
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 404, in test_future_requires_unchanged_repair_prefix_and_pinned_marker
+    with self.subTest(mutation=mutation),self.assertRaisesRegex(AssertionError,'must preserve unchanged'):h.validate_composition(bad,current,rows,b.compose)
+                                         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "must preserve unchanged" does not match "Opening release may only append its repair pack"
+
+======================================================================
+FAIL: test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker) (mutation='remove_repair')
+----------------------------------------------------------------------
+AssertionError: Opening release may only append its repair pack
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 404, in test_future_requires_unchanged_repair_prefix_and_pinned_marker
+    with self.subTest(mutation=mutation),self.assertRaisesRegex(AssertionError,'must preserve unchanged'):h.validate_composition(bad,current,rows,b.compose)
+                                         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "must preserve unchanged" does not match "Opening release may only append its repair pack"
+
+======================================================================
+FAIL: test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker) (mutation='remove_old')
+----------------------------------------------------------------------
+AssertionError: Opening release may only append its repair pack
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 404, in test_future_requires_unchanged_repair_prefix_and_pinned_marker
+    with self.subTest(mutation=mutation),self.assertRaisesRegex(AssertionError,'must preserve unchanged'):h.validate_composition(bad,current,rows,b.compose)
+                                         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "must preserve unchanged" does not match "Opening release may only append its repair pack"
+
+======================================================================
+FAIL: test_future_requires_unchanged_repair_prefix_and_pinned_marker (test_build_release.HonorificFutureReleaseTests.test_future_requires_unchanged_repair_prefix_and_pinned_marker)
+----------------------------------------------------------------------
+AssertionError: Opening release may only append its repair pack
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 418, in test_future_requires_unchanged_repair_prefix_and_pinned_marker
+    with patch.object(h,'read',side_effect=changed_source),self.assertRaisesRegex(AssertionError,'Pinned opening English changed'):h.validate_composition(future,current,rows,b.compose)
+                                                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "Pinned opening English changed" does not match "Opening release may only append its repair pack"
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version=None)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version=1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.2.26')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='0.6.2')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.02.28')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.2.28-beta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.2')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version=' 1.2.27')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+======================================================================
+FAIL: test_opt_in_requires_stable_numeric_version_at_least_1_2_27 (test_build_release.HonorificFutureReleaseTests.test_opt_in_requires_stable_numeric_version_at_least_1_2_27) (version='1.2.27 ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\edwar\Documents\Codex\2026-11-05\what-is-our-latest-wow-addon\work\Myanmar-Forever-v1.2.27\tools\test_build_release.py", line 424, in test_opt_in_requires_stable_numeric_version_at_least_1_2_27
+    with self.subTest(version=version),self.assertRaisesRegex(AssertionError,'Honorific capability requires'):h.enabled(manifest)
+                                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: AssertionError not raised
+
+----------------------------------------------------------------------
+Ran 5 tests in 8.692s
+
+FAILED (failures=15)

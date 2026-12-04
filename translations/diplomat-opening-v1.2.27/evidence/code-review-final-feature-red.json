@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\diplomat-opening-2026-12-04\\implementation\\opening_feature_probe.py",
+    "--addon",
+    "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-11-29\\build-v1.2.26\\Myanmar_Forever_NorthshireTest",
+    "--red"
+  ],
+  "cwd": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\Myanmar-Forever-v1.2.27",
+  "exitCode": 1,
+  "stdout": "{\n  \"addon\": \"C:\\\\Users\\\\edwar\\\\Documents\\\\Codex\\\\2026-11-05\\\\what-is-our-latest-wow-addon\\\\work\\\\morning-2026-11-29\\\\build-v1.2.26\\\\Myanmar_Forever_NorthshireTest\",\n  \"suiteSHA256\": \"74ee71e5e60d9f8d01c3de2873ed14309ccc2ab0e0495697986ba4674f000927\",\n  \"scope\": \"Actual Lua5.1 runtime modules with synthetic NPC APIs; no live-client claim\",\n  \"tests\": [\n    {\n      \"mode\": \"actual\",\n      \"result\": \"FAIL\",\n      \"error\": \"[string \\\"<python>\\\"]:122: Quest1274 opening reader remains hidden because detail is held/nil\\nstack traceback:\\n\\t[string \\\"<python>\\\"]:141: in main chunk\\n\\t[string \\\"<python>\\\"]:122: in function 'opening'\\n\\t[C]: in function 'assert'\",\n      \"logs\": [\n        \"Myanmar debug: ON\",\n        \"Myanmar debug: OFF\"\n      ]\n    },\n    {\n      \"mode\": \"marker_male\",\n      \"result\": \"FAIL\",\n      \"error\": \"[string \\\"<python>\\\"]:123: Correct encoded honorific missing from actual NPC offer path\\nstack traceback:\\n\\t[string \\\"<python>\\\"]:141: in main chunk\\n\\t[string \\\"<python>\\\"]:123: in function 'opening'\\n\\t[C]: in function 'assert'\",\n      \"logs\": [\n        \"Myanmar debug: ON\",\n        \"Myanmar debug: OFF\"\n      ]\n    },\n    {\n      \"mode\": \"marker_female\",\n      \"result\": \"FAIL\",\n      \"error\": \"[string \\\"<python>\\\"]:123: Correct encoded honorific missing from actual NPC offer path\\nstack traceback:\\n\\t[string \\\"<python>\\\"]:140: in main chunk\\n\\t[string \\\"<python>\\\"]:123: in function 'opening'\\n\\t[C]: in function 'assert'\",\n      \"logs\": [\n        \"Myanmar debug: ON\",\n        \"Myanmar debug: OFF\"\n      ]\n    }\n  ]\n}\n",
+  "stderr": ""
+}

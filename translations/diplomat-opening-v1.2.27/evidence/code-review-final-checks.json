@@ -1,0 +1,142 @@
+{
+  "result": "PASS",
+  "startedAtUTC": "2026-12-04T06:16:11.190488+00:00",
+  "scope": "Independent code/integration review; actual Lua5.1 modules with synthetic NPC APIs, not live-client verification.",
+  "checks": {
+    "freezeAndPreservation": {
+      "result": "PASS",
+      "freezeSHA256": "1466f7e3245fa23e4e9f40ce65dfe0b1089fe6c2220fb51c2b494b10cc8cfc3f",
+      "sourceSHA256": {
+        "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+        "tools/test_build_release.py": "3b45b30d5f8a6cc7fb058777a08c14cb1aff28ccb68e92bff969e8b4265d8f86",
+        "tools/honorific_runtime.py": "45d74a47b44b79d6d16aad88bba2d3384479797f0c6ee6ddefc95ad50b907db8",
+        "tools/honorific_tests.lua": "70986f79704aaabfe8d0d8d18b7b80f9b8147b47bff4f35d27af6d0e4dd70b9d"
+      },
+      "frozenReleaseInputs": 19,
+      "preservedBASEFiles": 176,
+      "trackedDiff": [
+        "tools/build_release.py",
+        "tools/test_build_release.py"
+      ],
+      "historicalReleaseTestsCanonicalSHA256": "a6e011c0c2bd3ab5ea142d83e459c30f5d532664102f5c6cf80e7cd55eecd0bd",
+      "historicalReleaseTestsRawSHA256": "6d39756dcf502fdb85daec5f9a1bc9315c8d5565a986b871b4610b1f6a37667a"
+    },
+    "composition": {
+      "result": "PASS",
+      "questIDs": 2186,
+      "identicalRowsAndAliases": 2186,
+      "comparedPriorFields": 10930,
+      "onlyChanges": [
+        {
+          "id": 1274,
+          "field": "detail",
+          "beforeSHA256": null,
+          "afterSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6"
+        }
+      ],
+      "translatedFieldsBefore": 9974,
+      "translatedFieldsAfter": 9975,
+      "honorificLabels": {
+        "sir": "Sir (ဆာ)",
+        "madam": "Madam (မက်ဒမ်)"
+      },
+      "pronunciationKeys": [
+        "Bishop DeLavey",
+        "Stormwind Keep",
+        "Sir",
+        "Madam"
+      ]
+    },
+    "candidatePackage": {
+      "result": "PASS",
+      "validationSHA256": "fde0d31e59dd555af889d1e304bc20c68ff680ccb5bf0458585bc624420cf02a",
+      "zipSHA256": "de0c82da14e10621351129b2c59afa1f287fa49b6175f9f117bd124d0c33e9f4",
+      "zipBytes": 1331431,
+      "entries": 16,
+      "exactGeneratedBuilderAndBridgeAndTermTransforms": true
+    },
+    "pythonUnitTests": {
+      "result": "PASS",
+      "receipt": "code-review-final-python-tests.json",
+      "stderr": ".........................................\n----------------------------------------------------------------------\nRan 41 tests in 13.678s\n\nOK\n"
+    },
+    "fullVerifier1.2.27": {
+      "result": "PASS",
+      "questIDs": 2186,
+      "translatedFields": 9975,
+      "dialogueStates": 5715,
+      "luaRegressionGroups": 71,
+      "receipt": "code-review-final-verify-1.2.27.json",
+      "termRuntimeHashes": {
+        "baseSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+        "expectedSHA256": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68",
+        "runtimeSHA256": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68"
+      }
+    },
+    "fullVerifier1.2.26": {
+      "result": "PASS",
+      "questIDs": 2186,
+      "translatedFields": 9974,
+      "dialogueStates": 5714,
+      "luaRegressionGroups": 66,
+      "receipt": "code-review-final-verify-1.2.26.json",
+      "termRuntimeHashes": {
+        "baseSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+        "expectedSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+        "runtimeSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab"
+      }
+    },
+    "featuregreen": {
+      "result": "PASS",
+      "observedExitCode": 0,
+      "cases": 1,
+      "receipt": "code-review-final-feature-green.json"
+    },
+    "featurered": {
+      "result": "PASS",
+      "observedExitCode": 1,
+      "cases": 3,
+      "receipt": "code-review-final-feature-red.json"
+    },
+    "independentNegativeIntegration": {
+      "result": "PASS",
+      "receipt": "code-review-final-extra-integration.json",
+      "cases": [
+        "unavailable-to-known identity snapshot",
+        "known-to-unavailable identity snapshot",
+        "missing male label refusal",
+        "missing female label refusal",
+        "manual title precedence",
+        "manual held-field precedence"
+      ]
+    },
+    "correctionPreservation": {
+      "result": "PASS",
+      "frozenReleaseInputsUnchanged": 19,
+      "historicalEvidenceFiles": 12,
+      "initialCodeReviewSHA256": "59a37638693b738b57adc02daac8082545780d76b1319c96ed7e0519f7930d0d",
+      "historicalP1FindingSHA256": "8616ecf951e6030c3d4b9bf2e27576f84a871b6ea2c92be717beae67245ce742",
+      "onlyChangedImplementationFiles": [
+        "tools/test_build_release.py",
+        "tools/honorific_runtime.py"
+      ],
+      "runtimeAndCatalogBytesUnchanged": {
+        "QuestBridge.lua": "9d49be843718d2db7efd0d30e5fc76ce8a97532d87abbff84ec2dfb60eac1aeb",
+        "TermIntroductions.lua": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68",
+        "Renderer.lua": "1f11d5ef35dd66aa4c683d9d3c5ba0affafe936b342ae25498bd7f082d55ac96",
+        "Controls.lua": "07da8c232bd9a500365a7443ebb467e5e9d8784a19f715bfba0df20d839281a2",
+        "Bindings.xml": "79364d4c66a5ec819be89c5a81bc170421a80336d15f04b51cbfd56888a8f3bf",
+        "Catalogs/Northshire.lua": "42f4562b520af64d9766305f43e748092246503cef3ee0f7a767448ce2a0ed29"
+      },
+      "rebuiltFontChangedTables": [
+        "head"
+      ],
+      "rebuiltFontChangedHeadFields": [
+        "modified",
+        "checkSumAdjustment"
+      ],
+      "fontGlyphAndCmapTablesUnchanged": true
+    }
+  },
+  "finishedAtUTC": "2026-12-04T06:16:47.166884+00:00"
+}

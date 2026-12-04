@@ -1,0 +1,462 @@
+{
+  "result": "PASS",
+  "reviewType": "Final independent code/integration review after P1 forward-compatibility correction",
+  "reviewedAtUTC": "2026-12-04T06:18:00.095091+00:00",
+  "independence": "Reviewer did not implement or modify addon source, data, manifest, package, Git, installation, download or automation state. Only owned review scripts and receipts were written.",
+  "baseCommit": "bb5750a69c0fdcd01cff6cd3f230b297ce06a5f6",
+  "frozenImplementationSHA256": "1466f7e3245fa23e4e9f40ce65dfe0b1089fe6c2220fb51c2b494b10cc8cfc3f",
+  "sourceSHA256": {
+    "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+    "tools/test_build_release.py": "3b45b30d5f8a6cc7fb058777a08c14cb1aff28ccb68e92bff969e8b4265d8f86",
+    "tools/honorific_runtime.py": "45d74a47b44b79d6d16aad88bba2d3384479797f0c6ee6ddefc95ad50b907db8",
+    "tools/honorific_tests.lua": "70986f79704aaabfe8d0d8d18b7b80f9b8147b47bff4f35d27af6d0e4dd70b9d"
+  },
+  "candidatePath": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\diplomat-opening-2026-12-04\\implementation\\build-v1.2.27-forward-compatible",
+  "candidateZipSHA256": "de0c82da14e10621351129b2c59afa1f287fa49b6175f9f117bd124d0c33e9f4",
+  "candidateValidationSHA256": "fde0d31e59dd555af889d1e304bc20c68ff680ccb5bf0458585bc624420cf02a",
+  "findings": [],
+  "requiredChanges": [],
+  "resolvedFindings": [
+    {
+      "priority": "P1",
+      "historicalFinding": "code-review-forward-compatibility.json",
+      "historicalFindingSHA256": "8616ecf951e6030c3d4b9bf2e27576f84a871b6ea2c92be717beae67245ce742",
+      "status": "RESOLVED",
+      "resolution": "The actual corrected composer accepts a stable later manifest with 50 appended reviewed-shape records and accepts a separately reviewed prior-field override only with its exact prior hash. Exact v1.2.27 still enforces zero additions and full conservation except pinned 1274.detail. Every enabled later release retains the unchanged prior-pack/repair prefix, one scoped marker, pinned English and Myanmar, and validated labels. Older or unstable version opt-in is rejected.",
+      "sourceEvidence": [
+        {
+          "file": "tools/honorific_runtime.py",
+          "start": 27,
+          "end": 36,
+          "control": "Strict boolean opt-in plus stable numeric version >=1.2.27."
+        },
+        {
+          "file": "tools/honorific_runtime.py",
+          "start": 91,
+          "end": 104,
+          "control": "Exactly one scoped marker and unchanged prior/repair prefix; exact1.2.27 permits no following packs."
+        },
+        {
+          "file": "tools/honorific_runtime.py",
+          "start": 105,
+          "end": 129,
+          "control": "Repair/source/final/label guards retained; only exact1.2.27 applies full prior catalog equality."
+        },
+        {
+          "file": "tools/test_build_release.py",
+          "start": 332,
+          "end": 430,
+          "control": "Five future-release regression test methods cover real-composer 50-record append, exact-prior-hash override, unchanged1.2.27 scope, prefix/marker/source controls, stable minimum version."
+        }
+      ],
+      "independentActualCodeProbe": "code-review-final-forward-compatibility.json",
+      "independentActualCodeCases": 31,
+      "futureSyntheticQuestIDs": 2236,
+      "newSyntheticRecords": 50,
+      "probeLimits": "Fixture sources and audit hashes test integration and integrity; they do not establish translation quality or live-client verification."
+    }
+  ],
+  "freshVerification": {
+    "pythonTests": 41,
+    "candidateLuaGroups": 71,
+    "historicalLuaGroups": 66,
+    "featureRedExpectedFailures": 3,
+    "featureGreenPassed": true,
+    "additionalRuntimeIntegrationCases": 6,
+    "futureCompatibilityCases": 31,
+    "allResults": "PASS",
+    "checks": {
+      "freezeAndPreservation": {
+        "result": "PASS",
+        "freezeSHA256": "1466f7e3245fa23e4e9f40ce65dfe0b1089fe6c2220fb51c2b494b10cc8cfc3f",
+        "sourceSHA256": {
+          "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+          "tools/test_build_release.py": "3b45b30d5f8a6cc7fb058777a08c14cb1aff28ccb68e92bff969e8b4265d8f86",
+          "tools/honorific_runtime.py": "45d74a47b44b79d6d16aad88bba2d3384479797f0c6ee6ddefc95ad50b907db8",
+          "tools/honorific_tests.lua": "70986f79704aaabfe8d0d8d18b7b80f9b8147b47bff4f35d27af6d0e4dd70b9d"
+        },
+        "frozenReleaseInputs": 19,
+        "preservedBASEFiles": 176,
+        "trackedDiff": [
+          "tools/build_release.py",
+          "tools/test_build_release.py"
+        ],
+        "historicalReleaseTestsCanonicalSHA256": "a6e011c0c2bd3ab5ea142d83e459c30f5d532664102f5c6cf80e7cd55eecd0bd",
+        "historicalReleaseTestsRawSHA256": "6d39756dcf502fdb85daec5f9a1bc9315c8d5565a986b871b4610b1f6a37667a"
+      },
+      "composition": {
+        "result": "PASS",
+        "questIDs": 2186,
+        "identicalRowsAndAliases": 2186,
+        "comparedPriorFields": 10930,
+        "onlyChanges": [
+          {
+            "id": 1274,
+            "field": "detail",
+            "beforeSHA256": null,
+            "afterSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6"
+          }
+        ],
+        "translatedFieldsBefore": 9974,
+        "translatedFieldsAfter": 9975,
+        "honorificLabels": {
+          "sir": "Sir (ဆာ)",
+          "madam": "Madam (မက်ဒမ်)"
+        },
+        "pronunciationKeys": [
+          "Bishop DeLavey",
+          "Stormwind Keep",
+          "Sir",
+          "Madam"
+        ]
+      },
+      "candidatePackage": {
+        "result": "PASS",
+        "validationSHA256": "fde0d31e59dd555af889d1e304bc20c68ff680ccb5bf0458585bc624420cf02a",
+        "zipSHA256": "de0c82da14e10621351129b2c59afa1f287fa49b6175f9f117bd124d0c33e9f4",
+        "zipBytes": 1331431,
+        "entries": 16,
+        "exactGeneratedBuilderAndBridgeAndTermTransforms": true
+      },
+      "pythonUnitTests": {
+        "result": "PASS",
+        "receipt": "code-review-final-python-tests.json",
+        "stderr": ".........................................\n----------------------------------------------------------------------\nRan 41 tests in 13.678s\n\nOK\n"
+      },
+      "fullVerifier1.2.27": {
+        "result": "PASS",
+        "questIDs": 2186,
+        "translatedFields": 9975,
+        "dialogueStates": 5715,
+        "luaRegressionGroups": 71,
+        "receipt": "code-review-final-verify-1.2.27.json",
+        "termRuntimeHashes": {
+          "baseSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+          "expectedSHA256": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68",
+          "runtimeSHA256": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68"
+        }
+      },
+      "fullVerifier1.2.26": {
+        "result": "PASS",
+        "questIDs": 2186,
+        "translatedFields": 9974,
+        "dialogueStates": 5714,
+        "luaRegressionGroups": 66,
+        "receipt": "code-review-final-verify-1.2.26.json",
+        "termRuntimeHashes": {
+          "baseSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+          "expectedSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab",
+          "runtimeSHA256": "b184e063ca7eb454a21bdd2512ae33d6eb944388ed47861f3ac832b489ad2eab"
+        }
+      },
+      "featuregreen": {
+        "result": "PASS",
+        "observedExitCode": 0,
+        "cases": 1,
+        "receipt": "code-review-final-feature-green.json"
+      },
+      "featurered": {
+        "result": "PASS",
+        "observedExitCode": 1,
+        "cases": 3,
+        "receipt": "code-review-final-feature-red.json"
+      },
+      "independentNegativeIntegration": {
+        "result": "PASS",
+        "receipt": "code-review-final-extra-integration.json",
+        "cases": [
+          "unavailable-to-known identity snapshot",
+          "known-to-unavailable identity snapshot",
+          "missing male label refusal",
+          "missing female label refusal",
+          "manual title precedence",
+          "manual held-field precedence"
+        ]
+      },
+      "correctionPreservation": {
+        "result": "PASS",
+        "frozenReleaseInputsUnchanged": 19,
+        "historicalEvidenceFiles": 12,
+        "initialCodeReviewSHA256": "59a37638693b738b57adc02daac8082545780d76b1319c96ed7e0519f7930d0d",
+        "historicalP1FindingSHA256": "8616ecf951e6030c3d4b9bf2e27576f84a871b6ea2c92be717beae67245ce742",
+        "onlyChangedImplementationFiles": [
+          "tools/test_build_release.py",
+          "tools/honorific_runtime.py"
+        ],
+        "runtimeAndCatalogBytesUnchanged": {
+          "QuestBridge.lua": "9d49be843718d2db7efd0d30e5fc76ce8a97532d87abbff84ec2dfb60eac1aeb",
+          "TermIntroductions.lua": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68",
+          "Renderer.lua": "1f11d5ef35dd66aa4c683d9d3c5ba0affafe936b342ae25498bd7f082d55ac96",
+          "Controls.lua": "07da8c232bd9a500365a7443ebb467e5e9d8784a19f715bfba0df20d839281a2",
+          "Bindings.xml": "79364d4c66a5ec819be89c5a81bc170421a80336d15f04b51cbfd56888a8f3bf",
+          "Catalogs/Northshire.lua": "42f4562b520af64d9766305f43e748092246503cef3ee0f7a767448ce2a0ed29"
+        },
+        "rebuiltFontChangedTables": [
+          "head"
+        ],
+        "rebuiltFontChangedHeadFields": [
+          "modified",
+          "checkSumAdjustment"
+        ],
+        "fontGlyphAndCmapTablesUnchanged": true
+      }
+    },
+    "futureCompatibility": {
+      "result": "PASS",
+      "reviewType": "Independent affected forward-compatibility review of actual corrected code",
+      "reviewedAtUTC": "2026-12-04T06:17:13.740234+00:00",
+      "fixtureOnly": "Synthetic sources and review records are in memory; they are not translation or live evidence.",
+      "cases": [
+        {
+          "case": "actual corrected1.2.27 unchanged repair",
+          "observed": "PASS",
+          "expected": "PASS",
+          "questIDs": 2186
+        },
+        {
+          "case": "actual corrected1.2.28 complete composer appends50 reviewed-shape records",
+          "observed": "PASS",
+          "expected": "PASS",
+          "questIDs": 2236
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected: None",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires stable numeric release version"
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected: 1",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires stable numeric release version"
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected: 1.2.26",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires1.2.27 or later"
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected: 0.6.2",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires1.2.27 or later"
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected: 1.02.28",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires stable numeric release version"
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected: 1.2.28-beta",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires stable numeric release version"
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected: 1.2",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires stable numeric release version"
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected:  1.2.27",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires stable numeric release version"
+        },
+        {
+          "case": "older/unstable/invalid opt-in rejected: 1.2.27 ",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific capability requires stable numeric release version"
+        },
+        {
+          "case": "numeric future version remains supported: 1.10.0",
+          "observed": "PASS",
+          "expected": "PASS",
+          "questIDs": 2236
+        },
+        {
+          "case": "numeric future version remains supported: 2.0.0",
+          "observed": "PASS",
+          "expected": "PASS",
+          "questIDs": 2236
+        },
+        {
+          "case": "exact1.2.27 retains zero-addition pack restriction",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Opening release may only append its repair pack"
+        },
+        {
+          "case": "exact1.2.27 conserves every prior field",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Opening release changed earlier quest fields"
+        },
+        {
+          "case": "exact1.2.27 conserves rows and aliases",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Opening repair changed catalog keys/aliases"
+        },
+        {
+          "case": "exact1.2.27 rejects directly added record",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Opening release changed earlier quest fields"
+        },
+        {
+          "case": "future unchanged prefix: reorder",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific release must preserve unchanged1.2.26 plus repair prefix"
+        },
+        {
+          "case": "future unchanged prefix: remove_repair",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific release must preserve unchanged1.2.26 plus repair prefix"
+        },
+        {
+          "case": "future unchanged prefix: remove_old",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific release must preserve unchanged1.2.26 plus repair prefix"
+        },
+        {
+          "case": "future pinned marker/final: extra",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific marker must occur exactly once at1274.detail"
+        },
+        {
+          "case": "future pinned marker/final: case",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific marker must occur exactly once at1274.detail"
+        },
+        {
+          "case": "future pinned marker/final: deleted",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific marker must occur exactly once at1274.detail"
+        },
+        {
+          "case": "future pinned marker/final: duplicate",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific marker must occur exactly once at1274.detail"
+        },
+        {
+          "case": "future pinned marker/final: final",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Opening fill differs from exact reviewed Myanmar hash"
+        },
+        {
+          "case": "future pinned evidence: english",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Pinned opening English changed"
+        },
+        {
+          "case": "future pinned evidence: label_hash",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific final label hash changed"
+        },
+        {
+          "case": "complete future composer rejects source/review-matched out-of-scope marker",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "Honorific marker must occur exactly once at1274.detail"
+        },
+        {
+          "case": "future old-field override without prior hash",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "('7', 'detail', 'Override requires the exact prior translation hash')"
+        },
+        {
+          "case": "future old-field override incorrect prior hash",
+          "observed": "REJECT",
+          "expected": "REJECT",
+          "error": "('7', 'detail', 'Override requires the exact prior translation hash')"
+        },
+        {
+          "case": "future old-field override exact prior hash and source/review",
+          "observed": "PASS",
+          "expected": "PASS",
+          "questIDs": 2236
+        }
+      ],
+      "casesCount": 31,
+      "futureSyntheticQuestIDs": 2236,
+      "newSyntheticRecords": 50,
+      "sourceSHA256": {
+        "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+        "tools/test_build_release.py": "3b45b30d5f8a6cc7fb058777a08c14cb1aff28ccb68e92bff969e8b4265d8f86",
+        "tools/honorific_runtime.py": "45d74a47b44b79d6d16aad88bba2d3384479797f0c6ee6ddefc95ad50b907db8",
+        "tools/honorific_tests.lua": "70986f79704aaabfe8d0d8d18b7b80f9b8147b47bff4f35d27af6d0e4dd70b9d"
+      },
+      "resolvedFinding": "P1 in historical code-review-forward-compatibility.json: the actual corrected composer now permits the next reviewed batch and exact-prior-hash corrections without relaxing exact1.2.27 or marker/source/prefix/label guards."
+    }
+  },
+  "preservation": {
+    "frozenRootOwnedInputsUnchanged": 19,
+    "BASEFilesPreserved": 176,
+    "historicalEvidenceFilesPreserved": 12,
+    "historicalReviewFilesRetained": [
+      "code.json",
+      "code-review-forward-compatibility.json"
+    ],
+    "onlyCorrectedSourceFiles": [
+      "tools/honorific_runtime.py",
+      "tools/test_build_release.py"
+    ],
+    "runtimeAndCatalogBytesUnchangedFromInitialCandidate": {
+      "QuestBridge.lua": "9d49be843718d2db7efd0d30e5fc76ce8a97532d87abbff84ec2dfb60eac1aeb",
+      "TermIntroductions.lua": "fc702e9f6ed4ad0030ee81f69919584b929a3fee24ee63d6f1ce01cb94db5f68",
+      "Renderer.lua": "1f11d5ef35dd66aa4c683d9d3c5ba0affafe936b342ae25498bd7f082d55ac96",
+      "Controls.lua": "07da8c232bd9a500365a7443ebb467e5e9d8784a19f715bfba0df20d839281a2",
+      "Bindings.xml": "79364d4c66a5ec819be89c5a81bc170421a80336d15f04b51cbfd56888a8f3bf",
+      "Catalogs/Northshire.lua": "42f4562b520af64d9766305f43e748092246503cef3ee0f7a767448ce2a0ed29"
+    },
+    "initialZipRetainedSHA256": "f52945ff036b4369c6b073e04008215a50c8a92b0d32cfc1abcc03ad6fa0557c",
+    "rebuiltFontDifference": "Only head.modified and head.checkSumAdjustment differ from the initial candidate font; all glyph, cmap and other font tables are byte-equal. New candidate ZIP is separately validated."
+  },
+  "releaseScope": {
+    "questIDs": 2186,
+    "newQuestRecords": 0,
+    "translatedFieldsBefore": 9974,
+    "translatedFieldsAfter": 9975,
+    "dialogueStates": 5715,
+    "onlyChangedField": "1274.detail",
+    "priorValue": null,
+    "englishSHA256": "761534bfc152e3fa9f2572af8a9bdcbc5583166bb93ec1e57260a648364e7af6",
+    "finalMyanmarSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6"
+  },
+  "claimBoundary": "Final code/integration PASS applies to this frozen narrow opening repair. No current live capture reproduced or verified the reported whole-chain/no-reader session; this review does not claim a demonstrated all-chain live fix.",
+  "remainingVerification": [
+    "Independent source-aware bilingual release gate remains separate from this code review.",
+    "Native Myanmar proofreading and new whole-label phonetics remain pending.",
+    "Current live Forever NPC/client and controller hardware verification remain not tested."
+  ],
+  "reviewReceiptsSHA256": {
+    "code-review-final-checks.json": "795aa4594cd1aed378e7e72843d2dc971ff930cb0e19d0ae7b809cbcf91b62cb",
+    "code-review-final-checks.py": "1fda6513c28f01d5276d03c700b764b1aa83b59510c47d5787a55fc527a10278",
+    "code-review-final-correction-diff.json": "e0c51117a2a6300a639aebddfb35ed8aa42b0c0549a73d4faa811cf0e9f6f501",
+    "code-review-final-extra-integration.json": "b4e103c9911e7f49b6569428bcba88bbf82fd5d92b3d2d147726c93055f7b901",
+    "code-review-final-feature-green.json": "8701365d982fd54779d183c4601a0928fff687b8f508b0f1cab80801816e69b6",
+    "code-review-final-feature-red.json": "eb03c0711f5528e811ad816bdd78b49e2ceac8a118ea823aca5547f45531343e",
+    "code-review-final-forward-compatibility.json": "93e2bcc7832935445d573264111b71eaf126e4445e426949f5f8e70a7b57eb12",
+    "code-review-final-forward-compatibility.py": "7b155a684e076da1968a1fe57ac6b601f5ea53ef478f5a6152a3acb1ea576061",
+    "code-review-final-python-tests.json": "262b468d731482ce5ccd88e596b939e8ed2740104caf72abea14a2311bded587",
+    "code-review-final-verify-1.2.26.json": "139baf541a81a029a49fa3413cf9a74a76e288a53c28b9323d8e8874b96e9b11",
+    "code-review-final-verify-1.2.27.json": "fb552b0f61c54f4e2ea7d4296016cca10c700c71379217515c2830759c0c5957"
+  }
+}

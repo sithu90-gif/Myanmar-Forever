@@ -1,0 +1,429 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T05:58:27.735258+00:00",
+  "scope": "Independent translation provenance, structural lint and field conservation only; no runtime/native/live certification",
+  "scriptSHA256": "073c244667f8405469e9edb4945861a6bfe894b3528a0a514b87529f637795c8",
+  "frozenInputCount": 17,
+  "frozenBefore": {
+    "english-sources.json": {
+      "expected": "1ab20fe9867d803530e6d99f03f7fecb579f1ded4ab4ed2be809cba9c7974d2d",
+      "actual": "1ab20fe9867d803530e6d99f03f7fecb579f1ded4ab4ed2be809cba9c7974d2d"
+    },
+    "evidence/author-review.json": {
+      "expected": "63708bc2eb2eb703eb6eb067b64cfb16a65bb4d22ace90eb98c34c7fcd4f33ec",
+      "actual": "63708bc2eb2eb703eb6eb067b64cfb16a65bb4d22ace90eb98c34c7fcd4f33ec"
+    },
+    "evidence/comparison-provenance.json": {
+      "expected": "58dcffcb5c4317515892246130e5cdde17610a73f01294742472856bc828beb4",
+      "actual": "58dcffcb5c4317515892246130e5cdde17610a73f01294742472856bc828beb4"
+    },
+    "evidence/current-source-reference.json": {
+      "expected": "925c5291aefcfd400a9ee3c64584e556b4e5451396870cbdc740f411d933b51d",
+      "actual": "925c5291aefcfd400a9ee3c64584e556b4e5451396870cbdc740f411d933b51d"
+    },
+    "evidence/glossary-check.json": {
+      "expected": "7f1f8fe3f096df4331246ef05d9697998f48e0dc801ad677ba99760eed2bc1ed",
+      "actual": "7f1f8fe3f096df4331246ef05d9697998f48e0dc801ad677ba99760eed2bc1ed"
+    },
+    "evidence/historical-held-field.json": {
+      "expected": "134eab8081b4a8f0338153b3cdf737860fd889fa63acec2cb5a971a04c02de31",
+      "actual": "134eab8081b4a8f0338153b3cdf737860fd889fa63acec2cb5a971a04c02de31"
+    },
+    "evidence/honorific-deepl-index.json": {
+      "expected": "cecb50798d21d8ba1d45ceea270b0446788ff766b464c1097016f33bdfb85ab6",
+      "actual": "cecb50798d21d8ba1d45ceea270b0446788ff766b464c1097016f33bdfb85ab6"
+    },
+    "evidence/honorific-deepl-request.json": {
+      "expected": "6f974e5b1c0b1a099036050bbc4249aa71425cf9e928926f37c5d23303d852e8",
+      "actual": "6f974e5b1c0b1a099036050bbc4249aa71425cf9e928926f37c5d23303d852e8"
+    },
+    "evidence/honorific-deepl-response.json": {
+      "expected": "f31222e07aa616235f0439dfb29f8bf40702a6097d7279f168c77db29e29e4c2",
+      "actual": "f31222e07aa616235f0439dfb29f8bf40702a6097d7279f168c77db29e29e4c2"
+    },
+    "evidence/metadata-reference.json": {
+      "expected": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a",
+      "actual": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a"
+    },
+    "evidence/opening-original-index.json": {
+      "expected": "b4c3d09a4217e93c2c0604b4f2c0f3b4801fd1627ba0c86340f0a019da16c30f",
+      "actual": "b4c3d09a4217e93c2c0604b4f2c0f3b4801fd1627ba0c86340f0a019da16c30f"
+    },
+    "evidence/opening-original-request.json": {
+      "expected": "144c5d9eb031b8671c2cf0690ef7362202d7de046bb2b5c274d155822564793d",
+      "actual": "144c5d9eb031b8671c2cf0690ef7362202d7de046bb2b5c274d155822564793d"
+    },
+    "evidence/opening-original-response.json": {
+      "expected": "2899403d0cea64402b7de6d3062475c9f9d07fb6615aa806a7f8ec745c45b277",
+      "actual": "2899403d0cea64402b7de6d3062475c9f9d07fb6615aa806a7f8ec745c45b277"
+    },
+    "evidence/upstream-reference.json": {
+      "expected": "da4127b84c3499a8aedeff871e1e39e35d2bf3f4b2ad8155dd094c78bcf83d2d",
+      "actual": "da4127b84c3499a8aedeff871e1e39e35d2bf3f4b2ad8155dd094c78bcf83d2d"
+    },
+    "honorific-labels.json": {
+      "expected": "3f44c3b9debcb2a58db64904264360710e0dcf8cf33a76fb15fa69c633d4802b",
+      "actual": "3f44c3b9debcb2a58db64904264360710e0dcf8cf33a76fb15fa69c633d4802b"
+    },
+    "pack.json": {
+      "expected": "464600204b92c93f8b2cc5bcba642f5e7ebbe197e4e357b85f9c69efb5e60488",
+      "actual": "464600204b92c93f8b2cc5bcba642f5e7ebbe197e4e357b85f9c69efb5e60488"
+    },
+    "review-audit.json": {
+      "expected": "39521af8817d95fe5748b4e899a69c3b74004c573181dc49362950d0ebcd7fc1",
+      "actual": "39521af8817d95fe5748b4e899a69c3b74004c573181dc49362950d0ebcd7fc1"
+    }
+  },
+  "frozenAfter": {
+    "english-sources.json": {
+      "expected": "1ab20fe9867d803530e6d99f03f7fecb579f1ded4ab4ed2be809cba9c7974d2d",
+      "actual": "1ab20fe9867d803530e6d99f03f7fecb579f1ded4ab4ed2be809cba9c7974d2d"
+    },
+    "evidence/author-review.json": {
+      "expected": "63708bc2eb2eb703eb6eb067b64cfb16a65bb4d22ace90eb98c34c7fcd4f33ec",
+      "actual": "63708bc2eb2eb703eb6eb067b64cfb16a65bb4d22ace90eb98c34c7fcd4f33ec"
+    },
+    "evidence/comparison-provenance.json": {
+      "expected": "58dcffcb5c4317515892246130e5cdde17610a73f01294742472856bc828beb4",
+      "actual": "58dcffcb5c4317515892246130e5cdde17610a73f01294742472856bc828beb4"
+    },
+    "evidence/current-source-reference.json": {
+      "expected": "925c5291aefcfd400a9ee3c64584e556b4e5451396870cbdc740f411d933b51d",
+      "actual": "925c5291aefcfd400a9ee3c64584e556b4e5451396870cbdc740f411d933b51d"
+    },
+    "evidence/glossary-check.json": {
+      "expected": "7f1f8fe3f096df4331246ef05d9697998f48e0dc801ad677ba99760eed2bc1ed",
+      "actual": "7f1f8fe3f096df4331246ef05d9697998f48e0dc801ad677ba99760eed2bc1ed"
+    },
+    "evidence/historical-held-field.json": {
+      "expected": "134eab8081b4a8f0338153b3cdf737860fd889fa63acec2cb5a971a04c02de31",
+      "actual": "134eab8081b4a8f0338153b3cdf737860fd889fa63acec2cb5a971a04c02de31"
+    },
+    "evidence/honorific-deepl-index.json": {
+      "expected": "cecb50798d21d8ba1d45ceea270b0446788ff766b464c1097016f33bdfb85ab6",
+      "actual": "cecb50798d21d8ba1d45ceea270b0446788ff766b464c1097016f33bdfb85ab6"
+    },
+    "evidence/honorific-deepl-request.json": {
+      "expected": "6f974e5b1c0b1a099036050bbc4249aa71425cf9e928926f37c5d23303d852e8",
+      "actual": "6f974e5b1c0b1a099036050bbc4249aa71425cf9e928926f37c5d23303d852e8"
+    },
+    "evidence/honorific-deepl-response.json": {
+      "expected": "f31222e07aa616235f0439dfb29f8bf40702a6097d7279f168c77db29e29e4c2",
+      "actual": "f31222e07aa616235f0439dfb29f8bf40702a6097d7279f168c77db29e29e4c2"
+    },
+    "evidence/metadata-reference.json": {
+      "expected": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a",
+      "actual": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a"
+    },
+    "evidence/opening-original-index.json": {
+      "expected": "b4c3d09a4217e93c2c0604b4f2c0f3b4801fd1627ba0c86340f0a019da16c30f",
+      "actual": "b4c3d09a4217e93c2c0604b4f2c0f3b4801fd1627ba0c86340f0a019da16c30f"
+    },
+    "evidence/opening-original-request.json": {
+      "expected": "144c5d9eb031b8671c2cf0690ef7362202d7de046bb2b5c274d155822564793d",
+      "actual": "144c5d9eb031b8671c2cf0690ef7362202d7de046bb2b5c274d155822564793d"
+    },
+    "evidence/opening-original-response.json": {
+      "expected": "2899403d0cea64402b7de6d3062475c9f9d07fb6615aa806a7f8ec745c45b277",
+      "actual": "2899403d0cea64402b7de6d3062475c9f9d07fb6615aa806a7f8ec745c45b277"
+    },
+    "evidence/upstream-reference.json": {
+      "expected": "da4127b84c3499a8aedeff871e1e39e35d2bf3f4b2ad8155dd094c78bcf83d2d",
+      "actual": "da4127b84c3499a8aedeff871e1e39e35d2bf3f4b2ad8155dd094c78bcf83d2d"
+    },
+    "honorific-labels.json": {
+      "expected": "3f44c3b9debcb2a58db64904264360710e0dcf8cf33a76fb15fa69c633d4802b",
+      "actual": "3f44c3b9debcb2a58db64904264360710e0dcf8cf33a76fb15fa69c633d4802b"
+    },
+    "pack.json": {
+      "expected": "464600204b92c93f8b2cc5bcba642f5e7ebbe197e4e357b85f9c69efb5e60488",
+      "actual": "464600204b92c93f8b2cc5bcba642f5e7ebbe197e4e357b85f9c69efb5e60488"
+    },
+    "review-audit.json": {
+      "expected": "39521af8817d95fe5748b4e899a69c3b74004c573181dc49362950d0ebcd7fc1",
+      "actual": "39521af8817d95fe5748b4e899a69c3b74004c573181dc49362950d0ebcd7fc1"
+    }
+  },
+  "allFrozenUnchanged": true,
+  "changedFields": [
+    {
+      "id": "1274",
+      "field": "detail",
+      "priorSHA256": null,
+      "finalSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6"
+    }
+  ],
+  "newQuestRecords": 0,
+  "questCounts": {
+    "before": 2186,
+    "after": 2186
+  },
+  "enabledFieldCounts": {
+    "before": 9974,
+    "after": 9975
+  },
+  "priorPackSourceAuditFilesBytePreserved": true,
+  "historicalOpening": {
+    "englishSHA256": "761534bfc152e3fa9f2572af8a9bdcbc5583166bb93ec1e57260a648364e7af6",
+    "rawDeepLSHA256": "319a59f7d7176482023040f103d03e75895a829b9dc772b800055eb6db7f810c",
+    "finalMyanmarSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6",
+    "originalFileSHA256": {
+      "request": "144c5d9eb031b8671c2cf0690ef7362202d7de046bb2b5c274d155822564793d",
+      "response": "2899403d0cea64402b7de6d3062475c9f9d07fb6615aa806a7f8ec745c45b277",
+      "index": "b4c3d09a4217e93c2c0604b4f2c0f3b4801fd1627ba0c86340f0a019da16c30f"
+    },
+    "requestResponseIndex": 15,
+    "responseTargetIndex": 0,
+    "cardinality": 27,
+    "allIndexInputsAndLanguageVerified": true,
+    "historicalHoldReasonPreserved": "Current source contains <sir/madam> gender branch, unsupported by QuestBridge/TermIntroductions runtime (supports name/class/race/priest/priestess only). Field held; no one-gender or neutral normalization enabled."
+  },
+  "currentSource": {
+    "wowheadHTMLSHA256": "a6b08097c92fbab65e9d705bb8006120a0ea47b88bff8590188cc6d0160923b7",
+    "sixtyHTMLSHA256": "63bbae6d38aa0fba66c3219e7e350864fa4c770d2b3e493aa45d3f6884d3c3b7",
+    "parserAgreesWithPinnedAllFiveStates": true,
+    "progressAbsentBoundaryInspected": true,
+    "twoParagraphs": true,
+    "sourceMarkerCount": 1
+  },
+  "honorificLabels": {
+    "sir": {
+      "english": "Sir",
+      "rawDeepL": "မင်းကြီး",
+      "proposedFinal": "Sir (ဆာ)",
+      "englishSHA256": "31bc41c1dbb7212df18845ac71f9669bbbc89695f061553fc164fee66912cd4b",
+      "rawDeepLSHA256": "bb05a7220f9b1b7c067a70fe242c5ea09297551121059c66e3ce5a6118a6e76b",
+      "finalLabelSHA256": "e7139c9d3cf6beb9b0b01907d4ec8408e55b07a54b86456afef1b43782a8990c",
+      "resolvedBodySHA256": "55c6b10e5e3f70b6b02ab3f75cfbb941beacbd9230516ae3e4ccc839ab8a01a9",
+      "detectedSourceLanguage": "EN"
+    },
+    "madam": {
+      "english": "Madam",
+      "rawDeepL": "မဒမ်",
+      "proposedFinal": "Madam (မက်ဒမ်)",
+      "englishSHA256": "026486846129ede4c959b03b699cf53e1dc92ab0953f0d8b7d47ce90851f5ba0",
+      "rawDeepLSHA256": "43bf9436c5011608065f8f0019f74dc5f6417c215d3d367fba420cbca1165641",
+      "finalLabelSHA256": "eb655da92d2b8b76e0e9fd6d4ad67a5f8affc58b091754594f2190adeebe6997",
+      "resolvedBodySHA256": "05df26251076c16c5b5124c8fc334d29af749306ad597943d8a8b63a05fe9f1f",
+      "detectedSourceLanguage": "EN"
+    }
+  },
+  "rawDeepLContextIgnored": true,
+  "cloudGlossaryUnavailableFreePlan": true,
+  "linguisticLint": {
+    "actualNarrowExceptions": [],
+    "withoutExceptions": [
+      {
+        "id": "1274",
+        "field": "detail",
+        "term": "sir",
+        "problem": "first_occurrence_without_annotation"
+      },
+      {
+        "id": "1274",
+        "field": "detail",
+        "term": "sir",
+        "problem": "missing_glossary_entry"
+      },
+      {
+        "id": "1274",
+        "field": "detail",
+        "term": "madam",
+        "problem": "first_occurrence_without_annotation"
+      },
+      {
+        "id": "1274",
+        "field": "detail",
+        "term": "madam",
+        "problem": "missing_glossary_entry"
+      }
+    ],
+    "resolvedFormsNoExceptions": {
+      "sir": [],
+      "madam": []
+    }
+  },
+  "contextQuestIDs": [
+    1274,
+    1241,
+    1242,
+    1243,
+    1244
+  ],
+  "contextFieldSlots": 25,
+  "contextHashes": {
+    "1274": {
+      "title": {
+        "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+        "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "detail": {
+        "englishSHA256": "761534bfc152e3fa9f2572af8a9bdcbc5583166bb93ec1e57260a648364e7af6",
+        "myanmarSHA256": "b74d92038ffac903ff91ae58492aacb54f27ee9c3f11517726b539ec022375b6",
+        "conservedFromPrior": false,
+        "disposition": "reviewed null-to-text fill"
+      },
+      "objective": {
+        "englishSHA256": "bb6982cfdaab546efcdf1e962e714e853586a21680fd1d2e74e0201e8d8ac9a3",
+        "myanmarSHA256": "9df422282aaac3f02ce3bb5bd09befc784f46d17538bedecf45935f2ab8c89bc",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "progress": {
+        "englishSHA256": null,
+        "myanmarSHA256": null,
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "complete": {
+        "englishSHA256": "cfc651aca1796804133faeef42c3dbe180627570a46b1ccf252e9cdb5bc1089f",
+        "myanmarSHA256": "a5d7d5f09981217ca7c98e0473ecfdf10543b162d688b0d5542c4943b264950e",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      }
+    },
+    "1241": {
+      "title": {
+        "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+        "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "detail": {
+        "englishSHA256": "1c3d82908bd455359bebf32255af73b0771e774b7507c8a4b9bb50595026b274",
+        "myanmarSHA256": "38fae71490b57fbac75fdbe227a5c7a459f3c2cb59be11dafe84fa2c1d97a3f6",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "objective": {
+        "englishSHA256": "877ffe408719cc632582b68471d23f0ee0208800ac909b8e940208ca7b7d6cd7",
+        "myanmarSHA256": "ff7acf9ec738a24d5fe2a788b49cf25d16fe832f39eb187641dadeafc2ade1a5",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "progress": {
+        "englishSHA256": "4a0f4f8e517ede42b5e1db7759c4b459e3759978da45c1ea9636a69c27521546",
+        "myanmarSHA256": "3e3a648f41a6d6db8bff2520423f0e110cbb962023dc2e66b0552a01de8cef5a",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "complete": {
+        "englishSHA256": "2aaf8d23bb7f8ae1f6839bbaf71f748ea3a23b1f71e4a390f0cdb75d27423d08",
+        "myanmarSHA256": "c6c419c51f8fa6f8651fa64e51ed901f24aa10a2d15572815c8901754a52e31e",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      }
+    },
+    "1242": {
+      "title": {
+        "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+        "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "detail": {
+        "englishSHA256": "2f904d9c1d9182155d1fa7dbcec876a57d4162ba7e6ff75b7f2c314d4d947428",
+        "myanmarSHA256": "c35c369325fd61fd59738736ad707fc6981301c681068e5cf5314c718c7f356c",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "objective": {
+        "englishSHA256": "920c33c1808fd28398dca79ae17302b7b4f7308a5b0b62b183210fdfab9d5947",
+        "myanmarSHA256": "0b8b794224636b08e119fd65c68838506486050a57b1b81fa3094157d3b0e282",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "progress": {
+        "englishSHA256": "feb83a6ded5610bb0e7afe33bab14504b6fd2187c0220f727a0413c1575d0b79",
+        "myanmarSHA256": "883b8023f5cbe2617d866ec3eee15c9007c3fbc7ed6deb5222e402cf1b31cad3",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "complete": {
+        "englishSHA256": "9867d6a7bf29fa8664cc8a7886497e75537704049932298ba97c94dc542acb6b",
+        "myanmarSHA256": "2ce9df1022c19e5c7a78c54fe1350c51afa18b365e119103fb8f3b9bf2916fe0",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      }
+    },
+    "1243": {
+      "title": {
+        "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+        "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "detail": {
+        "englishSHA256": "919c3199ac525979bab75642d2723e1047ba321fee458971bc7a8cf210c46da2",
+        "myanmarSHA256": "b9380296c7d770f5c948b8bfdfc9d5493781a2a76b4443f87fd9019eb894d90a",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "objective": {
+        "englishSHA256": "1ba30b5ed17d700f38356a9d965986f2fabacba96933bbbcfbcc5acffa28c57e",
+        "myanmarSHA256": "cbb7f4da10fddae97cf54a6a577d471d162e4f9e1ea09bf70c27fc4e58125398",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "progress": {
+        "englishSHA256": "2bcc7d060bd113c66983a785174a26dbe5e32a2cf38f52a075827e60f7ac9a83",
+        "myanmarSHA256": "bbb982d00ab11250a8dd12511f60ca522eda25cb13f30437adf22673fa3af9e2",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "complete": {
+        "englishSHA256": "9223d1323031e6d617d5895d7116c9aaa595fca501c10eeb57dfa6984d2eafe8",
+        "myanmarSHA256": "a4e5b66285384e7db6642e914d123a9ec2687a451298107cdfdd3ccc7ebf8655",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      }
+    },
+    "1244": {
+      "title": {
+        "englishSHA256": "d13863f1b92f4b8922b7459be55349052cad3eb3db1623b91c1ec5c7191001bd",
+        "myanmarSHA256": "aaffd5eeee0bf8bf57c4e78a0b883d2eff41042cd7f302bdb7aedec25bd5a602",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "detail": {
+        "englishSHA256": "a2eb90e74fa94dc905740c8088c118c755fcfa4ce11d84fc682455807fe22aa0",
+        "myanmarSHA256": "7c13076aebc78db064b312a2aea05d4782052b26119c0226ea3023bd99bc8075",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "objective": {
+        "englishSHA256": "3aa82d234add756e6f8697ba3765dda6da6b147500479ee952ef73b8338c0ab4",
+        "myanmarSHA256": "9233e99d554e2c1881f77b00437736a011ed3b8c014bb91876b0dcf3eab03cdf",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "progress": {
+        "englishSHA256": "2a6819febad4f3d4f9751db80f6cf5f523de4e861304783d28d9511ecc92de4a",
+        "myanmarSHA256": "34fa9dbafcda24c3fd66b0936c2624420d57bdf99d0230c39ee838c3c1e24017",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      },
+      "complete": {
+        "englishSHA256": "271196102bc3858379dfa10c21717840a2a74cfae73113def726baa9c4bd5b05",
+        "myanmarSHA256": "7eb9bf7b79b7cf057a238be1a4e13993f785ea69a3a36577d80d5a73aa5c47ff",
+        "conservedFromPrior": true,
+        "disposition": "prior text conserved"
+      }
+    }
+  },
+  "allPriorQuestFieldTextConservedExceptOneNullFill": true,
+  "chainFixtureBodyCounts": {
+    "before": 41,
+    "after": 42,
+    "beforeNullStates": 10,
+    "afterNullStates": 9,
+    "meaning": "Composed-data inventory only; not live or runtime routing proof"
+  },
+  "runtimeReview": "pending separate engineer/reviewer evidence",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationApproval": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested"
+}
