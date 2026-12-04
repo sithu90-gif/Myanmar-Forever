@@ -1,0 +1,2062 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T05:00:37.468048+00:00",
+  "partition": "shaman_routes",
+  "questIDs": 14,
+  "fieldSlots": 70,
+  "sourcedFields": 65,
+  "enabledFields": 62,
+  "formalHolds": 3,
+  "unavailableFields": 5,
+  "frozenBefore": {
+    "result": "PASS",
+    "filesChecked": 68,
+    "manifestSHA256": "0080f0d8706c7b42976bffafbca2ab54770687d6bad9caa7e306fc84bdd75e9b",
+    "checkedAtUTC": "2026-12-04T05:00:37.091641+00:00"
+  },
+  "frozenAfter": {
+    "result": "PASS",
+    "filesChecked": 68,
+    "manifestSHA256": "0080f0d8706c7b42976bffafbca2ab54770687d6bad9caa7e306fc84bdd75e9b",
+    "checkedAtUTC": "2026-12-04T05:00:37.468032+00:00"
+  },
+  "rootVerifier": {
+    "sha256": "c2859ebe782eac55b4657afd492ed3f3aa9f5c3c36535fc396f1dc14192d1472",
+    "method": "Executed unchanged actual verify_workers.py using runpy with shaman_routes argv; only exact final shared report write intercepted; unexpected writes rejected.",
+    "stdout": "{\"result\": \"PASS\", \"checkedAtUTC\": \"2026-12-04T05:00:37.343876+00:00\", \"sourcedFields\": 65, \"enabledFields\": 62}",
+    "sharedReportWritten": false
+  },
+  "canonicalHashAliases": "All70 slots: English/Myanmar/edited/finalEdited aliases exact including nulls.",
+  "rawDeepL": {
+    "mappedTexts": 65,
+    "allActualRequestsAccountedExactlyOnce": true,
+    "batches": [
+      {
+        "requestFile": "deepl-g1-1-request.json",
+        "texts": 24,
+        "characters": 4262,
+        "hashes": {
+          "requestFile": "deepl-g1-1-request.json",
+          "requestSHA256": "992e09ad30890580cc7050103d1100040419343f88deffd298f338f7e395a69c",
+          "responseFile": "deepl-g1-1-response.json",
+          "responseSHA256": "e87075fa93ea5dfdf3c720580a9181698f4beefe7489a68e039e6cb53267f58a",
+          "indexFile": "deepl-g1-1-index.json",
+          "indexSHA256": "3ae3defa6f424c72d92d8994fcd6fa32365946a00b8f42777e486e57ba348fb5"
+        }
+      },
+      {
+        "requestFile": "deepl-g1-2-request.json",
+        "texts": 8,
+        "characters": 1096,
+        "hashes": {
+          "requestFile": "deepl-g1-2-request.json",
+          "requestSHA256": "22f3f666fc4bf8f677e355f81a09b9d7d9abfb7d974ce1e9ca1ec66904ec76ea",
+          "responseFile": "deepl-g1-2-response.json",
+          "responseSHA256": "aed1411c8997d6de562c260d0165e26daae382593f0dcf7edc94a1697df8cc18",
+          "indexFile": "deepl-g1-2-index.json",
+          "indexSHA256": "888f5cd93316f3c217897f4f454e2a1a07c64b624d7b1e0f24419575b48d1f02"
+        }
+      },
+      {
+        "requestFile": "deepl-g2-1-request.json",
+        "texts": 27,
+        "characters": 4284,
+        "hashes": {
+          "requestFile": "deepl-g2-1-request.json",
+          "requestSHA256": "2b9cf33d9ab4f7c2054442ab548ce6b85eb580d322be2b1adaed3ac09eadab03",
+          "responseFile": "deepl-g2-1-response.json",
+          "responseSHA256": "1e91c48b4d1ada423bda4c0f8059e27614ca634097e09132d3c094c165273838",
+          "indexFile": "deepl-g2-1-index.json",
+          "indexSHA256": "2421b0d6abfcbe1ab94b54311e091b9531a1f47ea25b1d8bc98074f2d402266b"
+        }
+      },
+      {
+        "requestFile": "deepl-g2-2-request.json",
+        "texts": 6,
+        "characters": 1020,
+        "hashes": {
+          "requestFile": "deepl-g2-2-request.json",
+          "requestSHA256": "05a79c2aeebeb67b8844eb85afa1bece60925eedb6ac145b8c71ee4841fdc344",
+          "responseFile": "deepl-g2-2-response.json",
+          "responseSHA256": "296bbe4b5166ebff73a1746002e4cee79ce2292e68048b566cd7104c9dcfbeda",
+          "indexFile": "deepl-g2-2-index.json",
+          "indexSHA256": "7450f2e9d66d2f070ac012e494a9edc5e0d06a7876c38146fb401afeb1cd5d20"
+        }
+      }
+    ],
+    "heldRawProposals": "All3 exact genuine response/index/request/source/hash chains checked."
+  },
+  "semanticContracts": {
+    "identity": 14,
+    "positive": 16,
+    "meaningfulNegatives": [
+      "79361.objective wrong count",
+      "79361.objective wrong target with same total quantities",
+      "79358.objective wrong count",
+      "79358.objective wrong target with same total quantities",
+      "79360.progress wrong condition/action/identity",
+      "95753.objective wrong condition/action/identity",
+      "96135.complete wrong condition/action/identity",
+      "79442.detail wrong condition/action/identity",
+      "96016.detail wrong condition/action/identity",
+      "79360.detail wrong condition/action/identity",
+      "79366.detail wrong condition/action/identity",
+      "96135.detail wrong condition/action/identity",
+      "95753.detail wrong condition/action/identity",
+      "79366.detail reversed stage order",
+      "96135.detail reversed stage order",
+      "1531.detail reversed direction",
+      "94789.detail reversed direction",
+      "79366.detail reversed direction"
+    ],
+    "additionalIndependentIdentityNegatives": [
+      "79360.objective substituted identity Charlga Razorflank",
+      "96264.objective substituted identity Razorfen Kraul",
+      "79364.detail substituted identity Hirzek",
+      "79366.complete substituted identity Earthen Ring",
+      "96016.objective substituted identity Eye of the Tempest"
+    ],
+    "method": "Frozen source-bound positive/negative test logic executed before author assemble call; no author assembly or write executed."
+  },
+  "sourceProof": [
+    {
+      "id": 1531,
+      "primarySourceHTMLSHA256": "f29475530a98938e7d701eeb92a54158601798e909024bd990aef77009707c9f",
+      "currentSourceHTMLSHA256": "9748e9205b57db5da463e696bcb15078298f9bb6a9496104b5ad34f6c359037f",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 1531,
+        "itemrewards": [
+          [
+            5178,
+            1
+          ]
+        ],
+        "level": 30,
+        "name": "Call of Air",
+        "reqclass": 64,
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 2450,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Call of Air",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Call of Air",
+        "4": 30,
+        "5": 30,
+        "6": 8589934770,
+        "7": 64,
+        "17": -82,
+        "22": 79360,
+        "23": 8,
+        "p": 32902
+      },
+      "currentInstalledS": {
+        "1": "Call of Air",
+        "4": 30,
+        "5": 30,
+        "6": 8589934770,
+        "7": 64,
+        "17": -82,
+        "22": 79360,
+        "23": 8,
+        "p": 32902
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": null,
+      "currentInstalledExclusive16": [
+        1532,
+        96136
+      ],
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\1531-sixty.html",
+          "sha256": "fdc29f0eecb251f17a80af5082cffd03ec6a9b9726e882c2b97d20e213d51193",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": 1532,
+      "primarySourceHTMLSHA256": "61e95fcbfaf22f4a727a498267428f61b0322165cb74d2967e4fec743d161663",
+      "currentSourceHTMLSHA256": "3f2b26581dc44aa2a14e415d4c30728cc509fa6adf31e8b11f1e820413e0cf29",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 1532,
+        "itemrewards": [
+          [
+            5178,
+            1
+          ]
+        ],
+        "level": 30,
+        "name": "Call of Air",
+        "reqclass": 64,
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 2450,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Call of Air",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Call of Air",
+        "4": 30,
+        "5": 30,
+        "6": 8589934770,
+        "7": 64,
+        "17": -82,
+        "22": 79360,
+        "23": 8,
+        "p": 32902
+      },
+      "currentInstalledS": {
+        "1": "Call of Air",
+        "4": 30,
+        "5": 30,
+        "6": 8589934770,
+        "7": 64,
+        "17": -82,
+        "22": 79360,
+        "23": 8,
+        "p": 32902
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": null,
+      "currentInstalledExclusive16": [
+        1531,
+        96136
+      ],
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\1532-sixty.html",
+          "sha256": "8e994d3a55d8bdc109e3f9f2a0ca6fbffa2e160eafc32174b3c77a31a28b2d74",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": 96136,
+      "primarySourceHTMLSHA256": "a5622997984cc03077dde7470dfefc52aaebed3c018f326473362fbe9f1206b5",
+      "currentSourceHTMLSHA256": "5f98373a9886a8ae1b63f2fb15ad20f82ec8ab687c8151fa170b0e1fd5d390f6",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 96136,
+        "itemrewards": [
+          [
+            5178,
+            1
+          ]
+        ],
+        "level": 35,
+        "money": 3500,
+        "name": "Call of Air",
+        "race": 8589934592,
+        "reqclass": 64,
+        "reqlevel": 30,
+        "reqrace": 8589934592,
+        "side": 2,
+        "xp": 2750,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Call of Air",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 64,
+          "reqrace": 8589934592
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Call of Air",
+        "4": 30,
+        "5": 35,
+        "6": 8589934592,
+        "17": -82,
+        "22": 79360,
+        "p": 32902
+      },
+      "currentInstalledS": {
+        "1": "Call of Air",
+        "4": 30,
+        "5": 35,
+        "6": 8589934592,
+        "7": 64,
+        "17": -82,
+        "22": 79360,
+        "p": 32902
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": null,
+      "currentInstalledExclusive16": [
+        1531,
+        1532
+      ],
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\96136-sixty.html",
+          "sha256": "cb6bf88d4c5967bb6fde32c7a44882c6bc97814473708c1aea4da96dfba6cc2a",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": 79360,
+      "primarySourceHTMLSHA256": "75617d5b82c5b231921b41cb392a191cbdd8946b03a8e4bcce23217a1aded7b3",
+      "currentSourceHTMLSHA256": "354afcf5fa3554128436d761cbffa2f965f404587cd10d806d124c5127d122e6",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 79360,
+        "level": 33,
+        "money": 3500,
+        "name": "Elemental Aid",
+        "reqclass": 64,
+        "reqlevel": 30,
+        "side": 2,
+        "type": 81,
+        "xp": 3300,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "level_changed",
+            "rewards_changed",
+            "objectives_changed",
+            "quest_giver_changed",
+            "text_changed",
+            "reworded"
+          ],
+          "lines": [
+            "Level 33 instead of 35",
+            "Quest givers: adds Ends at Rau Cliffrunner, Starts at Prate Cloudseer",
+            "Objectives: adds Tattered Note",
+            "Objective text reworded",
+            "Description reworded",
+            "Progress text added",
+            "Completion text reworded",
+            "Experience 3300 instead of none",
+            "Money 35s instead of none"
+          ],
+          "notShown": [
+            "Quest givers: adds Ends at Rau Cliffrunner, Starts at Prate Cloudseer",
+            "Description reworded",
+            "Progress text added",
+            "Completion text reworded",
+            "Experience 3300 instead of none",
+            "Money 35s instead of none"
+          ]
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Elemental Aid",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Elemental Aid",
+        "4": 30,
+        "5": 33,
+        "6": 8589934770,
+        "7": 64,
+        "17": -82,
+        "22": 79364,
+        "p": 4742
+      },
+      "currentInstalledS": {
+        "1": "Elemental Aid",
+        "4": 30,
+        "5": 33,
+        "6": 8589934770,
+        "7": 64,
+        "17": -82,
+        "22": 79364,
+        "p": 4742
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        1531,
+        1532,
+        96136
+      ],
+      "currentInstalledExclusive16": null,
+      "secondaryChecks": []
+    },
+    {
+      "id": 79364,
+      "primarySourceHTMLSHA256": "a9c776453603b21f2ac5f503e7707be9c4eb7d40fe234bb7672a0c2eaf82d2e9",
+      "currentSourceHTMLSHA256": "810d9c74f7ca66f062c1008affe2323503297b56400df3bc686c9eb0b1010c49",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 79364,
+        "level": 33,
+        "name": "Eyes on the Sky",
+        "reqclass": 64,
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 265,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "level_changed",
+            "rewards_changed",
+            "objectives_changed",
+            "quest_giver_changed",
+            "renamed",
+            "reworded"
+          ],
+          "lines": [
+            "Renamed from A Simple Container",
+            "Level 33 instead of 40",
+            "Quest givers: adds Ends at Prate Cloudseer, Starts at Rau Cliffrunner",
+            "Objectives: no longer Crystal Vial",
+            "Objective text reworded",
+            "Description reworded",
+            "Completion text reworded",
+            "Experience 265 instead of none"
+          ],
+          "notShown": [
+            "Quest givers: adds Ends at Prate Cloudseer, Starts at Rau Cliffrunner",
+            "Description reworded",
+            "Completion text reworded",
+            "Experience 265 instead of none"
+          ]
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Eyes on the Sky",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Eyes on the Sky",
+        "4": 30,
+        "5": 33,
+        "6": 8589934770,
+        "7": 64,
+        "17": -82,
+        "22": 79361,
+        "p": 36998
+      },
+      "currentInstalledS": {
+        "1": "Eyes on the Sky",
+        "4": 30,
+        "5": 33,
+        "6": 8589934770,
+        "7": 64,
+        "17": -82,
+        "22": 79361,
+        "p": 36998
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        79360
+      ],
+      "currentInstalledExclusive16": [
+        98338
+      ],
+      "secondaryChecks": []
+    },
+    {
+      "id": 79361,
+      "primarySourceHTMLSHA256": "7febbf80c3f36cf202952159125e90972053e012216b47cd36d3e13584eb5db4",
+      "currentSourceHTMLSHA256": "e78307a54f062f4152bed0196111131c69b68909a058d91faf0f762affd51bc9",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 79361,
+        "level": 43,
+        "money": 6000,
+        "name": "Storm, Earth, and Fire",
+        "reqclass": 64,
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 3600,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "level_changed",
+            "rewards_changed",
+            "objectives_changed",
+            "quest_giver_changed",
+            "renamed",
+            "reworded"
+          ],
+          "lines": [
+            "Renamed from Power of da Wind",
+            "Level 43 instead of 35",
+            "Quest givers: adds Ends at Prate Cloudseer, Starts at Prate Cloudseer",
+            "Objectives: adds Twisted Air Totem x5, Twisted Earth Totem x5, Twisted Fire Totem x5, and 1 more",
+            "Objectives: no longer Whirling Essence x5",
+            "Objective text changed",
+            "Description reworded",
+            "Progress text reworded",
+            "Completion text reworded",
+            "Experience 3600 instead of none",
+            "Money 60s instead of none"
+          ],
+          "notShown": [
+            "Quest givers: adds Ends at Prate Cloudseer, Starts at Prate Cloudseer",
+            "Description reworded",
+            "Progress text reworded",
+            "Completion text reworded",
+            "Experience 3600 instead of none",
+            "Money 60s instead of none"
+          ]
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Storm, Earth, and Fire",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Storm, Earth, and Fire",
+        "4": 30,
+        "5": 43,
+        "6": 8589934770,
+        "7": 64,
+        "11": 274483,
+        "17": -82,
+        "22": 79366,
+        "p": 4742
+      },
+      "currentInstalledS": {
+        "1": "Storm, Earth, and Fire",
+        "4": 30,
+        "5": 43,
+        "6": 162,
+        "7": 64,
+        "11": 274483,
+        "17": -82,
+        "22": 79366,
+        "p": 4742
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        79364
+      ],
+      "currentInstalledExclusive16": null,
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\79361-sixty.html",
+          "sha256": "b291ef453a507077b2da07e2b10dda0f2ac016c04254c09c898961c84266e62a",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": 79366,
+      "primarySourceHTMLSHA256": "5b6e946eecab84a37c3e18987eda3dc849a320b6272fc1c31bb901eac1f80a81",
+      "currentSourceHTMLSHA256": "6b429d83cd5f0a09b66e10bb5d7026872879a1acad8d829571bfd9000566ee52",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 79366,
+        "itemchoices": [
+          [
+            212994,
+            1
+          ],
+          [
+            212996,
+            1
+          ],
+          [
+            212997,
+            1
+          ]
+        ],
+        "level": 40,
+        "money": 5000,
+        "name": "Heed My Call",
+        "reqclass": 64,
+        "reqlevel": 30,
+        "side": 2,
+        "type": 1,
+        "xp": 3150,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed",
+            "objectives_changed",
+            "quest_giver_changed",
+            "renamed",
+            "reworded"
+          ],
+          "lines": [
+            "Renamed from Calm Before the Storm",
+            "Quest givers: adds Starts at Prate Cloudseer",
+            "Objectives: adds Corrupted Totems",
+            "Objectives: no longer Squall-breakers Potion",
+            "Objective text reworded",
+            "Description reworded",
+            "Progress text reworded",
+            "Completion text reworded",
+            "Experience 3150 instead of none",
+            "Money 50s instead of none",
+            "Rewards: no longer Choice of Lightningcaller's Bindings, Choice of Stormchaser's Bindings, Choice of Tidecaller's Bindings"
+          ],
+          "notShown": [
+            "Quest givers: adds Starts at Prate Cloudseer",
+            "Description reworded",
+            "Progress text reworded",
+            "Completion text reworded",
+            "Experience 3150 instead of none",
+            "Money 50s instead of none",
+            "Rewards: no longer Choice of Lightningcaller's Bindings, Choice of Stormchaser's Bindings, Choice of Tidecaller's Bindings"
+          ]
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Heed My Call",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Heed My Call",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "7": 64,
+        "11": 268582,
+        "17": -82,
+        "22": 79442,
+        "p": 37510
+      },
+      "currentInstalledS": {
+        "1": "Heed My Call",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "7": 64,
+        "11": 268582,
+        "17": -82,
+        "22": 79442,
+        "p": 37510
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        79361
+      ],
+      "currentInstalledExclusive16": [
+        96135
+      ],
+      "secondaryChecks": []
+    },
+    {
+      "id": 79442,
+      "primarySourceHTMLSHA256": "792f14e91125391d2b66e4bdc49b8d6e97616761f114df13331b6ff3973dacb6",
+      "currentSourceHTMLSHA256": "6516427eba7829d645777f5a888a0a8f2f0178377c1b410cc498375cb59c0c0b",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 79442,
+        "itemchoices": [
+          [
+            280607,
+            1
+          ],
+          [
+            280605,
+            1
+          ],
+          [
+            280604,
+            1
+          ]
+        ],
+        "itemrewards": [
+          [
+            280696,
+            1
+          ],
+          [
+            213086,
+            1
+          ]
+        ],
+        "level": 40,
+        "name": "The Tempest's Weapons",
+        "reqclass": 64,
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 3900,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed",
+            "renamed",
+            "reworded"
+          ],
+          "lines": [
+            "Renamed from Catching Up",
+            "Objective text reworded",
+            "Description reworded",
+            "Progress text reworded",
+            "Completion text reworded",
+            "Experience 3900 instead of none",
+            "Rewards: adds Choice of Lightning's Grasp, Choice of Rage of the Storm, Choice of Tidebringer's Claw, and 1 more"
+          ],
+          "notShown": [
+            "Description reworded",
+            "Progress text reworded",
+            "Completion text reworded",
+            "Experience 3900 instead of none",
+            "Rewards: adds Choice of Lightning's Grasp, Choice of Rage of the Storm, Choice of Tidebringer's Claw, and 1 more"
+          ]
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "The Tempest's Weapons",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "The Tempest's Weapons",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "7": 64,
+        "11": 212792,
+        "17": -82,
+        "p": 36998
+      },
+      "currentInstalledS": {
+        "1": "The Tempest's Weapons",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "7": 64,
+        "11": 212792,
+        "17": -82,
+        "p": 36998
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        79366,
+        96135
+      ],
+      "currentInstalledExclusive16": [
+        96016
+      ],
+      "secondaryChecks": []
+    },
+    {
+      "id": 95753,
+      "primarySourceHTMLSHA256": "6d307fb56be57b1991879c09f9f299424dfd0d44d2b02f214fe9d071b4580403",
+      "currentSourceHTMLSHA256": "d4e3c20be752c24495b9ce78f51c1c64b6987518fb14fb99a68b171f4aa1a8c6",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 95753,
+        "level": 45,
+        "money": 3000,
+        "name": "Challenge of the Desert Wolf",
+        "reqclass": 64,
+        "reqlevel": 37,
+        "side": 3,
+        "xp": 1950,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Challenge of the Desert Wolf",
+          "icon": "quest-start",
+          "_side": 3,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Challenge of the Desert Wolf",
+        "4": 37,
+        "5": 45,
+        "7": 64,
+        "17": -82,
+        "p": 390
+      },
+      "currentInstalledS": {
+        "1": "Challenge of the Desert Wolf",
+        "4": 37,
+        "5": 45,
+        "7": 64,
+        "17": -82,
+        "p": 390
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": null,
+      "currentInstalledExclusive16": null,
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\95753-sixty.html",
+          "sha256": "b1f944b042a4b47a01b737145be16721ab1d12083b72fb0b974966c0ceca2ef4",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": 94789,
+      "primarySourceHTMLSHA256": "d2a7dfc8d6f8a9afda8d0cc1722df9efb067054380e5e09805a2fcfaec18beba",
+      "currentSourceHTMLSHA256": "a66a8e6d3ed1b7f741b3b6a252159893215559a95f8f6b3a81496156ea54ad22",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 94789,
+        "itemrewards": [
+          [
+            5178,
+            1
+          ]
+        ],
+        "level": 30,
+        "name": "Call of Air",
+        "race": 4,
+        "reqclass": 64,
+        "reqlevel": 30,
+        "reqrace": 4,
+        "side": 1,
+        "xp": 2450,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Call of Air",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 64,
+          "reqrace": 4
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Call of Air",
+        "4": 30,
+        "5": 30,
+        "6": 4294967373,
+        "7": 64,
+        "17": -82,
+        "22": 96264,
+        "p": 134
+      },
+      "currentInstalledS": {
+        "1": "Call of Air",
+        "4": 30,
+        "5": 30,
+        "6": 4294967373,
+        "7": 64,
+        "17": -82,
+        "22": 96264,
+        "p": 134
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": null,
+      "currentInstalledExclusive16": null,
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\94789-sixty.html",
+          "sha256": "4d571c61fd73c85f1a821841c4b061ac6c4cf7c685eeefa6d6c79d05a2c60a14",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": 96264,
+      "primarySourceHTMLSHA256": "a52e766fc0cd504210c2100406f9187e91f3b70e4246446d104fcaf1edd025b8",
+      "currentSourceHTMLSHA256": "29d7e1046f454fdcda8fac37550bccf2d782cbbb02fd6fede17b221022e88408",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 96264,
+        "level": 33,
+        "money": 3500,
+        "name": "Elemental Aid",
+        "race": 4,
+        "reqclass": 64,
+        "reqlevel": 30,
+        "reqrace": 4,
+        "side": 1,
+        "type": 81,
+        "xp": 3300,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Elemental Aid",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 64,
+          "reqrace": 4
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Elemental Aid",
+        "4": 30,
+        "5": 33,
+        "6": 4294967373,
+        "7": 64,
+        "17": -82,
+        "22": 79358,
+        "p": 4742
+      },
+      "currentInstalledS": {
+        "1": "Elemental Aid",
+        "4": 30,
+        "5": 33,
+        "6": 4294967373,
+        "7": 64,
+        "17": -82,
+        "22": 79358,
+        "p": 4742
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        94789
+      ],
+      "currentInstalledExclusive16": null,
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\96264-sixty.html",
+          "sha256": "04f7442b38b26d0865a1bf673d4f59ac2433a5d655627231b5ee4106be296479",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": 79358,
+      "primarySourceHTMLSHA256": "8612c37ce7d830995e846c7febe7de45e8b6cedf633b495eb2e8dd601f2df3f3",
+      "currentSourceHTMLSHA256": "c47b256f18c0e63f1b9a83a171662840ec8552e626e599af77bd01dee6658e0a",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 79358,
+        "level": 43,
+        "money": 6000,
+        "name": "Storm, Earth, and Fire",
+        "race": 4,
+        "reqclass": 64,
+        "reqlevel": 30,
+        "reqrace": 4,
+        "side": 1,
+        "xp": 3600,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "level_changed",
+            "requirements_changed",
+            "rewards_changed",
+            "objectives_changed",
+            "faction_changed",
+            "quest_giver_changed",
+            "renamed",
+            "text_changed",
+            "reworded"
+          ],
+          "lines": [
+            "Renamed from Tattered Note",
+            "Level 43 instead of 35",
+            "Side Alliance instead of Horde",
+            "Classes Shaman instead of none",
+            "Quest givers: adds Ends at Veyric Thunderhame, Starts at Veyric Thunderhame",
+            "Quest givers: no longer Ends at Rau Cliffrunner",
+            "Objectives: adds Twisted Air Totem x5, Twisted Earth Totem x5, Twisted Fire Totem x5, and 1 more",
+            "Objective text changed",
+            "Description reworded",
+            "Progress text added",
+            "Experience 3600 instead of none",
+            "Money 60s instead of none"
+          ],
+          "notShown": [
+            "Side Alliance instead of Horde",
+            "Classes Shaman instead of none",
+            "Quest givers: adds Ends at Veyric Thunderhame, Starts at Veyric Thunderhame",
+            "Quest givers: no longer Ends at Rau Cliffrunner",
+            "Description reworded",
+            "Progress text added",
+            "Experience 3600 instead of none",
+            "Money 60s instead of none"
+          ]
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Storm, Earth, and Fire",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 64,
+          "reqrace": 4
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Storm, Earth, and Fire",
+        "4": 30,
+        "5": 43,
+        "6": 4294967373,
+        "7": 64,
+        "11": 274483,
+        "17": -82,
+        "22": 96135,
+        "p": 4742
+      },
+      "currentInstalledS": {
+        "1": "Storm, Earth, and Fire",
+        "4": 30,
+        "5": 43,
+        "6": 4,
+        "7": 64,
+        "11": 274483,
+        "17": -82,
+        "22": 96135,
+        "p": 4742
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        96264
+      ],
+      "currentInstalledExclusive16": null,
+      "secondaryChecks": []
+    },
+    {
+      "id": 96135,
+      "primarySourceHTMLSHA256": "8cf345da935d6f3d3a1792a5f143e905675c4d68a8863b662989cd080632e853",
+      "currentSourceHTMLSHA256": "10c0261474775903be53c9f7d305875215a21d83cadf015691df06cd7d81a248",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 96135,
+        "level": 40,
+        "money": 5000,
+        "name": "Heed My Call",
+        "race": 4,
+        "reqclass": 64,
+        "reqlevel": 30,
+        "reqrace": 4,
+        "side": 1,
+        "type": 1,
+        "xp": 3150,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "Heed My Call",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 64,
+          "reqrace": 4
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "Heed My Call",
+        "4": 30,
+        "5": 40,
+        "6": 4294967373,
+        "7": 64,
+        "11": 268582,
+        "17": -82,
+        "22": 96016,
+        "p": 37510
+      },
+      "currentInstalledS": {
+        "1": "Heed My Call",
+        "4": 30,
+        "5": 40,
+        "6": 4,
+        "7": 64,
+        "11": 268582,
+        "17": -82,
+        "22": 96016,
+        "p": 37510
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        79358
+      ],
+      "currentInstalledExclusive16": [
+        79366
+      ],
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\96135-sixty.html",
+          "sha256": "19d21cb7450f10b98f40e10a9840e2c377a55b3ddf4a973c634d345b2a049b9c",
+          "unchanged": true
+        }
+      ]
+    },
+    {
+      "id": 96016,
+      "primarySourceHTMLSHA256": "f79618366992087423af04f9d757303980647360dad5598b1fef6bcfe88dff39",
+      "currentSourceHTMLSHA256": "2628fbf60af85eeb62349b88bd0dc675c5c0ed944896b228ecdc20beae68fc69",
+      "allFiveFieldsUnchanged": true,
+      "currentOwnQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 96016,
+        "itemchoices": [
+          [
+            280607,
+            1
+          ],
+          [
+            280605,
+            1
+          ],
+          [
+            280604,
+            1
+          ]
+        ],
+        "itemrewards": [
+          [
+            280696,
+            1
+          ]
+        ],
+        "level": 40,
+        "name": "The Tempest's Weapons",
+        "reqclass": 64,
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 3900,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "currentOwnGatherer5_16": [
+        {
+          "name_enus": "The Tempest's Weapons",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 64,
+          "reqrace": 0
+        }
+      ],
+      "historicalInstalledS": {
+        "1": "The Tempest's Weapons",
+        "4": 30,
+        "5": 40,
+        "6": 4294967373,
+        "7": 64,
+        "11": 212792,
+        "17": -82,
+        "p": 36998
+      },
+      "currentInstalledS": {
+        "1": "The Tempest's Weapons",
+        "4": 30,
+        "5": 40,
+        "6": 4294967373,
+        "7": 64,
+        "11": 212792,
+        "17": -82,
+        "p": 36998
+      },
+      "currentInstalledPrerequisiteGroup12": null,
+      "currentInstalledPrerequisiteSingle13": [
+        79366,
+        96135
+      ],
+      "currentInstalledExclusive16": [
+        79442
+      ],
+      "secondaryChecks": [
+        {
+          "file": "resume-2026-12-04\\current-sources\\96016-sixty.html",
+          "sha256": "8614805315b2c21e848e78ab0c605e325551e823e8be7800643775129e21acd9",
+          "unchanged": true
+        }
+      ]
+    }
+  ],
+  "objectiveTablesAndLinks": [
+    {
+      "id": 1531,
+      "objectiveAndTables": "Call of AirFind Prate Cloudseer in Thousand Needles.",
+      "links": [
+        {
+          "label": "Prate Cloudseer",
+          "href": "/forever/npc=5905/prate-cloudseer"
+        }
+      ]
+    },
+    {
+      "id": 1532,
+      "objectiveAndTables": "Call of AirFind Prate Cloudseer in Thousand Needles.",
+      "links": [
+        {
+          "label": "Prate Cloudseer",
+          "href": "/forever/npc=5905/prate-cloudseer"
+        }
+      ]
+    },
+    {
+      "id": 96136,
+      "objectiveAndTables": "Call of AirFind Prate Cloudseer in Thousand Needles.",
+      "links": [
+        {
+          "label": "Prate Cloudseer",
+          "href": "/forever/npc=5905/prate-cloudseer"
+        }
+      ]
+    },
+    {
+      "id": 79360,
+      "objectiveAndTables": "Elemental AidDefeat Charlga Razorflank in Razorfen Kraul and collect information on the quilboar's plans.\nTattered Note (1)",
+      "links": [
+        {
+          "label": "Tattered Note",
+          "href": "/forever/item=274463/tattered-note"
+        }
+      ]
+    },
+    {
+      "id": 79364,
+      "objectiveAndTables": "Eyes on the SkySpeak with Prate Cloudseer in Thousand Needles.",
+      "links": [
+        {
+          "label": "Prate Cloudseer",
+          "href": "/forever/npc=5905/prate-cloudseer"
+        }
+      ]
+    },
+    {
+      "id": 79361,
+      "objectiveAndTables": "Storm, Earth, and FireCollect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Prate Cloudseer in Thousand Needles.\nTwisted Water Totem (5)\nTwisted Earth Totem (5)\nTwisted Fire Totem (5)\nTwisted Air Totem (5)\n\n\n\n\n\n\nProvided item: \n\nThe Walks of Shaman (1)",
+      "links": [
+        {
+          "label": "Twisted Fire Totems",
+          "href": "/forever/item=274044/twisted-fire-totem"
+        },
+        {
+          "label": "Twisted Earth Totems",
+          "href": "/forever/item=274045/twisted-earth-totem"
+        },
+        {
+          "label": "Twisted Air Totems",
+          "href": "/forever/item=274047/twisted-air-totem"
+        },
+        {
+          "label": "Twisted Water Totems",
+          "href": "/forever/item=274046/twisted-water-totem"
+        },
+        {
+          "label": "Prate Cloudseer",
+          "href": "/forever/npc=5905/prate-cloudseer"
+        },
+        {
+          "label": "Twisted Water Totem",
+          "href": "/forever/item=274046/twisted-water-totem"
+        },
+        {
+          "label": "Twisted Earth Totem",
+          "href": "/forever/item=274045/twisted-earth-totem"
+        },
+        {
+          "label": "Twisted Fire Totem",
+          "href": "/forever/item=274044/twisted-fire-totem"
+        },
+        {
+          "label": "Twisted Air Totem",
+          "href": "/forever/item=274047/twisted-air-totem"
+        },
+        {
+          "label": "The Walks of Shaman",
+          "href": "/forever/item=274483/the-walks-of-shaman"
+        }
+      ]
+    },
+    {
+      "id": 79366,
+      "objectiveAndTables": "Heed My CallUse the Twisted Totems to put an end to the quilboar ritual.\nEye of the Tempest (1)\nCorrupted Totems (Provided) (1)",
+      "links": [
+        {
+          "label": "Eye of the Tempest",
+          "href": "/forever/item=212792/eye-of-the-tempest"
+        },
+        {
+          "label": "Corrupted Totems",
+          "href": "/forever/item=268582/corrupted-totems"
+        }
+      ]
+    },
+    {
+      "id": 79442,
+      "objectiveAndTables": "The Tempest's WeaponsDeliver the Eye of the Tempest to Bath'rah the Windwatcher in Alterac Mountains.\nEye of the Tempest (Provided) (1)",
+      "links": [
+        {
+          "label": "Eye of the Tempest",
+          "href": "/forever/item=212792/eye-of-the-tempest"
+        },
+        {
+          "label": "Bath'rah the Windwatcher",
+          "href": "/forever/npc=6176/bathrah-the-windwatcher"
+        },
+        {
+          "label": "Eye of the Tempest",
+          "href": "/forever/item=212792/eye-of-the-tempest"
+        }
+      ]
+    },
+    {
+      "id": 95753,
+      "objectiveAndTables": "Challenge of the Desert WolfReach the other Odd Totem at the end of the massive skeleton before time runs out.",
+      "links": []
+    },
+    {
+      "id": 94789,
+      "objectiveAndTables": "Call of AirFind Veyric Thundervein in Arathi Highlands.",
+      "links": []
+    },
+    {
+      "id": 96264,
+      "objectiveAndTables": "Elemental AidDefeat Charlga Razorflank in Razorfen Kraul and collect information on the quilboar's plans.\nTattered Note (1)",
+      "links": [
+        {
+          "label": "Tattered Note",
+          "href": "/forever/item=274463/tattered-note"
+        }
+      ]
+    },
+    {
+      "id": 79358,
+      "objectiveAndTables": "Storm, Earth, and FireCollect 5 Twisted Fire Totems, 5 Twisted Earth Totems, 5 Twisted Air Totems, and 5 Twisted Water Totems for Veyric Thunderhame in Arathi Highlands.\nTwisted Water Totem (5)\nTwisted Earth Totem (5)\nTwisted Fire Totem (5)\nTwisted Air Totem (5)\n\n\n\n\n\n\nProvided item: \n\nThe Walks of Shaman (1)",
+      "links": [
+        {
+          "label": "Twisted Fire Totems",
+          "href": "/forever/item=274044/twisted-fire-totem"
+        },
+        {
+          "label": "Twisted Earth Totems",
+          "href": "/forever/item=274045/twisted-earth-totem"
+        },
+        {
+          "label": "Twisted Air Totems",
+          "href": "/forever/item=274047/twisted-air-totem"
+        },
+        {
+          "label": "Twisted Water Totems",
+          "href": "/forever/item=274046/twisted-water-totem"
+        },
+        {
+          "label": "Veyric Thunderhame",
+          "href": "/forever/npc=259023/veyric-thunderhame"
+        },
+        {
+          "label": "Twisted Water Totem",
+          "href": "/forever/item=274046/twisted-water-totem"
+        },
+        {
+          "label": "Twisted Earth Totem",
+          "href": "/forever/item=274045/twisted-earth-totem"
+        },
+        {
+          "label": "Twisted Fire Totem",
+          "href": "/forever/item=274044/twisted-fire-totem"
+        },
+        {
+          "label": "Twisted Air Totem",
+          "href": "/forever/item=274047/twisted-air-totem"
+        },
+        {
+          "label": "The Walks of Shaman",
+          "href": "/forever/item=274483/the-walks-of-shaman"
+        }
+      ]
+    },
+    {
+      "id": 96135,
+      "objectiveAndTables": "Heed My CallUse the Twisted Totems to put an end to the quilboar ritual.\nEye of the Tempest (1)\nCorrupted Totems (Provided) (1)",
+      "links": [
+        {
+          "label": "Eye of the Tempest",
+          "href": "/forever/item=212792/eye-of-the-tempest"
+        },
+        {
+          "label": "Corrupted Totems",
+          "href": "/forever/item=268582/corrupted-totems"
+        }
+      ]
+    },
+    {
+      "id": 96016,
+      "objectiveAndTables": "The Tempest's WeaponsDeliver the Eye of the Tempest to Bath'rah the Windwatcher in Alterac Mountains.\nEye of the Tempest (Provided) (1)",
+      "links": [
+        {
+          "label": "Eye of the Tempest",
+          "href": "/forever/item=212792/eye-of-the-tempest"
+        },
+        {
+          "label": "Bath'rah the Windwatcher",
+          "href": "/forever/npc=6176/bathrah-the-windwatcher"
+        },
+        {
+          "label": "Eye of the Tempest",
+          "href": "/forever/item=212792/eye-of-the-tempest"
+        }
+      ]
+    }
+  ],
+  "fieldHashes": [
+    {
+      "id": 1531,
+      "field": "title",
+      "englishSHA256": "ec0b5580892feb69b91a5380388eff946b8f566123556cd7be7b52f7f992cb3e",
+      "reviewedMyanmarSHA256": "8f223606b1e0665a2d075584b65bc748b4f9ef3d5a9bca768e610ad817f3994b",
+      "rawDeepLSHA256": "da1b7371984fe5852fa406ff66d28fbdc991a1310665fc89bee8a28030094e17",
+      "status": "enabled"
+    },
+    {
+      "id": 1531,
+      "field": "detail",
+      "englishSHA256": "ef01d3a65b895c640a11274affc594fff2ab0a6b93fdc221cd7d6b9e87ca8ef6",
+      "reviewedMyanmarSHA256": "1d47144d47469557548408c6b51b3cdc3eed9598e0b9ec0a10576206533a2e71",
+      "rawDeepLSHA256": "6060ca3cd327cdb87b8bee79d31dab0062891c7c8739085a95b124bf76adbefd",
+      "status": "enabled"
+    },
+    {
+      "id": 1531,
+      "field": "objective",
+      "englishSHA256": "beea55bd749b4b94901989734c24479571b0f0ed4495c789a21005edafbc084d",
+      "reviewedMyanmarSHA256": "2889640353fd072b6f5eaed8be1d9a9cdde04445143cb06298754f476c986efb",
+      "rawDeepLSHA256": "8878532e98ee2c987c85b28ec7882062d9cafde69a314fa1015e85c2a26e9a0a",
+      "status": "enabled"
+    },
+    {
+      "id": 1531,
+      "field": "progress",
+      "englishSHA256": null,
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": null,
+      "status": "unavailable"
+    },
+    {
+      "id": 1531,
+      "field": "complete",
+      "englishSHA256": "aff57375b1d0109645e54762f77b08538820920c6945c166851ee2194a881e4b",
+      "reviewedMyanmarSHA256": "d5a11e1d64e3b0f5131c7c7d300bf871a47f001d458200b0f83b1626615294e7",
+      "rawDeepLSHA256": "c1fe0a78a47ecaf2138d39f54cfeb0a10ced917a53bb4416f15c724c34aae659",
+      "status": "enabled"
+    },
+    {
+      "id": 1532,
+      "field": "title",
+      "englishSHA256": "ec0b5580892feb69b91a5380388eff946b8f566123556cd7be7b52f7f992cb3e",
+      "reviewedMyanmarSHA256": "8f223606b1e0665a2d075584b65bc748b4f9ef3d5a9bca768e610ad817f3994b",
+      "rawDeepLSHA256": "da1b7371984fe5852fa406ff66d28fbdc991a1310665fc89bee8a28030094e17",
+      "status": "enabled"
+    },
+    {
+      "id": 1532,
+      "field": "detail",
+      "englishSHA256": "aaf07179fa7038599abd9e8c712d5ff4365f211f835fe8cab1b1d5ba540b0f0d",
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": "4344c01bcd11d5701e37bf166efeb0f0a0f3cf839211af8a8c75260727dd408d",
+      "status": "held"
+    },
+    {
+      "id": 1532,
+      "field": "objective",
+      "englishSHA256": "beea55bd749b4b94901989734c24479571b0f0ed4495c789a21005edafbc084d",
+      "reviewedMyanmarSHA256": "2889640353fd072b6f5eaed8be1d9a9cdde04445143cb06298754f476c986efb",
+      "rawDeepLSHA256": "8878532e98ee2c987c85b28ec7882062d9cafde69a314fa1015e85c2a26e9a0a",
+      "status": "enabled"
+    },
+    {
+      "id": 1532,
+      "field": "progress",
+      "englishSHA256": null,
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": null,
+      "status": "unavailable"
+    },
+    {
+      "id": 1532,
+      "field": "complete",
+      "englishSHA256": "aff57375b1d0109645e54762f77b08538820920c6945c166851ee2194a881e4b",
+      "reviewedMyanmarSHA256": "d5a11e1d64e3b0f5131c7c7d300bf871a47f001d458200b0f83b1626615294e7",
+      "rawDeepLSHA256": "b2a5084593f353ef9f217ea51b9640adfcad63fe4435bee93d8f070687970662",
+      "status": "enabled"
+    },
+    {
+      "id": 96136,
+      "field": "title",
+      "englishSHA256": "ec0b5580892feb69b91a5380388eff946b8f566123556cd7be7b52f7f992cb3e",
+      "reviewedMyanmarSHA256": "8f223606b1e0665a2d075584b65bc748b4f9ef3d5a9bca768e610ad817f3994b",
+      "rawDeepLSHA256": "da1b7371984fe5852fa406ff66d28fbdc991a1310665fc89bee8a28030094e17",
+      "status": "enabled"
+    },
+    {
+      "id": 96136,
+      "field": "detail",
+      "englishSHA256": "e714555013cb407671e5f0b3e63cdb6b2cbde1eddfc4e62a57162025e7e606fa",
+      "reviewedMyanmarSHA256": "01f7d9e81db3e6e2016905f6668594db6c05c6d36344ade5d040472e59ca2a9c",
+      "rawDeepLSHA256": "386db1621134e008c94d68799da74094fbf468fcd0aaa75e78de81d2803b6270",
+      "status": "enabled"
+    },
+    {
+      "id": 96136,
+      "field": "objective",
+      "englishSHA256": "beea55bd749b4b94901989734c24479571b0f0ed4495c789a21005edafbc084d",
+      "reviewedMyanmarSHA256": "2889640353fd072b6f5eaed8be1d9a9cdde04445143cb06298754f476c986efb",
+      "rawDeepLSHA256": "8878532e98ee2c987c85b28ec7882062d9cafde69a314fa1015e85c2a26e9a0a",
+      "status": "enabled"
+    },
+    {
+      "id": 96136,
+      "field": "progress",
+      "englishSHA256": null,
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": null,
+      "status": "unavailable"
+    },
+    {
+      "id": 96136,
+      "field": "complete",
+      "englishSHA256": "aff57375b1d0109645e54762f77b08538820920c6945c166851ee2194a881e4b",
+      "reviewedMyanmarSHA256": "d5a11e1d64e3b0f5131c7c7d300bf871a47f001d458200b0f83b1626615294e7",
+      "rawDeepLSHA256": "a5e4be9710e867275451281d2f9ad2b8c5fb08d49fd1c924744c8fc01e9c3492",
+      "status": "enabled"
+    },
+    {
+      "id": 79360,
+      "field": "title",
+      "englishSHA256": "b839d940043d7441dddcae954d5997f21697806907cdf4dc3047c8d101185892",
+      "reviewedMyanmarSHA256": "8733e3420b8899b78098512564ab06a5039a46f481a3887cebece166f623d967",
+      "rawDeepLSHA256": "af316538ae588f4c509efbc78364087350708e457d62a36980633cfaa0501a88",
+      "status": "enabled"
+    },
+    {
+      "id": 79360,
+      "field": "detail",
+      "englishSHA256": "aaff465b9b2dda761de5f9378cf3064de0d2014791a12e0e557cc5b639452f1b",
+      "reviewedMyanmarSHA256": "b1a22c990eddc77e058ba3ce45320f9cc564c2cb58537175cbf9525d461aba54",
+      "rawDeepLSHA256": "773b1f9ca67ef8971622bf114cc5fadc28eeb92290e67561409d6280df1925ed",
+      "status": "enabled"
+    },
+    {
+      "id": 79360,
+      "field": "objective",
+      "englishSHA256": "9368b8844859f9d28cf9ce9e48c85c48334f0b254c5d491326cc6f854f40a1be",
+      "reviewedMyanmarSHA256": "940136072be875b7cc1dc8d138f565d077efdf4654cd52eb8da72c3ffe7d7e53",
+      "rawDeepLSHA256": "c6edc807be4b9f18f4679e38c27d54a400c8b309ceb75d527d98c48fe3703fb2",
+      "status": "enabled"
+    },
+    {
+      "id": 79360,
+      "field": "progress",
+      "englishSHA256": "19cb626b5ab973f7dbece6967ce9a78e365859afd394d78bfb4a2d5119e0783d",
+      "reviewedMyanmarSHA256": "b50cbb4b49989f9038b0563f61a2b191658099b97899a1eb1bddf10ff10cf947",
+      "rawDeepLSHA256": "3e5a5ab7884bbb5d2585bc7d05e974908fb4aa8ed3f84d50be5fd266e2d25b89",
+      "status": "enabled"
+    },
+    {
+      "id": 79360,
+      "field": "complete",
+      "englishSHA256": "2b0693e50384b8cd06e4b2303810638e978db6e28236b4c789e79db6625cd895",
+      "reviewedMyanmarSHA256": "b3e92038d90dc1f1a2590f1ec6c33cf8cda22071f7ef05de24436371dad63cd8",
+      "rawDeepLSHA256": "1ac3f5980d608b189e22eca6c9703344ca46b41c965b561f6bdc1bd0683040d4",
+      "status": "enabled"
+    },
+    {
+      "id": 79364,
+      "field": "title",
+      "englishSHA256": "bb0b2ad699226410b1a4eaa9eed17da73ef22fa74102e0ad0a6e2764139cb788",
+      "reviewedMyanmarSHA256": "fc6a2c2b8dccbcf293542700d7a33c595520bdf4cca5de703f928e1b759172a0",
+      "rawDeepLSHA256": "4929d368a476dd01857741c27085408e19e0b76670c6150dcc53947934524105",
+      "status": "enabled"
+    },
+    {
+      "id": 79364,
+      "field": "detail",
+      "englishSHA256": "e8ad1862177a437b4d7d4842e813d0a3dcf0874b47704817378fb51bd948a203",
+      "reviewedMyanmarSHA256": "dbe78181debee22dcd0c0fa53acd00e49d46544d8d5162d6059fbb219d375cd5",
+      "rawDeepLSHA256": "785fefd51a5880e3ede78565a7f2687e87cf351990fc7151248aabd7150c5756",
+      "status": "enabled"
+    },
+    {
+      "id": 79364,
+      "field": "objective",
+      "englishSHA256": "0dd035354e06906bae9a2437ed419a74eb4951076fb45f636ac2100f19d954fa",
+      "reviewedMyanmarSHA256": "a21805863d288cff100bebd938cd71c10f66a68ce9ca598281c4890ecf02cd5c",
+      "rawDeepLSHA256": "4c16db997712651ce851691b29a922682601d467b8b3f8dfb0b077dfd30ef105",
+      "status": "enabled"
+    },
+    {
+      "id": 79364,
+      "field": "progress",
+      "englishSHA256": "315e62c501484f0bd5d5eda948547be89165de38d86d22b7206a8aaeb1cc28a6",
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": "3da5727d200903e08ca9745b2717cf03259dc39b1236624a05db7154697b127a",
+      "status": "held"
+    },
+    {
+      "id": 79364,
+      "field": "complete",
+      "englishSHA256": "e8cab3b1c14461f8fee788268b2445fc6e8e2f90428ff6a7c298382f834f4d72",
+      "reviewedMyanmarSHA256": "de03efcd0f9507ccc30bd7be54d72ccb9687921a6d7faab565737492482cb1c6",
+      "rawDeepLSHA256": "c2081bee4801b9a881a4df5fdaacb28b75558d0eff1d6c43bfdfbcb68c399fec",
+      "status": "enabled"
+    },
+    {
+      "id": 79361,
+      "field": "title",
+      "englishSHA256": "4fc1a87808bdf4ed32e242d911d787fa8b44c92a0bad2757ea7ce4260aafdb22",
+      "reviewedMyanmarSHA256": "a0f3c6f5272aff6a24e5bb72bd755dfc628b2e8d35de8b5dcae292a6bb0a252d",
+      "rawDeepLSHA256": "a0f3c6f5272aff6a24e5bb72bd755dfc628b2e8d35de8b5dcae292a6bb0a252d",
+      "status": "enabled"
+    },
+    {
+      "id": 79361,
+      "field": "detail",
+      "englishSHA256": "4ad7225b55a62479a91d2988a1f7ef862829ef00e5f81998d99eec6758b0b2d3",
+      "reviewedMyanmarSHA256": "c0bb95bcbbbd64d675e342229ceed703b98d329cbf1e254c699756e9963f68a2",
+      "rawDeepLSHA256": "d60c396a55cd119b97ff0e709a6bc155f66ce3b275995607e80bb21bd69078a1",
+      "status": "enabled"
+    },
+    {
+      "id": 79361,
+      "field": "objective",
+      "englishSHA256": "6874f0943e907d047a555ff59c433572768562af9e8a52f1e096c650b32a6319",
+      "reviewedMyanmarSHA256": "d2fd7805358369001e2915c4489f1e00816ced8f27112d4b2a66edbdd54bde69",
+      "rawDeepLSHA256": "2babb008789f0fc672babc966a8db65987ec5550e0276e5823eee99e1204c6c9",
+      "status": "enabled"
+    },
+    {
+      "id": 79361,
+      "field": "progress",
+      "englishSHA256": "275f03574328bf710cac1fad169b3dce01788fe1aa987ca501abd83659946941",
+      "reviewedMyanmarSHA256": "16faae0f2404e3a0a3d4642ef232aad1b5ce3221fe9e01805ba867659c2c0f71",
+      "rawDeepLSHA256": "f6a0ff551b1c015e1cfcbea84584a2dd17c5a741970527059a51ae926ad0aaa1",
+      "status": "enabled"
+    },
+    {
+      "id": 79361,
+      "field": "complete",
+      "englishSHA256": "bd766cf05dc12faeb3561ab679671f017c7e17686f07e6e4d681436606b1c1ca",
+      "reviewedMyanmarSHA256": "cb7e3d7d4b4914a53346b34c2b87100db44dfb35293217fe9ee30e2c249ca833",
+      "rawDeepLSHA256": "7c91988521d682bd65aefe6f2c3a9d7c1593767c90d7dbe58fa0abdc4a02ac29",
+      "status": "enabled"
+    },
+    {
+      "id": 79366,
+      "field": "title",
+      "englishSHA256": "54ec89164f1ce6530cfce7596bbbe1d567d19505a9fe8e7823d851383163af57",
+      "reviewedMyanmarSHA256": "ec14cd25dc713dba38d9fbc3569cbac1caabecd2a47322b29521b3bcf962e99c",
+      "rawDeepLSHA256": "f6f8a156310370411ddb4ec9bd4e49af3a78e494f8d7b64ec416f5ded41bf147",
+      "status": "enabled"
+    },
+    {
+      "id": 79366,
+      "field": "detail",
+      "englishSHA256": "c0cc4dadb217acd66f208f652a21f7eccb226ab18745a948df407f55c3bfaf5d",
+      "reviewedMyanmarSHA256": "502e2a948cbc6998d555dd9cb744d68adad3a3669afa1a0c61e923d3740e38e4",
+      "rawDeepLSHA256": "a8abbbace6bded298827a5e6855a5460667c27028868f5264d9365e0f3528544",
+      "status": "enabled"
+    },
+    {
+      "id": 79366,
+      "field": "objective",
+      "englishSHA256": "9b6bdd533e6bfe3653169214ee5c4e04ce56121b4bf49541e34dfca82f11b100",
+      "reviewedMyanmarSHA256": "54bb746c2038822a836760a0223a6fdaefa51982b5ddfd3f4f465eab6f38038c",
+      "rawDeepLSHA256": "343079f31893aa3d3da91a2492f8180080eef5d9818b0174dc8ac0093bafc6da",
+      "status": "enabled"
+    },
+    {
+      "id": 79366,
+      "field": "progress",
+      "englishSHA256": "0f0b154271a9e83bca105a54a657e0b1727514747230227abe6dd567cbd57f73",
+      "reviewedMyanmarSHA256": "b9a635f61bcc8c1e46f85add19dda6342dae2be6e916b71d22e68ab092de0709",
+      "rawDeepLSHA256": "14752d8b9c5a7c837e464b6c6054d5908144a9d4141c652af5c5d89033c59857",
+      "status": "enabled"
+    },
+    {
+      "id": 79366,
+      "field": "complete",
+      "englishSHA256": "70df1aeda8550562e29622f1a009ad6b286656282decae3d9160431da0f7cb03",
+      "reviewedMyanmarSHA256": "67482e740f17f8a1180956ac78f5135b0605fb986d79ac5c9621a8b3fe959257",
+      "rawDeepLSHA256": "57e02be0ac8de743953ef2ca5db858a0593872bb8b23c865d588084b1b5a8548",
+      "status": "enabled"
+    },
+    {
+      "id": 79442,
+      "field": "title",
+      "englishSHA256": "7c55d5478f69b6b59629d0989d956acfab74d9c6e3e0f030a8f9fe58d1a3399d",
+      "reviewedMyanmarSHA256": "93764b6c7eb4080e18dfe85b182265935a55f64cf1b12d4e5e56a36dd9a4c7f5",
+      "rawDeepLSHA256": "93764b6c7eb4080e18dfe85b182265935a55f64cf1b12d4e5e56a36dd9a4c7f5",
+      "status": "enabled"
+    },
+    {
+      "id": 79442,
+      "field": "detail",
+      "englishSHA256": "4fa037b243673c2c9bcabd72d7c4d348080269a3e85f7b2a0815ebb0000fe8b4",
+      "reviewedMyanmarSHA256": "54e02f1dd89d4c08dd4e772368bb3f8920c79b202be61996509ff8af230d9c2d",
+      "rawDeepLSHA256": "fc1d0f5880ca14c9c6343c6061e7e197de44f0e77c8773cbe68ec4b4f901f148",
+      "status": "enabled"
+    },
+    {
+      "id": 79442,
+      "field": "objective",
+      "englishSHA256": "82017ef41f3af63c865158a6b40eb267ebe6ac86199b9000a4f6f184d9da25f8",
+      "reviewedMyanmarSHA256": "7cd9038ba4317ff5c7787b7d384c7ec0c62265b0161632704c81ec2c3d724c76",
+      "rawDeepLSHA256": "ebb35206d6bfd09ac9001865c700b994d3a293803f5a06e11fd02af3beed8263",
+      "status": "enabled"
+    },
+    {
+      "id": 79442,
+      "field": "progress",
+      "englishSHA256": "159b2c5c254b72cda2fe7bc7bab9c18671aba3dd58aa213decab5a0de6dc87b3",
+      "reviewedMyanmarSHA256": "5978d27db9a1496c8c1a9baefda541831928105a90782f4c99f7aa7331956fcb",
+      "rawDeepLSHA256": "fe78e1dd08fa8e791191786eda032ec3e4e414fd037418df9e52a6e364a337a4",
+      "status": "enabled"
+    },
+    {
+      "id": 79442,
+      "field": "complete",
+      "englishSHA256": "3bb8f58bdcc347b081939fcf6a0a5627d680d60aa368ecd6d0c0e48381bb24ed",
+      "reviewedMyanmarSHA256": "2dfc5a828bd25988dcbc71a4bb327294fec72dec368507ae9a854c74d37d4045",
+      "rawDeepLSHA256": "a3a1cca7da30a5fee7ef7a4559fd96c671ddfc47b564bf7c1cda7d9571ffbfc6",
+      "status": "enabled"
+    },
+    {
+      "id": 95753,
+      "field": "title",
+      "englishSHA256": "7db1031a667056b92c3d6e5df6f56353e8fc3a8fbf9f5a1d743908138498ca1c",
+      "reviewedMyanmarSHA256": "6ec1e08b3d9116b80784c0a3e5f6dc15b8ea6a6890fc3f2e1685739e012db293",
+      "rawDeepLSHA256": "23a7edd985210b14318ff68f8fb3ab5066fbbb070d2b28b70ac3aaf9c74b08c0",
+      "status": "enabled"
+    },
+    {
+      "id": 95753,
+      "field": "detail",
+      "englishSHA256": "03cc5387be0e1818e369dd787ce241e7f483b797b01ebf954dda380701a7db00",
+      "reviewedMyanmarSHA256": "8e8a922d248364844ea9a807332c4f3ddd82418299981792e2a48a764c661f4d",
+      "rawDeepLSHA256": "e367314777c418b3eaf2819018c7c065b7f0a8ebe17fe632db18ab36da319dc9",
+      "status": "enabled"
+    },
+    {
+      "id": 95753,
+      "field": "objective",
+      "englishSHA256": "06657079f36640f5993f7895edc11af19e52af21a90b8c4dde5f0c17b97d325a",
+      "reviewedMyanmarSHA256": "8cc11340e2f80fa81540b00bc65d57dbd49cd74e1f3d6a220757f57172c60638",
+      "rawDeepLSHA256": "1311c2a1b5133d565a1274863caa601cd5688d2d2cdb9a9e8e6ed881236c58ac",
+      "status": "enabled"
+    },
+    {
+      "id": 95753,
+      "field": "progress",
+      "englishSHA256": null,
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": null,
+      "status": "unavailable"
+    },
+    {
+      "id": 95753,
+      "field": "complete",
+      "englishSHA256": "354fa4e9a24b8453f80f2dabd3adce4e16fe89da7a8b831bbad8791c532378cb",
+      "reviewedMyanmarSHA256": "9f41505ea27d5772ba020bbe212f80d334a028154c7f3f9caad5b7e6c45284df",
+      "rawDeepLSHA256": "f13fa72e33af963f05b4434819086a60d95fe927035a2b60be7700c6bf4179f2",
+      "status": "enabled"
+    },
+    {
+      "id": 94789,
+      "field": "title",
+      "englishSHA256": "ec0b5580892feb69b91a5380388eff946b8f566123556cd7be7b52f7f992cb3e",
+      "reviewedMyanmarSHA256": "8f223606b1e0665a2d075584b65bc748b4f9ef3d5a9bca768e610ad817f3994b",
+      "rawDeepLSHA256": "b232c4a6de3f4ed0f5be08c54a0fba6dd28d1b4166eaafc369bce971eeb244a4",
+      "status": "enabled"
+    },
+    {
+      "id": 94789,
+      "field": "detail",
+      "englishSHA256": "16820b5e16235f5fb902fd4ad5a9f8bdbce3008395799b3556ddb5a81e4a9f6d",
+      "reviewedMyanmarSHA256": "e060af44b95cd831081a1e7ae4591415d6d0d8c7a174ec32c82d6d0af7033ff5",
+      "rawDeepLSHA256": "86c22b0920589129c7c7ab02e6f863d5e52dc47dedc17ff543c98f7e1c8bcd42",
+      "status": "enabled"
+    },
+    {
+      "id": 94789,
+      "field": "objective",
+      "englishSHA256": "ab4629417f1bb277846cc9a2f71234c4968be9e5673d84ac8c492581c7a78e45",
+      "reviewedMyanmarSHA256": "990c56441ceb0ff848527ca10df651c5199c5c102635968008e150034b17accc",
+      "rawDeepLSHA256": "f1f4b3ce742b554cc985789be1a3db4ba05964a12369acdb6eb9c173d353198a",
+      "status": "enabled"
+    },
+    {
+      "id": 94789,
+      "field": "progress",
+      "englishSHA256": null,
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": null,
+      "status": "unavailable"
+    },
+    {
+      "id": 94789,
+      "field": "complete",
+      "englishSHA256": "91f898252e619d6f5dac5cd656c7d86806e785db2ccdac8bac8d4409eb72ad16",
+      "reviewedMyanmarSHA256": "2cfe75c342f4208bfd340883a7ee7714320447c4f2745d6a1baf518f1fca4b7f",
+      "rawDeepLSHA256": "936adffde8a122f40424ee117884bc8e2b14119b304e80b5618ae5e9bcde1cc4",
+      "status": "enabled"
+    },
+    {
+      "id": 96264,
+      "field": "title",
+      "englishSHA256": "b839d940043d7441dddcae954d5997f21697806907cdf4dc3047c8d101185892",
+      "reviewedMyanmarSHA256": "8733e3420b8899b78098512564ab06a5039a46f481a3887cebece166f623d967",
+      "rawDeepLSHA256": "af316538ae588f4c509efbc78364087350708e457d62a36980633cfaa0501a88",
+      "status": "enabled"
+    },
+    {
+      "id": 96264,
+      "field": "detail",
+      "englishSHA256": "15bd81b15a893a2b76064e5f1ebf06f0fa6b24b99d7036dd37c8e95b4ff9c0c0",
+      "reviewedMyanmarSHA256": "6eff91697873c5714b659d135fafaa80aa477265437b3cede54205542c45a421",
+      "rawDeepLSHA256": "201f5709dd88400035559b8807711e639a4671fbc00f5f9882ee13f11ca5cd6f",
+      "status": "enabled"
+    },
+    {
+      "id": 96264,
+      "field": "objective",
+      "englishSHA256": "9368b8844859f9d28cf9ce9e48c85c48334f0b254c5d491326cc6f854f40a1be",
+      "reviewedMyanmarSHA256": "940136072be875b7cc1dc8d138f565d077efdf4654cd52eb8da72c3ffe7d7e53",
+      "rawDeepLSHA256": "c6edc807be4b9f18f4679e38c27d54a400c8b309ceb75d527d98c48fe3703fb2",
+      "status": "enabled"
+    },
+    {
+      "id": 96264,
+      "field": "progress",
+      "englishSHA256": "6c7a34153e4aa95981b80f3975d894ada8d035ce56d44d0bc9bb555e2601f43c",
+      "reviewedMyanmarSHA256": "6195a0ac753c68de535eb073e778c666361a7f0fcd6c04612c25dba14cb10f0f",
+      "rawDeepLSHA256": "9a90de96551e4a7075dc449cb140ae0968b5f39945beca29b473b59afdb4c757",
+      "status": "enabled"
+    },
+    {
+      "id": 96264,
+      "field": "complete",
+      "englishSHA256": "750779e57bed60deb886824cc2a515da7f6b9e658e7776096e5ffdff73b2307e",
+      "reviewedMyanmarSHA256": "c3576681e1b49774f86a7d965cbabfa7e899189cf4d9bfaebbb3103647aab371",
+      "rawDeepLSHA256": "2dda6e05c1c34b965d0c0f33dd27e48a591545c0c45344a0fd854538183a4850",
+      "status": "enabled"
+    },
+    {
+      "id": 79358,
+      "field": "title",
+      "englishSHA256": "4fc1a87808bdf4ed32e242d911d787fa8b44c92a0bad2757ea7ce4260aafdb22",
+      "reviewedMyanmarSHA256": "a0f3c6f5272aff6a24e5bb72bd755dfc628b2e8d35de8b5dcae292a6bb0a252d",
+      "rawDeepLSHA256": "a0f3c6f5272aff6a24e5bb72bd755dfc628b2e8d35de8b5dcae292a6bb0a252d",
+      "status": "enabled"
+    },
+    {
+      "id": 79358,
+      "field": "detail",
+      "englishSHA256": "26263ae790bf4cae13276d371492ed15392d03d950ced2ea39382061db08c4ea",
+      "reviewedMyanmarSHA256": "2f4c588b95cb59cb63463537906975922b35bfb138dd106cad5e66e8295d68a8",
+      "rawDeepLSHA256": "2292a71fb69afe0ad1c06c69e4ab85d075ed4536e74a85cb4839f07700240208",
+      "status": "enabled"
+    },
+    {
+      "id": 79358,
+      "field": "objective",
+      "englishSHA256": "8a9edf247c6b0031b365b87d09fe5937f38116d602a9e8a0016f42d9691c0aaa",
+      "reviewedMyanmarSHA256": "01bd47bce67ba60af8fa109d7e9ca3ebcdf82494143b9681c8bb1b4cc7f28a70",
+      "rawDeepLSHA256": "e4643a1b2c65836aa951b1d4ed828591f24e61285e98ac3f31f06cc507bba4ae",
+      "status": "enabled"
+    },
+    {
+      "id": 79358,
+      "field": "progress",
+      "englishSHA256": "515262e2f6736fc0b38a840b73c0a499691fff26e9d4ec55192844678cea55a7",
+      "reviewedMyanmarSHA256": "43dd3c16574b99d488ab3a0e80be1c58595418320b703fdacef7ff3f489f6b18",
+      "rawDeepLSHA256": "ad3c329775a9dcc220340dbb2341c204010c115e6c56f6f4bb35bba0c469f10b",
+      "status": "enabled"
+    },
+    {
+      "id": 79358,
+      "field": "complete",
+      "englishSHA256": "3581ee3d5b60e1ca018199065e89064b9f8ea2bc8cc98c643785412e0a7765bd",
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": "ba532dbb1e54835541809204192f3ae4fca6629b1e09eb2323b612a4257345f4",
+      "status": "held"
+    },
+    {
+      "id": 96135,
+      "field": "title",
+      "englishSHA256": "54ec89164f1ce6530cfce7596bbbe1d567d19505a9fe8e7823d851383163af57",
+      "reviewedMyanmarSHA256": "ec14cd25dc713dba38d9fbc3569cbac1caabecd2a47322b29521b3bcf962e99c",
+      "rawDeepLSHA256": "f6f8a156310370411ddb4ec9bd4e49af3a78e494f8d7b64ec416f5ded41bf147",
+      "status": "enabled"
+    },
+    {
+      "id": 96135,
+      "field": "detail",
+      "englishSHA256": "1448fbdd08da4aa96da3c28285b0fead0faef25f72541bd399873731734fdbbc",
+      "reviewedMyanmarSHA256": "2e699913e5a3dc63428f31d9b4445a0f72f7d4755ddd5f9e89807d48116d9347",
+      "rawDeepLSHA256": "5199a28194245468b8280bbb9f06f9696c88ac98dcfd2bacef2717f5c6f751a8",
+      "status": "enabled"
+    },
+    {
+      "id": 96135,
+      "field": "objective",
+      "englishSHA256": "9b6bdd533e6bfe3653169214ee5c4e04ce56121b4bf49541e34dfca82f11b100",
+      "reviewedMyanmarSHA256": "54bb746c2038822a836760a0223a6fdaefa51982b5ddfd3f4f465eab6f38038c",
+      "rawDeepLSHA256": "343079f31893aa3d3da91a2492f8180080eef5d9818b0174dc8ac0093bafc6da",
+      "status": "enabled"
+    },
+    {
+      "id": 96135,
+      "field": "progress",
+      "englishSHA256": "aeed768ca23cba135bb0e6d621d01856686557d7edf514908b6cf1c68bbf9e20",
+      "reviewedMyanmarSHA256": "0f22772456a9d4db8d5727e15d4a593d51baa0783724bdfe0098eaca8780b431",
+      "rawDeepLSHA256": "6c3a47efafaeda7eaf82401db700b1b54ad44cb33a2967eab387d5cf8282a6f4",
+      "status": "enabled"
+    },
+    {
+      "id": 96135,
+      "field": "complete",
+      "englishSHA256": "f777755a90fccadb39fff88a1c232a628dae5087fd154deab98321ff6882d9d6",
+      "reviewedMyanmarSHA256": "5376cacccbefffe8c2b4de8da4089201ea8c2e100714c7dc11b797ecd5d47bff",
+      "rawDeepLSHA256": "b500a1559f7718f67f2618ac190859a4086750d8e94aa12f3e34ec5d7b013d3e",
+      "status": "enabled"
+    },
+    {
+      "id": 96016,
+      "field": "title",
+      "englishSHA256": "7c55d5478f69b6b59629d0989d956acfab74d9c6e3e0f030a8f9fe58d1a3399d",
+      "reviewedMyanmarSHA256": "93764b6c7eb4080e18dfe85b182265935a55f64cf1b12d4e5e56a36dd9a4c7f5",
+      "rawDeepLSHA256": "93764b6c7eb4080e18dfe85b182265935a55f64cf1b12d4e5e56a36dd9a4c7f5",
+      "status": "enabled"
+    },
+    {
+      "id": 96016,
+      "field": "detail",
+      "englishSHA256": "2a672ab0946f5aeed3df1d4bcf350c1dae0942896b605cd7b1aa7e2cd3bfeb6b",
+      "reviewedMyanmarSHA256": "6db1a0c1517ee2d94e3f0ffa16af0f1c5e936eb15996cfffeab07db62b189daa",
+      "rawDeepLSHA256": "f841abba50d488f02f07fc6f7b5086c0b5d0443e3a0cddb8af804b6c123b1c3a",
+      "status": "enabled"
+    },
+    {
+      "id": 96016,
+      "field": "objective",
+      "englishSHA256": "82017ef41f3af63c865158a6b40eb267ebe6ac86199b9000a4f6f184d9da25f8",
+      "reviewedMyanmarSHA256": "7cd9038ba4317ff5c7787b7d384c7ec0c62265b0161632704c81ec2c3d724c76",
+      "rawDeepLSHA256": "ebb35206d6bfd09ac9001865c700b994d3a293803f5a06e11fd02af3beed8263",
+      "status": "enabled"
+    },
+    {
+      "id": 96016,
+      "field": "progress",
+      "englishSHA256": "159b2c5c254b72cda2fe7bc7bab9c18671aba3dd58aa213decab5a0de6dc87b3",
+      "reviewedMyanmarSHA256": "5978d27db9a1496c8c1a9baefda541831928105a90782f4c99f7aa7331956fcb",
+      "rawDeepLSHA256": "4f4493934a18025f349744a839844eae76922cb9f038646052e009d8f7221f50",
+      "status": "enabled"
+    },
+    {
+      "id": 96016,
+      "field": "complete",
+      "englishSHA256": "0a0914c211c7caec76603f5273682b98ed226827b4435c2aa9fc3a8e3b2443e2",
+      "reviewedMyanmarSHA256": "2dfc5a828bd25988dcbc71a4bb327294fec72dec368507ae9a854c74d37d4045",
+      "rawDeepLSHA256": "3550cbfa40ea25990cdaa41f8d596d7ad0502f763ac25eb33980b56ba8e8826b",
+      "status": "enabled"
+    }
+  ],
+  "limitations": {
+    "nativeMyanmarProofreading": "pending",
+    "newPronunciationApproval": "pending native review",
+    "currentLiveVerification": "not tested",
+    "controllerHardwareVerification": "not tested"
+  }
+}

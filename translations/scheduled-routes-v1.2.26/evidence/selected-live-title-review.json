@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "sourceOwnIDs": 50,
+  "newTitleDiscrepancies": [
+    {
+      "id": 79364,
+      "en": "Eyes on the Sky",
+      "upstreamEnglishTitles": [
+        "A Simple Container"
+      ],
+      "decision": "Current exact own-ID primary title controls; do not add an obsolete/generic runtime alias solely to clear countercheck.",
+      "evidence": "evidence/current-primary-own-id-metadata.json"
+    },
+    {
+      "id": 79442,
+      "en": "The Tempest's Weapons",
+      "upstreamEnglishTitles": [
+        "Catching Up"
+      ],
+      "decision": "Current exact own-ID primary title controls; do not add an obsolete/generic runtime alias solely to clear countercheck.",
+      "evidence": "evidence/current-primary-own-id-metadata.json"
+    }
+  ],
+  "runtimeAliasesAdded": [],
+  "basis": "Exact own-ID g_quests/Gatherer and current English title with UA English aliases; no neighboring metadata inference. Current live testing not performed."
+}

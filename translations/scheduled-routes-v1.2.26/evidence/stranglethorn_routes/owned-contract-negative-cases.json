@@ -1,0 +1,585 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T04:57:39.596702+00:00",
+  "identityContracts": 20,
+  "numericBindings": 11,
+  "writtenContracts": 5,
+  "actionContracts": 17,
+  "orderedContracts": 3,
+  "directionBindings": 7,
+  "formalHolds": 0,
+  "unavailableStates": 5,
+  "negativeCaseCount": 71,
+  "negativeCases": [
+    {
+      "case": "wrong objective target 198",
+      "id": 198,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 201",
+      "id": 201,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 215",
+      "id": 215,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 200",
+      "id": 200,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 328",
+      "id": 328,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 329",
+      "id": 329,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 330",
+      "id": 330,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 331",
+      "id": 331,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 203",
+      "id": 203,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 204",
+      "id": 204,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 574",
+      "id": 574,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 202",
+      "id": 202,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 207",
+      "id": 207,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 205",
+      "id": 205,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 95786",
+      "id": 95786,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 206",
+      "id": 206,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 575",
+      "id": 575,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 577",
+      "id": 577,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 628",
+      "id": 628,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong objective target 5763",
+      "id": 5763,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target quantity 203",
+      "id": 203,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target quantity 204",
+      "id": 204,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target quantity 574",
+      "id": 574,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target quantity 202",
+      "id": 202,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target quantity 207",
+      "id": 207,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target quantity 205",
+      "id": 205,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target quantity 575",
+      "id": 575,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target quantity 577",
+      "id": 577,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 203.detail",
+      "id": 203,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 330.complete",
+      "id": 330,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 575.detail",
+      "id": 575,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 577.progress",
+      "id": 577,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 628.objective",
+      "id": 628,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 198.detail",
+      "id": 198,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 198.complete",
+      "id": 198,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 215.detail",
+      "id": 215,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 200.detail",
+      "id": 200,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 328.detail",
+      "id": 328,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 329.detail",
+      "id": 329,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 203.detail",
+      "id": 203,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 204.detail",
+      "id": 204,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 207.detail",
+      "id": 207,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 95786.detail",
+      "id": 95786,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 206.detail",
+      "id": 206,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 206.complete",
+      "id": 206,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 575.complete",
+      "id": 575,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 577.detail",
+      "id": 577,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 577.complete",
+      "id": 577,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 628.detail",
+      "id": 628,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "remove reviewed condition 5763.complete",
+      "id": 5763,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "swap source stages 328",
+      "id": 328,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "swap source stages 207",
+      "id": 207,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "swap source stages 574",
+      "id": 574,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction/place 198.အနောက်မြောက်ဘက်",
+      "id": 198,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction/place 198.တောင်ဘက်",
+      "id": 198,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction/place 203.အရှေ့ဘက်",
+      "id": 203,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction/place 205.တောင်ဘက်",
+      "id": 205,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction/place 206.အရှေ့ဘက်",
+      "id": 206,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction/place 575.မြောက်ပိုင်း",
+      "id": 575,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction/place 5763.မြောက်ဘက်",
+      "id": 5763,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "swap unequal counts same multiset 204",
+      "id": 204,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "swap targets same counts 204",
+      "id": 204,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "swap unequal counts same multiset 574",
+      "id": 574,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "swap targets same counts 574",
+      "id": 574,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "swap unequal counts same multiset 202",
+      "id": 202,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "swap targets same counts 202",
+      "id": 202,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "enable unavailable source state 215.progress",
+      "id": 215,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "enable unavailable source state 200.progress",
+      "id": 200,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "enable unavailable source state 330.progress",
+      "id": 330,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "enable unavailable source state 331.progress",
+      "id": 331,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "enable unavailable source state 95786.progress",
+      "id": 95786,
+      "field": "progress",
+      "result": "rejected"
+    }
+  ],
+  "sourceBranchChecks": "574/207 each203+204;206needs202+205;202after574;205after207;95786after205",
+  "guardedFieldHashes": {
+    "198": {
+      "title": "8d759b09043e9409622d9b076c9da4eb47e58c190a80e1b510090ef2cbc880a8",
+      "detail": "514fc92ddb425bb31c9663f0deac410cbc8cd99cf2c71ab6260e2f6824db496c",
+      "objective": "efdc9a7735d86be8192bef1932162a486cc50e5eed27ab7ac78848841f53c782",
+      "progress": "329d39bb4bf59bbbb35889828b88a0f5de1c380b52162954683419f9fc67b21a",
+      "complete": "6a287daa62a22bf0b7a3a2ef032441f0a3766901aab9b0f89688069ae96fc111"
+    },
+    "201": {
+      "title": "961f10caf1318a1846d5ced59843c55303d54e007e0a5a5033e2fa3efbb18581",
+      "detail": "443a768ff4057f43fafce5e1395e98c57633e90a647923db12e26033a376a6cd",
+      "objective": "b2c0830b489c5b5fef8ce40aba0b273a2fc23ef5c1c7f65eccb143af46ea97ff",
+      "progress": "3672f0404cd1a9a68eaf4eda8d3d3c33240eb51e1690130e747e72829155ddfe",
+      "complete": "9dc5e06d9e7db92260523864ae1508252cff31b715372fa0bdf2c4ef76fccf43"
+    },
+    "215": {
+      "title": "528875f4c455859647d367a80730bab0160ac730ca441935fec76868f89b84cb",
+      "detail": "70d9b7c6586c08748e257b021e7764941f1c1cba319214e0ae082861b240dfed",
+      "objective": "98f8e1b24397616d6642e8aa020f6a25b004ef5a5815a0534566aee5727691ee",
+      "progress": null,
+      "complete": "ec0e6a0deaca71f5527bc77d44596572815ef429c7d62941cae8b044a9164cd9"
+    },
+    "200": {
+      "title": "41d206b647afb65dc288ecb9a2dc7c58a806dbb809a20c948a0af505da6b2c2d",
+      "detail": "af01a7c9542e9f142625928bb05c262201fbdff6cddfff467359f36a83c98717",
+      "objective": "f684d07d5019ecc9f3ba8be8458a2c80c945705a1e4b291adc66b139213a9981",
+      "progress": null,
+      "complete": "c07df87bb0f497cf400c555a18ba3a03b915fe615453158f7b844a4b16f082ce"
+    },
+    "328": {
+      "title": "c92c869739c1817f13917026a3a43b049c610daec263762b0c5b191e775806c6",
+      "detail": "8b431f9291047907a43a05989b4949a50139dc36b6eea303efee769aa6ef1850",
+      "objective": "d0b53b59d7179b9078ed09cea9896060e42467484549ed43c43299b50852649f",
+      "progress": "327893f987b81efd8612e807b18a06fc5f38fa36c969ace033c2b636111fc368",
+      "complete": "08c113577af570a95a7ddb458677e46bbb73b7dfe358ce195fafb4f5e2f62c8d"
+    },
+    "329": {
+      "title": "042e4ef7225039e7becb24cbe39325c21a2281b159678f4fe9a136e44767fc53",
+      "detail": "c1ee5e19d45c1d2026dce97760eed8f8a38c2eda823eae6e5dad0b719e2475f8",
+      "objective": "691a453282251f904052c5cc4a12118baf2c2b40e7f2df527fd15f6a721683b7",
+      "progress": "308d83489cb949a4ad20338d7b3428095bc293464f4f342949dd9fdeab03c18f",
+      "complete": "7bd6c7e5a28f029bbac833ce44af5ef6f90fd3fcb09d9ccae6988c446471ea14"
+    },
+    "330": {
+      "title": "f1e99c8edce954ec73ee11aae8dfadbcdbcdc4408f14e7030ebf1b2d9c05652c",
+      "detail": "de5875374cf28ad1f0f53890425e6981bc4cb1e82fccad5485606c7c3896b7fe",
+      "objective": "080b776bc00e12d0737a2bea54c35b3df40d99c08e15936f58def6784d523f49",
+      "progress": null,
+      "complete": "6fb4f415a0d3ab3a2f3500202d5446d0ac25533de38ffb51a479f9ba4620b549"
+    },
+    "331": {
+      "title": "5fc0bb697fb1950229d0fe26a626f8576573c795c45d2e0bc1d7cfa3a27739e7",
+      "detail": "856f87f0c56b5eb16f8091fc57ac705728011b98e5a9bf93cf2a007821f7d118",
+      "objective": "12a80b3fe5b52784c4bde4f15e534f7efb93b584d1c03c2d1205d157e4c18008",
+      "progress": null,
+      "complete": "d4881e90ea477792e6da2df10e1e5e5f08975eba2c327ef9e49abc8c345f8eba"
+    },
+    "203": {
+      "title": "a3d85e155e6caef7a37512c584f22c41b0f119354bcfd3ba2bbf3f1cf07f285e",
+      "detail": "b1344def4d22847af43972d6b79fec063fbe5b2c9e3128fb99764d2f60e96787",
+      "objective": "71126e18d878f3234531902efed32e371790495a13c8cecb0c2258e3ce43a156",
+      "progress": "815134f0ccb3e8bbf720a75d7912459fc4a8535147f0d4fbc951a2a3ad9183ca",
+      "complete": "f40468f13a543d15fdc55f351c9a64f68bcd510a7687f3e4f20115a210f81ca2"
+    },
+    "204": {
+      "title": "249f50a58f4c097b26cf8056952cbdf463d1cec369ae1f28f6fcd45e6422718c",
+      "detail": "0eab4765c3a759ebac85368b6ec7448f6262b036c50069b1f781906ec1c931d8",
+      "objective": "098e830b698a968a06e2baae5ceda2fbc98eaba7a4380dbedd2d892b6de8b1d9",
+      "progress": "a324ef7f5d05c6df075f82524bdd5c2aeb8d0e43efbfd37684c28dd6df0e2e33",
+      "complete": "733aaf521aef2e588a3a2ef1d62ead0d80fc8ba410d8200c6b98b531be83fa95"
+    },
+    "574": {
+      "title": "cf274f838faddba90574a07ced2d64a91555b22a3017ea868415f9eb8659b508",
+      "detail": "97d0b28c78f33284dfccff10390e48e6b9e18d8ff2218b6a59a578df85c02340",
+      "objective": "c1e58a4be529803ef7ed047d9811e9f2f6dd9221760c542de5e19407e7106033",
+      "progress": "d6ba087f06053c8d1dfaad91697cbc26040c93402f85eb8f4798b6e0cef8136d",
+      "complete": "0d6382f311ee1c5c629fc0671e5d7e91871cc75bb701a6cc54be46df0f380063"
+    },
+    "202": {
+      "title": "80bfc4f09471780b40278bbf7fc5bcea092fe020227af0ca3eeabe4d471103bc",
+      "detail": "c725999fa1ec0d2f56f411ec79ed6a4560fb8a1e27be3e1fccf79459c427efd8",
+      "objective": "e52dea8e26a4d18f48d33c29c76ce4c129b172e48f3d202325d7b68967ef4e72",
+      "progress": "73a0db88b9d46b05e2ac553af03d1f5f24603852342c423f2f056a9b7054bb80",
+      "complete": "f236ad84692c500eba460d446cb3e0f34e86da5d9b5c6ca2f273034a0a8c6282"
+    },
+    "207": {
+      "title": "9e784b21724ee8e4874f6b1546fad5a33c1f2a4f759f29e5ab20c247b7275239",
+      "detail": "10cc0856d013a33a9ab123bccf5c03623ee5a4c1e64e498896f58fa752800283",
+      "objective": "7ae5fb8af965b11899fa215560f19565354a72091a9c9440cda9faa398e4fa67",
+      "progress": "4d236554ea07e0de3636b7ce0cfcfa58ad518224ec9b32b6e2cbc3c123ecf5a8",
+      "complete": "e47940131f2bcb6a55cae58a061b845190962117380dfdf96d144e7a65601c6b"
+    },
+    "205": {
+      "title": "fca6d71c3e1934f8d59b9088a126422fc45f2b77ef30dd70aaa50ec7b027dd1b",
+      "detail": "8db8424b7f49e3fbc5629ca5dc532baa2b91d4edfe6b9d98c0f22e58a42f2f53",
+      "objective": "11c6c15f0dfa448595edde58026687aef482badac23e0a7777f6f2af77dc1be8",
+      "progress": "83ad9785ad8e0dc2faeb0eeb5522341d3c44cf4ad981f09a30ac8063f1433699",
+      "complete": "ef1721bed87780588715bf4efbaa9f8e94706b2030c50f3767ac2f374aaf28d9"
+    },
+    "95786": {
+      "title": "6adadd826d29901e7388d47e7022a95daba3a15666c6ff73a54297351be023cb",
+      "detail": "6c036846897cb445991e3759accfefa0b6070e14f2a825f3b0194af99ef9059c",
+      "objective": "4a032c2bd595af8620fc4f02f91e551032700a17dc51c8d3a3ae12726f0c9f24",
+      "progress": null,
+      "complete": "67b6fc007bb163752d49398745f6b9725a6228cef669ccd06ebd29d4a8c25b4c"
+    },
+    "206": {
+      "title": "176e106c109811ed45dfd48fddd79bff356d7c69f926766d263078184a13e3d2",
+      "detail": "61cb4b4df0551c633d30eb17f47b335509497d6a491a9c1f0f8595bbd3ca75ce",
+      "objective": "f6e3ed07dcf48460346f50089e10a65a0f7f5bcee5ebbc81705947506f6c232b",
+      "progress": "d846e03e1c8aae56a848e21b2cb6311e46ef30895acf9e424c581395fec7d6c2",
+      "complete": "f9d94f7e4d9b18e5e2cd9286ae6801c5a4e546e8b9e7778a9246606e526ea636"
+    },
+    "575": {
+      "title": "76495c6a765ccc787902b1ab4dc773cfc754e1dc1f81046e2d4022829cfebd55",
+      "detail": "60a3f0b4d7ce6838b9069f446014f7a0387a3f2308adf1701ef092b6e19cc79c",
+      "objective": "11e330bc1af01a1af3e68decf7be3feb02bb5aed03ef3e87d823eedc5c61ee3d",
+      "progress": "1836060de97ecc36ad5fa4c9ac2d5996371476bb6785fecb9e5989c5f27ab8eb",
+      "complete": "29af3c1197d0177f54f3c30b51a5ccd77e3ab403bb35385e0358a752782998a8"
+    },
+    "577": {
+      "title": "332ac42a010d618169d767a5486728f9253f0f5406a7194f7efa4125c11f4262",
+      "detail": "ea37467ab0eb34a4ffe6721109a845bc79fe5585a5ff281acc3f3a51d626ddd8",
+      "objective": "c6fe1e6d4d68208239fff6ac4b0d3f3ee4c64cbe313d8857b543b6317fba7486",
+      "progress": "9a48e0aebec587f1b01fc749b04bd6a9312105715b7a8ec0a880dab01bd4ade1",
+      "complete": "b19a0a8f4adc6cd192c7b6d8c193bed2808a41f96aba1124c888917e53720148"
+    },
+    "628": {
+      "title": "f0bd8b3401d64a0bf200860c5b7ce55c4c19ab52e2ded0f0b31aa867783b594a",
+      "detail": "baad73a2101e3395f2880f4fc9811ab03e20f65a0e9ef69643f63d76a1aa9601",
+      "objective": "6b012c10de8538e1f8010cb108176925d137c11c5c739d69042ed0c135e19016",
+      "progress": "6d811721012a0003f5a1c75e1534ee89a4b55bd69cd44015d1836f91be25c1fe",
+      "complete": "01397d5f1acabb008f05d32ac948df7dfa5575aba7e04f06dc2490fa1c963df6"
+    },
+    "5763": {
+      "title": "8a8fbce95a32b9f57202b18e3ef20449c1dcb5c4bb2839c397ac85247921a02b",
+      "detail": "3e92c5e20c7e45e1ff6f79e1192477538860e7a596778bf176750d7adb7fb173",
+      "objective": "eb2efb81a254da660133ae1681765ec03377f2070c261b123da09f93d6c01db1",
+      "progress": "50871480a8d8e9d05ebe73c03ec6aca9a641b792e4dc2fe585814076c89a5bff",
+      "complete": "1e36f167d527f1408a111b4175a1e910afe6d20cc01b4d4c594a6a855be47d69"
+    }
+  },
+  "claim": "Source-bound Unicode semantic controls supplement separate assisted English/Myanmar reread; no native/live/controller claim."
+}

@@ -1949,3 +1949,104 @@ if A.quests[96781] and A.quests[583] and A.quests[1453] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:50 source quest contracts,Mastery/Reclaimers/Mage/Warrior/Rogue stages,partial-state boundaries and unavailable-state guards.')
 end
+
+if A.quests[91899] and A.quests[79360] and A.quests[198] then
+  debugCommand('off');titleOverride=nil
+  for _,id in ipairs({1531,1532,96136,79360,79364,79361,79366,79442,95753,94789,96264,79358,96135,96016,198,201,215,200,328,329,330,331,203,204,574,202,207,205,95786,206,575,577,628,5763,91899,91900,91904,91905,93862,5561,5821,5943,6161,5386,1954,1955,1956,1957,1958,1132}) do
+    assert(A.quests[id] and A.quests[id].title,'29NovemberMorning quest missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(A.quests[id][field]~=nil),'Morning state routing failed:'..id..'/'..field)
+      assert(MMNorthshireCaptures[id].states[field].title==A.quests[id].en,'Morning capture lost exact quest title/ID')
+    end
+  end
+  assert(not A.quests[5639].detail and not A.quests[5728].detail and not A.quests[95250].detail and not A.quests[111].progress,'Historical source holds refilled')
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:29NovemberMorning50 records and150 new dialogue routing/capture cases with inherited fallback guards.')
+end
+
+if A.quests[91899] and A.quests[79360] and A.quests[198] then
+  local contracts={    {1531,"objective",{"Prate Cloudseer","Thousand Needles"}},
+    {1532,"objective",{"Prate Cloudseer","Thousand Needles"}},
+    {96136,"objective",{"Prate Cloudseer","Thousand Needles"}},
+    {79360,"objective",{"Charlga Razorflank","Razorfen Kraul","quilboar"}},
+    {79364,"objective",{"Prate Cloudseer","Thousand Needles"}},
+    {79361,"objective",{"Prate Cloudseer","Thousand Needles","Twisted Fire Totems","Twisted Earth Totems","Twisted Air Totems","Twisted Water Totems"}},
+    {79366,"objective",{"Twisted Totems","quilboar"}},
+    {79442,"objective",{"Eye of the Tempest","Bath'rah the Windwatcher","Alterac Mountains"}},
+    {95753,"objective",{"Odd Totem"}},
+    {94789,"objective",{"Veyric Thundervein","Arathi Highlands"}},
+    {96264,"objective",{"Charlga Razorflank","Razorfen Kraul","quilboar"}},
+    {79358,"objective",{"Veyric Thunderhame","Arathi Highlands","Twisted Fire Totems","Twisted Earth Totems","Twisted Air Totems","Twisted Water Totems"}},
+    {96135,"objective",{"Twisted Totems","quilboar"}},
+    {96016,"objective",{"Eye of the Tempest","Bath'rah the Windwatcher","Alterac Mountains"}},
+    {198,"objective",{"Miscellaneous Goblin Supplies","Private Thorsen"}},
+    {201,"objective",{"Krazek","Booty Bay"}},
+    {215,"objective",{"Lieutenant Doren","Rebel Camp"}},
+    {200,"objective",{"Bookie Herod's Records"}},
+    {328,"objective",{"Small Brass Key","Bookie Herod's Strongbox"}},
+    {329,"objective",{"Muddy Note","Lieutenant Doren","Rebel Camp"}},
+    {330,"objective",{"Corporal Sethman"}},
+    {331,"objective",{"Lieutenant Doren"}},
+    {203,"objective",{"Kurzen Jungle Fighters","Sergeant Yohwa","Rebel Camp"}},
+    {204,"objective",{"Jungle Remedies","Venom Fern Extract","Sergeant Yohwa"}},
+    {574,"objective",{"Kurzen Commandoes","Kurzen Headshrinkers","Lieutenant Doren"}},
+    {202,"objective",{"Kurzen Elite","Kurzen Subchiefs","Kurzen's Head","Lieutenant Doren"}},
+    {207,"objective",{"Brother Nimetz"}},
+    {205,"objective",{"Skullsplitter Fetishes","Brother Nimetz"}},
+    {95786,"objective",{"Loremaster Dibbs","Southshore","Savage Coast Report Bundle"}},
+    {206,"objective",{"Mind's Eye","Brother Nimetz"}},
+    {575,"objective",{"Large River Crocolisk Skins","Drizzlik","Booty Bay"}},
+    {577,"objective",{"Snapjaw Crocolisks Skins","Drizzlik","Booty Bay"}},
+    {628,"objective",{"Elder Crocolisk Skin","Drizzlik","Booty Bay"}},
+    {5763,"objective",{"Roon's Kodo Horn","Hemet Nesingwary","Stranglethorn"}},
+    {5561,"objective",{"Tamed Kodos","Kodo Kombobulator","Smeed Scrabblescrew","Scrabblescrew's Camp"}},
+    {5821,"objective",{"Gizelton Caravan","Kolkar Centaur village","Smeed","Scrabblescrew's Camp"}},
+    {5943,"objective",{"Gizelton Caravan","Mannoroc Coven","Smeed","Scrabblescrew's Camp"}},
+    {6161,"objective",{"Rackmore's Silver Key","Rackmore's Golden Key","Rackmore's Chest"}},
+    {5386,"objective",{"Jinar'Zillen","Shadowprey Village","Nataka Longhorn","Bloodbelly fish"}},
+    {1954,"objective",{"Infernal Orb","Tabetha","Dustwallow Marsh"}},
+    {1955,"objective",{"Demon of the Orb","Tabetha"}},
+    {1956,"objective",{"Obsidian Power Source","Tabetha","Dustwallow Marsh"}},
+    {1957,"objective",{"Mana Surges"}},
+    {1958,"complete",{"Celestial Orb","mages"}},
+    {1132,"objective",{"Fiora Longears","Theramore"}},
+    {628,"progress",{"elder saltwater crocolisk skin"}}}
+  for _,c in ipairs(contracts) do
+    local value=assert(A.quests[c[1]][c[2]],'Source identity field absent'):lower()
+    for _,term in ipairs(c[3]) do assert(value:find(term:lower(),1,true),'Source identity failed:'..c[1]..'/'..term) end
+  end
+  for _,c in ipairs({{91899,"title"},{91900,"title"},{91904,"title"},{91905,"title"},{93862,"title"}}) do
+    local event=({detail='QUEST_DETAIL',objective='QUEST_DETAIL',progress='QUEST_PROGRESS',complete='QUEST_COMPLETE'})[c[2]]
+    if c[2]=='title' then
+      local q=A.quests[c[1]]
+      event=q.detail and 'QUEST_DETAIL' or q.progress and 'QUEST_PROGRESS' or q.complete and 'QUEST_COMPLETE'
+    end
+    assert(event,'No supported dialogue state for encoded field fixture:'..c[1]..'/'..c[2])
+    questID=c[1];fire(event);flush()
+    assert(A.window:IsShown() and shown.text:find(A.quests[c[1]][c[2]],1,true),'Encoded source field did not render for exactID:'..c[1]..'/'..c[2])
+  end
+  for _,r in ipairs({{1531,"progress"},{1532,"progress"},{96136,"progress"},{95753,"progress"},{94789,"progress"},{215,"progress"},{200,"progress"},{330,"progress"},{331,"progress"},{95786,"progress"},{91899,"detail"},{91899,"objective"},{91900,"detail"},{91900,"objective"},{91904,"detail"},{91904,"objective"},{91905,"detail"},{91905,"objective"},{93862,"detail"},{93862,"objective"},{1958,"detail"},{1958,"objective"},{1958,"progress"},{1132,"progress"}}) do assert(not A.quests[r[1]][r[2]],'Invented current source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({{1532,"detail"},{79364,"progress"},{79358,"complete"}}) do
+    assert(not A.quests[r[1]][r[2]],'Unsupported source field enabled:'..r[1]..'/'..r[2])
+    local event=({detail='QUEST_DETAIL',progress='QUEST_PROGRESS',complete='QUEST_COMPLETE'})[r[2]]
+    if event then
+      questID=r[1];fire(event);flush()
+      assert(not A.window:IsShown() and MMNorthshireCaptures[r[1]].states[r[2]].translationFallback~=nil,'Held state lost original fallback/capture')
+    end
+  end
+  for _,p in ipairs({{1531,79360},{79360,79364},{79364,79361},{79361,79366},{79366,79442},{1532,79360},{96136,79360},{94789,96264},{96264,79358},{79358,96135},{96135,96016},{215,200},{200,328},{328,329},{329,330},{330,331},{203,574},{574,202},{202,206},{204,574},{203,207},{207,205},{205,95786},{204,207},{205,206},{575,577},{577,628},{5821,5943},{1954,1955},{1955,1956},{1955,1957}}) do assert(A.quests[p[1]].objective~=A.quests[p[2]].objective,'Distinct current-source task stages collapsed') end
+  assert(A.quests[91899].en==A.quests[91900].en and A.quests[91900].en==A.quests[91904].en and A.quests[91904].en==A.quests[91905].en,'Crate same-title IDs changed')
+  assert(A.quests[1531].en==A.quests[1532].en and A.quests[1532].en==A.quests[96136].en,'Call of Air introduction identities changed')
+  assert(A.quests[79442].en==A.quests[96016].en,'Tempest weapon faction quest titles changed')
+  assert(A.quests[93862].progress~=A.quests[91899].progress,'Distinct shipping return dialogue collapsed')
+  assert(A.quests[79364].en=='Eyes on the Sky' and not A.quests[79364].progress,'Renamed Shaman quest enabled obsolete container progress')
+  assert(not A.quests[79365],'Deferred level100 potion quest was enabled')
+  for _,id in ipairs({91899,91900,91904,91905,93862}) do
+    assert(not A.quests[id].detail and not A.quests[id].objective,'Shipping offer/objective invented')
+    assert(A.quests[id].progress and A.quests[id].complete,'Shipping captured states missing')
+  end
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:50 source quest contracts,shipping/Shaman/Kurzen/Mage stages,partial-state boundaries and unavailable-state guards.')
+end

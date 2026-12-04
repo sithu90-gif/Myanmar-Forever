@@ -1,0 +1,560 @@
+{
+  "result": "PASS",
+  "scope": "Independent read-only diagnosis of installed v1.2.25. Diagnostic-only receipts; no product, installation, SavedVariables, Git, source, candidate or review mutation.",
+  "sourceHashes": {
+    "baseTests": "930cc7f6778d830d98dd2df80b65ae930309902f7777dcf33225b8703d86bdd7",
+    "termTests": "13fc00a10433fb9caef38a50a8fa0b7cb897f43c969a47c6c72e657055e6525c",
+    "releaseTests": "90d36da0bdbd661c3884f78b6852b7d9b9c16e63bfac12171873e54bfc6e9dfa",
+    "installedQuestBridge": "0d03fbee8988ba877d18912d11bfc6418777571472a2468c1c2949a549f75efd",
+    "installedRenderer": "1f11d5ef35dd66aa4c683d9d3c5ba0affafe936b342ae25498bd7f082d55ac96",
+    "installedCatalog": "04e6106d853d185f78ffdc6c3a01a5b3ede4c58f8dd8870a6d7288706383c004"
+  },
+  "savedCaptures": [
+    {
+      "sha256": "c667ef527449be82bb29c69dea90a9874ace3d3c241adaf4ccb9d209af76f94e",
+      "sameAsPreviouslyAuditedNov30Hash": true,
+      "capturedStates": 417,
+      "capturedQuestIDs": 189,
+      "chainStates": [],
+      "windowGeometry": {
+        "fontSize": 16,
+        "point": "TOP",
+        "manualPosition": true,
+        "width": 413.0000305175781,
+        "y": -24.99999809265137,
+        "x": -208,
+        "relativePoint": "TOP",
+        "height": 567,
+        "appearanceVersion": 2
+      }
+    }
+  ],
+  "worldSavedReports": [
+    {
+      "sha256": "d08a7a2c75833fdc9a5f6835803f388d07e3ba9a9c878a27d40357aaa6b9af88",
+      "questReports": 0,
+      "chainReports": []
+    }
+  ],
+  "addonEnablement": [
+    {
+      "sha256": "917506002b2d584384570795ce73bfa96ea7eae906547262e9615a4281f5c7d4",
+      "flags": {
+        "Myanmar_Forever_NorthshireTest": "enabled",
+        "UA_Forever": "disabled",
+        "MyanmarForever_World": "disabled"
+      }
+    }
+  ],
+  "relevantInstalledTOCs": [
+    {
+      "addon": "Myanmar_Forever_NorthshireTest",
+      "toc": "Myanmar_Forever_NorthshireTest.toc",
+      "sha256": "35b8352878f494129fe2b6eebbde659cc6857c894f7b5b474d020215a3d4d758",
+      "metadata": {
+        "Interface": "16001",
+        "AllowLoadGameType": "camelot",
+        "Version": "1.2.25"
+      }
+    },
+    {
+      "addon": "Myanmar_Forever_NorthshireTest",
+      "toc": "Myanmar_Forever_NorthshireTest_Camelot.toc",
+      "sha256": "35b8352878f494129fe2b6eebbde659cc6857c894f7b5b474d020215a3d4d758",
+      "metadata": {
+        "Interface": "16001",
+        "AllowLoadGameType": "camelot",
+        "Version": "1.2.25"
+      }
+    },
+    {
+      "addon": "MyanmarForever_World",
+      "toc": "MyanmarForever_World.toc",
+      "sha256": "826e7591a758615e530df55390506e22bace68e9781ef9a4cdbae711e9ecd996",
+      "metadata": {
+        "Interface": "16001",
+        "AllowLoadGameType": "camelot",
+        "Version": "0.1.0"
+      }
+    },
+    {
+      "addon": "UA_Forever",
+      "toc": "UA_Forever_Camelot.toc",
+      "sha256": "4e7666bdbf5034feccd38d81058905012d75273250f66caf29037583c867c84b",
+      "metadata": {
+        "Interface": "16001",
+        "AllowLoadGameType": "camelot",
+        "Version": "1.2.0"
+      }
+    }
+  ],
+  "staticCommandAndGetterOwners": {
+    "mmforeverSlash": [
+      {
+        "addon": "Myanmar_Forever_NorthshireTest",
+        "file": "QuestBridge.lua",
+        "line": 185
+      }
+    ],
+    "readerHandler": [
+      {
+        "addon": "Myanmar_Forever_NorthshireTest",
+        "file": "QuestBridge.lua",
+        "line": 186
+      }
+    ],
+    "GetTitleTextDefinition": [],
+    "GetQuestIDDefinition": []
+  },
+  "existingLuaHarness": {
+    "result": "PASS",
+    "error": null,
+    "passGroups": 64,
+    "catalogQuests": 2136,
+    "dialogueStates": 5585,
+    "absentOrHeldStates": 823,
+    "method": "Existing release harness with the same reviewed-hold adaptations used by build_release.py, executed against the real installed catalog/runtime under Lua5.1 mocked WoW API. No live verification."
+  },
+  "scopedSimulation": {
+    "result": "PASS",
+    "normalCases": 51,
+    "shownNormalCases": 41,
+    "otherCases": 8,
+    "cases": [
+      {
+        "id": 1274,
+        "state": "detail",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1274,
+        "state": "progress",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1274,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1241,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1241,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1242,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1242,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1242,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1243,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1243,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1243,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1244,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1244,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1244,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1245,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1245,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1245,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1246,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1246,
+        "state": "progress",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1246,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1447,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1447,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1447,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1247,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1247,
+        "state": "progress",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1247,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1248,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1248,
+        "state": "progress",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1248,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1249,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1249,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1249,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1250,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1250,
+        "state": "progress",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1250,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1264,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1264,
+        "state": "progress",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1264,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1265,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1265,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1265,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1266,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1266,
+        "state": "progress",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1266,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1324,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1324,
+        "state": "progress",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1324,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1267,
+        "state": "detail",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1267,
+        "state": "progress",
+        "shown": false,
+        "fallback": "state_absent_or_held",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1267,
+        "state": "complete",
+        "shown": true,
+        "fallback": "none",
+        "case": "normal_exact_id_and_title"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": false,
+        "fallback": "title_mismatch",
+        "case": "wrong_punctuation"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": false,
+        "fallback": "title_unavailable",
+        "case": "title_unavailable_at_callback"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "manual_read_after_title_arrives"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": false,
+        "fallback": "none",
+        "case": "id_arrives_after_scheduled_callback"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "manual_read_after_id_arrives"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": false,
+        "fallback": "none",
+        "case": "debug_auto_off_session"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "debug_captured_english_session"
+      },
+      {
+        "id": 1241,
+        "state": "detail",
+        "shown": true,
+        "fallback": "none",
+        "case": "debug_off_returns_myanmar"
+      }
+    ],
+    "method": "Existing mock setup, real installed v1.2.25 modules, synthetic English getters. No live verification.",
+    "catalogEnabledFields": 75,
+    "note": "75 enabled catalog fields include title/objective fields bundled with dialogue; the NPC body-state count is41 shown of51 states. Correct enabled fields were checked at expansion input and rendered output."
+  },
+  "runtimeDataFlow": [
+    "QUEST_DETAIL/PROGRESS/COMPLETE increments revision and hides reader; one C_Timer.After(0) open callback.",
+    "Callback accepts only exact finite positive integer GetQuestID below1000000000; invalid/secret/error value stops without a capture.",
+    "Capture records canonical membership, title availability, exact normalized title match and state-presence fallback before auto display.",
+    "Automatic display starts on after reload. Session debug controls can turn automatic display off or show captured English; neither is persisted in declared SavedVariables.",
+    "Live display requires English title or documented alias for exact ID. No same-title ID inference. Unavailable/held body keeps original NPC text visible.",
+    "Myanmar rendering uses a separate reader; standard quest title header remains English. Original quest page is not rewritten.",
+    "Reader restores saved numeric geometry and clamped position, validates loaded font, and can be reset with /mmforever reset."
+  ],
+  "conclusion": "The all-chain English report is not reproduced by exact-ID/title fixtures. The first1274.detail fallback is expected, but it cannot explain all remaining enabled bodies. No demonstrated live root cause or justified product fix. On-disk captures are not proof of active-session display settings.",
+  "requiredNextEvidence": [
+    "After user opens an affected NPC quest dialogue, /mmforever capture must print an exact ID and state; /reload must persist it. Read the resulting saved hash and only sanitized ID/state/titleMatch/fallback.",
+    "If new capture is absent, distinguish command-not-loaded, invalid/delayed ID, missing quest phase or save-to-another-session before changing matching logic.",
+    "If captured field is enabled and titleMatch true with no fallback, inspect reader visibility, /mmdebug off and /mmforever reset; compare explicit /mmforever 1241 preview versus current-dialogue /mmforever. Do not mark simulation as live verification."
+  ],
+  "staticScanNotes": [
+    "QuestieTrace scalarFunctions GetTitleText=true is a read-only getter name table, manually inspected and excluded from definition candidates. Static inspection cannot prove active-session load state."
+  ]
+}

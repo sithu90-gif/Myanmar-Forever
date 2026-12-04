@@ -1,0 +1,15 @@
+{
+  "result": "PASS with preserved raw historical encoding exception",
+  "checkedAtUTC": "2026-12-04T05:00:10.384759+00:00",
+  "allCanonicalJSON": "UTF8 without BOM, LF only",
+  "preservedRawEvidenceExceptions": [
+    {
+      "file": "fetched.json",
+      "sha256": "2d04225bbf01c8f25b4ef962cfeac0a0a4f1be6574da2af7e0f85df1b11fce4a",
+      "crlfLines": 561,
+      "disposition": "Original fetcher output is historical raw evidence. Preserve exact bytes rather than silently normalizing the original source history. All maintained final canonical JSON is UTF8/LF."
+    }
+  ],
+  "originalDeepLRequestsResponsesIndexes": "Unchanged exact hashes validated by actual scoped verifier",
+  "allFinalReviewFieldAliases": "Current English/edited/myanmar/finalEdited hashes match canonical fields; no prose edits."
+}

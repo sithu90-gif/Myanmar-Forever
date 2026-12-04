@@ -1,0 +1,22 @@
+{
+  "status": "all independent findings resolved; checks repeated",
+  "independentlyReviewedQuestIDs": 50,
+  "corrections": [
+    {
+      "partition": "stranglethorn_routes",
+      "id": 628,
+      "field": "progress",
+      "englishSHA256": "8c07f1fd3574c7ff452467004c03ed0c72c6a433c41bf23c3ec3b4b42dc83087",
+      "priorMyanmarSHA256": "6d811721012a0003f5a1c75e1534ee89a4b55bd69cd44015d1836f91be25c1fe",
+      "correctedMyanmarSHA256": "730592301fd72b10dd93067100512fb43d382aa4e2a6d8a435745bbcadedb22a",
+      "reason": "Progress asks whether the player has that specific skin, tied to required item4105 Elder Crocolisk Skin by the objective and objective-table link. In this displayed field, elder saltwater crocolisk skin is a source-supported identifying item alias. Current wording annotates only the creature elder saltwater crocolisk and translates skin separately, splitting the identifying phrase. STYLE-GUIDE requires the whole identifying phrase plus one whole pronunciation independently in every displayed field; Objective annotation cannot cover Progress. Preserve the exact lower-case source alias and add maintained Skin phonetic core, without injecting the unrelated Crocolisk Skin item."
+    }
+  ],
+  "pronunciationDecisions": {
+    "elder saltwater crocolisk skin": "အယ်လ်ဒါ ဆော့လ်တ်ဝေါတာ ခရိုကိုလစ်စ်ခ် စကင်"
+  },
+  "sourceEvidenceCorrectionCount": 1,
+  "sourceEvidenceCorrectionReceipt": "evidence/source-evidence-dispositions.json",
+  "nativeMyanmarProofreading": "pending",
+  "liveClientVerification": "not tested"
+}

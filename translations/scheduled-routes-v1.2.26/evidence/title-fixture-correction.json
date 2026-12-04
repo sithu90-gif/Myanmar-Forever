@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T05:21:39.571374+00:00",
+  "failureLogSHA256": "811dff476b932af7324bc7729b423486a896a0020cdab58edf0277d1abda0ca2",
+  "rootCause": "New test fixture omitted title mapping for state-only shipping records. First edit safety guard detected same text in historical release fixtures and left product runtime unchanged; subsequent correction scoped to newv1.2.26 block only.",
+  "oldFixture": "    questID=c[1];fire(({detail='QUEST_DETAIL',objective='QUEST_DETAIL',progress='QUEST_PROGRESS',complete='QUEST_COMPLETE'})[c[2]]);flush()\n    assert(A.window:IsShown() and shown.text:find(A.quests[c[1]][c[2]],1,true),'Encoded source field did not render for exactID')",
+  "correctedFixture": "    local event=({detail='QUEST_DETAIL',objective='QUEST_DETAIL',progress='QUEST_PROGRESS',complete='QUEST_COMPLETE'})[c[2]]\n    if c[2]=='title' then\n      local q=A.quests[c[1]]\n      event=q.detail and 'QUEST_DETAIL' or q.progress and 'QUEST_PROGRESS' or q.complete and 'QUEST_COMPLETE'\n    end\n    assert(event,'No supported dialogue state for encoded field fixture:'..c[1]..'/'..c[2])\n    questID=c[1];fire(event);flush()\n    assert(A.window:IsShown() and shown.text:find(A.quests[c[1]][c[2]],1,true),'Encoded source field did not render for exactID:'..c[1]..'/'..c[2])",
+  "historicalLuaPrefixPreserved": true,
+  "sourceOrTranslationChanges": false,
+  "redGreenStatus": "First full build fixture fails; exact same already-built catalog/font passes corrected full verifier,66Lua groups. Fresh full package build follows.",
+  "verifiedLuaGroups": 66
+}

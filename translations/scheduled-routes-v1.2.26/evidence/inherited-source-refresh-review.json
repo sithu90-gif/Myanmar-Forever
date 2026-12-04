@@ -1,0 +1,122 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-11-29T11:36:15.313749+00:00",
+  "baseVersion": "1.2.25",
+  "existingAffectedQuestIDs": [
+    6627,
+    6628,
+    78307,
+    95036,
+    95682,
+    98095,
+    98517
+  ],
+  "fieldSlotsCompared": 35,
+  "newAvailableUntranslatedStates": [
+    {
+      "id": 98517,
+      "field": "complete",
+      "currentEnglish": "It pleases me that you have returned to us for this important rite, <name>. Shall we begin?",
+      "currentEnglishSHA256": "480558b69e052730319394a0ff59975c0d2ff9ca115c75f7d3d4ddb0da8ff5b5",
+      "decision": "New current English state discovered; existing catalog has no enabled translation for it. Queue separate genuine draft and independent review before a guarded fill. Original fallback remains."
+    }
+  ],
+  "sourceFormattingDifferences": [
+    {
+      "id": 98517,
+      "field": "objective",
+      "decision": "Whitespace/paragraph-only source representation difference; reviewed meaning unchanged."
+    }
+  ],
+  "existingEnabledChangesRequired": false,
+  "records": [
+    {
+      "id": 6627,
+      "title": "Test of Lore",
+      "previousSourceFile": "translations/scheduled-routes-v1.2.20/english-sources.json",
+      "previousSourceFileSHA256": "014b6c9e346024ae918c303d29cda2fceca015c178d4fd73f6ebc9fb75961990",
+      "freshSourceHTMLSHA256": "7c46836430f820232236f9144b8bc706dcc86e63b5fcbbe1bf82095af49cf900",
+      "changedInstalledFields": [
+        "10"
+      ],
+      "sourceFieldDifferences": {}
+    },
+    {
+      "id": 6628,
+      "title": "Test of Lore",
+      "previousSourceFile": "translations/scheduled-routes-v1.2.20/english-sources.json",
+      "previousSourceFileSHA256": "014b6c9e346024ae918c303d29cda2fceca015c178d4fd73f6ebc9fb75961990",
+      "freshSourceHTMLSHA256": "ad8d683934f960aa745783fd76f34ae14c2736ff49c29e8ef642f14c5a9e0451",
+      "changedInstalledFields": [
+        "10"
+      ],
+      "sourceFieldDifferences": {}
+    },
+    {
+      "id": 78307,
+      "title": "The Horn of Xelthos",
+      "previousSourceFile": "translations/scheduled-routes-v1.2.20/english-sources.json",
+      "previousSourceFileSHA256": "014b6c9e346024ae918c303d29cda2fceca015c178d4fd73f6ebc9fb75961990",
+      "freshSourceHTMLSHA256": "c2f21b091b8ffcda2225b19874ef07b0073fec99bd4681f4272a1f369dae5fd7",
+      "changedInstalledFields": [
+        "2"
+      ],
+      "sourceFieldDifferences": {}
+    },
+    {
+      "id": 95036,
+      "title": "A Moon-Kissed Blade",
+      "previousSourceFile": "translations/scheduled-routes-v1.2.17/english-sources.json",
+      "previousSourceFileSHA256": "d55b4f90b6ff2755025f677db540f09759c5dd983390b1d93cb3fb2ccdb90167",
+      "freshSourceHTMLSHA256": "eff419d3352d99f3a18d26f903f7c999bc261ef7b0369c46ac928935dc290ec4",
+      "changedInstalledFields": [
+        "10"
+      ],
+      "sourceFieldDifferences": {}
+    },
+    {
+      "id": 95682,
+      "title": "Open the Maw",
+      "previousSourceFile": "translations/scheduled-routes-v1.2.22/english-sources.json",
+      "previousSourceFileSHA256": "e3939ce5210561373b03b39725fe41e883f19c0fb9adc8bf296821aa8c07c9cf",
+      "freshSourceHTMLSHA256": "9704406b8b13017e18c74106947dad7e6473a5e83980c5706c1023079217d568",
+      "changedInstalledFields": [
+        "10"
+      ],
+      "sourceFieldDifferences": {}
+    },
+    {
+      "id": 98095,
+      "title": "Valuable Vantages",
+      "previousSourceFile": "translations/scheduled-routes-v1.2.16/english-sources.json",
+      "previousSourceFileSHA256": "22bc7d8ea42eaf0d82468c19c003d82ad6cf76ac038aed86781e9914b3f8c181",
+      "freshSourceHTMLSHA256": "ced4eb0c14e0b1ab15e3f155df6d8cc17aabb4197927a1662c88fe248da28dde",
+      "changedInstalledFields": [
+        "10"
+      ],
+      "sourceFieldDifferences": {}
+    },
+    {
+      "id": 98517,
+      "title": "Call of Fire",
+      "previousSourceFile": "translations/skyborne-c-v1/english-sources.json",
+      "previousSourceFileSHA256": "a2c71c122e4e7f4730a465eb55dbc1c65adb653a8fa836e3f58829ec5548d9bf",
+      "freshSourceHTMLSHA256": "c83847a46f46855dd037963e6ab8470bba90089318df59a3aef516bc0703bd7e",
+      "changedInstalledFields": [
+        "2"
+      ],
+      "sourceFieldDifferences": {
+        "objective": {
+          "previous": "Report to Sessaria Skystride or Aarnor Galestrike on Zephras Isle to continue your training as a Shaman. You can return to Zephras via the skycutter transport that docks in Mulgore at Skywatcher Plateau, northwest of Thunder Bluff.",
+          "current": "Report to Sessaria Skystride or Aarnor Galestrike on Zephras Isle to continue your training as a Shaman. \n\nYou can return to Zephras via the skycutter transport that docks in Mulgore at Skywatcher Plateau, northwest of Thunder Bluff."
+        },
+        "complete": {
+          "previous": null,
+          "current": "It pleases me that you have returned to us for this important rite, <name>. Shall we begin?"
+        }
+      }
+    }
+  ],
+  "method": "Current repository fetcher primary English reparsed for every existing catalog ID with changed installed title/objective/required-target/giver/turn-in structure. No meaning change affects any enabled field. Six quest sources match exactly;98517 objective has paragraph-only formatting and previously unavailable completion is now available but remains untranslated pending separate review. Other installed changes concern levels/restrictions/category/reward/chain flags and do not establish a translation text change.",
+  "claim": "Source comparison only; no new native proofreading or current live pickup verification."
+}

@@ -1,0 +1,100 @@
+{
+  "partition": "stranglethorn_routes",
+  "result": "author evidence finished; independent review pending",
+  "questCount": 20,
+  "sourcedFields": 95,
+  "enabledFields": 95,
+  "canonicalFieldSlots": 100,
+  "unavailableFields": 5,
+  "formalEnglishBackedHolds": [],
+  "reviewGroups": [
+    [
+      198,
+      201,
+      215,
+      200,
+      328,
+      329,
+      330,
+      331,
+      203,
+      204
+    ],
+    [
+      574,
+      202,
+      207,
+      205,
+      95786,
+      206,
+      575,
+      577,
+      628,
+      5763
+    ]
+  ],
+  "routes": "Rebel Camp/Kurzen investigation and parallel prerequisites; Kurzen mystery, Troll Witchery and Southshore handoff; neutral Supply and Demand/Excelsior leathercraft chain; Horde Desolace hunting handoff.",
+  "proseChangedOnResume": false,
+  "sourceCaveats": [
+    "201Progress: primary absent; exact secondary state freshly reconfirmed.",
+    "95786source Colenel Kurzen typo retained as field alias with canonical whole rank phonetic; no runtime quest-title alias added.",
+    "574/207each require both203+204;206requires202+205;95786follows205.",
+    "UA Both metadata for328/331/206 differs from current primary Alliance; current own-ID primary/installed controls eligibility.",
+    "Source table-only207First/Second/Third/FourthTrollLegend names not injected into narrative that only names tablets/legends."
+  ],
+  "deepL": {
+    "calls": 4,
+    "translatedTexts": 95,
+    "targetLanguage": "MY",
+    "sourceLanguage": "auto-detected",
+    "cloudGlossary": "Unavailable on DeepL Free (pro_required); no cloud glossary used. Maintained local map used editorially.",
+    "context": "Literal surrounding source passed; DeepL Free reports ignored context.",
+    "rawProvenance": "Original request/response/index files and English/raw/edited hashes preserved; no new translation call needed for unchanged prose."
+  },
+  "sourcePins": {
+    "upstream": {
+      "repository": "sysrover/UA_Forever",
+      "version": "1.1.4",
+      "commit": "bbc2f57fa04215a2c852b2e74c7428011e6cb6d5",
+      "checkedAt": "2026-12-04T04:52:01.568352+00:00",
+      "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.1.4",
+      "publishedAtUTC": "2026-11-29T03:12:33Z",
+      "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.1.4/UA_Forever-1.1.4.zip",
+      "assetSHA256": "dd6ebe3d655b1e10d942a3db32746cab19cc414192176799c20d35b140ee500f",
+      "catalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2"
+    },
+    "metadata": {
+      "version": "1.1.10",
+      "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+      "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+      "questCount": 6098,
+      "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+      "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+      "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+    }
+  },
+  "checks": {
+    "groupAuthorChecks": "actual linguistic_lint.lint/build_release.validate_fields, primary reparse, paragraphs/digits/player-marker checks PASS per saved group receipts",
+    "sourceRefresh": "current-source-review-2026-12-04.json PASS",
+    "sourceBoundContracts": "owned-contract-negative-cases.json PASS;20identity/11numeric/5written/17action/3ordered/7directionbindings;71deliberatelywrongcontrols rejected",
+    "exactRootScopedVerifier": "See owned-scoped-verifier-receipt.json for actual run; only final shared report write suppressed"
+  },
+  "reviews": {
+    "EnglishSourceAssistedSemantic": "completed; all20 current own-ID metadata and every available field/table/UA variants inspected",
+    "SeparateAuthorEnglishMyanmarReread": "completed in four5quest readgroups on resume; no prose edits",
+    "IndependentAssistedReview": "pending fresh reviewer",
+    "NativeMyanmarProofreading": "pending",
+    "NewPronunciationReview": "pending native review",
+    "CurrentLiveVerification": "not tested",
+    "ControllerHardwareVerification": "not tested"
+  },
+  "ownership": "Only stranglethorn_routes author evidence changed; no product/Git/root state writes.",
+  "rawHistoricalEncodingExceptions": [
+    {
+      "file": "fetched.json",
+      "sha256": "2d04225bbf01c8f25b4ef962cfeac0a0a4f1be6574da2af7e0f85df1b11fce4a",
+      "crlfLines": 561,
+      "disposition": "Original fetcher output is historical raw evidence. Preserve exact bytes rather than silently normalizing the original source history. All maintained final canonical JSON is UTF8/LF."
+    }
+  ]
+}

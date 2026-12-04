@@ -1,0 +1,99 @@
+{
+  "result": "PASS",
+  "partition": "services_routes",
+  "questIDs": 16,
+  "fieldSlots": 80,
+  "sourcedFields": 66,
+  "enabledFields": 66,
+  "unavailableFields": 14,
+  "formalHeldFields": 0,
+  "candidateHashesBefore": {
+    "edited.json": "7a374a5c0207a22b07cfb28a8cfdfdf1d479605f1b3c663e89edb3735d6c6ee5",
+    "pronunciations.json": "1ccf0cba6ca76a2a049d3d9876833929c720960370fe96dea6cfacf1b6779dbb",
+    "review-audit.json": "4a2399da3b7df8efe7684b2a5e525bc3b699468c2d9af62dc7f05140376b95ef",
+    "annotation-exceptions.json": "a006a59aef0f8fa7e3e2c2ff26ea14bd6a02e5c05a84d716b12d3088c452ab94",
+    "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+  },
+  "candidateHashesAfter": {
+    "edited.json": "7a374a5c0207a22b07cfb28a8cfdfdf1d479605f1b3c663e89edb3735d6c6ee5",
+    "pronunciations.json": "1ccf0cba6ca76a2a049d3d9876833929c720960370fe96dea6cfacf1b6779dbb",
+    "review-audit.json": "4a2399da3b7df8efe7684b2a5e525bc3b699468c2d9af62dc7f05140376b95ef",
+    "annotation-exceptions.json": "a006a59aef0f8fa7e3e2c2ff26ea14bd6a02e5c05a84d716b12d3088c452ab94",
+    "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+  },
+  "frozenBefore": {
+    "fileCount": 75,
+    "manifestSHA256": "6a8211079eb9b1af4dce5bfe21e8c04b320b741b86c4bac6274edcd0583456b5",
+    "mismatches": []
+  },
+  "frozenAfter": {
+    "fileCount": 75,
+    "manifestSHA256": "6a8211079eb9b1af4dce5bfe21e8c04b320b741b86c4bac6274edcd0583456b5",
+    "mismatches": []
+  },
+  "candidateConservation": {
+    "edited.json": {
+      "byteIdenticalToFrozenAuthor": true,
+      "sha256": "7a374a5c0207a22b07cfb28a8cfdfdf1d479605f1b3c663e89edb3735d6c6ee5"
+    },
+    "pronunciations.json": {
+      "byteIdenticalToFrozenAuthor": true,
+      "sha256": "1ccf0cba6ca76a2a049d3d9876833929c720960370fe96dea6cfacf1b6779dbb"
+    },
+    "review-audit.json": {
+      "byteIdenticalToFrozenAuthor": true,
+      "sha256": "4a2399da3b7df8efe7684b2a5e525bc3b699468c2d9af62dc7f05140376b95ef"
+    },
+    "annotation-exceptions.json": {
+      "byteIdenticalToFrozenAuthor": true,
+      "sha256": "a006a59aef0f8fa7e3e2c2ff26ea14bd6a02e5c05a84d716b12d3088c452ab94"
+    }
+  },
+  "acceptedCorrections": {
+    "file": "accepted-corrections.json",
+    "changes": [],
+    "originalAuthorImmutable": true
+  },
+  "checks": {
+    "actualCandidateLinguisticLint": "PASS",
+    "actualCandidateBuildReleaseValidateFields": "PASS for all16 quests/80 slots",
+    "allCandidateCanonicalHashAliases": "PASS",
+    "actualRootProvenanceAndSourceVerifier": {
+      "result": "PASS",
+      "path": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-11-29\\verify_workers.py",
+      "sha256": "c2859ebe782eac55b4657afd492ed3f3aa9f5c3c36535fc396f1dc14192d1472",
+      "scope": "services_routes",
+      "unchangedValidationLogic": true,
+      "exactFinalSharedWriteSuppressed": [
+        {
+          "exactPath": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-11-29\\raw-source-proof-audit-services_routes.json",
+          "contentSHA256": "20f55cfb0ea90a7f81656239f1c5f2302a23b3289b7e9703b88a9c9397847426"
+        }
+      ],
+      "sourcedFields": 66,
+      "enabledFields": 66
+    },
+    "candidateAndFrozenHashesUnchanged": "PASS"
+  },
+  "initialIndependentReview": {
+    "file": "services_routes.json",
+    "sha256Before": "2a8c3398779df70e2158548d11eabb37c47d217aeaf2b220f69473adb5745173",
+    "sha256After": "2a8c3398779df70e2158548d11eabb37c47d217aeaf2b220f69473adb5745173",
+    "preserved": true
+  },
+  "reviewDisposition": "Unchanged conservation review of zero-correction candidates. All four candidate content files are byte-identical to the independently reviewed frozen originals. This is not another linguistic pass; the initial bilingual reread and source review remain the linguistic evidence.",
+  "sourceCaveats": [
+    {
+      "id": 93862,
+      "disposition": "Current QuestieDB1.1.10 static giver/endpoints are absent. Current own-ID primary still has reqlevel1/level60/side3/wflags16/new, item262917 quantity1 and unchanged English. Missing static endpoints alone establish neither unavailability nor a live pickup/NPC. No93862 capture or current live availability is claimed."
+    }
+  ],
+  "pending": {
+    "nativeMyanmarProofreading": "pending",
+    "newPronunciationNativeReview": "pending",
+    "currentLiveForeverVerification": "not tested; existing saved91899 comparison only",
+    "controllerHardwareVerification": "not tested"
+  },
+  "checkedAtUTC": "2026-12-04T05:05:16.374218+00:00",
+  "mutations": "Only this correction-review receipt written; initial review, frozen authors and all five candidates preserved."
+}
