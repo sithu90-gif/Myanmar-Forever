@@ -1,0 +1,1992 @@
+{
+  "92489": {
+    "ownExtend": {
+      "category": 16544,
+      "category2": 2,
+      "id": 92489,
+      "itemchoices": [
+        [
+          251962,
+          1
+        ],
+        [
+          279849,
+          1
+        ]
+      ],
+      "level": 33,
+      "money": 10000,
+      "name": "Power Overwhelming",
+      "reqlevel": 24,
+      "side": 1,
+      "type": 81,
+      "xp": 3950,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Power Overwhelming",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Power Overwhelming",
+      "4": 24,
+      "5": 33,
+      "6": 4294967373,
+      "17": 16544,
+      "p": 646
+    },
+    "installedChain": {
+      "12": null,
+      "13": null,
+      "16": null
+    },
+    "nextQuestInChain": null,
+    "tableLabels": [
+      "Arcanic Enigma slain (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/zone=16544/city-of-dalaran",
+        "label": "City of Dalaran"
+      },
+      {
+        "url": "/forever/npc=5694/high-sorcerer-andromath",
+        "label": "High Sorcerer Andromath"
+      },
+      {
+        "url": "/forever/npc=246016/arcanic-enigma",
+        "label": "Arcanic Enigma"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "complete"
+    ],
+    "unavailableFields": [
+      "progress"
+    ],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 3,
+      "objective": 1,
+      "progress": 0,
+      "complete": 2
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": [
+        "<name>"
+      ]
+    },
+    "uaVariants": [
+      {
+        "title": "Незборима сила",
+        "detail": "Кірін-Тор здавна був союзником Альянсу. Після того як верховний демон Архімонд зруйнував їхнє місто, колись горде місто магів замкнулося в собі й стало недовірливим до чужинців.\n\nОстанніми роками вони почали відбудову, прагнучи повернути Даларану колишню славу. Однак, за повідомленнями, їм важко стримувати спалахи некерованої арканічної енергії.\n\nМи маємо допомогти їм подолати ці напади, інакше втратимо одного з наймогутніших союзників.",
+        "objective": "Убийте елементаля мани в місті Даларан для верховного чаклуна Андромата у Штормовії.",
+        "progress": "У Кірін-Тору немає зайвого часу, {ім'я:к}. Вирушай до міста Даларана й усунь загрозу.",
+        "complete": "Істота з чистої мани? Хоч би що спричинило це збурення, воно могутніше, ніж свідчили перші звіти.\n\nТвоя допомога дала їм дорогоцінний час і нагадала Кірін-Тору, хто його союзники. Гарна робота, {ім'я:к}.",
+        "en": "Power Overwhelming",
+        "faction": "Alliance"
+      }
+    ],
+    "notes": [
+      "Objective prose Mana Elemental versus objective table Arcanic Enigma; both own target NPC246016 in installed record/mapper. Retain English prose identity; no inferred rename or second target. Current live target label pending.",
+      "UA has progress but both current English references have no state; unavailable, no backtranslation."
+    ],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10271,
+          10289
+        ],
+        "rawSegmentSHA256": "1cd333ed1d6c05bf6935aedd01e369333a38c50f13094cf1b3af8ee367a79ec5",
+        "rawSegment": "Power Overwhelming",
+        "englishSHA256": "1cd333ed1d6c05bf6935aedd01e369333a38c50f13094cf1b3af8ee367a79ec5",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10945,
+          11501
+        ],
+        "rawSegmentSHA256": "12fe14215aacc19b41a5eef3881a78badf535ae1168090b65a84f4c9f0ecc7b4",
+        "rawSegment": "The Kirin Tor have long been allies of the Alliance. With the destruction of their city at the hands of the arch demon Archimonde, the once proud city of mages has now become reclusive and distrusting of outsiders.\n\nIn recent years they have begun reconstruction efforts to bring the <a href=\"/forever/zone=16544/city-of-dalaran\">city of Dalaran</a> back to its former glory. However, reports show they are struggling to contain an outbreak of wayward arcane energies.\n\nWe must help them disperse these attacks lest we lose one of our most powerful allies.",
+        "englishSHA256": "300f0d5318fc91059dcbbf4066c14da6dea404758b7dfe2dbde8de3e1c9b1d21",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10294,
+          10493
+        ],
+        "rawSegmentSHA256": "0e18610a1524318696ed0e6f1c44b4797409545a2d97b7df1f79d5f7424a9951",
+        "rawSegment": "Slay the Mana Elemental in the <a href=\"/forever/zone=16544/city-of-dalaran\">City of Dalaran</a> for <a href=\"/forever/npc=5694/high-sorcerer-andromath\">High Sorcerer Andromath</a> in Stormwind City.",
+        "englishSHA256": "3aa701065f47c50f16e033f9e5cfa3e2f9182f6d40ca38c7fff3160731be762b",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "absent English state",
+        "englishSHA256": null,
+        "secondaryStateAvailable": false,
+        "decision": "unavailable, no invention/backtranslation"
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11713,
+          11943
+        ],
+        "rawSegmentSHA256": "24d69fd4e8ba0605024138ae7fafd637247774f4c1de8892b5b80c534f8b0b8b",
+        "rawSegment": "A creature of pure mana? Whatever is causing this disturbance is more powerful than initial reports suggested.<br /><br />Your aid bought them precious time and reminded the Kirin Tor who their allies are. Good work, &lt;name&gt;.",
+        "englishSHA256": "4a13e7cd851dde10b73b8736288262ecb3287029db06ecbf4d0f541abd427b65",
+        "tableNotNarrative": true
+      }
+    },
+    "targetIdentityEvidence": {
+      "prose": "Mana Elemental",
+      "objectiveTableLabel": "Arcanic Enigma",
+      "targetNPCID": 246016,
+      "installedTargetNPCID": 246016,
+      "disposition": "same-ID source label divergence retained as prose; no runtime alias",
+      "liveLabelVerification": "pending"
+    }
+  },
+  "92432": {
+    "ownExtend": {
+      "category": 36,
+      "category2": 0,
+      "id": 92432,
+      "level": 33,
+      "name": "An Alarming Request",
+      "reprewards": [
+        [
+          2740,
+          10
+        ]
+      ],
+      "reqlevel": 30,
+      "side": 1,
+      "xp": 660,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "An Alarming Request",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "An Alarming Request",
+      "4": 30,
+      "5": 33,
+      "6": 4294967373,
+      "17": 36,
+      "22": 92458,
+      "p": 33554566
+    },
+    "installedChain": {
+      "12": null,
+      "13": null,
+      "16": null
+    },
+    "nextQuestInChain": 92458,
+    "tableLabels": [],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/npc=269127/image-of-archmage-modera",
+        "label": "Image of Archmage Modera"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "complete"
+    ],
+    "unavailableFields": [
+      "progress"
+    ],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 3,
+      "objective": 1,
+      "progress": 0,
+      "complete": 2
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": []
+    },
+    "uaVariants": [
+      {
+        "title": "Тривожне прохання",
+        "detail": "Я приніс лихі звістки з Даларана. Щось збурило наші лей-лінії, через що міські конструкти почали поводитися непередбачувано й руйнівно.\n\nМи ще не знаємо, що спричинило цей хаос. Вища рада наказала тримати все в таємниці, щоб не зганьбити наш орден. Але ми не зможемо вічно вдавати, що все гаразд. Поки ми тут розмовляємо, місто захоплюють!\n\nАрхімаг Модера відрядила мене по сторонню допомогу. Знайди її образ біля Даларана, на березі Лордамерського озера.",
+        "objective": "Зголосіться до образу архімага Модери поблизу міста Даларан.",
+        "progress": null,
+        "complete": "Бачу, Жак таки знайшов допомогу.\n\nХоча це й не цілком дозволено, у скрутну годину ми не можемо відштовхувати союзників через власну гордість. Нехай вартові не вводять тебе в оману. Ситуація аж ніяк не під контролем.",
+        "en": "An Alarming Request",
+        "faction": "Alliance"
+      }
+    ],
+    "notes": [],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12305,
+          12324
+        ],
+        "rawSegmentSHA256": "a4abc35596d8ea35433d31a5e57cbfa7feb9de4567d7b19b6fdec1efc8688e86",
+        "rawSegment": "An Alarming Request",
+        "englishSHA256": "a4abc35596d8ea35433d31a5e57cbfa7feb9de4567d7b19b6fdec1efc8688e86",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12583,
+          13070
+        ],
+        "rawSegmentSHA256": "51abd5947226fc2c2a3bbaca440b862fd7bf09b2c76b6790f658622afa832494",
+        "rawSegment": "I bring ill tidings from Dalaran. Something has disrupted our leylines, causing erratic and destructive behavior from our constructs in the city.\n\nWe know not yet what is causing this mayhem. The high council has ordered us to keep this matter private so as to not bring shame to our order. But we cannot keep up this charade forever. The city is being overrun as we speak!\n\nArchmage Modera has dispatched me to solicit outside aid. Seek her image out near Dalaran beside Lordamere Lake.",
+        "englishSHA256": "51abd5947226fc2c2a3bbaca440b862fd7bf09b2c76b6790f658622afa832494",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12329,
+          12540
+        ],
+        "rawSegmentSHA256": "a549628ff4d879dd80dc617ff0497ce3d1f1c87bc0d9bc0883c47a0abbc89719",
+        "rawSegment": "Report to the <a href=\"/forever/npc=269127/image-of-archmage-modera\">Image of Archmage Modera</a> near the City of Dalaran.<div id=\"lksjdowlha\"></div>\n<div id=\"fweiuasf\"></div>\n<div style=\"clear: left\"></div>\n\n\n",
+        "englishSHA256": "5ceed2feac975003b9eef27f73f178ff865c397f88294b56d1ff2bdefed67215",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "absent English state",
+        "englishSHA256": null,
+        "secondaryStateAvailable": false,
+        "decision": "unavailable, no invention/backtranslation"
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          13282,
+          13509
+        ],
+        "rawSegmentSHA256": "5c5b7329d2ee009ba9d43bf8db1ced478592598efdfbb069e841deb68ca804f5",
+        "rawSegment": "I see Jacques was successful in garnering aid.<br /><br />While not strictly permitted, we cannot allow our pride to turn away allies in our desperate hour. Do not let the guards fool you. Things are anything but under control.",
+        "englishSHA256": "30648faeb4f69b34a45a66309712f7f772c83b4519932b6816883f082cd0074b",
+        "tableNotNarrative": true
+      }
+    }
+  },
+  "92456": {
+    "ownExtend": {
+      "category": 16544,
+      "category2": 2,
+      "id": 92456,
+      "itemchoices": [
+        [
+          279835,
+          1
+        ],
+        [
+          279836,
+          1
+        ]
+      ],
+      "level": 33,
+      "name": "A Green Sample",
+      "reqlevel": 24,
+      "side": 1,
+      "type": 81,
+      "xp": 3950,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "A Green Sample",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "A Green Sample",
+      "4": 24,
+      "5": 33,
+      "6": 4294967373,
+      "17": 16544,
+      "p": 646
+    },
+    "installedChain": {
+      "12": null,
+      "13": null,
+      "16": null
+    },
+    "nextQuestInChain": null,
+    "tableLabels": [
+      "Fel Infused Blossom (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/item=251983/fel-infused-blossom",
+        "label": "Fel Infused Blossom"
+      },
+      {
+        "url": "/forever/zone=16544/city-of-dalaran",
+        "label": "City of Dalaran"
+      },
+      {
+        "url": "/forever/npc=5502/shylamiir",
+        "label": "Shylamiir"
+      },
+      {
+        "url": "/forever/item=251983/fel-infused-blossom",
+        "label": "Fel Infused Blossom"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "unavailableFields": [],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 3,
+      "objective": 1,
+      "progress": 1,
+      "complete": 3
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": []
+    },
+    "uaVariants": [
+      {
+        "title": "Зелений зразок",
+        "detail": "Якщо вже надумалося мене турбувати, то хоч принеси якусь користь. Мені треба виконати одне доручення.\n\nЯк на місто магів, Даларан виявляє дивовижний інтерес до ботаніки. Кірін-Тор тримається осторонь, але мені дуже хотілося б отримати зразок їхніх рослин, насичених маною.\n\nВочевидь, тобі не звикати бувати там, де тобі не раді. Можливо, знайдеш спосіб потрапити в місто. Якщо вдасться, принеси мені щось із того, що росте в їхньому центральному саду.",
+        "objective": "Здобудьте в місті Даларані квітку, насичену Скверною, для Шиламір зі Штормовію.",
+        "progress": "Ну? Воно вже в тебе?",
+        "complete": "Це... не зовсім те, що я мав на увазі.\n\nОчевидно, місто переживає серйозніші негаразди, ніж я очікував. Та твоя знахідка щонайменше так само цікава, а може, й цікавіша.\n\nПевно, клопотів із тобою менше, ніж я гадав. Гарна робота.",
+        "en": "A Green Sample",
+        "faction": "Alliance"
+      }
+    ],
+    "notes": [],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11425,
+          11439
+        ],
+        "rawSegmentSHA256": "377de46a8222041876334e314b641507e3ab0f4b3b27739578217734910c1ea3",
+        "rawSegment": "A Green Sample",
+        "englishSHA256": "377de46a8222041876334e314b641507e3ab0f4b3b27739578217734910c1ea3",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12148,
+          12595
+        ],
+        "rawSegmentSHA256": "d88c8ad141f471ba3e918d3dd723894978b006a874b4768104cfae61b7e9c5f1",
+        "rawSegment": "If you're going to bother me you can at least make yourself useful. I have an errand I need run.\n\nFor a city of mages, Dalaran has a surprising interest in botany. The Kirin Tor keep to themselves, but I would love a sample of their mana-infused vegetation.\n\nYou're clearly someone who is comfortable being where people don't want you, maybe you could find a way into the city. If you do, bring me back whatever is growing in their central garden.",
+        "englishSHA256": "d88c8ad141f471ba3e918d3dd723894978b006a874b4768104cfae61b7e9c5f1",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11444,
+          11678
+        ],
+        "rawSegmentSHA256": "8c1ba21ac18bd6c5dc7686dce24a3728d5dd662f066e8e91e4878686172bc451",
+        "rawSegment": "Collect a <a href=\"/forever/item=251983/fel-infused-blossom\">Fel Infused Blossom</a> from the <a href=\"/forever/zone=16544/city-of-dalaran\">City of Dalaran</a> for <a href=\"/forever/npc=5502/shylamiir\">Shylamiir</a> in Stormwind City.",
+        "englishSHA256": "084ca5bf4bd7b3ec5aa29507ab4bac45f8056c2e345a846d213f8fed3311e5b0",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12801,
+          12826
+        ],
+        "rawSegmentSHA256": "6102b0f52b472a4738aacc7f98b46d795769862f933a4a3796cadf565a899c15",
+        "rawSegment": "Well? Do you have it yet?",
+        "englishSHA256": "6102b0f52b472a4738aacc7f98b46d795769862f933a4a3796cadf565a899c15",
+        "tableNotNarrative": true
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          13046,
+          13276
+        ],
+        "rawSegmentSHA256": "b216ae69d4f3c88384a04de51217eb660cd6339c4fab74bb70f13cae5ee01fc8",
+        "rawSegment": "This is... not what I had in mind.<br /><br />Clearly the city is going through more than I expected. But what you found is just as fascinating, if not more so.<br /><br />I guess you're not as troublesome as I thought. Good work.",
+        "englishSHA256": "d7fba6e9e70955a9972733a3c21ce261f46c0933c673c163a237706222e2ddf8",
+        "tableNotNarrative": true
+      }
+    }
+  },
+  "92457": {
+    "ownExtend": {
+      "category": 16544,
+      "category2": 2,
+      "id": 92457,
+      "itemchoices": [
+        [
+          279837,
+          1
+        ],
+        [
+          279838,
+          1
+        ]
+      ],
+      "level": 33,
+      "name": "Starving Arcane",
+      "reprewards": [
+        [
+          2740,
+          100
+        ]
+      ],
+      "reqlevel": 24,
+      "side": 1,
+      "type": 81,
+      "xp": 3950,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Starving Arcane",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      {
+        "name_enus": "Starving Arcane",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Starving Arcane",
+      "4": 24,
+      "5": 33,
+      "6": 4294967373,
+      "17": 16544,
+      "p": 33559174
+    },
+    "installedChain": {
+      "12": null,
+      "13": [
+        92432
+      ],
+      "16": null
+    },
+    "nextQuestInChain": null,
+    "tableLabels": [
+      "Seeking Remnant slain (8)\n Saturated Remnant slain (8)\n Mana Echo slain (8)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/npc=247003/seeking-remnant",
+        "label": "Seeking Remnants"
+      },
+      {
+        "url": "/forever/npc=247001/saturated-remnant",
+        "label": "Saturated Remnants"
+      },
+      {
+        "url": "/forever/npc=246600/mana-echo",
+        "label": "Mana Echoes"
+      },
+      {
+        "url": "/forever/zone=16544/city-of-dalaran",
+        "label": "City of Dalaran"
+      },
+      {
+        "url": "/forever/npc=247003/seeking-remnant",
+        "label": "Seeking Remnant"
+      },
+      {
+        "url": "/forever/npc=247001/saturated-remnant",
+        "label": "Saturated Remnant"
+      },
+      {
+        "url": "/forever/npc=246600/mana-echo",
+        "label": "Mana Echo"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "unavailableFields": [],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 2,
+      "objective": 1,
+      "progress": 1,
+      "complete": 1
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": [
+        "<name>"
+      ]
+    },
+    "uaVariants": [
+      {
+        "title": "Арканічний голод",
+        "detail": "Прорив зачепив багатьох наших фактотумів і зачарованих створінь по всьому місту, зокрема й тих, що дбали про його захист. Ця розпорошена арканічна енергія покликала непокірних елементалів, які прагнуть насититися магією, що вільно струмує довкола.\n\nПоки ми підтримуємо захисні чари й даємо раду іншим великим лихам, ти {стать:зробив:зробила} б Кірін-Тору послугу, прорідивши цю юрбу елементалів.",
+        "objective": "Здолайте 8 шукачів-залишків, 8 перенасичених залишків і 8 відлунь мани в місті Даларан для архімага Модери, яка перебуває за його межами.",
+        "progress": "Уже вдалося зменшити їхню кількість?",
+        "complete": "Дякую, {ім'я:к}. Завдяки цьому поступу Даларан стане безпечнішим.",
+        "en": "Starving Arcane",
+        "faction": "Alliance"
+      }
+    ],
+    "notes": [],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          14020,
+          14035
+        ],
+        "rawSegmentSHA256": "a907498cf4314126593f216442b45a69bc5ae5b04976bb6d49d2c570762e10c3",
+        "rawSegment": "Starving Arcane",
+        "englishSHA256": "a907498cf4314126593f216442b45a69bc5ae5b04976bb6d49d2c570762e10c3",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          15389,
+          15786
+        ],
+        "rawSegmentSHA256": "ca2817f5c5408eaf31f01cc007bbbc9cebeb304ce1814dbad28497ddf41b1033",
+        "rawSegment": "The breach has affected many of our factotums and enchantments throughout the city, including many that are seeing to our defenses. This fragmented arcane energy has spoken to rogue elementals who seek to saturate themselves in this free flowing magic.\n\nWhile we are busy tending to the wards and other major incidents, it would be a favor to the Kirin Tor if you could cull this elemental throng.",
+        "englishSHA256": "ca2817f5c5408eaf31f01cc007bbbc9cebeb304ce1814dbad28497ddf41b1033",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          14040,
+          14369
+        ],
+        "rawSegmentSHA256": "ea0723b910c09241ed0e0f40f2e8166b67ffc30fffa39a16cf4d943f16eac38f",
+        "rawSegment": "Defeat 8 <a href=\"/forever/npc=247003/seeking-remnant\">Seeking Remnants</a>, 8 <a href=\"/forever/npc=247001/saturated-remnant\">Saturated Remnants</a>, and 8 <a href=\"/forever/npc=246600/mana-echo\">Mana Echoes</a> inside the <a href=\"/forever/zone=16544/city-of-dalaran\">City of Dalaran</a> for Archmage Modera outside of Dalaran.",
+        "englishSHA256": "f73bae30f9831937b2249bead6fc1f4f817658d027484375e678db4d66b38ed2",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          15992,
+          16027
+        ],
+        "rawSegmentSHA256": "2c2eca57216f26c416be38306cbca65ec44c71ce7f555c8fc2459f1df6c0dd42",
+        "rawSegment": "Have you trimmed their numbers yet?",
+        "englishSHA256": "2c2eca57216f26c416be38306cbca65ec44c71ce7f555c8fc2459f1df6c0dd42",
+        "tableNotNarrative": true
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          16247,
+          16318
+        ],
+        "rawSegmentSHA256": "9c57eebca28c746ddadecaf777d8403ecfc74e8de2a81164dd5644a4b49e64c1",
+        "rawSegment": "Thank you &lt;name&gt;, this progress will help ensure Dalaran is safe.",
+        "englishSHA256": "241604713d725ede16b02eeeb6b5cb769b50ac417269ed4e295a6f7aaf0b8e4e",
+        "tableNotNarrative": true
+      }
+    }
+  },
+  "92458": {
+    "ownExtend": {
+      "category": 16544,
+      "category2": 2,
+      "id": 92458,
+      "itemchoices": [
+        [
+          279839,
+          1
+        ],
+        [
+          279840,
+          1
+        ],
+        [
+          279841,
+          1
+        ]
+      ],
+      "level": 33,
+      "name": "Heart of Disruption",
+      "reprewards": [
+        [
+          2740,
+          100
+        ]
+      ],
+      "reqlevel": 24,
+      "side": 1,
+      "type": 81,
+      "xp": 3950,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Heart of Disruption",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Heart of Disruption",
+      "4": 24,
+      "5": 33,
+      "6": 4294967373,
+      "11": 277507,
+      "17": 16544,
+      "22": 92459,
+      "p": 33591942
+    },
+    "installedChain": {
+      "12": null,
+      "13": [
+        92432
+      ],
+      "16": [
+        96984
+      ]
+    },
+    "nextQuestInChain": 92459,
+    "tableLabels": [
+      "Arcane Mote (1)",
+      "Dalaran Sewer Key (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/item=251961/arcane-mote",
+        "label": "Arcane Mote"
+      },
+      {
+        "url": "/forever/npc=269127/image-of-archmage-modera",
+        "label": "Image of Archmage Modera"
+      },
+      {
+        "url": "/forever/zone=16544/city-of-dalaran",
+        "label": "City of Dalaran"
+      },
+      {
+        "url": "/forever/item=251961/arcane-mote",
+        "label": "Arcane Mote"
+      },
+      {
+        "url": "/forever/item=277507/dalaran-sewer-key",
+        "label": "Dalaran Sewer Key"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "unavailableFields": [],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 3,
+      "objective": 1,
+      "progress": 1,
+      "complete": 2
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": [
+        "<name>"
+      ]
+    },
+    "uaVariants": [
+      {
+        "title": "Серце збурення",
+        "detail": "Хоч би що збурило лей-лінії, усе почалося на вершині Лілової Цитаделі. З верхніх покоїв долинув оглушливий гуркіт, а тепер нас переповнює некерована арканічна сила. Усі наші зусилля йдуть лише на те, щоб утримувати захисні чари.\n\nБільше не можна зволікати. Нам потрібна допомога.\n\nКірін-Тор зайнятий усередині, але тобі все одно доведеться проникнути до міста непомітно. Візьми цей ключ і зустрінь мене в цитаделі, щойно опинишся в місті. Треба покласти край цьому збуренню.",
+        "objective": "Здобудьте частинку аркани для образу архімага Модери поблизу міста Даларан.",
+        "progress": "Яка користь із нашої гордості, якщо не залишиться міста, яким можна пишатися?",
+        "complete": "Не знаю, що ти {стать:бачив:бачила} там нагорі, {ім'я:к}, але це неважливо. Зараз головне — стримати цю частинку й покласти край безумству.\n\nТи добре {стать:виконав:виконала} свою частину справи. Решта тепер за нами.",
+        "en": "Heart of Disruption",
+        "faction": "Alliance"
+      }
+    ],
+    "notes": [],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11752,
+          11771
+        ],
+        "rawSegmentSHA256": "9b3cc5af915904c9f33a9b0bface84a06504b28f5435ed1521f679e377f6a27e",
+        "rawSegment": "Heart of Disruption",
+        "englishSHA256": "9b3cc5af915904c9f33a9b0bface84a06504b28f5435ed1521f679e377f6a27e",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12844,
+          13348
+        ],
+        "rawSegmentSHA256": "63853a8d66e9ee522c320b9e904134a7807859228acf6d0ecbdde229e1f34f2c",
+        "rawSegment": "Whatever disturbed the leylines, it started at the top of the Violet Citadel. A thunderous crash rang out from the parlors above, and now we are overrun with rampant arcane power. It's taking all we have just to keep the wards in place.\n\nWe cannot afford to stall any longer. We need help.\n\nThe Kirin Tor are busy inside, but you will still need a less public approach to gain entry. Take this key and meet me in the citadel once you've made your way into the city. We must put an end to this disruption.",
+        "englishSHA256": "63853a8d66e9ee522c320b9e904134a7807859228acf6d0ecbdde229e1f34f2c",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11776,
+          12014
+        ],
+        "rawSegmentSHA256": "052cd8c452d4d88453f3f9e806a1b81948ca471ad4b3b8fc33b9640be59216d1",
+        "rawSegment": "Collect the <a href=\"/forever/item=251961/arcane-mote\">Arcane Mote</a> for the <a href=\"/forever/npc=269127/image-of-archmage-modera\">Image of Archmage Modera</a> near the <a href=\"/forever/zone=16544/city-of-dalaran\">City of Dalaran</a>.",
+        "englishSHA256": "a05cd14155e9b4b0eb4624e4f7b1a4a0656fe4ccebca57fb4cf2947cdb4187f1",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          13554,
+          13628
+        ],
+        "rawSegmentSHA256": "e58c93996ea3f705de893f20907fd038aff1e49c33620adc4a17fd3f8c690c21",
+        "rawSegment": "What good is our pride if there isn't a city left standing to be proud of?",
+        "englishSHA256": "e58c93996ea3f705de893f20907fd038aff1e49c33620adc4a17fd3f8c690c21",
+        "tableNotNarrative": true
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          13848,
+          14059
+        ],
+        "rawSegmentSHA256": "b638233d1c8368046912d001d1762039077177fb1b722052b561e7d3ba053ee8",
+        "rawSegment": "I don't know what you saw up there, &lt;name&gt;, but it does not matter. What matters now is containing this mote and putting an end to this madness.<br /><br />You did your part well. Now the rest is up to us.",
+        "englishSHA256": "4184a0ca68f1c0b8ffc9867d741358e864d696170674e91d79b74cb8b9ad16b3",
+        "tableNotNarrative": true
+      }
+    },
+    "moteTargetEvidence": {
+      "itemID": 251961,
+      "sourceNPCID": 246020,
+      "sourceNPCName": "Shade of the Archmage",
+      "recipientNPCID": 269127
+    }
+  },
+  "92459": {
+    "ownExtend": {
+      "category": 36,
+      "category2": 0,
+      "id": 92459,
+      "level": 33,
+      "name": "Friend of the Kirin Tor",
+      "reprewards": [
+        [
+          2740,
+          10
+        ]
+      ],
+      "reqlevel": 24,
+      "side": 1,
+      "xp": 265,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Friend of the Kirin Tor",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Friend of the Kirin Tor",
+      "4": 24,
+      "5": 33,
+      "6": 4294967373,
+      "11": 251961,
+      "17": 36,
+      "p": 33558662
+    },
+    "installedChain": {
+      "12": null,
+      "13": [
+        92458,
+        96984
+      ],
+      "16": null
+    },
+    "nextQuestInChain": null,
+    "tableLabels": [
+      "Arcane Mote (Provided) (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/npc=252085/archmage-celindra",
+        "label": "Archmage Celindra"
+      },
+      {
+        "url": "/forever/item=251961/arcane-mote",
+        "label": "Arcane Mote"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "unavailableFields": [],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 2,
+      "objective": 1,
+      "progress": 1,
+      "complete": 3
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": [
+        "<Archmage Celindra's expression darkens momentarily before regaining her composure.>",
+        "<class>"
+      ]
+    },
+    "uaVariants": [
+      {
+        "title": "Дружба з Кірін-Тором",
+        "detail": "Рада не зрадіє нашим таємним діям, але результатів заперечити не зможе. Місто заспокоюється, і ми можемо зняти захисні чари.\n\nГадаю, буде справедливо, якщо добру звістку принесеш ти. Віднеси цю частинку архімагові Селіндрі в Лілову Цитадель.",
+        "objective": "Поговоріть з архімагом Селіндрою в місті Даларан.",
+        "progress": "Архімаг Модера дуже добре про тебе відгукується. Що привело тебе до Даларана?",
+        "complete": "Де ти це {стать:знайшов:знайшла}? У вітальні?\n\n<Обличчя архімага Селіндри на мить похмурніє, та вона швидко опановує себе.>\n\nГадаю, тобі краще викинути це з голови, друже. А поки Кірін-Тор радий вітати {стать:такого вправного:таку вправну} {клас:з}, як ти. Ласкаво просимо до Даларана.",
+        "en": "Friend of the Kirin Tor",
+        "faction": "Alliance"
+      }
+    ],
+    "notes": [],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10354,
+          10377
+        ],
+        "rawSegmentSHA256": "e52522bc34ac08629953977fa3e9ba86b2a06b926b1b6215055e8be50293ef23",
+        "rawSegment": "Friend of the Kirin Tor",
+        "englishSHA256": "e52522bc34ac08629953977fa3e9ba86b2a06b926b1b6215055e8be50293ef23",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10949,
+          11264
+        ],
+        "rawSegmentSHA256": "82237129122dd2f8a7ce6a766c2095f164a47ae9fdc0ce0449cd14e1901932d2",
+        "rawSegment": "The council will not be happy to learn of our subterfuge, but they cannot deny results. The city is calming down, and we are free to lower our wards.\n\nI think it's only fair you deliver the good word. Take this mote to <a href=\"/forever/npc=252085/archmage-celindra\">Archmage Celindra</a> within the Violet Citadel.",
+        "englishSHA256": "797ee4b315f714a2960e8d9d4ca098d294735f01a6640ede9fd35c03ff25f0d2",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10382,
+          10484
+        ],
+        "rawSegmentSHA256": "2ab38bc9ec65ea9710de549f7a2b6250541844876cff31c7f2f77a884b7328fc",
+        "rawSegment": "Speak to <a href=\"/forever/npc=252085/archmage-celindra\">Archmage Celindra</a> in the City of Dalaran.",
+        "englishSHA256": "798dcd549deed5e77047ce221db841a41caf45abbd2fdfc7f573e54f5e5209f0",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11470,
+          11535
+        ],
+        "rawSegmentSHA256": "c2c8eb16b49c88fadf6c1b9297085c58a5c1c3c7a6b6811b8daca33c19d80ebf",
+        "rawSegment": "Archmage Modera speaks highly of you. What brings you to Dalaran?",
+        "englishSHA256": "c2c8eb16b49c88fadf6c1b9297085c58a5c1c3c7a6b6811b8daca33c19d80ebf",
+        "tableNotNarrative": true
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11755,
+          12115
+        ],
+        "rawSegmentSHA256": "3fca44e0a059182e60be8ef35b1810e6da36b54e81919fa6bae9733b7ef88934",
+        "rawSegment": "Where did you find this? The parlor?<br /><br />&lt;<a href=\"/forever/npc=252085/archmage-celindra\">Archmage Celindra</a>'s expression darkens momentarily before regaining her composure.&gt;<br /><br />I think it is best you dispel this from your thoughts, friend. For now, the Kirin Tor welcomes a competent &lt;class&gt; such as yourself. Welcome to Dalaran.",
+        "englishSHA256": "0c2cdad399c2c04ad2226a3fd5fb130197d7e9634921c70833526d55c6bcf077",
+        "tableNotNarrative": true
+      }
+    }
+  },
+  "92434": {
+    "ownExtend": {
+      "category": 36,
+      "category2": 0,
+      "id": 92434,
+      "level": 34,
+      "name": "Blood in the Streets",
+      "reqlevel": 30,
+      "side": 2,
+      "xp": 270,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Blood in the Streets",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Blood in the Streets",
+      "4": 30,
+      "5": 34,
+      "6": 8589934770,
+      "11": 279469,
+      "17": 36,
+      "22": 96984,
+      "p": 4742
+    },
+    "installedChain": {
+      "12": null,
+      "13": [
+        545
+      ],
+      "16": null
+    },
+    "nextQuestInChain": 96984,
+    "tableLabels": [
+      "Grimy Key (Provided) (1)\n Find a way into Dalaran along the Lordamere Lake (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/item=279469/grimy-key",
+        "label": "Grimy Key"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "unavailableFields": [],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 2,
+      "objective": 1,
+      "progress": 2,
+      "complete": 2
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [
+        "<race>"
+      ],
+      "complete": []
+    },
+    "uaVariants": [
+      {
+        "title": "Кров на вулицях",
+        "detail": "Хоч би що спричинило зникнення бар'єра Даларана, місто поринуло в хаос. Ти вже {стать:розібрався:розібралася} з їхніми патрулями, тож зараз найкращий час пробратися всередину й розкрити їхні таємниці.\n\nВізьми ключ, знайдений у таборі для полонених, і пошукай вхід до каналізації вздовж північного краю міста. Якщо пощастить, ті маги не подбали про захисні чари на такому... неприємному вході.",
+        "objective": "Знайдіть шлях до Даларана вздовж Лордамерського озера.",
+        "progress": "Сховай зброю, {раса:к}.\n\nГадаю, ти побачиш, що цього ключа замало, аби пройти крізь мої захисні чари. Невже ти {стать:думав:думала}, що в такий час ми лишимо подібну вразливість незахищеною?",
+        "complete": "Навряд чи випадково Орда зацікавилася моїм містом у такий непевний час.\n\nВласне, саме на це я й розраховую. Маю до тебе пропозицію.",
+        "en": "Blood in the Streets",
+        "faction": "Horde"
+      }
+    ],
+    "notes": [],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12400,
+          12420
+        ],
+        "rawSegmentSHA256": "0f931d0b0e8d022fa710db3863bb63ae13a90881d31044f1e36eb91532591bb4",
+        "rawSegment": "Blood in the Streets",
+        "englishSHA256": "0f931d0b0e8d022fa710db3863bb63ae13a90881d31044f1e36eb91532591bb4",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          13210,
+          13615
+        ],
+        "rawSegmentSHA256": "33da614bbedccb5b74a5cc66fde3f6e5c46b4ce0c9541cc2d96fc30382134ea7",
+        "rawSegment": "Whatever caused Dalaran's barrier to lower has left the city in turmoil. With you having dealt with their patrols, there is no better time than now to make our way inside and discover their secrets.\n\nTake the key you found at the internment camp and seek out their sewers along the northern border of the city. With luck, those mages had no reason to put a ward over such a... disagreeable point of entry.",
+        "englishSHA256": "33da614bbedccb5b74a5cc66fde3f6e5c46b4ce0c9541cc2d96fc30382134ea7",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12425,
+          12474
+        ],
+        "rawSegmentSHA256": "0d23217b7e39f4f9883d9d49054cabef9ae32c5fd1a0e230ac96f693f740b851",
+        "rawSegment": "Find a way into Dalaran along the Lordamere Lake.",
+        "englishSHA256": "0d23217b7e39f4f9883d9d49054cabef9ae32c5fd1a0e230ac96f693f740b851",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          13821,
+          14026
+        ],
+        "rawSegmentSHA256": "f3f496460c794235a139a8b2b874609e4b11aad1c9693d716d2804208969674b",
+        "rawSegment": "Stay your weapon, &lt;race&gt;.<br /><br />I think you will find that key won't be enough to get past my wards. You didn't truly think we would leave such a vulnerability open at a time like this, did you?",
+        "englishSHA256": "fb2e3da1d0747d2c39662f79e4463173a7603d7c56e9339165e8993afe3bba93",
+        "tableNotNarrative": true
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          14246,
+          14419
+        ],
+        "rawSegmentSHA256": "3cdef3e2b24e45eae3e75f9309d989ce31c28d0ebefdcdca19672c6d1fb33e72",
+        "rawSegment": "It is surely no coincidence the horde has taken an interest in my city during such a precarious time.<br /><br />In fact, I was counting on it. I have a proposition for you.",
+        "englishSHA256": "4f436e40aad7077bf288955fc6aa340a73a840a9b56657413dd2d3ba4c36746f",
+        "tableNotNarrative": true
+      }
+    }
+  },
+  "96984": {
+    "ownExtend": {
+      "category": 16544,
+      "category2": 2,
+      "id": 96984,
+      "itemchoices": [
+        [
+          279842,
+          1
+        ],
+        [
+          279843,
+          1
+        ],
+        [
+          279844,
+          1
+        ]
+      ],
+      "level": 33,
+      "name": "Heart of Disruption",
+      "reqlevel": 24,
+      "side": 2,
+      "type": 81,
+      "xp": 3950,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Heart of Disruption",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Heart of Disruption",
+      "4": 24,
+      "5": 33,
+      "6": 8589934770,
+      "11": 277507,
+      "17": 16544,
+      "22": 97287,
+      "p": 37510
+    },
+    "installedChain": {
+      "12": null,
+      "13": [
+        92434
+      ],
+      "16": [
+        92458
+      ]
+    },
+    "nextQuestInChain": 97287,
+    "tableLabels": [
+      "Arcane Mote (1)",
+      "Dalaran Sewer Key (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/item=251961/arcane-mote",
+        "label": "Arcane Mote"
+      },
+      {
+        "url": "/forever/zone=16544/city-of-dalaran",
+        "label": "City of Dalaran"
+      },
+      {
+        "url": "/forever/npc=2410/magus-wordeen-voidglare",
+        "label": "Magus Wordeen Voidglare"
+      },
+      {
+        "url": "/forever/item=251961/arcane-mote",
+        "label": "Arcane Mote"
+      },
+      {
+        "url": "/forever/item=277507/dalaran-sewer-key",
+        "label": "Dalaran Sewer Key"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "unavailableFields": [],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 3,
+      "objective": 1,
+      "progress": 1,
+      "complete": 2
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": []
+    },
+    "uaVariants": [
+      {
+        "title": "Серце збурення",
+        "detail": "Можливо, наші інтереси тебе й не надто турбують, та я не відмовлюся від зайвої пари рук. Якщо Даларан упаде, то потягне за собою все, зокрема й ваше Підмістя.\n\nТо твій покровитель хоче долучитися? Гаразд. Я зачарую твій ключ, щоб він дозволив пройти крізь мої захисні чари й увійти до міста. Коли дістанешся всередину, зустрінь мене в Ліловій Цитаделі, де все почалося. Зараз Кірін-Тор надто зайнятий, щоб тобі завадити.\n\nЗбирай, що забажаєш, але хоч би що сталося, наш першочерговий обов'язок — відвернути катастрофу.",
+        "objective": "Здобудьте частинку аркани в місті Даларан для чаклуна Вордіна Порожнечогляда в Млині Таррена.",
+        "progress": "Правильно, що ти {стать:повернувся:повернулася} просто до мене. Вдалося щось знайти в Даларані?",
+        "complete": "Овва, тінь архімага? Як же їм має бути соромно.\n\nІ Кірін-Тор пустив тебе до своїх внутрішніх покоїв? Цікаво. Це може відкрити перед нами певні можливості...",
+        "en": "Heart of Disruption",
+        "faction": "Horde"
+      }
+    ],
+    "notes": [],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          14160,
+          14179
+        ],
+        "rawSegmentSHA256": "9b3cc5af915904c9f33a9b0bface84a06504b28f5435ed1521f679e377f6a27e",
+        "rawSegment": "Heart of Disruption",
+        "englishSHA256": "9b3cc5af915904c9f33a9b0bface84a06504b28f5435ed1521f679e377f6a27e",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          15257,
+          15758
+        ],
+        "rawSegmentSHA256": "6bfaa0570d0d69ad3f892ab82499c8ddd42247824b079a4b4072cb20c2493d04",
+        "rawSegment": "You may not have our best interests at heart, but I won't deny an extra pair of hands. And if Dalaran falls, it takes everything with it--including your Undercity.\n\nSo, your benefactor wants in? Fine. I'll imbue your key to work past my wards so you can enter the city. Once you're in, meet me at the Violet Citadel where this all began. With everything going on the Kirin Tor will be too busy to stop you.\n\nScavenge what you will, but whatever happens, our first priority is to prevent a catastrophe.",
+        "englishSHA256": "6bfaa0570d0d69ad3f892ab82499c8ddd42247824b079a4b4072cb20c2493d04",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          14184,
+          14427
+        ],
+        "rawSegmentSHA256": "c82f7707433762c1f1fa009bd9cb386cb58c4a5a2b411c6444511a85b695a44d",
+        "rawSegment": "Collect the <a href=\"/forever/item=251961/arcane-mote\">Arcane Mote</a> in the <a href=\"/forever/zone=16544/city-of-dalaran\">City of Dalaran</a> for <a href=\"/forever/npc=2410/magus-wordeen-voidglare\">Magus Wordeen Voidglare</a> in Tarren Mill.",
+        "englishSHA256": "cf9d18aaae8a1df013dd9f45f0e0a1e12450957325891e973cfd75da0c22c170",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          15964,
+          16043
+        ],
+        "rawSegmentSHA256": "2507a5c53331c52c28ceaa91fa991cf8606b11d2f7faf8e85fb17ba60edacd95",
+        "rawSegment": "You were right to come straight back to me. Have you found anything in Dalaran?",
+        "englishSHA256": "2507a5c53331c52c28ceaa91fa991cf8606b11d2f7faf8e85fb17ba60edacd95",
+        "tableNotNarrative": true
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          16263,
+          16447
+        ],
+        "rawSegmentSHA256": "cd92baf0b7beaad5897ef4d226c2f742059e31bfaa3c5a41011b6b5ef48ed401",
+        "rawSegment": "Oh my, a shade of the archmage? How utterly embarrassing for them.<br /><br />And the Kirin Tor allowed you into their inner chambers? Interesting. This could provide an opportunity...",
+        "englishSHA256": "0a7faefab8c283ea9c63110db7ed91ccfd96db5411b9d345e929b2d2501e92fc",
+        "tableNotNarrative": true
+      }
+    },
+    "moteTargetEvidence": {
+      "itemID": 251961,
+      "sourceNPCID": 246020,
+      "sourceNPCName": "Shade of the Archmage",
+      "recipientNPCID": 2410
+    }
+  },
+  "96986": {
+    "ownExtend": {
+      "category": 16544,
+      "category2": 2,
+      "id": 96986,
+      "itemchoices": [
+        [
+          251963,
+          1
+        ],
+        [
+          251965,
+          1
+        ]
+      ],
+      "level": 33,
+      "money": 10000,
+      "name": "The Grave Knight",
+      "reqlevel": 24,
+      "side": 2,
+      "type": 81,
+      "xp": 3950,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "The Grave Knight",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "The Grave Knight",
+      "4": 24,
+      "5": 33,
+      "6": 8589934770,
+      "17": 16544,
+      "p": 646
+    },
+    "installedChain": {
+      "12": null,
+      "13": null,
+      "16": null
+    },
+    "nextQuestInChain": null,
+    "tableLabels": [
+      "Atrexis the Grave Knight slain (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/npc=247126/atrexis-the-grave-knight",
+        "label": "Atrexis the Grave Knight"
+      },
+      {
+        "url": "/forever/zone=16544/city-of-dalaran",
+        "label": "City of Dalaran"
+      },
+      {
+        "url": "/forever/npc=2278/melisara",
+        "label": "Melisara"
+      },
+      {
+        "url": "/forever/npc=247126/atrexis-the-grave-knight",
+        "label": "Atrexis the Grave Knight"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "complete"
+    ],
+    "unavailableFields": [
+      "progress"
+    ],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 2,
+      "objective": 1,
+      "progress": 0,
+      "complete": 1
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [
+        "<name>"
+      ],
+      "objective": [],
+      "progress": [],
+      "complete": []
+    },
+    "uaVariants": [
+      {
+        "title": "Могильний лицар",
+        "detail": "У надрах міста магів на півночі ховається зрадник нашого народу. Некромант із моторошним хистом. Він збирає військо нежиті просто під носом у Кірін-Тору.\n\nМені байдуже до долі міста магів, {ім'я}, але цей могильний лицар плює на все, за що стоїмо ми, відречені. Поклади йому край. Покажи: ніхто не сховається від Темної Пані.",
+        "objective": "Здолайте Атрексіса Могильного Лицаря в Даларані для Мелісари з Млина Таррен.",
+        "progress": "Ну що, справу зроблено?",
+        "complete": "Чудова робота. Ця потвора не гідна ходити серед мертвих. Нехай лежить під ними.",
+        "en": "The Grave Knight",
+        "faction": "Horde"
+      }
+    ],
+    "notes": [
+      "UA has progress but both current English references have no state; unavailable, no backtranslation."
+    ],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          9366,
+          9382
+        ],
+        "rawSegmentSHA256": "b2d1fa66a5a5c9fbe431f0ae767e4066fa3e4f0c85148883380c5b5bf9833353",
+        "rawSegment": "The Grave Knight",
+        "englishSHA256": "b2d1fa66a5a5c9fbe431f0ae767e4066fa3e4f0c85148883380c5b5bf9833353",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10092,
+          10475
+        ],
+        "rawSegmentSHA256": "539641c655f8535fe8eb003413b0ea5751176a1b936a1d5b05988c5614d64741",
+        "rawSegment": "Within the underbelly of the mage city to the north is a traitor to our kind. A necromancer of disturbing talent. He raises an army of undeath right under the Kirin Tor's nose.\n\nI care not for the fate of the mage city, &lt;name&gt;, but this grave knight spits in the face of everything we Forsaken stand for. Put an end to him. Show him no one is beyond the reach of the Dark Lady.",
+        "englishSHA256": "27cd36868604087c7eef214c27a91985be89c466f8b3e16f1c3504708c31fa07",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          9387,
+          9620
+        ],
+        "rawSegmentSHA256": "fb7e1a0c4edf855a3a783fe769535d8de99120c9fb8ca7c3b7bffa88fbc519a2",
+        "rawSegment": "Defeat <a href=\"/forever/npc=247126/atrexis-the-grave-knight\">Atrexis the Grave Knight</a> in the <a href=\"/forever/zone=16544/city-of-dalaran\">City of Dalaran</a> for <a href=\"/forever/npc=2278/melisara\">Melisara</a> in Tarren Mill.",
+        "englishSHA256": "a09730bbfca29c4ca7b6efd19d219ef6e7b840a6a6de6ec20c95e0a93eee47b2",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "absent English state",
+        "englishSHA256": null,
+        "secondaryStateAvailable": false,
+        "decision": "unavailable, no invention/backtranslation"
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10687,
+          10775
+        ],
+        "rawSegmentSHA256": "b2e394e9ad2ee8b6cf8926e8063e1b9bd5a8b2a9d4dbc93e4c0319b5e3ae21e0",
+        "rawSegment": "Excellent work. That beast is unworthy to walk among the dead. Let him lie beneath them.",
+        "englishSHA256": "b2e394e9ad2ee8b6cf8926e8063e1b9bd5a8b2a9d4dbc93e4c0319b5e3ae21e0",
+        "tableNotNarrative": true
+      }
+    }
+  },
+  "96987": {
+    "ownExtend": {
+      "category": 16544,
+      "category2": 2,
+      "id": 96987,
+      "itemchoices": [
+        [
+          279845,
+          1
+        ],
+        [
+          279846,
+          1
+        ]
+      ],
+      "level": 33,
+      "name": "Opportunistic Education",
+      "reqlevel": 24,
+      "side": 2,
+      "type": 81,
+      "xp": 3950,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Opportunistic Education",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Opportunistic Education",
+      "4": 24,
+      "5": 33,
+      "6": 8589934770,
+      "17": 16544,
+      "p": 646
+    },
+    "installedChain": {
+      "12": null,
+      "13": null,
+      "16": null
+    },
+    "nextQuestInChain": null,
+    "tableLabels": [
+      "The Founding of Dalaran (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/item=275996/the-founding-of-dalaran",
+        "label": "the Founding of Dalaran"
+      },
+      {
+        "url": "/forever/zone=16544/city-of-dalaran",
+        "label": "City of Dalaran"
+      },
+      {
+        "url": "/forever/item=275996/the-founding-of-dalaran",
+        "label": "The Founding of Dalaran"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective"
+    ],
+    "unavailableFields": [
+      "progress",
+      "complete"
+    ],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 4,
+      "objective": 1,
+      "progress": 0,
+      "complete": 0
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [
+        "<race>"
+      ],
+      "objective": [],
+      "progress": [],
+      "complete": []
+    },
+    "uaVariants": [
+      {
+        "title": "Навчання з нагоди",
+        "detail": "О, та це ж підприємець із таким самим мисленням! Потай пробираєшся в Даларан у такі скрутні часи? Ай-ай-ай.\n\nОце я розумію, {раса}!\n\nПоки наші друзі-маги зайняті, може, знайдемо собі трохи «загублених» скарбів. У них цілі бібліотеки присвячені хитромудрій арканічній магії. Якби ти приніс мені один із їхніх таємних фоліантів, я міг би продати його за добрі гроші. Прибуток поділимо.\n\nГей-гей, не дивися на мене так. Ти ж і сам тут не на екскурсії. То як, ти з нами?",
+        "objective": "Заберіть «Заснування Даларана» з міста Даларан для Рексі Міднохват біля входу в каналізацію.",
+        "progress": "Ну що? Ти {стать:знайшов:знайшла} їхню бібліотеку? Там мусить бути щось варте уваги.",
+        "complete": "Мабуть, не варто було посилати бовдура шукати безцінні артефакти. Це ледве годиться для продажу в сувенірному кіоску! Ти що, просто {стать:схопив:схопила} першу книжку, яка стирчала серед інших?\n\nЗабудь. Може, пофарбую її золотом і скажу, що вона належала якомусь архімагові чи ще комусь.",
+        "en": "Opportunistic Education",
+        "faction": "Horde"
+      }
+    ],
+    "notes": [
+      "UA has progress but both current English references have no state; unavailable, no backtranslation.",
+      "UA has complete but both current English references have no state; unavailable, no backtranslation."
+    ],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          9682,
+          9705
+        ],
+        "rawSegmentSHA256": "1a37424502d7dc41f8ba1ebbbd91991d594b433a48781b7a5e08e5c3c463ea35",
+        "rawSegment": "Opportunistic Education",
+        "englishSHA256": "1a37424502d7dc41f8ba1ebbbd91991d594b433a48781b7a5e08e5c3c463ea35",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10314,
+          10824
+        ],
+        "rawSegmentSHA256": "18f1fb1e0a68a4618432dbd26f5cf6f663518abc9927595e029af0c3c879a561",
+        "rawSegment": "Well if it ain't a like-minded entrepreneur. Sneakin' into Dalaran durin' such troublesome times? Tsk tsk.\n\nMy kinda &lt;race&gt;!\n\nWhile our mage friends here are occupied, maybe we could find ourselves some 'misplaced' treasures. They gots whole libraries dedicated to fancy arcane magics. If you could bring me one of their secret tomes, I could sell it for a pretty penny. Split the profits with ya.\n\nHey hey don't look at me like that. You ain't exactly here on a field trip yourself. You want in or what?",
+        "englishSHA256": "45795ef1adc72a8ad538421af21196194386b2439868d4342ffc597b93277a69",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          9710,
+          9924
+        ],
+        "rawSegmentSHA256": "362fa2096095b75ac73a64ce3cc5ad20bebc5444309038da87bb2ca1ae7d5301",
+        "rawSegment": "Collect <a href=\"/forever/item=275996/the-founding-of-dalaran\">the Founding of Dalaran</a> from the <a href=\"/forever/zone=16544/city-of-dalaran\">City of Dalaran</a> for Rexxie Copperclutch near the sewer entrance.",
+        "englishSHA256": "d5dd0977fcd757f44c1aa809662aea3f8819b00d5be106521bfbaee5fe8b1a98",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "absent English state",
+        "englishSHA256": null,
+        "secondaryStateAvailable": false,
+        "decision": "unavailable, no invention/backtranslation"
+      },
+      "complete": {
+        "layout": "absent English state",
+        "englishSHA256": null,
+        "secondaryStateAvailable": false,
+        "decision": "unavailable, no invention/backtranslation"
+      }
+    }
+  },
+  "96988": {
+    "ownExtend": {
+      "category": 16544,
+      "category2": 2,
+      "id": 96988,
+      "itemchoices": [
+        [
+          279847,
+          1
+        ],
+        [
+          279848,
+          1
+        ]
+      ],
+      "level": 33,
+      "name": "Source of Power",
+      "reqlevel": 24,
+      "side": 2,
+      "type": 81,
+      "xp": 3950,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Source of Power",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Source of Power",
+      "4": 24,
+      "5": 33,
+      "6": 8589934770,
+      "17": 16544,
+      "p": 646
+    },
+    "installedChain": {
+      "12": null,
+      "13": null,
+      "16": null
+    },
+    "nextQuestInChain": null,
+    "tableLabels": [
+      "Cracked Sentry Core (6)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/item=275997/cracked-sentry-core",
+        "label": "Cracked Sentry Cores"
+      },
+      {
+        "url": "/forever/zone=16544/city-of-dalaran",
+        "label": "City of Dalaran"
+      },
+      {
+        "url": "/forever/npc=11044/doctor-martin-felben",
+        "label": "Doctor Martin Felben"
+      },
+      {
+        "url": "/forever/item=275997/cracked-sentry-core",
+        "label": "Cracked Sentry Core"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "unavailableFields": [],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 3,
+      "objective": 1,
+      "progress": 1,
+      "complete": 3
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": []
+    },
+    "uaVariants": [
+      {
+        "title": "Джерело сили",
+        "detail": "Даларан узяли в облогу його ж власні конструкції. Ідеальна нагода, скажімо так, позичити кілька зразків.\n\nУяви собі військо поганищ, живлених арканічною енергією. Темній Пані доведеться визнати мою алхімічну майстерність. Може, навіть призначить мене головою Королівського товариства аптекарів?\n\nВирушай у місто й знайди ядра конструкцій. Добровільно вони їх навряд чи віддадуть, тож роби що мусиш.",
+        "objective": "Зберіть 6 тріснутих ядер вартових у Даларані для доктора Мартіна Фелбена в Підмісті.",
+        "progress": "Ці ядра цінні своєю потужністю. Зворотний бік — конструкти теж потужні. Щасти.",
+        "complete": "Тріснуте. Тріснуте. ТРІСНУТЕ.\n\nЯ не можу використати жодного з них! Було сказано вивести вартових із ладу, а не рознести вщент! Наскільки ж небезпечними вони могли бути?\n\nМої мрії про поганищ-магів зайшли в глухий кут. Поки що.",
+        "en": "Source of Power",
+        "faction": "Horde"
+      }
+    ],
+    "notes": [],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10376,
+          10391
+        ],
+        "rawSegmentSHA256": "bcdc6d9934b65279022f1ee00291cf0a0db690a9c186f932642b0860811d4a11",
+        "rawSegment": "Source of Power",
+        "englishSHA256": "bcdc6d9934b65279022f1ee00291cf0a0db690a9c186f932642b0860811d4a11",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11117,
+          11590
+        ],
+        "rawSegmentSHA256": "bede265d18dd94c450bf87edf1d3b8c4a0f8f9eba11b0b5eaa9d96f23164e65a",
+        "rawSegment": "With the <a href=\"/forever/zone=16544/city-of-dalaran\">city of Dalaran</a> under siege by their own constructs, this is the perfect opportunity to, let's say, borrow a few samples.\n\nImagine an army of arcane-powered abominations. The Dark Lady would have no choice but to recognize my alchemical prowess. Maybe even grant me head of the Royal Apothecary Society?\n\nGo to the city and find the constructs' cores. They are unlikely to give them willingly, so do what you must.",
+        "englishSHA256": "5ae5089267fcd1f979db0ee93e158b1353b2443e5d6f7ccbea376bf4cacbc89e",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          10396,
+          10647
+        ],
+        "rawSegmentSHA256": "0a7d6191c309d40c4d3116eb8fbb864d44158d4b7d6fdbb413ff01aa5bfc0601",
+        "rawSegment": "Collect 6 <a href=\"/forever/item=275997/cracked-sentry-core\">Cracked Sentry Cores</a> in the <a href=\"/forever/zone=16544/city-of-dalaran\">City of Dalaran</a> for <a href=\"/forever/npc=11044/doctor-martin-felben\">Doctor Martin Felben</a> in Undercity.",
+        "englishSHA256": "4a273e89501eef8e09458937d5179115f3a210be264719c10a1abf7bed4fa58a",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          11796,
+          11914
+        ],
+        "rawSegmentSHA256": "7ebab475889a15edd51ad23ba1f08388733ba8147fca13380695164e24cb6a2b",
+        "rawSegment": "The value in these cores is that they are powerful. The downside is that means the constructs are powerful. Good luck.",
+        "englishSHA256": "7ebab475889a15edd51ad23ba1f08388733ba8147fca13380695164e24cb6a2b",
+        "tableNotNarrative": true
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          12134,
+          12364
+        ],
+        "rawSegmentSHA256": "f5cdf42dcc79a718c5106b6612d9f67f9e75d5f063d7b85c7278c18701693394",
+        "rawSegment": "Cracked. Cracked. CRACKED.<br /><br />I can't make use of any of these! I said disable the sentries, not obliterate them! How dangerous could they have been?<br /><br />My dreams of magus abominations are at a standstill. For now.",
+        "englishSHA256": "a544ff792a6e9dcbfc334476f4b88d58067e612769f2a8fef5a5cb3ad8dcf95f",
+        "tableNotNarrative": true
+      }
+    }
+  },
+  "97287": {
+    "ownExtend": {
+      "category": 36,
+      "category2": 0,
+      "id": 97287,
+      "level": 33,
+      "name": "Shrewd Negotiations",
+      "reqlevel": 24,
+      "side": 2,
+      "xp": 265,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererEntries": [
+      {
+        "name_enus": "Shrewd Negotiations",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedMetadata": {
+      "1": "Shrewd Negotiations",
+      "4": 24,
+      "5": 33,
+      "6": 8589934770,
+      "11": 251961,
+      "17": 36,
+      "p": 4230
+    },
+    "installedChain": {
+      "12": null,
+      "13": [
+        92458,
+        96984
+      ],
+      "16": null
+    },
+    "nextQuestInChain": null,
+    "tableLabels": [
+      "Arcane Mote (Provided) (1)"
+    ],
+    "headerLinkedIdentities": [
+      {
+        "url": "/forever/npc=269127/image-of-archmage-modera",
+        "label": "Image of Archmage Modera"
+      },
+      {
+        "url": "/forever/item=251961/arcane-mote",
+        "label": "Arcane Mote"
+      }
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "unavailableFields": [],
+    "paragraphCounts": {
+      "title": 1,
+      "detail": 3,
+      "objective": 1,
+      "progress": 1,
+      "complete": 2
+    },
+    "stageDirections": {
+      "title": [],
+      "detail": [],
+      "objective": [],
+      "progress": [],
+      "complete": [
+        "<race>"
+      ]
+    },
+    "uaVariants": [
+      {
+        "title": "Хитрі переговори",
+        "detail": "Ти добре {стать:впорався:впоралася} з проникненням у місто магів, але, гадаю, тепер нам варто бути трохи більш... схильними до переговорів.\n\nХоч як боляче це визнавати, ніде в Азероті немає стільки знань про аркану. Навіть моя блискуча праця блідне перед стародавньою мудрістю, яку Кірін-Тор накопичував роками. Гадаю, нам уже давно час отримати доступ до цього закритого ордену. Хіба ні?\n\nВізьми ту частинку, яку {стать:здобув:здобула}. Вони точно віддадуть будь-що, аби повернути її. Будь-що.",
+        "objective": "Поговоріть з образом архімага Модери біля Даларана.",
+        "progress": "О, ти {стать:повернувся:повернулася}.",
+        "complete": "Ти віддаєш це... з власної волі?\n\nНе знаю твоєї гри, {раса:к}, але не можу заперечувати цінність твого втручання в цей скрутний для нашого народу час. Зараз не в моїй владі дозволити тобі доступ до міста, та колись... можливо. А поки що доведеться задовольнитися нашою подякою.",
+        "en": "Shrewd Negotiations",
+        "faction": "Both"
+      }
+    ],
+    "notes": [
+      "UA faction Both differs from primary own side2 and installed Horde mask; current own-ID restrictions control, not neighbor records."
+    ],
+    "eligibility": "PASS exact own-ID level/required level/title/faction/class/race, no unused/unavailable marker",
+    "states": {
+      "title": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          14822,
+          14841
+        ],
+        "rawSegmentSHA256": "203b25e0d057c6ea4e5b4172daa7bc46f2e609ec8cc0066062b7e7274e4611b6",
+        "rawSegment": "Shrewd Negotiations",
+        "englishSHA256": "203b25e0d057c6ea4e5b4172daa7bc46f2e609ec8cc0066062b7e7274e4611b6",
+        "tableNotNarrative": true
+      },
+      "detail": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          15423,
+          15926
+        ],
+        "rawSegmentSHA256": "bd3a53e4ecdc3578de286d2eeb5521f09585e4aa89e3473f9caff237161f6697",
+        "rawSegment": "You have done well to infiltrate the city of mages, but I believe it is time for us to be more... negotiatory.\n\nAs much as it pains me to admit, there is no other place on Azeroth with such a vast knowledge of the arcane. My brilliant work still pales in comparison to the ancient wisdom the Kirin Tor have amassed over the years. I think it's high time we are granted access to this exclusive order, don't you think?\n\nTake the mote you acquired. They will surely give anything to get it back. Anything.",
+        "englishSHA256": "bd3a53e4ecdc3578de286d2eeb5521f09585e4aa89e3473f9caff237161f6697",
+        "tableNotNarrative": true
+      },
+      "objective": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          14846,
+          14958
+        ],
+        "rawSegmentSHA256": "03580b389f1172e251709c88f817f431a3454c8f9757eea6e32c838cca4eefde",
+        "rawSegment": "Speak with the <a href=\"/forever/npc=269127/image-of-archmage-modera\">Image of Archmage Modera</a> near Dalaran.",
+        "englishSHA256": "326c0686cc8864073c157483af8a815678021ff12fd4133fdc6bec4ffa488c87",
+        "tableNotNarrative": true
+      },
+      "progress": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          16132,
+          16149
+        ],
+        "rawSegmentSHA256": "0d956d36a077bfab7dcdbf19b0bbed6c7f8fdf709b3eee6f7bd606fe334e9b32",
+        "rawSegment": "Oh, you are back.",
+        "englishSHA256": "0d956d36a077bfab7dcdbf19b0bbed6c7f8fdf709b3eee6f7bd606fe334e9b32",
+        "tableNotNarrative": true
+      },
+      "complete": {
+        "layout": "h1/objective to first table/pad or exact Description/reply boundary",
+        "normalizedHTMLCharacterOffsets": [
+          16369,
+          16680
+        ],
+        "rawSegmentSHA256": "b2b0a38ebf1054c6a5d2181a946bf1f204b3d5a52bd22bd5d65b3d73e21152e7",
+        "rawSegment": "You would give this... willingly?<br /><br />I do not know your game, &lt;race&gt;, but I cannot deny the value of your interference during this delicate time for our people. It's not within my power to grant you access to the city at this time, but someday... perhaps. For now, our thanks will have to suffice.",
+        "englishSHA256": "6ba2441dd99479a862a503fb2397611175f8c7fdde317b2cee68abd958420540",
+        "tableNotNarrative": true
+      }
+    }
+  }
+}

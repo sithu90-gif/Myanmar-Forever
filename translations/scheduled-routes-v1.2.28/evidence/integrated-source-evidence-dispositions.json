@@ -1,0 +1,257 @@
+{
+  "acceptedDocumentaryCorrections": [
+    {
+      "partition": "dalaran_routes",
+      "file": "source-boundaries.json",
+      "authorFileSHA256": "c1f1a89b5fed7299414d4a3a1f39b18ddfb44a66a7d24a01f16e3078ed5918f5",
+      "correctedFileSHA256": "81b9ea5f6d90bf98cdc9e6b9f4d1a55811f5e54021ad26b54498c40e02e9d3db",
+      "correctionCount": 2,
+      "changes": [
+        {
+          "file": "source-boundaries.json",
+          "authorFileSHA256": "c1f1a89b5fed7299414d4a3a1f39b18ddfb44a66a7d24a01f16e3078ed5918f5",
+          "jsonPath": [
+            "96986",
+            "notes",
+            0
+          ],
+          "oldValue": "UA has progress but both current English references have no state; unavailable, no backtranslation.",
+          "newValue": "UA has Progress, but the exact current primary has no Progress state and the secondary reference was unavailable after an SSL handshake timeout. Progress remains unavailable without English evidence; no backtranslation or claim that the secondary state was inspected.",
+          "sourceEvidence": {
+            "file": "english-sources.json",
+            "authorFileSHA256": "cf434e49aab208f94d10361816b9baaa8bea4a71f034cf8ea098bf642e9bcc49",
+            "primaryHTMLSHA256": "738d738dbb48efd3e59818e38bce2a59f1229f9abd139c3e09721af57af6a67d",
+            "jsonPaths": [
+              [
+                "96986",
+                "english",
+                "progress"
+              ],
+              [
+                "96986",
+                "references",
+                "sixty",
+                "error"
+              ]
+            ],
+            "primaryProgress": null,
+            "secondaryError": "<urlopen error _ssl.c:1018: The handshake operation timed out>"
+          },
+          "reason": "A failed secondary fetch does not prove that both references were inspected and lacked this state. Correct only the evidence statement; keep the English/MY null unchanged."
+        },
+        {
+          "file": "source-boundaries.json",
+          "authorFileSHA256": "c1f1a89b5fed7299414d4a3a1f39b18ddfb44a66a7d24a01f16e3078ed5918f5",
+          "jsonPath": [
+            "92432",
+            "notes"
+          ],
+          "oldValue": [],
+          "newValue": [
+            "Secondary Completion repeats the objective (Report to the Image of Archmage Modera near the City of Dalaran), whereas the exact current primary contains the Jacques/pride/guards completion reply. The primary completion agrees with the UA reply structure and controls the enabled field; the secondary objective-as-completion is documented and is not used as fallback."
+          ],
+          "sourceEvidence": {
+            "file": "english-sources.json",
+            "authorFileSHA256": "cf434e49aab208f94d10361816b9baaa8bea4a71f034cf8ea098bf642e9bcc49",
+            "primaryHTMLSHA256": "6b563c86383ee4ddba2052a0cc5455e762a05c98c37120f9366ef58fcab04e2d",
+            "secondaryHTMLSHA256": "039024ef4d5d0b68e24b487ae480af8611dc17aff6cb703ca48ae90d1412a532",
+            "jsonPaths": [
+              [
+                "92432",
+                "english",
+                "complete"
+              ],
+              [
+                "92432",
+                "references",
+                "sixty",
+                "english",
+                "complete"
+              ]
+            ],
+            "secondaryCompletion": "Report to the Image of Archmage Modera near the City of Dalaran.",
+            "primaryCompletionSHA256": "30648faeb4f69b34a45a66309712f7f772c83b4519932b6816883f082cd0074b",
+            "rawSecondaryBoundary": "<h2>Completion</h2><p class=\"preserve-lines\">Report to the Image of Archmage Modera near the City of Dalaran.</p>"
+          },
+          "reason": "Required source review should explicitly dispose of this nonempty contradictory state. The exact current primary completion is a real NPC reply and agrees with UA; retain the sound translation and document why secondary is rejected."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/dalaran_routes/source-boundaries.json",
+      "correctedPublicPath": "evidence/dalaran_routes/source-boundaries.json"
+    },
+    {
+      "partition": "dalaran_routes",
+      "file": "source-sanity.json",
+      "authorFileSHA256": "f02a1ad6dba2ad832678bbba1cd24b429c3b08768367ea7b6153b636181fa300",
+      "correctedFileSHA256": "c1d93a060d92916870263d93bb107bf0a30b1ad613dc96bed69b46ed7a6d4ef0",
+      "correctionCount": 2,
+      "changes": [
+        {
+          "file": "source-sanity.json",
+          "authorFileSHA256": "f02a1ad6dba2ad832678bbba1cd24b429c3b08768367ea7b6153b636181fa300",
+          "jsonPath": [
+            "96986",
+            "notes",
+            0
+          ],
+          "oldValue": "UA has progress but both current English references have no state; unavailable, no backtranslation.",
+          "newValue": "UA has Progress, but the exact current primary has no Progress state and the secondary reference was unavailable after an SSL handshake timeout. Progress remains unavailable without English evidence; no backtranslation or claim that the secondary state was inspected.",
+          "sourceEvidence": {
+            "file": "english-sources.json",
+            "authorFileSHA256": "cf434e49aab208f94d10361816b9baaa8bea4a71f034cf8ea098bf642e9bcc49",
+            "primaryHTMLSHA256": "738d738dbb48efd3e59818e38bce2a59f1229f9abd139c3e09721af57af6a67d",
+            "jsonPaths": [
+              [
+                "96986",
+                "english",
+                "progress"
+              ],
+              [
+                "96986",
+                "references",
+                "sixty",
+                "error"
+              ]
+            ],
+            "primaryProgress": null,
+            "secondaryError": "<urlopen error _ssl.c:1018: The handshake operation timed out>"
+          },
+          "reason": "A failed secondary fetch does not prove that both references were inspected and lacked this state. Correct only the evidence statement; keep the English/MY null unchanged."
+        },
+        {
+          "file": "source-sanity.json",
+          "authorFileSHA256": "f02a1ad6dba2ad832678bbba1cd24b429c3b08768367ea7b6153b636181fa300",
+          "jsonPath": [
+            "92432",
+            "notes"
+          ],
+          "oldValue": [],
+          "newValue": [
+            "Secondary Completion repeats the objective (Report to the Image of Archmage Modera near the City of Dalaran), whereas the exact current primary contains the Jacques/pride/guards completion reply. The primary completion agrees with the UA reply structure and controls the enabled field; the secondary objective-as-completion is documented and is not used as fallback."
+          ],
+          "sourceEvidence": {
+            "file": "english-sources.json",
+            "authorFileSHA256": "cf434e49aab208f94d10361816b9baaa8bea4a71f034cf8ea098bf642e9bcc49",
+            "primaryHTMLSHA256": "6b563c86383ee4ddba2052a0cc5455e762a05c98c37120f9366ef58fcab04e2d",
+            "secondaryHTMLSHA256": "039024ef4d5d0b68e24b487ae480af8611dc17aff6cb703ca48ae90d1412a532",
+            "jsonPaths": [
+              [
+                "92432",
+                "english",
+                "complete"
+              ],
+              [
+                "92432",
+                "references",
+                "sixty",
+                "english",
+                "complete"
+              ]
+            ],
+            "secondaryCompletion": "Report to the Image of Archmage Modera near the City of Dalaran.",
+            "primaryCompletionSHA256": "30648faeb4f69b34a45a66309712f7f772c83b4519932b6816883f082cd0074b",
+            "rawSecondaryBoundary": "<h2>Completion</h2><p class=\"preserve-lines\">Report to the Image of Archmage Modera near the City of Dalaran.</p>"
+          },
+          "reason": "Required source review should explicitly dispose of this nonempty contradictory state. The exact current primary completion is a real NPC reply and agrees with UA; retain the sound translation and document why secondary is rejected."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/dalaran_routes/source-sanity.json",
+      "correctedPublicPath": "evidence/dalaran_routes/source-sanity.json"
+    },
+    {
+      "partition": "dalaran_routes",
+      "file": "semantic-notes.json",
+      "authorFileSHA256": "40d0176543b3c702e143ead67e2ca508e24241bcbd724d50b6dc85403e6648f2",
+      "correctedFileSHA256": "674b4f91a01c17df18a3b47793b7c631ac0ea582a9ce1ee4a2569b327c3fddde",
+      "correctionCount": 2,
+      "changes": [
+        {
+          "file": "semantic-notes.json",
+          "authorFileSHA256": "40d0176543b3c702e143ead67e2ca508e24241bcbd724d50b6dc85403e6648f2",
+          "jsonPath": [
+            "96986",
+            "sourceBoundaryNotes",
+            0
+          ],
+          "oldValue": "UA has progress but both current English references have no state; unavailable, no backtranslation.",
+          "newValue": "UA has Progress, but the exact current primary has no Progress state and the secondary reference was unavailable after an SSL handshake timeout. Progress remains unavailable without English evidence; no backtranslation or claim that the secondary state was inspected.",
+          "sourceEvidence": {
+            "file": "english-sources.json",
+            "authorFileSHA256": "cf434e49aab208f94d10361816b9baaa8bea4a71f034cf8ea098bf642e9bcc49",
+            "primaryHTMLSHA256": "738d738dbb48efd3e59818e38bce2a59f1229f9abd139c3e09721af57af6a67d",
+            "jsonPaths": [
+              [
+                "96986",
+                "english",
+                "progress"
+              ],
+              [
+                "96986",
+                "references",
+                "sixty",
+                "error"
+              ]
+            ],
+            "primaryProgress": null,
+            "secondaryError": "<urlopen error _ssl.c:1018: The handshake operation timed out>"
+          },
+          "reason": "A failed secondary fetch does not prove that both references were inspected and lacked this state. Correct only the evidence statement; keep the English/MY null unchanged."
+        },
+        {
+          "file": "semantic-notes.json",
+          "authorFileSHA256": "40d0176543b3c702e143ead67e2ca508e24241bcbd724d50b6dc85403e6648f2",
+          "jsonPath": [
+            "92432",
+            "sourceBoundaryNotes"
+          ],
+          "oldValue": [],
+          "newValue": [
+            "Secondary Completion repeats the objective (Report to the Image of Archmage Modera near the City of Dalaran), whereas the exact current primary contains the Jacques/pride/guards completion reply. The primary completion agrees with the UA reply structure and controls the enabled field; the secondary objective-as-completion is documented and is not used as fallback."
+          ],
+          "sourceEvidence": {
+            "file": "english-sources.json",
+            "authorFileSHA256": "cf434e49aab208f94d10361816b9baaa8bea4a71f034cf8ea098bf642e9bcc49",
+            "primaryHTMLSHA256": "6b563c86383ee4ddba2052a0cc5455e762a05c98c37120f9366ef58fcab04e2d",
+            "secondaryHTMLSHA256": "039024ef4d5d0b68e24b487ae480af8611dc17aff6cb703ca48ae90d1412a532",
+            "jsonPaths": [
+              [
+                "92432",
+                "english",
+                "complete"
+              ],
+              [
+                "92432",
+                "references",
+                "sixty",
+                "english",
+                "complete"
+              ]
+            ],
+            "secondaryCompletion": "Report to the Image of Archmage Modera near the City of Dalaran.",
+            "primaryCompletionSHA256": "30648faeb4f69b34a45a66309712f7f772c83b4519932b6816883f082cd0074b",
+            "rawSecondaryBoundary": "<h2>Completion</h2><p class=\"preserve-lines\">Report to the Image of Archmage Modera near the City of Dalaran.</p>"
+          },
+          "reason": "Required source review should explicitly dispose of this nonempty contradictory state. The exact current primary completion is a real NPC reply and agrees with UA; retain the sound translation and document why secondary is rejected."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/dalaran_routes/semantic-notes.json",
+      "correctedPublicPath": "evidence/dalaran_routes/semantic-notes.json"
+    }
+  ],
+  "result": "PASS",
+  "questIDs": 50,
+  "exactOwnIDMetadata": "All50 exact g_quests[id] and Gatherer type5[id] records extracted, hashed and compared; no neighboring-record inference.",
+  "sourcePins": "upstream-reference.json",
+  "sourceCaveatEvidence": {
+    "northern_routes": "evidence/northern_routes/author-summary.json",
+    "dalaran_routes": "evidence/dalaran_routes/author-summary.json",
+    "desolace_routes": "evidence/desolace_routes/author-summary.json"
+  },
+  "deferredEarlyCandidates": {
+    "636": "Current exactprimary403 on repeatedrepositoryfetch and UAEnglishaliasLegendsOfTheEarth<NYI>; secondaryalonecannotconfirm currenteligibility. NoDeepLdraft/count. Deferrednotpermanentexcluded.",
+    "replacement": 525,
+    "basis": "Connected Stormpike letters after514; owncurrentprimaryeligibility mandatory beforedraft."
+  },
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}

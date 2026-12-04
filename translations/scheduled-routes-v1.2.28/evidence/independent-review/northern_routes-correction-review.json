@@ -1,0 +1,99 @@
+{
+  "result": "PASS",
+  "partition": "northern_routes",
+  "checkedAtUTC": "2026-12-04T06:58:24.413218+00:00",
+  "reviewer": "Same independent reviewer who requested the sole675.complete source-aware correction; not the author or root editor",
+  "questIDs": 20,
+  "fieldSlots": 100,
+  "sourcedFields": 93,
+  "enabledFields": 92,
+  "unavailableFields": 7,
+  "candidateHashesAfter": {
+    "edited.json": "326a5a943e146b9cdf9fa2923081bc532bec25a810b68ec2147a763be7461bf6",
+    "pronunciations.json": "9fe6f3a396571abc5e3bcbe1f231ef48297e36fde1e8b4613a4a8b2ec9ec8a22",
+    "review-audit.json": "e0b95e6b5d3c675e10a27845f995cfc941edf54fddd5b236e93fede7ac1e0659",
+    "annotation-exceptions.json": "d77e3448c7b56aa0be3c8c34a2e4b2536d0def003ff187065778541a226d4570",
+    "accepted-corrections.json": "43f53cb64ddb6312309d179a7a14f4c468eb9266b480b0f62030ad685bccb53e"
+  },
+  "candidateFilesExactly": [
+    "edited.json",
+    "pronunciations.json",
+    "review-audit.json",
+    "annotation-exceptions.json",
+    "accepted-corrections.json"
+  ],
+  "changedFields": [
+    {
+      "id": 675,
+      "field": "complete",
+      "englishSHA256": "1e6f19b63adac0e103c56dc80396fb6d354928fd9c0a4a54a8526797f98a589f",
+      "priorMyanmarSHA256": "21245a01b330a053308c17af5c93058630a26eab248b03bc710e45736259b2d9",
+      "changedFieldSHA256": "0ce8f58b187253d5650184748ee95a49adf2fb71251878795e611a4e79a96bae",
+      "correctedMyanmarSHA256": "0ce8f58b187253d5650184748ee95a49adf2fb71251878795e611a4e79a96bae",
+      "reviewedEnglish": "It did not work, I see. Nonetheless, I feel that showing him the power of the shamans will eventually return Gor'mul to his once proud self. The amulet's power was not great enough to show him our newfound power.",
+      "reviewedMyanmar": "မအောင်မြင်ခဲ့ဘူးဆိုတာ ငါ သိပြီ။ ဒါပေမဲ့ shamans (ရှာမန်ဇ်) တွေရဲ့ စွမ်းအားကို ပြပေးရင်း နောက်ဆုံးမှာ Gor'mul (ဂေါမူးလ်) ကို တစ်ချိန်က ဂုဏ်ယူဝံ့ကြွားခဲ့တဲ့သူအဖြစ် ပြန်ရလာစေမယ်လို့ ငါ ယုံတယ်။ အဆောင်ရဲ့ အစွမ်းက ငါတို့ အသစ်ရလာတဲ့ စွမ်းအားကို သူမြင်အောင် ပြဖို့ မလုံလောက်ခဲ့တာပဲ။",
+      "sourceAwareReread": "Actually reread corrected full English/Myanmar completion: Tor'gan observes failure, still hopes showing shaman power restores Gor'mul, and says this amulet lacked power. Exact source lowercase shamans and maintained whole pronunciation restored once; same speaker, future expectation, negative failure/sufficiency and Gor'mul identity preserved. All other wording is exact accepted proposal.",
+      "issues": []
+    }
+  ],
+  "changedFieldCount": 1,
+  "unchangedFieldSlotCount": 99,
+  "unchangedEnabledFieldCount": 91,
+  "canonical100SlotHashAliases": "PASS: all englishSHA256/myanmarSHA256/editedSHA256/finalEditedSHA256 plus present readEnglishSHA256/readMyanmarSHA256 aliases match actual source/candidate fields.",
+  "actualChecks": {
+    "linguistic_lint": "PASS against actual candidate text, pronunciations and annotation exceptions",
+    "validate_fields": "PASS actual build_release.validate_fields on all20 candidate records/100slots",
+    "provenance": "All93 actual primary request/response/index/source/raw-hash chains verified; sole candidate edited hash derived under accepted exact English/priorMy/newMy guard; all94 successful texts including secondary511 proposal accounted once; frozen author provenance remains historical.",
+    "primarySourceReparse": "PASS all20 actual current primary files equal pinned English source fields",
+    "semanticContracts": "PASS original candidate positive contracts and11 meaningful negative controls; only input/receipt paths redirected",
+    "semanticReceipt": "northern_routes-review-correction-semantics.json",
+    "semanticReceiptSHA256": "2e2eb6ef1e66166c0b6bc72b7767172b15f36cf0933b7c6d297b34652bd70857",
+    "supplementalShamansIdentityGuard": "PASS source/candidate hash-bound guard",
+    "supplementalIdentityNegativeControls": [
+      {
+        "name": "English class identity removed",
+        "result": "rejected as expected"
+      },
+      {
+        "name": "whole pronunciation wrong",
+        "result": "rejected as expected"
+      }
+    ]
+  },
+  "formalHolds": [
+    [
+      511,
+      "progress"
+    ]
+  ],
+  "sourceHold511": {
+    "stillNull": true,
+    "primaryPlainSir": true,
+    "secondaryNameVariantRetained": true,
+    "actualAlternativeProposalRetained": true,
+    "sourceEvidenceConflictUnchanged": true,
+    "existing1274RuntimeCapabilityNotExtended": true
+  },
+  "frozenBefore": {
+    "manifestSHA256": "859c0e4e7ccc2d2cb584273050b62007caf4bae04b5dd1c8ca011c19f7e09e7a",
+    "files": 91,
+    "mismatches": []
+  },
+  "frozenAfter": {
+    "manifestSHA256": "859c0e4e7ccc2d2cb584273050b62007caf4bae04b5dd1c8ca011c19f7e09e7a",
+    "files": 91,
+    "mismatches": []
+  },
+  "all91FrozenOriginalsUnchanged": true,
+  "noAuthorCandidateRepoStateGitMutations": true,
+  "pending": {
+    "nativeMyanmarProofreading": "pending",
+    "newPhoneticApproval": "pending; existing maintained spelling reuse is not native certification",
+    "currentLiveForeverVerification": "not tested",
+    "controllerHardwareVerification": "not tested"
+  },
+  "resolvedIssues": [
+    "675.complete missing recognizable shamans class/lore identity"
+  ],
+  "unresolvedEnabledFieldIssues": []
+}

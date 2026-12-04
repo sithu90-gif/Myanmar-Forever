@@ -175,3 +175,14 @@ docs/validation/v1.2.27-2026-12-04.json -text whitespace=cr-at-eol
 # Preserve reviewed release-note and captured red-log bytes exactly.
 releases/1.2.27-NOTES.md -text whitespace=cr-at-eol,-blank-at-eof
 translations/diplomat-opening-v1.2.27/evidence/forward-compatibility-red.txt -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+
+translations/scheduled-routes-v1.2.28/** -text whitespace=cr-at-eol,-blank-at-eof
+
+releases/1.2.28.json -text whitespace=cr-at-eol
+
+docs/validation/v1.2.28-2026-12-04.json -text whitespace=cr-at-eol
+
+tools/release_tests.lua -text whitespace=cr-at-eol
+
+# Preserve exact English paragraph whitespace in the reviewed comparison.
+translations/scheduled-routes-v1.2.28/evidence/TRANSLATION-REVIEW.html -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

@@ -1,0 +1,77 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T06:58:24.374139+00:00",
+  "identityContractCount": 20,
+  "semanticContractCounts": {
+    "numeric": 5,
+    "written": 2,
+    "actions": 10,
+    "ordered": 3,
+    "directions": 10,
+    "formalHolds": 1
+  },
+  "positiveControl": "All20quests/all100slots meet supported identity, bound number, direction, order, condition, paragraph, marker and formalhold contracts.",
+  "negativeControls": [
+    {
+      "name": "wrong target count",
+      "result": "rejected as expected",
+      "reason": "('681', 'objective', {'term': 'Syndicate Highwaymen', 'quantity': 10}, 'bound quantity')"
+    },
+    {
+      "name": "same digit multiset assigned to wrong targets",
+      "result": "rejected as expected",
+      "reason": "('681', 'objective', {'term': 'Syndicate Highwaymen', 'quantity': 10}, 'bound quantity')"
+    },
+    {
+      "name": "wrong named target with otherwise unchanged counts",
+      "result": "rejected as expected",
+      "reason": "('676', 'objective', 'Boulderfist Enforcers', 'identity')"
+    },
+    {
+      "name": "south changed to north relative to camp",
+      "result": "rejected as expected",
+      "reason": "('677', 'detail', {'place': 'Witherbark trolls', 'direction': 'တောင်ဘက်', 'span': 'ဒီနေရာရဲ့ တောင်ဘက်က Witherbark trolls'}, 'place/direction')"
+    },
+    {
+      "name": "unless help condition inverted",
+      "result": "rejected as expected",
+      "reason": "('676', 'detail', 'မကြာခင် အကူအညီမပို့ရင်', 'meaning')"
+    },
+    {
+      "name": "return-only-after-blood condition removed",
+      "result": "rejected as expected",
+      "reason": "('677', 'detail', 'ရွှဲနစ်သွားမှပဲ ပြန်လာခဲ့', 'meaning')"
+    },
+    {
+      "name": "rescue and return character order reversed",
+      "result": "rejected as expected",
+      "reason": "('503', 'objective', 'order')"
+    },
+    {
+      "name": "formal source hold enabled",
+      "result": "rejected as expected",
+      "reason": "(511, 'progress', 'hold accidentally enabled')"
+    },
+    {
+      "name": "uncertainty removed from likely prison location",
+      "result": "rejected as expected",
+      "reason": "('503', 'detail', 'ဖြစ်နိုင်ခြေ အများဆုံးပဲ', 'meaning')"
+    },
+    {
+      "name": "written companion quantity changed",
+      "result": "rejected as expected",
+      "reason": "('659', 'detail', 'နှစ်ယောက်', 'meaning')"
+    },
+    {
+      "name": "stage paragraph merged into speech",
+      "result": "rejected as expected",
+      "reason": "('657', 'detail', 'paragraphs')"
+    }
+  ],
+  "editedSHA256": "326a5a943e146b9cdf9fa2923081bc532bec25a810b68ec2147a763be7461bf6",
+  "contractSHA256": {
+    "identity-contracts.json": "74c702d05b22fa110e21bbb2341388c828cb67206174833887ddaa194f893f8e",
+    "semantic-contracts.json": "7d0156ca74edff330a15313dce8e38f7135e7635d68d23581bdf63e45ba9dbaa"
+  },
+  "notEvidenceOf": "Native proofreading, current live quest acceptability or hardware/controller tests."
+}

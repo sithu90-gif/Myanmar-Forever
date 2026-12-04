@@ -1,0 +1,93 @@
+{
+  "partition": "dalaran_routes",
+  "questCount": 12,
+  "sourceFieldCount": 55,
+  "enabledFieldCount": 55,
+  "unavailableFieldSlots": 5,
+  "formalHeldFieldCount": 0,
+  "unavailableFields": [
+    [
+      92489,
+      "progress"
+    ],
+    [
+      92432,
+      "progress"
+    ],
+    [
+      96986,
+      "progress"
+    ],
+    [
+      96987,
+      "progress"
+    ],
+    [
+      96987,
+      "complete"
+    ]
+  ],
+  "routes": [
+    "Alliance Dalaran investigation/citysidequests/KirinTor friendship",
+    "Horde sewerinfiltration/Dalaransidequests/Wordeennegotiations"
+  ],
+  "reviewGroups": [
+    [
+      92489,
+      92432,
+      92456,
+      92457,
+      92458,
+      92459
+    ],
+    [
+      92434,
+      96984,
+      96986,
+      96987,
+      96988,
+      97287
+    ]
+  ],
+  "DeepL": {
+    "actualDraftedFields": 55,
+    "batches": 4,
+    "target": "MY",
+    "sourceLanguage": "auto",
+    "context": "literal source supplied; Free plan ignored",
+    "cloudGlossary": "Free/pro_required root checked; maintained5376localterm map applied editorially",
+    "localNewPhoneticProposals": 21
+  },
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.1.4",
+    "commit": "bbc2f57fa04215a2c852b2e74c7428011e6cb6d5",
+    "checkedAt": "2026-12-04T06:27:24.731814+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.1.4",
+    "publishedAtUTC": "2026-11-29T03:12:33Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.1.4/UA_Forever-1.1.4.zip",
+    "assetSHA256": "dd6ebe3d655b1e10d942a3db32746cab19cc414192176799c20d35b140ee500f",
+    "catalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2"
+  },
+  "checks": {
+    "scopedVerifier": "PASS55sourced/55enabled",
+    "semantic": "PASS20positive,12negative",
+    "linguisticLint": "PASS",
+    "buildValidateFields": "PASS",
+    "rawSourceBoundaries": "PASS",
+    "separateAllFieldReread": "completed"
+  },
+  "materialCaveats": [
+    "92489 objectiveprose ManaElemental versus own tableNPC246016 ArcanicEnigma; no aliasinjection; live label pending",
+    "97287 UA Both faction versus current own primary side2/installedHorde; current exactIDcontrols",
+    "96987 primary lacks progress/completion;96986 primary lacks progress;92489/92432 lack progress; noUAbacktranslation",
+    "96986 secondary fetch SSLtimeout; primary available",
+    "No oldproduct/repo/state/shared data changed; inherited94holds remain rootowned"
+  ],
+  "savedCaptureGap": "Root reports92489.detail sanitizedsavedcaptureexactlymatchescurrentEnglish; no new liveplaytest",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationReview": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerVerification": "not tested",
+  "independentAssistedReview": "pending separate reviewer"
+}

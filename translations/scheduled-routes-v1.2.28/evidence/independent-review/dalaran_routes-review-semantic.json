@@ -1,0 +1,57 @@
+{
+  "result": "PASS",
+  "positiveContracts": 20,
+  "identityContracts": 12,
+  "negativeControls": [
+    {
+      "name": "wrong target-specific count",
+      "result": "rejected"
+    },
+    {
+      "name": "wrong target identity",
+      "result": "rejected"
+    },
+    {
+      "name": "wrong action with unchanged target",
+      "result": "rejected"
+    },
+    {
+      "name": "inside outside swap",
+      "result": "rejected"
+    },
+    {
+      "name": "entry condition reversed",
+      "result": "rejected"
+    },
+    {
+      "name": "stage order reversed",
+      "result": "rejected"
+    },
+    {
+      "name": "same-title Horde recipient swap",
+      "result": "rejected"
+    },
+    {
+      "name": "north south sewer reversal",
+      "result": "rejected"
+    },
+    {
+      "name": "sixcore count wrong",
+      "result": "rejected"
+    },
+    {
+      "name": "one secret tome becomes two",
+      "result": "rejected"
+    },
+    {
+      "name": "disable obligation reversed",
+      "result": "rejected"
+    },
+    {
+      "name": "city access refusal reversed",
+      "result": "rejected"
+    }
+  ],
+  "nativeProofreading": "pending",
+  "liveVerification": "not tested"
+}

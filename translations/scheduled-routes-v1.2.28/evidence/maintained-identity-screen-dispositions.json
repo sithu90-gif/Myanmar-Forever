@@ -1,0 +1,947 @@
+{
+  "result": "PASS",
+  "sourceAwareFieldFlags": 58,
+  "partitionCounts": {
+    "northern_routes": 25,
+    "dalaran_routes": 16,
+    "desolace_routes": 17
+  },
+  "dispositions": {
+    "northern_routes": [
+      {
+        "id": 538,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Great War"
+        ],
+        "englishSHA256": "c323a1d912d3cba1736066679570833c7f2a0ab46470299b1efa9a97204c08cc",
+        "reviewedMyanmarSHA256": "89f77781b2e164468d7b16317f1354fd9028173593daba38ece590aa2b7c6f69",
+        "disposition": "Source has lower-case great war as historical narrative, not an explicit named Great War identity. Existing semantic translation preserves the meaning; do not infer a formal lore title.",
+        "finalCandidateMyanmarSHA256": "89f77781b2e164468d7b16317f1354fd9028173593daba38ece590aa2b7c6f69",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 655,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Ran"
+        ],
+        "englishSHA256": "c53f0cd98b4d490721e56919127b26d6df91a355af7a0950bfa0ea84faf09d51",
+        "reviewedMyanmarSHA256": "9bb393c3e22348f6cbcdb40b8aa74145b877e5832e93d9f2b2528e28b1dac480",
+        "disposition": "Ran matches ordinary past-tense verb ran in his lance ran him through, not a character named Ran. Existing Myanmar preserves impalement.",
+        "finalCandidateMyanmarSHA256": "9bb393c3e22348f6cbcdb40b8aa74145b877e5832e93d9f2b2528e28b1dac480",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 672,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Raptor",
+          "raptor",
+          "Hammer"
+        ],
+        "englishSHA256": "42db6ed3f2495d810d1347558464a43df259a4aec7a10b5a37df0e33dd0eebdb",
+        "reviewedMyanmarSHA256": "01a59cfcb4d3b91f0900e06cf8d2afd96d89ef568bd7fce62cff970d64c56a71",
+        "disposition": "raptor/raptors are generic animal descriptions and eyes/spirits references in this prose, not shortened exact named Highland Striders/Thrashers targets. Those full target/item identities are retained in the objective. Hammer is an ordinary weapon here; Orgrim is retained. No extra dictionary-forced annotation.",
+        "finalCandidateMyanmarSHA256": "01a59cfcb4d3b91f0900e06cf8d2afd96d89ef568bd7fce62cff970d64c56a71",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 672,
+        "field": "progress",
+        "missingMaintainedEnglishMatches": [
+          "raptors"
+        ],
+        "englishSHA256": "26180b4e2c595c44c0dc33a393d1c4ef39cf402d99ab27d6efbf2366d4452f4b",
+        "reviewedMyanmarSHA256": "3089ffafe4280ff2fe815d65e66439ad8823434acc2805128ea22cd45deb0ffd",
+        "disposition": "raptor/raptors are generic animal descriptions and eyes/spirits references in this prose, not shortened exact named Highland Striders/Thrashers targets. Those full target/item identities are retained in the objective. Hammer is an ordinary weapon here; Orgrim is retained. No extra dictionary-forced annotation.",
+        "finalCandidateMyanmarSHA256": "3089ffafe4280ff2fe815d65e66439ad8823434acc2805128ea22cd45deb0ffd",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 672,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "raptors"
+        ],
+        "englishSHA256": "8616f0d7dcedd5cc34d5899a985878f52c40d3aafdcad07ca0682b1664ec1612",
+        "reviewedMyanmarSHA256": "b23cc6400671976e0861d42b7af9ff4effa872f15adc93e29b1b75d780b8416b",
+        "disposition": "raptor/raptors are generic animal descriptions and eyes/spirits references in this prose, not shortened exact named Highland Striders/Thrashers targets. Those full target/item identities are retained in the objective. Hammer is an ordinary weapon here; Orgrim is retained. No extra dictionary-forced annotation.",
+        "finalCandidateMyanmarSHA256": "b23cc6400671976e0861d42b7af9ff4effa872f15adc93e29b1b75d780b8416b",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 674,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Warrior",
+          "warrior",
+          "raptors"
+        ],
+        "englishSHA256": "9df3b4bc8eb17cbe52e19ed88edaefdffab260cde1450a7d1534643f2d7df3d0",
+        "reviewedMyanmarSHA256": "6dbbaf2f5377ea4ce8c45a0380ac40682ebfe91b08147547cca278038dddd98b",
+        "disposition": "warrior is the metaphorical former fighting spirit of Gor'mul, not an explicit player-class identity. raptors is a generic animal-strength reference; item Raptor Talon Amulet remains exact in the objective.",
+        "finalCandidateMyanmarSHA256": "6dbbaf2f5377ea4ce8c45a0380ac40682ebfe91b08147547cca278038dddd98b",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 674,
+        "field": "progress",
+        "missingMaintainedEnglishMatches": [
+          "Hand"
+        ],
+        "englishSHA256": "7e8f92dc24fa354caf041306078d2e891225b87871d420a76515048cf4f24488",
+        "reviewedMyanmarSHA256": "2ee404ad5aac95192a620b5036475f1f9c68c26ba4347f8e017e4ce138682fa1",
+        "disposition": "Hand is ordinary hand of a coward in a rhetorical sentence, not a named item or entity.",
+        "finalCandidateMyanmarSHA256": "2ee404ad5aac95192a620b5036475f1f9c68c26ba4347f8e017e4ce138682fa1",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 675,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Shamans",
+          "shamans"
+        ],
+        "englishSHA256": "1e6f19b63adac0e103c56dc80396fb6d354928fd9c0a4a54a8526797f98a589f",
+        "reviewedMyanmarSHA256": "21245a01b330a053308c17af5c93058630a26eab248b03bc710e45736259b2d9",
+        "disposition": "Required correction proposed: source shamans denotes the class/lore group whose renewed powers Tor'gan demonstrates; generic role wording loses that identity. Reuse maintained shamans (ရှာမန်ဇ်).",
+        "finalCandidateMyanmarSHA256": "0ce8f58b187253d5650184748ee95a49adf2fb71251878795e611a4e79a96bae",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json",
+        "requiredFindingResolution": "Exacthashguardedclassidentitycorrectionappliedandindependentlyreread; supplementalidentitybadcontrolsPASS."
+      },
+      {
+        "id": 676,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "Hammer"
+        ],
+        "englishSHA256": "4767637b99d7956a35555507941f02ea9dc11e3b8c2b324a58803516eb44542a",
+        "reviewedMyanmarSHA256": "3967d2172968551f2f6b456090b1c63b639672f68ccb78e9952b4c0517e5c18e",
+        "disposition": "Hammer is ordinary meaningful title wording/pun in The Hammer May Fall; semantic title retained, no isolated item-name inference.",
+        "finalCandidateMyanmarSHA256": "3967d2172968551f2f6b456090b1c63b639672f68ccb78e9952b4c0517e5c18e",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 676,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Ogre",
+          "ogre",
+          "ogres",
+          "Ogre Mound"
+        ],
+        "englishSHA256": "2cf83f97904162b8f80b1d0a8ffeacc77428061d505dfc65a748277b59cd171e",
+        "reviewedMyanmarSHA256": "7482c4289dc526702123cbe4ed8b6f8f2138371861bf2a06d54637869fa712f1",
+        "disposition": "Current source lower-case ogre mound is a descriptive creature-inhabited mound, not a named Ogre Mound place. Generic ogre(s) prose is descriptive; exact Boulderfist tribe/objective targets and named route identities remain retained.",
+        "finalCandidateMyanmarSHA256": "7482c4289dc526702123cbe4ed8b6f8f2138371861bf2a06d54637869fa712f1",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 676,
+        "field": "progress",
+        "missingMaintainedEnglishMatches": [
+          "grunt"
+        ],
+        "englishSHA256": "ba6dbc30915c7c55ed59210250762547eda6e8a1ebf04a92d4018fd81cde39ff",
+        "reviewedMyanmarSHA256": "5ad0c5f6997d9bbe01b3bdf42aec17f5d58f195d301f6af999d76aafb7234efc",
+        "disposition": "grunt is generic low-level infantry experience contrasted with a full-fledged <class>, not a named Grunt NPC or title/rank attached to a named person; semantic infantry wording is apt.",
+        "finalCandidateMyanmarSHA256": "5ad0c5f6997d9bbe01b3bdf42aec17f5d58f195d301f6af999d76aafb7234efc",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 676,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Ogre",
+          "ogre",
+          "Ogre Mound"
+        ],
+        "englishSHA256": "963ea0040384e02b6dcfaca01ee8c47fbebcf80c9176a18871a679e277a62fb0",
+        "reviewedMyanmarSHA256": "e074d2e598db9b8907fd965e903e070f1ea6f90081b8db36d06da73c3305e5ca",
+        "disposition": "Current source lower-case ogre mound is a descriptive creature-inhabited mound, not a named Ogre Mound place. Generic ogre(s) prose is descriptive; exact Boulderfist tribe/objective targets and named route identities remain retained.",
+        "finalCandidateMyanmarSHA256": "e074d2e598db9b8907fd965e903e070f1ea6f90081b8db36d06da73c3305e5ca",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 677,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Hand"
+        ],
+        "englishSHA256": "353e4cc448d315d468634d52928a0edc709df24049385c7c6c4fe491e1047936",
+        "reviewedMyanmarSHA256": "b5b56d8ac434726f91304e98ae414fc7a63d6083002645f1cf30f05ce7956468",
+        "disposition": "Hand is ordinary agent/body-part idiom at their or anyone else's hand, not a named item/entity.",
+        "finalCandidateMyanmarSHA256": "b5b56d8ac434726f91304e98ae414fc7a63d6083002645f1cf30f05ce7956468",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 677,
+        "field": "progress",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "englishSHA256": "66c92baade96cb8007bb2896c162c5d119865ffe2d97451e9405864029796582",
+        "reviewedMyanmarSHA256": "95496d8de5380e7df3e616090658fb6d5a45458d375e0d7f908c27a00eb82bdf",
+        "disposition": "Well is the ordinary connective as well as, not a named Well place/object.",
+        "finalCandidateMyanmarSHA256": "95496d8de5380e7df3e616090658fb6d5a45458d375e0d7f908c27a00eb82bdf",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 506,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "lord"
+        ],
+        "englishSHA256": "45855da5cd80bd9ca744feb9e6d1977a6c8b2ad8ee4a56ae385815aa58c259cb",
+        "reviewedMyanmarSHA256": "5e1dc5c520ff25d7a206206bd67cc6d8866af8b955121efbc598225b6a5a3975",
+        "disposition": "lord is Aliden's generic self-styled territorial claim, not the literal English name Lord Aliden or a separately named identity; semantic lord wording preserves the claim.",
+        "finalCandidateMyanmarSHA256": "5e1dc5c520ff25d7a206206bd67cc6d8866af8b955121efbc598225b6a5a3975",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 506,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Mission"
+        ],
+        "englishSHA256": "efae730e719caafebddec9cb4fe9954599d751a754a90ac1bad2cdb46e84afa7",
+        "reviewedMyanmarSHA256": "be3861039322cf3673eea9f8d6cc2a95b0e8f5c66f29516817f2e002f327038e",
+        "disposition": "Mission is the ordinary new task in addition to recovering the trinket, not a named quest/item.",
+        "finalCandidateMyanmarSHA256": "be3861039322cf3673eea9f8d6cc2a95b0e8f5c66f29516817f2e002f327038e",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 510,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Well",
+          "Mission"
+        ],
+        "englishSHA256": "b9b76fc2c61d25be95fefbf6ea4c2cc22c7b0087b5669054e70ef78a965b658e",
+        "reviewedMyanmarSHA256": "1a534f9122cdcf0b8cb6a9a41df2f50279f8ab659cb1a8f37c33e4aea6b6dafb",
+        "disposition": "Well occurs in as well as; Mission is ordinary quoted important mission against Southshore. Southshore is retained; neither generic word names a separate entity.",
+        "finalCandidateMyanmarSHA256": "1a534f9122cdcf0b8cb6a9a41df2f50279f8ab659cb1a8f37c33e4aea6b6dafb",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 533,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "englishSHA256": "dfcbd8928f0c77febab06668c9c513f5997d1de3e86f918574d28e1e8b220a47",
+        "reviewedMyanmarSHA256": "ecbe61afe78efb7351360cc72df0bcbfd3ca32670016abad7f26cd48858ceba1",
+        "disposition": "Hands is the get-your-hands-on idiom, not a named item or entity.",
+        "finalCandidateMyanmarSHA256": "ecbe61afe78efb7351360cc72df0bcbfd3ca32670016abad7f26cd48858ceba1",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 533,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "englishSHA256": "b91523af1b87372942bb6a94a009d5141eb0006e4b45140f0f40fe4d9269652e",
+        "reviewedMyanmarSHA256": "025a7ff6e60ff8ec83b6dd6acc48728a35b778bdf5a18e2888a6bbd670b15d5d",
+        "disposition": "Well is the adverb in well prepared, not a named place/object.",
+        "finalCandidateMyanmarSHA256": "025a7ff6e60ff8ec83b6dd6acc48728a35b778bdf5a18e2888a6bbd670b15d5d",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 657,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "New Plague"
+        ],
+        "englishSHA256": "43a9dd9af621e01a91b7821af4a6de66ea9409e24e40aeccdb304ab782c8a784",
+        "reviewedMyanmarSHA256": "2434f36f9a38cac53735e6e9d330abf5ceb45fa9e8ad0a84c88d3c5f6aa495c8",
+        "disposition": "Hints of a New Plague? is an uncertain meaningful question title, not the exact name of a quest item/target/spell. Semantic question retained separately for all three IDs; no title-only invented formal New Plague identity.",
+        "finalCandidateMyanmarSHA256": "2434f36f9a38cac53735e6e9d330abf5ceb45fa9e8ad0a84c88d3c5f6aa495c8",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 658,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "New Plague"
+        ],
+        "englishSHA256": "43a9dd9af621e01a91b7821af4a6de66ea9409e24e40aeccdb304ab782c8a784",
+        "reviewedMyanmarSHA256": "2434f36f9a38cac53735e6e9d330abf5ceb45fa9e8ad0a84c88d3c5f6aa495c8",
+        "disposition": "Hints of a New Plague? is an uncertain meaningful question title, not the exact name of a quest item/target/spell. Semantic question retained separately for all three IDs; no title-only invented formal New Plague identity.",
+        "finalCandidateMyanmarSHA256": "2434f36f9a38cac53735e6e9d330abf5ceb45fa9e8ad0a84c88d3c5f6aa495c8",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 658,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Hands",
+          "Light"
+        ],
+        "englishSHA256": "ac0bb01d44f4bda7c11541ccfbfab55752975db8d7141c7cc81f87c220d76d6b",
+        "reviewedMyanmarSHA256": "28a19e9ac254b57c2b1f960cf9d908c2beef4208b793f64b068d77efa07dc17f",
+        "disposition": "Hands and Light are get our hands on and shed some light idioms, not named items/spells; exact Tarren Mill/Hillsbrad and Kin identities are retained.",
+        "finalCandidateMyanmarSHA256": "28a19e9ac254b57c2b1f960cf9d908c2beef4208b793f64b068d77efa07dc17f",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 659,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "New Plague"
+        ],
+        "englishSHA256": "43a9dd9af621e01a91b7821af4a6de66ea9409e24e40aeccdb304ab782c8a784",
+        "reviewedMyanmarSHA256": "2434f36f9a38cac53735e6e9d330abf5ceb45fa9e8ad0a84c88d3c5f6aa495c8",
+        "disposition": "Hints of a New Plague? is an uncertain meaningful question title, not the exact name of a quest item/target/spell. Semantic question retained separately for all three IDs; no title-only invented formal New Plague identity.",
+        "finalCandidateMyanmarSHA256": "2434f36f9a38cac53735e6e9d330abf5ceb45fa9e8ad0a84c88d3c5f6aa495c8",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 659,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "englishSHA256": "94c700f07ced992f3a028a89495b76e59640da944831013e735104a73ffcc539",
+        "reviewedMyanmarSHA256": "67396d5d7522320f867dcb9d914fb185020ab94ee408eae2b18e798ed1b2c8ee",
+        "disposition": "Well is the greeting well met, not a named place/object.",
+        "finalCandidateMyanmarSHA256": "67396d5d7522320f867dcb9d914fb185020ab94ee408eae2b18e798ed1b2c8ee",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 659,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "englishSHA256": "f40d4e954a9d3c459f9c123c470a8d27f9c10629ba2b2f0dc2d0fc6ebb737610",
+        "reviewedMyanmarSHA256": "8280bd4c8887cd02c6ae7f23039c8cc57915a93f618256f4fa5f7a3cfe3e390a",
+        "disposition": "Well is the adverb in don't take too well, not a named place/object.",
+        "finalCandidateMyanmarSHA256": "8280bd4c8887cd02c6ae7f23039c8cc57915a93f618256f4fa5f7a3cfe3e390a",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      }
+    ],
+    "dalaran_routes": [
+      {
+        "id": 92489,
+        "field": "detail",
+        "englishSHA256": "300f0d5318fc91059dcbbf4066c14da6dea404758b7dfe2dbde8de3e1c9b1d21",
+        "reviewedMyanmarSHA256": "70dd20699aa1db447add7e51d10200f01a33265189e971d1898804a3d98dbc12",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Demon",
+            "decision": "retain sound current text",
+            "reason": "Descriptive arch demon category before the retained whole Archimonde name; rendered as အထွတ်အထိပ်မိစ္ဆာ. Not a distinct NPC identity or official Arch Demon title."
+          },
+          {
+            "term": "Hands",
+            "decision": "retain sound current text",
+            "reason": "Ordinary idiom. At the hands of describes Archimonde causing destruction; extra pair of hands means additional help. Myanmar preserves each meaning, not a named Hands item."
+          },
+          {
+            "term": "mages",
+            "decision": "retain sound current text",
+            "reason": "Ordinary plural inhabitants/profession in city of mages; Myanmar မှော်ဆရာတွေ. No named Mage creature or player-class label in these occurrences."
+          },
+          {
+            "term": "Mages",
+            "decision": "retain sound current text",
+            "reason": "Ordinary plural inhabitants/profession in city of mages; Myanmar မှော်ဆရာတွေ. No named Mage creature or player-class label in these occurrences."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "70dd20699aa1db447add7e51d10200f01a33265189e971d1898804a3d98dbc12",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 92432,
+        "field": "detail",
+        "englishSHA256": "51abd5947226fc2c2a3bbaca440b862fd7bf09b2c76b6790f658622afa832494",
+        "reviewedMyanmarSHA256": "ca3a229f8c27c55d643d9fd3dcd3900172476fe6b8dd7f6828b2e2bc81df42af",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Council",
+            "decision": "retain sound current text",
+            "reason": "Generic governing high council/the council, rendered ကောင်စီအကြီးအကဲတွေ or ကောင်စီ. Source does not give an independently identifying official English organization name."
+          },
+          {
+            "term": "Keep",
+            "decision": "retain sound current text",
+            "reason": "Verb: keep the matter private, keep to themselves, or keep wards in place. Myanmar preserves secrecy, reclusiveness, or maintaining wards. Not a fortress named Keep."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ca3a229f8c27c55d643d9fd3dcd3900172476fe6b8dd7f6828b2e2bc81df42af",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 92456,
+        "field": "detail",
+        "englishSHA256": "d88c8ad141f471ba3e918d3dd723894978b006a874b4768104cfae61b7e9c5f1",
+        "reviewedMyanmarSHA256": "80c0b7ffe54b5867d3636ebb52d688bc8d79a6d3e70470d780c8108728e3d7b7",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "mages",
+            "decision": "retain sound current text",
+            "reason": "Ordinary plural inhabitants/profession in city of mages; Myanmar မှော်ဆရာတွေ. No named Mage creature or player-class label in these occurrences."
+          },
+          {
+            "term": "Keep",
+            "decision": "retain sound current text",
+            "reason": "Verb: keep the matter private, keep to themselves, or keep wards in place. Myanmar preserves secrecy, reclusiveness, or maintaining wards. Not a fortress named Keep."
+          },
+          {
+            "term": "Mages",
+            "decision": "retain sound current text",
+            "reason": "Ordinary plural inhabitants/profession in city of mages; Myanmar မှော်ဆရာတွေ. No named Mage creature or player-class label in these occurrences."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "80c0b7ffe54b5867d3636ebb52d688bc8d79a6d3e70470d780c8108728e3d7b7",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 92456,
+        "field": "progress",
+        "englishSHA256": "6102b0f52b472a4738aacc7f98b46d795769862f933a4a3796cadf565a899c15",
+        "reviewedMyanmarSHA256": "255b0cb2e7f90c568a602b4165d1640a7c22c6fefc5372d7d1e80aa949d00c1c",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Well",
+            "decision": "retain sound current text",
+            "reason": "Discourse Well? / Well if, or adverb done well/did your part well. Myanmar preserves ဘယ်လိုလဲ/အိုး or ကောင်းကောင်း. Not an English-named water well."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "255b0cb2e7f90c568a602b4165d1640a7c22c6fefc5372d7d1e80aa949d00c1c",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 92457,
+        "field": "detail",
+        "englishSHA256": "ca2817f5c5408eaf31f01cc007bbbc9cebeb304ce1814dbad28497ddf41b1033",
+        "reviewedMyanmarSHA256": "acb9b87e2a201d98857c4517c9a2fe33f43d72cb555bed17062b8125ba0f3f07",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Elemental",
+            "decision": "retain sound current text",
+            "reason": "Generic elemental population, rendered ဓာတ်သတ္တဝါ. The three actual target identities and 8 each are separately retained with full English/phonetics in 92457.objective."
+          },
+          {
+            "term": "Rogue",
+            "decision": "retain sound current text",
+            "reason": "Adjective uncontrolled modifying elementals, rendered ထိန်းမရသော; not Rogue player class."
+          },
+          {
+            "term": "rogue",
+            "decision": "retain sound current text",
+            "reason": "Adjective uncontrolled modifying elementals, rendered ထိန်းမရသော; not Rogue player class."
+          },
+          {
+            "term": "elementals",
+            "decision": "retain sound current text",
+            "reason": "Generic elemental population, rendered ဓာတ်သတ္တဝါ. Named targets are retained individually in the objective; no new creature name should be invented in narrative."
+          },
+          {
+            "term": "Elementals",
+            "decision": "retain sound current text",
+            "reason": "Generic elemental population, rendered ဓာတ်သတ္တဝါ. Named targets are retained individually in the objective; no new creature name should be invented in narrative."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "acb9b87e2a201d98857c4517c9a2fe33f43d72cb555bed17062b8125ba0f3f07",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 92458,
+        "field": "detail",
+        "englishSHA256": "63853a8d66e9ee522c320b9e904134a7807859228acf6d0ecbdde229e1f34f2c",
+        "reviewedMyanmarSHA256": "1b14ad4ffc7f7df5a6218c1ca8404a8a458b60aea82fdfacb6c829cb4e46d8c3",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Keep",
+            "decision": "retain sound current text",
+            "reason": "Verb: keep the matter private, keep to themselves, or keep wards in place. Myanmar preserves secrecy, reclusiveness, or maintaining wards. Not a fortress named Keep."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "1b14ad4ffc7f7df5a6218c1ca8404a8a458b60aea82fdfacb6c829cb4e46d8c3",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 92458,
+        "field": "complete",
+        "englishSHA256": "4184a0ca68f1c0b8ffc9867d741358e864d696170674e91d79b74cb8b9ad16b3",
+        "reviewedMyanmarSHA256": "173649f260a10fbb958a74d720bbe6557d6a249fceabaaaf288db49ec8753abd",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Well",
+            "decision": "retain sound current text",
+            "reason": "Discourse Well? / Well if, or adverb done well/did your part well. Myanmar preserves ဘယ်လိုလဲ/အိုး or ကောင်းကောင်း. Not an English-named water well."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "173649f260a10fbb958a74d720bbe6557d6a249fceabaaaf288db49ec8753abd",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 92459,
+        "field": "detail",
+        "englishSHA256": "797ee4b315f714a2960e8d9d4ca098d294735f01a6640ede9fd35c03ff25f0d2",
+        "reviewedMyanmarSHA256": "ca2e90578e98422c6359db595ded749b9868e23a49c6da59a78439b8d463b74e",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Council",
+            "decision": "retain sound current text",
+            "reason": "Generic governing high council/the council, rendered ကောင်စီအကြီးအကဲတွေ or ကောင်စီ. Source does not give an independently identifying official English organization name."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ca2e90578e98422c6359db595ded749b9868e23a49c6da59a78439b8d463b74e",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 92434,
+        "field": "detail",
+        "englishSHA256": "33da614bbedccb5b74a5cc66fde3f6e5c46b4ce0c9541cc2d96fc30382134ea7",
+        "reviewedMyanmarSHA256": "c3497ff0e3659767abac600007b5fa6ae81ad80e34ccf15936dca76119ca2491",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "mages",
+            "decision": "retain sound current text",
+            "reason": "Ordinary plural inhabitants/profession in city of mages; Myanmar မှော်ဆရာတွေ. No named Mage creature or player-class label in these occurrences."
+          },
+          {
+            "term": "Ward",
+            "decision": "retain sound current text",
+            "reason": "Magical protection, rendered အကာအကွယ်မှော်အစီအရင်, not a proper name Ward. Speculative absence remains speculative."
+          },
+          {
+            "term": "Mages",
+            "decision": "retain sound current text",
+            "reason": "Ordinary plural inhabitants/profession in city of mages; Myanmar မှော်ဆရာတွေ. No named Mage creature or player-class label in these occurrences."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "c3497ff0e3659767abac600007b5fa6ae81ad80e34ccf15936dca76119ca2491",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 96984,
+        "field": "detail",
+        "englishSHA256": "6bfaa0570d0d69ad3f892ab82499c8ddd42247824b079a4b4072cb20c2493d04",
+        "reviewedMyanmarSHA256": "ef149495c712a43a86a66c6e4d7c0a7ab87e4e543ae41947aa834807b71b106b",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Hands",
+            "decision": "retain sound current text",
+            "reason": "Ordinary idiom. At the hands of describes Archimonde causing destruction; extra pair of hands means additional help. Myanmar preserves each meaning, not a named Hands item."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ef149495c712a43a86a66c6e4d7c0a7ab87e4e543ae41947aa834807b71b106b",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 96986,
+        "field": "detail",
+        "englishSHA256": "27cd36868604087c7eef214c27a91985be89c466f8b3e16f1c3504708c31fa07",
+        "reviewedMyanmarSHA256": "2860c8329ce0afeabb0945330d2af471ce92931b75c72999978f361b869930e8",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Mage",
+            "decision": "retain sound current text",
+            "reason": "Ordinary mage city/mage friends descriptions, rendered မှော်ဆရာတွေရဲ့မြို့/မှော်ဆရာမိတ်ဆွေတွေ. Named necromancer and NPC identities are separately retained."
+          },
+          {
+            "term": "The Dark Lady",
+            "decision": "retain sound current text",
+            "reason": "Full proper core Dark Lady (ဒါ့ခ် လေဒီ) is retained independently in both 96986.detail and 96988.detail. The source leading definite article is grammatical; adding it to an already complete identifying label would be optional churn."
+          },
+          {
+            "term": "mage",
+            "decision": "retain sound current text",
+            "reason": "Ordinary mage city/mage friends descriptions, rendered မှော်ဆရာတွေရဲ့မြို့/မှော်ဆရာမိတ်ဆွေတွေ. Named necromancer and NPC identities are separately retained."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "2860c8329ce0afeabb0945330d2af471ce92931b75c72999978f361b869930e8",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 96987,
+        "field": "detail",
+        "englishSHA256": "45795ef1adc72a8ad538421af21196194386b2439868d4342ffc597b93277a69",
+        "reviewedMyanmarSHA256": "ad13de4be35b36851a3710591005f4b7cdd33575a982fabdb779235b36675d47",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Mage",
+            "decision": "retain sound current text",
+            "reason": "Ordinary mage city/mage friends descriptions, rendered မှော်ဆရာတွေရဲ့မြို့/မှော်ဆရာမိတ်ဆွေတွေ. Named necromancer and NPC identities are separately retained."
+          },
+          {
+            "term": "Well",
+            "decision": "retain sound current text",
+            "reason": "Discourse Well? / Well if, or adverb done well/did your part well. Myanmar preserves ဘယ်လိုလဲ/အိုး or ကောင်းကောင်း. Not an English-named water well."
+          },
+          {
+            "term": "mage",
+            "decision": "retain sound current text",
+            "reason": "Ordinary mage city/mage friends descriptions, rendered မှော်ဆရာတွေရဲ့မြို့/မှော်ဆရာမိတ်ဆွေတွေ. Named necromancer and NPC identities are separately retained."
+          },
+          {
+            "term": "Tomes",
+            "decision": "retain sound current text",
+            "reason": "Generic secret books, rendered လျှို့ဝှက်ကျမ်းတစ်အုပ်; actual linked item275996 The Founding of Dalaran is retained whole in 96987.objective."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ad13de4be35b36851a3710591005f4b7cdd33575a982fabdb779235b36675d47",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 96988,
+        "field": "detail",
+        "englishSHA256": "5ae5089267fcd1f979db0ee93e158b1353b2443e5d6f7ccbea376bf4cacbc89e",
+        "reviewedMyanmarSHA256": "f33a4eff19f967ff86c344e6922ddd782c51c442c4b9475cc2e79911efdd1ccf",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "The Dark Lady",
+            "decision": "retain sound current text",
+            "reason": "Full proper core Dark Lady (ဒါ့ခ် လေဒီ) is retained independently in both 96986.detail and 96988.detail. The source leading definite article is grammatical; adding it to an already complete identifying label would be optional churn."
+          },
+          {
+            "term": "Grant",
+            "decision": "retain sound current text",
+            "reason": "Verb allow/give: prospective grant of headship in 96988.detail or present inability to grant city access in 97287.complete. Not NPC Grant; uncertainty/refusal preserved."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "f33a4eff19f967ff86c344e6922ddd782c51c442c4b9475cc2e79911efdd1ccf",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 96988,
+        "field": "complete",
+        "englishSHA256": "a544ff792a6e9dcbfc334476f4b88d58067e612769f2a8fef5a5cb3ad8dcf95f",
+        "reviewedMyanmarSHA256": "4eb36d01d4710a3ae622c0ad55e8e636193bcdda027dff15c896e1f43fe7f6fb",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Magus",
+            "decision": "retain sound current text",
+            "reason": "Generic adjective in hypothetical magus abominations, rendered မှော်ဆရာမိစ္ဆာတပ်. Not a named Magus target; source meaning and hypothetical future dream preserved."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "4eb36d01d4710a3ae622c0ad55e8e636193bcdda027dff15c896e1f43fe7f6fb",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 97287,
+        "field": "detail",
+        "englishSHA256": "bd3a53e4ecdc3578de286d2eeb5521f09585e4aa89e3473f9caff237161f6697",
+        "reviewedMyanmarSHA256": "0ee619ff9ddeb78a77667a036fbff6e171b08d0be5c5d06da1cddbafc49684fe",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Well",
+            "decision": "retain sound current text",
+            "reason": "Discourse Well? / Well if, or adverb done well/did your part well. Myanmar preserves ဘယ်လိုလဲ/အိုး or ကောင်းကောင်း. Not an English-named water well."
+          },
+          {
+            "term": "mages",
+            "decision": "retain sound current text",
+            "reason": "Ordinary plural inhabitants/profession in city of mages; Myanmar မှော်ဆရာတွေ. No named Mage creature or player-class label in these occurrences."
+          },
+          {
+            "term": "Ancient",
+            "decision": "retain sound current text",
+            "reason": "Adjective modifying accumulated wisdom, rendered ရှေးပညာ. Not Ancient creature identity."
+          },
+          {
+            "term": "Mages",
+            "decision": "retain sound current text",
+            "reason": "Ordinary plural inhabitants/profession in city of mages; Myanmar မှော်ဆရာတွေ. No named Mage creature or player-class label in these occurrences."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "0ee619ff9ddeb78a77667a036fbff6e171b08d0be5c5d06da1cddbafc49684fe",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      },
+      {
+        "id": 97287,
+        "field": "complete",
+        "englishSHA256": "6ba2441dd99479a862a503fb2397611175f8c7fdde317b2cee68abd958420540",
+        "reviewedMyanmarSHA256": "4dec26bc38fb9d8910790fb4ae4c0d9b0239921b7c5f124957dd8078f0709d70",
+        "result": "PASS",
+        "dispositions": [
+          {
+            "term": "Grant",
+            "decision": "retain sound current text",
+            "reason": "Verb allow/give: prospective grant of headship in 96988.detail or present inability to grant city access in 97287.complete. Not NPC Grant; uncertainty/refusal preserved."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "4dec26bc38fb9d8910790fb4ae4c0d9b0239921b7c5f124957dd8078f0709d70",
+        "finalIndependentReview": "independent-review/dalaran_routes-correction-review.json"
+      }
+    ],
+    "desolace_routes": [
+      {
+        "id": 1371,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Human",
+          "human"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Human/human describes the wooden humanoid figurine, not a living Human race identity. Gnome and Desolace are independently retained. Wooden figure is translated semantically.",
+        "englishSHA256": "42708eba55534568b21f883f67cbb6d99da48a5e69747ac8896f938b9f2c3267",
+        "reviewedMyanmarSHA256": "9050b242cf34b02613b764f984bb046e3d786245ea8760b9a3c03bb69abf734b",
+        "primaryHTMLSHA256": "ead5927b4ffdc63e6fbeedb80c993622c09d8dcf327082ec182620cbe236d58c",
+        "finalCandidateMyanmarSHA256": "9050b242cf34b02613b764f984bb046e3d786245ea8760b9a3c03bb69abf734b",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 5741,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Well in Well done is an ordinary praise adverb, not a named well or identity. Sceptre of Light and literal class marker are retained.",
+        "englishSHA256": "7c73953acc32b9fbf008d5a46017021590c52a1fa0f8bfa3e2804b7a80226f7b",
+        "reviewedMyanmarSHA256": "891f37eced57ee22a82e6e90481351b31c48656a7208fc1745696ba62b103653",
+        "primaryHTMLSHA256": "d128234eafbf4acdc810283498a91b3180da91220968f37d9cd875b0ce643cee",
+        "finalCandidateMyanmarSHA256": "891f37eced57ee22a82e6e90481351b31c48656a7208fc1745696ba62b103653",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 92754,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Clan in our clan and clanmates is generic organization reference, not a named Clan identity. Valley of Bones and Greater Shadow Protection Potions are retained.",
+        "englishSHA256": "dc9300532d7c313803fa47ec7103ceecf3d30f746f6f2c674abe4cc99980485e",
+        "reviewedMyanmarSHA256": "6eb469435a34dc424186157c4895ce4e07fde4d089854ee52b6b1e735ffe4caf",
+        "primaryHTMLSHA256": "748b751a8fb5cf645b8db66eea5a13083f94372c580e3273ae0d44025f567532",
+        "finalCandidateMyanmarSHA256": "6eb469435a34dc424186157c4895ce4e07fde4d089854ee52b6b1e735ffe4caf",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 92754,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Magram clan identifies Magram with a common noun classifier; Magram is retained/annotated and clan translated semantically. Desolace is independently retained.",
+        "englishSHA256": "2968466ea0bd6f8345c2a83593af7718f8cebe612d410844975853d07b181646",
+        "reviewedMyanmarSHA256": "3e1cd30f0e6d146041b8131bdcbbaf85c3a5b605703a592e7371ce0f5a829ba5",
+        "primaryHTMLSHA256": "748b751a8fb5cf645b8db66eea5a13083f94372c580e3273ae0d44025f567532",
+        "finalCandidateMyanmarSHA256": "3e1cd30f0e6d146041b8131bdcbbaf85c3a5b605703a592e7371ce0f5a829ba5",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 92755,
+        "field": "progress",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Our clan is ordinary anaphoric organization reference. Named Tears of Theradras and rank khan are independently retained/annotated.",
+        "englishSHA256": "4184a666a5bfd534bfc21b84d40be0dbcaa62182777af1e13a46adc096357720",
+        "reviewedMyanmarSHA256": "853bef55ac3de4ff671c63982f2498cb04e708d19449295795f05b24e277fae9",
+        "primaryHTMLSHA256": "de030ffe6006d43970caf2d1a32736b2a537bfaaf6bb30a9ce3014c98ab25ddc",
+        "finalCandidateMyanmarSHA256": "853bef55ac3de4ff671c63982f2498cb04e708d19449295795f05b24e277fae9",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 92755,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Mystics"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Our mystics is a generic profession/role description, not a named Mystics group. Actual named Gelkis Clan is retained whole/annotated. Disenchanting is the narrated magical process.",
+        "englishSHA256": "3bba104a6a45784f8893f860d631092dfc3ae805a64c8b4789c2cbf424283459",
+        "reviewedMyanmarSHA256": "6c6e98bf203a0015f2898067a002ceb0441d5f15f7a5bcb6b7e500c695ed5b31",
+        "primaryHTMLSHA256": "de030ffe6006d43970caf2d1a32736b2a537bfaaf6bb30a9ce3014c98ab25ddc",
+        "finalCandidateMyanmarSHA256": "6c6e98bf203a0015f2898067a002ceb0441d5f15f7a5bcb6b7e500c695ed5b31",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 92814,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Well",
+          "Enchanting",
+          "Keep"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "The whole concept of enchanting is unlinked lower-case conceptual process, rendered as imbuing magical energy; source does not present a named Enchanting profession label or linked spell. Well supplied and keep are ordinary adverb/verb uses. Halea and centaur identity remain independently annotated.",
+        "englishSHA256": "2ecb69203cee4f3d65f1647fd2a0ceef4b5aaddf253873abad2ba2996b8ac29c",
+        "reviewedMyanmarSHA256": "431db9af73ea9c376443c5f51b4e3d5b99468059e797b0f665d723ee0f67b8c6",
+        "primaryHTMLSHA256": "7cde32189f46dba133b1fc228a0cf48e95bd0631e2cf2a960d4c0528a4209b76",
+        "finalCandidateMyanmarSHA256": "431db9af73ea9c376443c5f51b4e3d5b99468059e797b0f665d723ee0f67b8c6",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 97265,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Hand"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Hand is an ordinary body part in shook a hand during the blood ritual, not a named Hand identity. Desolace, Shadowprey and soulstone are independently retained.",
+        "englishSHA256": "daaba99a23fbb5ca95fc890374e60e333c8b163c3d4997af7a7ee4055eda357f",
+        "reviewedMyanmarSHA256": "6d488b9a2749956d01f077ee8be428a6b9df2f820ce259cbb6f5ca8b7a7e163a",
+        "primaryHTMLSHA256": "46e82b120568e477d512e1905509715f6ba1a54058a9f596c1c5413fe9f92cb4",
+        "finalCandidateMyanmarSHA256": "6d488b9a2749956d01f077ee8be428a6b9df2f820ce259cbb6f5ca8b7a7e163a",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1361,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "The Barrens",
+          "Warrior",
+          "warrior",
+          "Mission"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Source narrative says the Barrens with lower-case article; retained Barrens plus maintained phonetic identifies it. Map UI labels The Barrens separately. Warrior is descriptive Horde soldier, and mission is an ordinary assignment. Horde, full Regthar, Desolace and Crossroads are retained.",
+        "englishSHA256": "6f89fe2f212cace4ba06eb6a2e58b9b58830902ad2d6d479f9a226850bcbf0ee",
+        "reviewedMyanmarSHA256": "cae8b977b954bd690906c1916ca0fcf68c9b7460d7a8c12923cbbfa0339027e8",
+        "primaryHTMLSHA256": "d0e9bb3160ff996bc54efdae811a7553c295cd42420e290266f06908b289fa6c",
+        "finalCandidateMyanmarSHA256": "cae8b977b954bd690906c1916ca0fcf68c9b7460d7a8c12923cbbfa0339027e8",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1361,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Mission"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Mission is an ordinary assignment reference, not a named Mission identity. Desolace and centaur independently retained.",
+        "englishSHA256": "6be43a82b29214c7a430b15ce06ffb89e30e9868f7fc75b630f50b35aab734a9",
+        "reviewedMyanmarSHA256": "8d606d29b225d0413b2ff94c117de1cc04821fe8c859929d5f9226f94c2bf424",
+        "primaryHTMLSHA256": "d0e9bb3160ff996bc54efdae811a7553c295cd42420e290266f06908b289fa6c",
+        "finalCandidateMyanmarSHA256": "8d606d29b225d0413b2ff94c117de1cc04821fe8c859929d5f9226f94c2bf424",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1362,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Kolkar Centaur",
+          "The Barrens"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Kolkar centaur is a clan plus race description, not a literal linked Kolkar Centaur target in this field; both Kolkar and centaur are retained/annotated separately. Source narrative the Barrens is retained Barrens, distinct from article-bearing map label The Barrens.",
+        "englishSHA256": "15e503e75d1e482b3cbada4b2b3088a1316522f13004c88fae47aead1928381d",
+        "reviewedMyanmarSHA256": "8fba1fc25c720ad8632254803e76927fc111ab5a1455f34cf29e6b3ad2483008",
+        "primaryHTMLSHA256": "5e6972b76eb1a19875cdc9611f3c5fdb4e31c898afbc2993415d42ae744439bf",
+        "finalCandidateMyanmarSHA256": "8fba1fc25c720ad8632254803e76927fc111ab5a1455f34cf29e6b3ad2483008",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1367,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "Alliance"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Alliance means the act of allying with Magram, not the Alliance player faction. Magram proper identity is retained; remaining title translated semantically.",
+        "englishSHA256": "c8fa431ebcc303e4750758d03ae896ac17c5e4d81e97d6bd2d21b64bb5d2fe07",
+        "reviewedMyanmarSHA256": "196579637e8a87a8b27579c52312f9308d143f4fa3cd568dc0565f45373e0928",
+        "primaryHTMLSHA256": "dca2fcce90babd59adf44fe17a0072c2fe42dafee9150d444d072456d200e196",
+        "finalCandidateMyanmarSHA256": "196579637e8a87a8b27579c52312f9308d143f4fa3cd568dc0565f45373e0928",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1368,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "Alliance"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Alliance means the act of allying with Gelkis, not the Alliance player faction. Gelkis proper identity is retained; remaining title translated semantically.",
+        "englishSHA256": "cc07f9b1b6065194e3fd767f88eec501c2ed0a3827d3bd9fc33787b49f73dc7f",
+        "reviewedMyanmarSHA256": "441e3c0b66b36447f06625b0546bf04bcc4d4f23ec2b41f747c273ddb696d3d7",
+        "primaryHTMLSHA256": "314162b737a9a055ed980bd68431bd78af275242778042084d305483881c4265",
+        "finalCandidateMyanmarSHA256": "441e3c0b66b36447f06625b0546bf04bcc4d4f23ec2b41f747c273ddb696d3d7",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1382,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "Alliance"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Strange Alliance is ordinary title meaning about a possible centaur alliance, not Alliance faction identity.",
+        "englishSHA256": "c723803243002869d423f108e2c40ff8945890a5fcaefe5d65ff2801a3ca8a4f",
+        "reviewedMyanmarSHA256": "19bf46e3e0b60e9a1a67c934c7eef072d0572e6c4885939d37626f85dd2d51c7",
+        "primaryHTMLSHA256": "9528246aa995130c85885cd69d2056a22c4e0acfe88627c67175a70b6bf6998e",
+        "finalCandidateMyanmarSHA256": "19bf46e3e0b60e9a1a67c934c7eef072d0572e6c4885939d37626f85dd2d51c7",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1382,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Alliance",
+          "Clan"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Alliance is an ordinary proposed agreement and clan is a generic classifier. Gelkis and Magram names and whole Uthek the Wise identity are independently retained.",
+        "englishSHA256": "17bb00d3292f51c03a895814c88ddb9bc34c405c6dc9605b1bde6d78d59da274",
+        "reviewedMyanmarSHA256": "7f340873b86217b29f3ba47925874825c65bea1f97d10be0f553834515466429",
+        "primaryHTMLSHA256": "9528246aa995130c85885cd69d2056a22c4e0acfe88627c67175a70b6bf6998e",
+        "finalCandidateMyanmarSHA256": "7f340873b86217b29f3ba47925874825c65bea1f97d10be0f553834515466429",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1382,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Hands is an ordinary body-part metaphor for Magram blood, not an identity. Gelkis/Magram are retained/annotated.",
+        "englishSHA256": "545822f547ddc65f0b8edc4b1ac85715838c90eb3cac7391996425bc0aaff892",
+        "reviewedMyanmarSHA256": "49a923ebf16c2205c5eff87ba2a9011264df3eb493864e57f24437c32307735b",
+        "primaryHTMLSHA256": "9528246aa995130c85885cd69d2056a22c4e0acfe88627c67175a70b6bf6998e",
+        "finalCandidateMyanmarSHA256": "49a923ebf16c2205c5eff87ba2a9011264df3eb493864e57f24437c32307735b",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 1385,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Alliance"
+        ],
+        "disposition": "No required identity correction",
+        "reason": "Alliance is ordinary agreement with Magram, not Alliance player faction. Magram/Gelkis, Magram Village, Warug and Desolace are independently retained.",
+        "englishSHA256": "3799a779d51156241f4da5b6649b571057e594d072d1435d6e63194d1c13a75d",
+        "reviewedMyanmarSHA256": "92c2a39f05af05d8fa0f5df7b17251b1a603a37e0c18be5b4f01f0ceda351c4d",
+        "primaryHTMLSHA256": "1d63eb2205c0dcdcce03821bdc270fb89f8fd83bf451438e46fd1244b8d4e0d7",
+        "finalCandidateMyanmarSHA256": "92c2a39f05af05d8fa0f5df7b17251b1a603a37e0c18be5b4f01f0ceda351c4d",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      }
+    ]
+  },
+  "requiredCorrections": [
+    {
+      "id": 675,
+      "field": "complete",
+      "englishSHA256": "1e6f19b63adac0e103c56dc80396fb6d354928fd9c0a4a54a8526797f98a589f",
+      "authorMyanmarSHA256": "21245a01b330a053308c17af5c93058630a26eab248b03bc710e45736259b2d9",
+      "finalMyanmarSHA256": "0ce8f58b187253d5650184748ee95a49adf2fb71251878795e611a4e79a96bae"
+    }
+  ],
+  "claim": "Source-aware independent dispositions, not blanket dictionary forcing; soundgeneric/shortened/anaphoricwordingretained."
+}

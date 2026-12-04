@@ -1,0 +1,3250 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T06:54:21.815715+00:00",
+  "partition": "desolace_routes",
+  "questIDs": 18,
+  "fieldSlots": 90,
+  "sourcedFields": 87,
+  "enabledFields": 87,
+  "unavailableFields": [
+    [
+      1361,
+      "progress"
+    ],
+    [
+      1362,
+      "progress"
+    ],
+    [
+      97265,
+      "progress"
+    ]
+  ],
+  "formalHolds": 0,
+  "frozenManifestSHA256": "9c22f7c3aa36d6aa6d9249f1e7b153fae96a458c50d6566ba16cf8f4969efb4d",
+  "frozenBefore": {
+    "1361-sixty.html": "01be1ff1a07fc16f7580fbf9ad7b1e79cf98b0dcd119ffea37892976f1fafaec",
+    "1361-wowhead.html": "d0e9bb3160ff996bc54efdae811a7553c295cd42420e290266f06908b289fa6c",
+    "1362-sixty.html": "6be1e80029f5fb1f223c9754b6e98f790a276431c3086e9f8f2f3b89ddc88f12",
+    "1362-wowhead.html": "5e6972b76eb1a19875cdc9611f3c5fdb4e31c898afbc2993415d42ae744439bf",
+    "1367-sixty.html": "e99d32a4a76535bef3235072b8c5e5ba4459f9631f558d1c595cdbcd329c1e51",
+    "1367-wowhead.html": "dca2fcce90babd59adf44fe17a0072c2fe42dafee9150d444d072456d200e196",
+    "1368-sixty.html": "20c52b4cec5936123daa0bce8804c3d0de5b93d68c02515056aca87b6f0e1944",
+    "1368-wowhead.html": "314162b737a9a055ed980bd68431bd78af275242778042084d305483881c4265",
+    "1369-sixty.html": "f4eb2b93adbd247d311e384a0258fd48f95f61e88853205b1f05cc58dc54f6eb",
+    "1369-wowhead.html": "ce73fcc445cf7d4b9af25d3c204dd6541a4a17ead7173fc7f697405695cf4a38",
+    "1370-sixty.html": "4c0f2e3a910c5263e3178a240729ed53878cd827c31dc8eff896026edc0c9e1f",
+    "1370-wowhead.html": "b24dba78e7a861c78c7e8aeed131f27e33490e2ae11faf11347cb63196f07df3",
+    "1371-wowhead.html": "ead5927b4ffdc63e6fbeedb80c993622c09d8dcf327082ec182620cbe236d58c",
+    "1382-sixty.html": "e502af2f0952464e79da026c07671ce9f01bda507fb6b7ee826743eb14eab291",
+    "1382-wowhead.html": "9528246aa995130c85885cd69d2056a22c4e0acfe88627c67175a70b6bf6998e",
+    "1384-sixty.html": "e3f7425e4b9d0a2917e518e70d667ee9a3bdafc81a2a9780b0374e07f53abc05",
+    "1384-wowhead.html": "3e3366a1d1c4f1e0998cdc11123303987e47cc16c45e29217e96cc44e743ce6f",
+    "1385-sixty.html": "a7660b6f0c7944ec69abfa9b18365cef028b69e55f2c5c301e07f9d3b8940877",
+    "1385-wowhead.html": "1d63eb2205c0dcdcce03821bdc270fb89f8fd83bf451438e46fd1244b8d4e0d7",
+    "1386-sixty.html": "a7db4f385b8c2b93b156353ced981bef331e26c2f12aa67d3162dd465edb905e",
+    "1386-wowhead.html": "1a4759d33562d2abaf8e1def8947de5f6824f05a1753d14871f0ae745fb62121",
+    "5741-sixty.html": "5cbfda675771fa95af6c1e1d8d0c762c725e6a6cfd25619aac01baf3419f8e7f",
+    "5741-wowhead.html": "d128234eafbf4acdc810283498a91b3180da91220968f37d9cd875b0ce643cee",
+    "92754-sixty.html": "4580ed9e4ed6904abd5371c16cd5bf0defcd6e2fef27efa0d682782b8abee9e0",
+    "92754-wowhead.html": "748b751a8fb5cf645b8db66eea5a13083f94372c580e3273ae0d44025f567532",
+    "92755-sixty.html": "549127612315ed1ae57515721f09884852877a50823848c8c0955fd3ac97cd03",
+    "92755-wowhead.html": "de030ffe6006d43970caf2d1a32736b2a537bfaaf6bb30a9ce3014c98ab25ddc",
+    "92814-sixty.html": "dc95aa2957a2957deb67f3180e598ec62b5957e1ecdf0542b234ca60c0bd9d80",
+    "92814-wowhead.html": "7cde32189f46dba133b1fc228a0cf48e95bd0631e2cf2a960d4c0528a4209b76",
+    "92817-sixty.html": "d54c7dc5c6c32165a91d32570f43eb03d0f1451738c1be48691d3968b0810fcf",
+    "92817-wowhead.html": "ab871709badaaf1dd8d64948e238153f2c9066eedff25224407097f565f7f914",
+    "92818-sixty.html": "ad664862b25179c039d3c40ba783a7ec1345b92baff1c1844c4e7b398bf05737",
+    "92818-wowhead.html": "9f083bb768450cf001eb310f556e9f1e4a475c8ca4ae183704f928a3238d9645",
+    "97265-sixty.html": "9df564983155c27b81dc8440b151cf308a56fe26e74be7c8c2bbe502c6743cd6",
+    "97265-wowhead.html": "46e82b120568e477d512e1905509715f6ba1a54058a9f596c1c5413fe9f92cb4",
+    "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "assemble_author.py": "30efc2a8f894f766687b543650b5cdd0c86313ee5b96467cab620b8d292d57d5",
+    "author-summary.json": "1798c1f3297def80d39e6aede1e4a9dfa05ae8b97c47fa36f9a4db13b02ade23",
+    "author-validation.json": "5fd3a81945daef261529350cc7b862da38df67c37af38fbaa526e2607e417b81",
+    "check_semantics.py": "75e3b76d534b2d8eea0fc0d41ecb91e391bd7b3273825e6f43bc972a4150c101",
+    "comparison-provenance.json": "d26a5980ba60ae7edf96179f86040504425930229c219f5680a317a119ce81d4",
+    "contract-spec-2.json": "df47b4e7619701ebf71bb9520dcf49730009d42405006e9bf94d4354340edbf4",
+    "contract-spec.json": "5c0a3dd2959017b8df1f49bad5687e7c6d3477305d3e804439ef0074bb727449",
+    "deepl-01-index.json": "8ca049b6edb1468b69d5239aead41f8c034bb810635bb9560205ced15d4da97f",
+    "deepl-01-request.json": "657354690b68750e05418308d37fb414fd32aad0538470bca2fa5a13d01c21d8",
+    "deepl-01-response.json": "060d9b39776f932abafde6841ac2540ac3d69d46299a486cdd21b61061c00ff3",
+    "deepl-02-index.json": "42c6a601c74253105f43bd5be49cc3af7e4248dd940e64a8408a7a3f26c2a008",
+    "deepl-02-request.json": "ba4830836322aaffca114f3472b5ad5244f3c500ce413f94735a4df71e170e6f",
+    "deepl-02-response.json": "a23c510e8caa2dfc192da1e380368bf2dc3a898b9c10e657ebc9f3d12ae60c09",
+    "deepl-03-index.json": "ec1cdcf6f335254438a2bbd8d667456708aa6d1c17ef31095c469e3f5e9d11a5",
+    "deepl-03-request.json": "aadab8107a5f517ec3827f67ceba17bce9954171677cc476979a56ba9e663fed",
+    "deepl-03-response.json": "8d161afad6f4bc32c61a36660bc91a32b5380d71e7af6dc8bd2b1c0c12543a07",
+    "deepl-04-index.json": "be91bde010a24f2741033f5e8026ef5e00e538583ea376298af1e282af9aff67",
+    "deepl-04-request.json": "da5e3a00569196ca940950b05c760721bbe561feda514729dc8c94d0299f066e",
+    "deepl-04-response.json": "85f4881f0f50f69dab4108ece2c5b55817ad2c5119fa77cc11405073c561fd46",
+    "edited.json": "0f791da1cc8e2382b30d54bfca219974ce258202e4e47203cd938b33eeab69d8",
+    "editorial-input-2.json": "03a93e67fa30b2579bf9057dcae4ccd95dc0e7614b8944b9bc3e0d6351b5c6ae",
+    "editorial-input.json": "19f30a60d48c36e50e34f3c1b9f4d1a5c979f4d800fb5104b05defe4fe00945b",
+    "english-myanmar-review.html": "beb72c19f3a9ec320098c517535aa239cb88f9dd843d9dd725576f09d341d337",
+    "english-sources.json": "0c861c5beef81e9fa99518dd0139634c7509f60d1f48343c22ade9e006bd451b",
+    "fetched.json": "35eca95938675d14e4a447ecd1480967577987d2cfa72df5b9a69135e35e51f0",
+    "finalize_author.py": "d37de5137bd426886cacb6352cdbda186ff697eadf109c9f2a12aff2b57e90d5",
+    "held-fields.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "identity-contracts.json": "fe1bbe87908bdd8f9d7c03aeab2fc21c75406d136ce1db01c6aafde9a8b09d24",
+    "linguistic-lint.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "maintained-identity-screen.json": "721cd5ca14a81c624522193558df485d1ecc7a7b36788d12fb3414748f638e15",
+    "new-pronunciation-proposals-2.json": "c3e59eec603d85e155093f10ad903990d37532897f24ab573fbd77d51923b2d4",
+    "new-pronunciation-proposals.json": "f822e641bb99d021650e340704439595e4c8c98c0ca4a54372ca5f9fff21bcf8",
+    "paragraph-marker-checks.json": "045fc309fe0446559091f84227f2e39357ef11d40e49e17555868e6d6239d345",
+    "pronunciations.json": "bd56d6ffa146c8a2911f8cb043394b6f653ca39af978979f58a27ddc5d9380ab",
+    "raw-source-proof-audit-desolace_routes.json": "94ed191ecff9c2550b571aaef52af993f6ca00f1b061ea449e3f0a58ae3f5c7e",
+    "review-audit.json": "c7495d4344ffdcab2ffd7fdaf40883e6b5c295a37b36e84a8639bc2d58cbf2be",
+    "review-groups.json": "c1aa5dcf535d9e94bde5fec4d24cd9452440f3648066632d4ceef42da9fa958a",
+    "semantic-contracts.json": "a528a55b551de7c6bdcdabb3f9f702fe29a57ad45fc3aba319bfaf278e42f788",
+    "semantic-controls-receipt.json": "34d01b7f8282b0577afd307e44e27e26f39a2587e6207fb36a02ee255398e9e4",
+    "semantic-notes.json": "a8754035bf5d299ee18ec52d44a5101d90b8688625bd40dc764e1e624d751431",
+    "source-boundaries.json": "0b3d74eb44d350711f05fff3d875d7fbe301f8ea6e85c856f584b773d8549022",
+    "source-sanity.json": "8bca1299da8e3a9f8cebae7da805c1e9a39efbfcfd22e04a45ca90230500c044"
+  },
+  "frozenAfter": {
+    "1361-sixty.html": "01be1ff1a07fc16f7580fbf9ad7b1e79cf98b0dcd119ffea37892976f1fafaec",
+    "1361-wowhead.html": "d0e9bb3160ff996bc54efdae811a7553c295cd42420e290266f06908b289fa6c",
+    "1362-sixty.html": "6be1e80029f5fb1f223c9754b6e98f790a276431c3086e9f8f2f3b89ddc88f12",
+    "1362-wowhead.html": "5e6972b76eb1a19875cdc9611f3c5fdb4e31c898afbc2993415d42ae744439bf",
+    "1367-sixty.html": "e99d32a4a76535bef3235072b8c5e5ba4459f9631f558d1c595cdbcd329c1e51",
+    "1367-wowhead.html": "dca2fcce90babd59adf44fe17a0072c2fe42dafee9150d444d072456d200e196",
+    "1368-sixty.html": "20c52b4cec5936123daa0bce8804c3d0de5b93d68c02515056aca87b6f0e1944",
+    "1368-wowhead.html": "314162b737a9a055ed980bd68431bd78af275242778042084d305483881c4265",
+    "1369-sixty.html": "f4eb2b93adbd247d311e384a0258fd48f95f61e88853205b1f05cc58dc54f6eb",
+    "1369-wowhead.html": "ce73fcc445cf7d4b9af25d3c204dd6541a4a17ead7173fc7f697405695cf4a38",
+    "1370-sixty.html": "4c0f2e3a910c5263e3178a240729ed53878cd827c31dc8eff896026edc0c9e1f",
+    "1370-wowhead.html": "b24dba78e7a861c78c7e8aeed131f27e33490e2ae11faf11347cb63196f07df3",
+    "1371-wowhead.html": "ead5927b4ffdc63e6fbeedb80c993622c09d8dcf327082ec182620cbe236d58c",
+    "1382-sixty.html": "e502af2f0952464e79da026c07671ce9f01bda507fb6b7ee826743eb14eab291",
+    "1382-wowhead.html": "9528246aa995130c85885cd69d2056a22c4e0acfe88627c67175a70b6bf6998e",
+    "1384-sixty.html": "e3f7425e4b9d0a2917e518e70d667ee9a3bdafc81a2a9780b0374e07f53abc05",
+    "1384-wowhead.html": "3e3366a1d1c4f1e0998cdc11123303987e47cc16c45e29217e96cc44e743ce6f",
+    "1385-sixty.html": "a7660b6f0c7944ec69abfa9b18365cef028b69e55f2c5c301e07f9d3b8940877",
+    "1385-wowhead.html": "1d63eb2205c0dcdcce03821bdc270fb89f8fd83bf451438e46fd1244b8d4e0d7",
+    "1386-sixty.html": "a7db4f385b8c2b93b156353ced981bef331e26c2f12aa67d3162dd465edb905e",
+    "1386-wowhead.html": "1a4759d33562d2abaf8e1def8947de5f6824f05a1753d14871f0ae745fb62121",
+    "5741-sixty.html": "5cbfda675771fa95af6c1e1d8d0c762c725e6a6cfd25619aac01baf3419f8e7f",
+    "5741-wowhead.html": "d128234eafbf4acdc810283498a91b3180da91220968f37d9cd875b0ce643cee",
+    "92754-sixty.html": "4580ed9e4ed6904abd5371c16cd5bf0defcd6e2fef27efa0d682782b8abee9e0",
+    "92754-wowhead.html": "748b751a8fb5cf645b8db66eea5a13083f94372c580e3273ae0d44025f567532",
+    "92755-sixty.html": "549127612315ed1ae57515721f09884852877a50823848c8c0955fd3ac97cd03",
+    "92755-wowhead.html": "de030ffe6006d43970caf2d1a32736b2a537bfaaf6bb30a9ce3014c98ab25ddc",
+    "92814-sixty.html": "dc95aa2957a2957deb67f3180e598ec62b5957e1ecdf0542b234ca60c0bd9d80",
+    "92814-wowhead.html": "7cde32189f46dba133b1fc228a0cf48e95bd0631e2cf2a960d4c0528a4209b76",
+    "92817-sixty.html": "d54c7dc5c6c32165a91d32570f43eb03d0f1451738c1be48691d3968b0810fcf",
+    "92817-wowhead.html": "ab871709badaaf1dd8d64948e238153f2c9066eedff25224407097f565f7f914",
+    "92818-sixty.html": "ad664862b25179c039d3c40ba783a7ec1345b92baff1c1844c4e7b398bf05737",
+    "92818-wowhead.html": "9f083bb768450cf001eb310f556e9f1e4a475c8ca4ae183704f928a3238d9645",
+    "97265-sixty.html": "9df564983155c27b81dc8440b151cf308a56fe26e74be7c8c2bbe502c6743cd6",
+    "97265-wowhead.html": "46e82b120568e477d512e1905509715f6ba1a54058a9f596c1c5413fe9f92cb4",
+    "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "assemble_author.py": "30efc2a8f894f766687b543650b5cdd0c86313ee5b96467cab620b8d292d57d5",
+    "author-summary.json": "1798c1f3297def80d39e6aede1e4a9dfa05ae8b97c47fa36f9a4db13b02ade23",
+    "author-validation.json": "5fd3a81945daef261529350cc7b862da38df67c37af38fbaa526e2607e417b81",
+    "check_semantics.py": "75e3b76d534b2d8eea0fc0d41ecb91e391bd7b3273825e6f43bc972a4150c101",
+    "comparison-provenance.json": "d26a5980ba60ae7edf96179f86040504425930229c219f5680a317a119ce81d4",
+    "contract-spec-2.json": "df47b4e7619701ebf71bb9520dcf49730009d42405006e9bf94d4354340edbf4",
+    "contract-spec.json": "5c0a3dd2959017b8df1f49bad5687e7c6d3477305d3e804439ef0074bb727449",
+    "deepl-01-index.json": "8ca049b6edb1468b69d5239aead41f8c034bb810635bb9560205ced15d4da97f",
+    "deepl-01-request.json": "657354690b68750e05418308d37fb414fd32aad0538470bca2fa5a13d01c21d8",
+    "deepl-01-response.json": "060d9b39776f932abafde6841ac2540ac3d69d46299a486cdd21b61061c00ff3",
+    "deepl-02-index.json": "42c6a601c74253105f43bd5be49cc3af7e4248dd940e64a8408a7a3f26c2a008",
+    "deepl-02-request.json": "ba4830836322aaffca114f3472b5ad5244f3c500ce413f94735a4df71e170e6f",
+    "deepl-02-response.json": "a23c510e8caa2dfc192da1e380368bf2dc3a898b9c10e657ebc9f3d12ae60c09",
+    "deepl-03-index.json": "ec1cdcf6f335254438a2bbd8d667456708aa6d1c17ef31095c469e3f5e9d11a5",
+    "deepl-03-request.json": "aadab8107a5f517ec3827f67ceba17bce9954171677cc476979a56ba9e663fed",
+    "deepl-03-response.json": "8d161afad6f4bc32c61a36660bc91a32b5380d71e7af6dc8bd2b1c0c12543a07",
+    "deepl-04-index.json": "be91bde010a24f2741033f5e8026ef5e00e538583ea376298af1e282af9aff67",
+    "deepl-04-request.json": "da5e3a00569196ca940950b05c760721bbe561feda514729dc8c94d0299f066e",
+    "deepl-04-response.json": "85f4881f0f50f69dab4108ece2c5b55817ad2c5119fa77cc11405073c561fd46",
+    "edited.json": "0f791da1cc8e2382b30d54bfca219974ce258202e4e47203cd938b33eeab69d8",
+    "editorial-input-2.json": "03a93e67fa30b2579bf9057dcae4ccd95dc0e7614b8944b9bc3e0d6351b5c6ae",
+    "editorial-input.json": "19f30a60d48c36e50e34f3c1b9f4d1a5c979f4d800fb5104b05defe4fe00945b",
+    "english-myanmar-review.html": "beb72c19f3a9ec320098c517535aa239cb88f9dd843d9dd725576f09d341d337",
+    "english-sources.json": "0c861c5beef81e9fa99518dd0139634c7509f60d1f48343c22ade9e006bd451b",
+    "fetched.json": "35eca95938675d14e4a447ecd1480967577987d2cfa72df5b9a69135e35e51f0",
+    "finalize_author.py": "d37de5137bd426886cacb6352cdbda186ff697eadf109c9f2a12aff2b57e90d5",
+    "held-fields.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "identity-contracts.json": "fe1bbe87908bdd8f9d7c03aeab2fc21c75406d136ce1db01c6aafde9a8b09d24",
+    "linguistic-lint.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "maintained-identity-screen.json": "721cd5ca14a81c624522193558df485d1ecc7a7b36788d12fb3414748f638e15",
+    "new-pronunciation-proposals-2.json": "c3e59eec603d85e155093f10ad903990d37532897f24ab573fbd77d51923b2d4",
+    "new-pronunciation-proposals.json": "f822e641bb99d021650e340704439595e4c8c98c0ca4a54372ca5f9fff21bcf8",
+    "paragraph-marker-checks.json": "045fc309fe0446559091f84227f2e39357ef11d40e49e17555868e6d6239d345",
+    "pronunciations.json": "bd56d6ffa146c8a2911f8cb043394b6f653ca39af978979f58a27ddc5d9380ab",
+    "raw-source-proof-audit-desolace_routes.json": "94ed191ecff9c2550b571aaef52af993f6ca00f1b061ea449e3f0a58ae3f5c7e",
+    "review-audit.json": "c7495d4344ffdcab2ffd7fdaf40883e6b5c295a37b36e84a8639bc2d58cbf2be",
+    "review-groups.json": "c1aa5dcf535d9e94bde5fec4d24cd9452440f3648066632d4ceef42da9fa958a",
+    "semantic-contracts.json": "a528a55b551de7c6bdcdabb3f9f702fe29a57ad45fc3aba319bfaf278e42f788",
+    "semantic-controls-receipt.json": "34d01b7f8282b0577afd307e44e27e26f39a2587e6207fb36a02ee255398e9e4",
+    "semantic-notes.json": "a8754035bf5d299ee18ec52d44a5101d90b8688625bd40dc764e1e624d751431",
+    "source-boundaries.json": "0b3d74eb44d350711f05fff3d875d7fbe301f8ea6e85c856f584b773d8549022",
+    "source-sanity.json": "8bca1299da8e3a9f8cebae7da805c1e9a39efbfcfd22e04a45ca90230500c044"
+  },
+  "upstreamReference": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.1.4",
+    "commit": "bbc2f57fa04215a2c852b2e74c7428011e6cb6d5",
+    "checkedAt": "2026-12-04T06:27:24.731814+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.1.4",
+    "publishedAtUTC": "2026-11-29T03:12:33Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.1.4/UA_Forever-1.1.4.zip",
+    "assetSHA256": "dd6ebe3d655b1e10d942a3db32746cab19cc414192176799c20d35b140ee500f",
+    "catalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2"
+  },
+  "upstreamPackageSHA256": "dd6ebe3d655b1e10d942a3db32746cab19cc414192176799c20d35b140ee500f",
+  "upstreamCatalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2",
+  "changesSince1_1_2": {
+    "addedQuestIDs": [],
+    "removedQuestIDs": [],
+    "changedQuestRecords": []
+  },
+  "scopedVerifierSourceSHA256": "6343ed47235e93b13393058d2ecd3e908366af117c00db57426196ffc7ad0199",
+  "scopedVerifierOnlyModification": "Final report write destination redirected to independent-review/desolace_routes-review-raw.json; all validation logic unchanged",
+  "scopedVerifierReceiptSHA256": "08ad45f83180601ede3d2328e42ad032ea44a597bef748c99998953f70316392",
+  "sourceRecords": [
+    {
+      "id": 1361,
+      "primaryHTMLSHA256": "d0e9bb3160ff996bc54efdae811a7553c295cd42420e290266f06908b289fa6c",
+      "secondaryHTMLSHA256": "01be1ff1a07fc16f7580fbf9ad7b1e79cf98b0dcd119ffea37892976f1fafaec",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1361,
+        "level": 32,
+        "name": "Regthar Deathgate",
+        "reprewards": [
+          [
+            76,
+            25
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 640,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Regthar Deathgate",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Regthar Deathgate",
+        "4": 30,
+        "5": 32,
+        "6": 8589934770,
+        "17": 405,
+        "22": 1362,
+        "23": 8,
+        "27": 1362,
+        "p": 33554566
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "9f2d69a481cb533d7a6edf649bb5c5af0d5fe6d8583646f7b326690ea80483c3",
+          "reviewedMyanmarSHA256": "9156f9d214c047190411b1cc8ffbd0638e226eed689e48ff09203fd92ee1a90f",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "6f89fe2f212cace4ba06eb6a2e58b9b58830902ad2d6d479f9a226850bcbf0ee",
+          "reviewedMyanmarSHA256": "cae8b977b954bd690906c1916ca0fcf68c9b7460d7a8c12923cbbfa0339027e8",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "7f0f1e80605a40c032d7bea3fd517ebae6cf28558f289e84497fa5f630cb5935",
+          "reviewedMyanmarSHA256": "b1f67e82a871776242fb958fb9fd755c4d8e610efc57a5bd667482afc4030bf9",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": null,
+          "reviewedMyanmarSHA256": null,
+          "sourcePresent": false,
+          "paragraphs": 0,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "6be43a82b29214c7a430b15ce06ffb89e30e9868f7fc75b630f50b35aab734a9",
+          "reviewedMyanmarSHA256": "8d606d29b225d0413b2ff94c117de1cc04821fe8c859929d5f9226f94c2bf424",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [],
+      "secondaryParsed": {
+        "title": "Regthar Deathgate",
+        "objective": "Speak with Regthar Deathgate.",
+        "detail": "A warrior of the Horde, Regthar Deathgate, is recruiting agents for a mission into the land of Desolace.  Speak with him if you wish to volunteer.  He is stationed in the Barrens, in a series of bunkers west of the Crossroads.\n\nAnd sharpen your weapons.  Desolace is a place torn by war.",
+        "progress": null,
+        "complete": "Yes, I am recruiting. This mission leads into Desolace, against the centaur there. I will be brief so that you may quickly begin."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Speak with <a href=\"/forever/npc=3389/regthar-deathgate\">Regthar Deathgate</a>.<script type=\"application/json\" id=\"data.mapper.objectiveTerms\">{\"ox\":\"This quest has objectives in $$.\",\"sx\":\"This quest starts in $$.\",\"ex\":\"This quest ends in $$.\",\"sex\":\"This quest starts and ends in $$.\",\"osx\":\"This quest has objectives and starts in $$.\",\"oex\":\"This quest has objectives and ends in $$.\",\"osx_ey\":\"This quest has objectives and starts in $$ and ends in $$.\",\"oex_sy\":\"This quest has objectives and ends in $$ and starts in $$.\",\"sx_ey\":\"This quest starts in $$ and ends in $$.\",\"ox_sy\":\"This quest starts in $$ and has objectives in $$.\",\"ox_ey\":\"This quest has objectives in $$ and ends in $$.\",\"ox_sey\":\"This quest starts and ends in $$ and has objectives in $$.\",\"ox_sy_ez\":\"This quest starts in $$, has objectives in $$ and ends in $$.\"}</script><div id=\"lksjdowlha\"></div>\n<div id=\"fweiuasf\"></div>\n<div style=\"clear: left\"></div>\n\n<script type=\"text/javascript\">//<![CDATA[\nvar g_mapperData = {};\nvar myMapper = new Mapper({\"parent\":\"fweiuasf\",\"objectives\":{\"267\":{\"zone\":\"Hillsbrad Foothills\",\"mappable\":1,\"levels\":[[{\"type\":1,\"point\":\"start\",\"name\":\"Krusk\",\"coord\":[63.2,20.6],\"coords\":[[63.2,20.6]],\"id\":2229,\"reactalliance\":-1,\"reacthorde\":1}]]},\"1637\":{\"zone\":\"Orgrimmar\",\"mappable\":1,\"levels\":[[{\"type\":1,\"point\":\"start\",\"name\":\"Nazgrel\",\"coord\":[32.4,36],\"coords\":[[32.4,36],[32.4,36.6],[32.6,36],[32.6,36.6]],\"id\":3230,\"reactalliance\":-1,\"reacthorde\":1},{\"type\":1,\"point\":\"start\",\"name\":\"Belgrom Rockmaul\",\"coord\":[75,34.2],\"coords\":[[75,34.2],[75.4,33.4],[75.6,33.4],[75.6,33.6]],\"id\":4485,\"reactalliance\":0,\"reacthorde\":1}]]},\"17\":{\"zone\":\"The Barrens\",\"mappable\":1,\"levels\":[[{\"type\":1,\"point\":\"end\",\"name\":\"Regthar Deathgate\",\"coord\":[45.4,28.4],\"coords\":[[45.4,28.4]],\"id\":3389,\"reactalliance\":-1,\"reacthorde\":1}]]}},\"zoneparent\":\"lksjdowlha\",\"zones\":[[1637,2],[267,1],[17,1]],\"missing\":0});\n//]]></script>\n",
+          "sha256": "57817a4238935a058d73e5b652d84f3a5d4c803af41fcd9a2c67f4c50523dff0"
+        },
+        "detail": {
+          "html": "A warrior of the Horde, <a href=\"/forever/npc=3389/regthar-deathgate\">Regthar Deathgate</a>, is recruiting agents for a mission into the land of <a href=\"/forever/zone=405/desolace\">Desolace</a>.  Speak with him if you wish to volunteer.  He is stationed in the Barrens, in a series of bunkers west of the Crossroads.<br /><br />And sharpen your weapons.  <a href=\"/forever/zone=405/desolace\">Desolace</a> is a place torn by war.",
+          "sha256": "cecb03f91e04b166d7bd4524096ece2862bb699ac83883e5f2ece5c83dfb1c85"
+        },
+        "progress": {
+          "html": null,
+          "sha256": null
+        },
+        "complete": {
+          "html": "Yes, I am recruiting. &nbsp;This mission leads into <a href=\"/forever/zone=405/desolace\">Desolace</a>, against the centaur there. &nbsp;I will be brief so that you may quickly begin.",
+          "sha256": "f11e581deaa39cfd5e939f2dbaa80fd7dbb895330163282bbdf61d0e9b5623d8"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Реґтар Згубобрама",
+          "detail": "Воїн Орди, Реґтар Згубобрама, вербує агентів для завдання на землях Спустошища. Поговори з ним, якщо хочеш долучитися. Знайти Реґтара можна в Степах, в одному з бункерів на захід від Перехрестя.\n\nІ підготуй зброю. Спустошище — це небезпечне місце, в якому постійно іде війна.",
+          "objective": "Поговоріть з Реґтаром Згубобрамою.",
+          "progress": null,
+          "complete": "Так, я шукаю добровольців, які готові відправитися в Спустошище та воювати проти місцевих кентаврів. Щоб ти {стать:міг:могла} розпочати за роботу, я швиденько введу тебе в курс справи.",
+          "en": "Regthar Deathgate",
+          "faction": "Horde"
+        }
+      ]
+    },
+    {
+      "id": 1362,
+      "primaryHTMLSHA256": "5e6972b76eb1a19875cdc9611f3c5fdb4e31c898afbc2993415d42ae744439bf",
+      "secondaryHTMLSHA256": "6be1e80029f5fb1f223c9754b6e98f790a276431c3086e9f8f2f3b89ddc88f12",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1362,
+        "level": 32,
+        "name": "The Kolkar of Desolace",
+        "reprewards": [
+          [
+            76,
+            25
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 640,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "The Kolkar of Desolace",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "The Kolkar of Desolace",
+        "4": 30,
+        "5": 32,
+        "6": 8589934770,
+        "17": 405,
+        "23": 8,
+        "27": 1365,
+        "p": 167772294
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "9932ba0268f1f33a7b904c99d4a968f49787e88d61412a43c0780bb9565bfad1",
+          "reviewedMyanmarSHA256": "7f8db9818bb5db757d8692625681d18558868fc74ad278913f320b92494c7555",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "15e503e75d1e482b3cbada4b2b3088a1316522f13004c88fae47aead1928381d",
+          "reviewedMyanmarSHA256": "8fba1fc25c720ad8632254803e76927fc111ab5a1455f34cf29e6b3ad2483008",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "1877a519fd8ba54b06d66199afe1823646f4bf705c92baac54939b035742003c",
+          "reviewedMyanmarSHA256": "80f867a5d73d823955b3c2415664a2f159bb739e1c8bdab482377e1072795bc3",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": null,
+          "reviewedMyanmarSHA256": null,
+          "sourcePresent": false,
+          "paragraphs": 0,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "b301274ec2ddb305a2debb05e90c4bbf5377f9aea2b64638d21f220593e55604",
+          "reviewedMyanmarSHA256": "8056795c72adff4f4f3a10f3396629d20dd9c916edc54e4ac2cf7b8bd74c1209",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [],
+      "secondaryParsed": {
+        "title": "The Kolkar of Desolace",
+        "objective": "Speak with Felgur Twocuts at Ghost Walker Post in Desolace.",
+        "detail": "The Kolkar centaur live in Desolace, and their forces have spread into the Barrens.  This is a known fact and we have Horde agents dealing with them here.\n\nBut as long as the centaur are strong in Desolace, they will always pose a threat.  It is time we rid ourselves of that threat.\n\nSpeak with Felgur Twocuts at Ghost Walker Post in Desolace.  He was sent to gather intelligence on the centaur.  He will know how to best deal with the Kolkar of Desolace.",
+        "progress": null,
+        "complete": "You are here on orders from Regthar? Then you are here to deal with the centaur. Good.\n\nI hope you're rested. I don't know how our campaign against the centaur will end, but I know the struggle will be long.\n\nHave a seat, and listen."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Speak with <a href=\"/forever/npc=5395/felgur-twocuts\">Felgur Twocuts</a> at Ghost Walker Post in <a href=\"/forever/zone=405/desolace\">Desolace</a>.<script type=\"application/json\" id=\"data.mapper.objectiveTerms\">{\"ox\":\"This quest has objectives in $$.\",\"sx\":\"This quest starts in $$.\",\"ex\":\"This quest ends in $$.\",\"sex\":\"This quest starts and ends in $$.\",\"osx\":\"This quest has objectives and starts in $$.\",\"oex\":\"This quest has objectives and ends in $$.\",\"osx_ey\":\"This quest has objectives and starts in $$ and ends in $$.\",\"oex_sy\":\"This quest has objectives and ends in $$ and starts in $$.\",\"sx_ey\":\"This quest starts in $$ and ends in $$.\",\"ox_sy\":\"This quest starts in $$ and has objectives in $$.\",\"ox_ey\":\"This quest has objectives in $$ and ends in $$.\",\"ox_sey\":\"This quest starts and ends in $$ and has objectives in $$.\",\"ox_sy_ez\":\"This quest starts in $$, has objectives in $$ and ends in $$.\"}</script><div id=\"lksjdowlha\"></div>\n<div id=\"fweiuasf\"></div>\n<div style=\"clear: left\"></div>\n\n<script type=\"text/javascript\">//<![CDATA[\nvar g_mapperData = {};\nvar myMapper = new Mapper({\"parent\":\"fweiuasf\",\"objectives\":{\"17\":{\"zone\":\"The Barrens\",\"mappable\":1,\"levels\":[[{\"type\":1,\"point\":\"start\",\"name\":\"Regthar Deathgate\",\"coord\":[45.4,28.4],\"coords\":[[45.4,28.4]],\"id\":3389,\"reactalliance\":-1,\"reacthorde\":1}]]},\"405\":{\"zone\":\"Desolace\",\"mappable\":1,\"levels\":[[{\"type\":1,\"point\":\"end\",\"name\":\"Felgur Twocuts\",\"coord\":[56.2,59.4],\"coords\":[[56.2,59.4],[56.2,59.6]],\"id\":5395,\"reactalliance\":0,\"reacthorde\":1}]]}},\"zoneparent\":\"lksjdowlha\",\"zones\":[[17,1],[405,1]],\"missing\":0});\n//]]></script>\n",
+          "sha256": "f58bd8902a025c3adeedd2c96b7b81aad79cf67567e2777d61d8e72807b8db7c"
+        },
+        "detail": {
+          "html": "The Kolkar centaur live in <a href=\"/forever/zone=405/desolace\">Desolace</a>, and their forces have spread into the Barrens.  This is a known fact and we have Horde agents dealing with them here.<br /><br />But as long as the centaur are strong in <a href=\"/forever/zone=405/desolace\">Desolace</a>, they will always pose a threat.  It is time we rid ourselves of that threat.<br /><br />Speak with <a href=\"/forever/npc=5395/felgur-twocuts\">Felgur Twocuts</a> at Ghost Walker Post in <a href=\"/forever/zone=405/desolace\">Desolace</a>.  He was sent to gather intelligence on the centaur.  He will know how to best deal with the Kolkar of <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "f206e5bd7e8cdc5c9bc73c65e4afa9f2d5166063b4fd8f9df2fdb586d3e9897b"
+        },
+        "progress": {
+          "html": null,
+          "sha256": null
+        },
+        "complete": {
+          "html": "You are here on orders from Regthar? &nbsp;Then you are here to deal with the centaur. &nbsp;Good.<br /><br />I hope you're rested. &nbsp;I don't know how our campaign against the centaur will end, but I know the struggle will be long.<br /><br />Have a seat, and listen.",
+          "sha256": "4d12973b63a63b04921bdd72b606743db0edb07af7dece9becb1b6a79d46bc51"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Колкари Спустошища",
+          "detail": "Колкарські кентаври мешкають в Спустошищі, але їх також можна побачити й в Степах. Це відомий факт і Орда відправила своїх агентів для боротьби з ними.\n\nАле поки кентаври сильні в Спустошищі, вони завжди нестимуть загрозу для нас. Настав час від них позбутися.\n\nПоговори з Фелґуром Дворізом на заставі Блукаючих Привидів в Спустошищі. Його відправили туди збирати відомості про кентаврів. Він найкраще знає, як впоратися з Колкарами зі Спустошища.",
+          "objective": "Поговоріть з Фелґуром Дворізом на заставі Блукаючих Привидів в Спустошищі.",
+          "progress": null,
+          "complete": "Ти тут за наказом Реґтара? Тоді ти маєш розв'язати проблему з кентаврами. Добре.\n\nСподіваюся, ти {стать:відпочив:відпочила}. Я не знаю, як закінчиться наша боротьба з кентаврами, але знаю, що вона буде довгою.\n\nПрисядь і послухай.",
+          "en": "The Kolkar of Desolace",
+          "faction": "Horde"
+        }
+      ]
+    },
+    {
+      "id": 1367,
+      "primaryHTMLSHA256": "dca2fcce90babd59adf44fe17a0072c2fe42dafee9150d444d072456d200e196",
+      "secondaryHTMLSHA256": "e99d32a4a76535bef3235072b8c5e5ba4459f9631f558d1c595cdbcd329c1e51",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1367,
+        "level": 33,
+        "name": "Magram Alliance",
+        "reprewards": [
+          [
+            93,
+            250
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 660,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Magram Clan Centaur +250 reputation",
+            "Rewards: no longer Gelkis Clan Centaur -500 reputation, Magram Clan Centaur +100 reputation"
+          ],
+          "notShown": [
+            "Rewards: adds Magram Clan Centaur +250 reputation",
+            "Rewards: no longer Gelkis Clan Centaur -500 reputation, Magram Clan Centaur +100 reputation"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Magram Alliance",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Magram Alliance",
+        "4": 30,
+        "5": 33,
+        "6": 8589934770,
+        "17": 405,
+        "22": 1369,
+        "23": 8,
+        "p": 301990534
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "c8fa431ebcc303e4750758d03ae896ac17c5e4d81e97d6bd2d21b64bb5d2fe07",
+          "reviewedMyanmarSHA256": "196579637e8a87a8b27579c52312f9308d143f4fa3cd568dc0565f45373e0928",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "a67ed67a55b46c8fc1c3a2cce0ef99e64c6a40f412e6cf9294181ea2dc13d38b",
+          "reviewedMyanmarSHA256": "0eb335ee39e7cb8d396c81af223d351e6feab0be2c5f64cf3e26141eed9f2b36",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "af4d2bd5f8a30b42d61a8f9549c8e4437fb027e46657f60e47ab86e5c1b68ac7",
+          "reviewedMyanmarSHA256": "6dac2dcade82eeafef258e9814327b0193278d589f80b3a723a167b9aaac3936",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "bf1a2673b3397b838d668cd9ee764c25a77a67d5067ee256eb664e39dd429118",
+          "reviewedMyanmarSHA256": "5c877932481b065bdcfe9718abb26b72c9f4a61b8165f483db612f330e282630",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "18550aa249ae388b64632a8eff8992715f8f1255f3d0a0d4db4eb373d3ac774d",
+          "reviewedMyanmarSHA256": "cb29b9b5b1aaa02709a8c6aac76375e15d16f886842acc3b041b221bb5d74783",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": [
+            "<name>"
+          ]
+        }
+      ],
+      "objectiveTables": [
+        "Magram Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Magram Alliance",
+        "objective": "Gain a Friendly reputation with the Magram, then speak with Warug.",
+        "detail": "To beat the centaur, we must use their hatred against them.  We will ally with one of the clans and through them, we will learn how to defeat all the clans.\n\nIf you choose to ally with the Magram then slay their foes, the Gelkis.  This will earn you respect among the Magram.  When you earn enough, then meet with the Magram spokesman Warug, on the outskirts of the Magram Village, in southeast Desolace.",
+        "progress": "Leave! The Magram do not speak with the weak. We kill them!\n\nIf you want to speak with me, then show me you are strong. Return after you slay many Gelkis.",
+        "complete": "The Gelkis cry when they hear your name, <name>. They fear you and they hate you. They hate you like they hate the Magram!\n\nMaybe you are strong like the Magram. We will see..."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Gain a Friendly reputation with the Magram, then speak with <a href=\"/forever/npc=5398/warug\">Warug</a>.",
+          "sha256": "fde03c9687e1019c51b9eaec60936186f4971240b4cf7e3b7c88f3f5f828e125"
+        },
+        "detail": {
+          "html": "To beat the centaur, we must use their hatred against them.  We will ally with one of the clans and through them, we will learn how to defeat all the clans.<br /><br />If you choose to ally with the Magram then slay their foes, the Gelkis.  This will earn you respect among the Magram.  When you earn enough, then meet with the Magram spokesman <a href=\"/forever/npc=5398/warug\">Warug</a>, on the outskirts of the Magram Village, in southeast <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "117633fdf97e1e17914fb512c343be2a4f40e3d6313f435f4718261fc08728aa"
+        },
+        "progress": {
+          "html": "Leave! &nbsp;The Magram do not speak with the weak. &nbsp;We kill them!<br /><br />If you want to speak with me, then show me you are strong. &nbsp;Return after you slay many Gelkis.",
+          "sha256": "346d413d0f441a15983fd6604f77be4edc1143e18f7981a7ff0690d4e69b41f2"
+        },
+        "complete": {
+          "html": "The Gelkis cry when they hear your name, &lt;name&gt;. &nbsp;They fear you and they hate you. &nbsp;They hate you like they hate the Magram!<br /><br />Maybe you are strong like the Magram. &nbsp;We will see...",
+          "sha256": "98fb175a3e7e56f5230bd0aaf42af92fa9dae73865f3822a5ec9c1c8d9b60cf8"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Союз з Маґрамами",
+          "detail": "Щоб перемогти кентаврів, ми повинні використати їхню ненависть проти них самих. Ми об'єднаємося з одним із кланів і з його допомогою дізнаємось, як перемогти всі клани.\n\nЯкщо ти вирішиш об'єднатися з Маґрамами, вбий їхніх ворогів — Ґелкісів. Так ти завоюєш повагу серед Маґрамів. Коли вони будуть достатньо довіряти тобі, зустрінься з речником Маграмів Варуґом на околиці поселення Маґрамів, що на південному сході Спустошища.",
+          "objective": "Досягніть дружніх відносин з Маґрамами та поговоріть з Варуґом.",
+          "progress": "Йди геть! Маґрами не говорять зі слабкими. Ми вбиваємо їх!\n\nЯкщо ти хочеш поговорити зі мною, то покажи мені свою силу. Повертайся, коли вб'єш багато Ґелкісів.",
+          "complete": "Ґелкіси плачуть, коли чують твоє ім'я, {ім'я}. Вони бояться і ненавидять тебе. Так само як ненавидять Маґрамів!\n\nМожливо, ти {стать:такий же сильний:така ж сильна}, як і Маґрами. Подивимось...",
+          "en": "Magram Alliance",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 1368,
+      "primaryHTMLSHA256": "314162b737a9a055ed980bd68431bd78af275242778042084d305483881c4265",
+      "secondaryHTMLSHA256": "20c52b4cec5936123daa0bce8804c3d0de5b93d68c02515056aca87b6f0e1944",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1368,
+        "level": 33,
+        "name": "Gelkis Alliance",
+        "reprewards": [
+          [
+            92,
+            250
+          ]
+        ],
+        "reqlevel": 30,
+        "xp": 660,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed",
+            "faction_changed"
+          ],
+          "lines": [
+            "Side none instead of Horde",
+            "Rewards: adds Gelkis Clan Centaur +250 reputation",
+            "Rewards: no longer Gelkis Clan Centaur +100 reputation, Magram Clan Centaur -500 reputation"
+          ],
+          "notShown": [
+            "Side none instead of Horde",
+            "Rewards: adds Gelkis Clan Centaur +250 reputation",
+            "Rewards: no longer Gelkis Clan Centaur +100 reputation, Magram Clan Centaur -500 reputation"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Gelkis Alliance",
+          "icon": "quest-start",
+          "_side": 0,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Gelkis Alliance",
+        "4": 30,
+        "5": 33,
+        "6": 8589934770,
+        "17": 405,
+        "22": 1370,
+        "23": 8,
+        "p": 301990534
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "cc07f9b1b6065194e3fd767f88eec501c2ed0a3827d3bd9fc33787b49f73dc7f",
+          "reviewedMyanmarSHA256": "441e3c0b66b36447f06625b0546bf04bcc4d4f23ec2b41f747c273ddb696d3d7",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "2641160f8e173c70db42a06866afeea56e642e07433f935fbb2e9ccdca42ee14",
+          "reviewedMyanmarSHA256": "1de31cab580c3a26459ef188fccd762ecd94c2f443ce42ee2913663caabf4725",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "747149a0fd8496052b1310812be4882e3c2124908c5441ef7da019e91f434ea5",
+          "reviewedMyanmarSHA256": "9ff5ed860acb2a75582672be41eee3302831640fb6a07d6203098177d83aee7b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "420b96e1f4e68445020abf0a127a6ff6f28bbc37aa6335acc5996b953c63921c",
+          "reviewedMyanmarSHA256": "4c650e5db6eaf35046e86eb4d42cf21c8d113bcfc67c154a4ce58afd334a9e48",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "75a67a51f47d1cd341f91a14b807404cc04893b6b2df7e84ed1ee5fd666e6c06",
+          "reviewedMyanmarSHA256": "fd531756c3d4c4f6fc5a1c4f354413c46a1990337d482a05ce3869fb59522d52",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Gelkis Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Gelkis Alliance",
+        "objective": "Gain a Friendly reputation with the Gelkis, then speak with Uthek the Wise.",
+        "detail": "To beat the centaur, we must use their hatred against them.  We will ally with one of the clans and through them, we will learn how to defeat all the clans.\n\nIf you choose to ally with the Gelkis then slay their most hated rival, the Magram.  After you earn the respect of the Gelkis, meet with the Gelkis shaman Uthek the Wise, on the outskirts of the Gelkis Village, in southwest Desolace.",
+        "progress": "Your two feet step on Gelkis earth. You are not welcome here!\n\nProve you seek friendship with the Gelkis. Kill Magram centaur. Return when the ground is wet with Magram blood.",
+        "complete": "The earth speaks to me. And it says you have killed many Magram. This is good.\n\nIf you are a friend of the Gelkis, then listen. I have more tasks for you."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Gain a Friendly reputation with the Gelkis, then speak with <a href=\"/forever/npc=5397/uthek-the-wise\">Uthek the Wise</a>.",
+          "sha256": "cf114e9f06b99052d4c47fd57139d38e3b3ed1c9ab8341358d02d9e78d287e11"
+        },
+        "detail": {
+          "html": "To beat the centaur, we must use their hatred against them.  We will ally with one of the clans and through them, we will learn how to defeat all the clans.<br /><br />If you choose to ally with the Gelkis then slay their most hated rival, the Magram.  After you earn the respect of the Gelkis, meet with the Gelkis shaman <a href=\"/forever/npc=5397/uthek-the-wise\">Uthek the Wise</a>, on the outskirts of the Gelkis Village, in southwest <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "36a3fedfbaeb4b53144bbcdbe005e8603c5d139e04b2f9815673ebd9939a8493"
+        },
+        "progress": {
+          "html": "Your two feet step on Gelkis earth. &nbsp;You are not welcome here!<br /><br />Prove you seek friendship with the Gelkis. &nbsp;Kill Magram centaur. &nbsp;Return when the ground is wet with Magram blood.",
+          "sha256": "b5e4152574ebff38d04c21efc83239692da6f61b2342c25bce67efc94426552f"
+        },
+        "complete": {
+          "html": "The earth speaks to me. &nbsp;And it says you have killed many Magram. &nbsp;This is good.<br /><br />If you are a friend of the Gelkis, then listen. &nbsp;I have more tasks for you.",
+          "sha256": "def0d3ba136aac66efe6d403c305c3851f69a14369351ec4d4bc823dccbe0de6"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Союз з Ґелкісами",
+          "detail": "Щоб перемогти кентаврів, ми повинні використати їхню ненависть проти них самих. Ми об'єднаємося з одним з кланів і з його допомогою дізнаємось, як перемогти всі клани.\n\nЯкщо ти вирішиш об'єднатися з Ґелкісами, вбий їхніх найненависніших суперників — Маґрамів. Після того, як ти завоюєш повагу Ґелкісів, постарайся зустрітися з шаманкою Утекою Розсудливою на околиці поселення Ґелкісів, що на південному заході Спустошища.",
+          "objective": "Досягніть дружніх відносин з Ґелкісами та поговоріть з Утекою Розсудливою.",
+          "progress": "Твої ноги ступили на землю Ґелкісів. Тобі тут не раді!\n\nДоведи, що ти хочеш дружити з Ґелкісами. Убий маґрамських кентаврів. Повертайся, коли маґрамська кров змочить землю.",
+          "complete": "Земля говорить зі мною. І вона каже, що ти {стать:вбив:вбила} багато Маґрамів. Це добре.\n\nЯкщо ти хочеш бути {стать:другом:подругою} для Ґелкісів, тоді слухай. Я маю ще одне завдання для тебе.",
+          "en": "Gelkis Alliance",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 1369,
+      "primaryHTMLSHA256": "ce73fcc445cf7d4b9af25d3c204dd6541a4a17ead7173fc7f697405695cf4a38",
+      "secondaryHTMLSHA256": "f4eb2b93adbd247d311e384a0258fd48f95f61e88853205b1f05cc58dc54f6eb",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1369,
+        "level": 33,
+        "name": "Broken Tears",
+        "reprewards": [
+          [
+            93,
+            500
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2650,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Magram Clan Centaur +500 reputation"
+          ],
+          "notShown": [
+            "Rewards: adds Magram Clan Centaur +500 reputation"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Broken Tears",
+          "icon": "quest-start",
+          "_side": 3,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Broken Tears",
+        "4": 30,
+        "5": 33,
+        "17": 405,
+        "22": 92743,
+        "23": 8,
+        "p": 266886
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "d4be36c06d691444925f0919131e8a6b37510771b2ab6f649c10ce7f30f81417",
+          "reviewedMyanmarSHA256": "7591ad2aefcd95367b922ec16657ae821ca1873ffd861d77e7d4194030a8f014",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "175d617e8ac39d8061d6f57f71395a69fd297825c3447b0fb942109b8be8a277",
+          "reviewedMyanmarSHA256": "1213501916342233532c992676f4c55daf8703352737dac591b1a629aacb8ece",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "500690d51753c563057009943b94f3831a01c81a91109986f1552ed15ad3d134",
+          "reviewedMyanmarSHA256": "df6dd7d6bd487a894803ddc2cdb62ef11e54cdfafa14d4cc727cd30220b0ac1d",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "bd2892149f9d574262fbaafcfc20e9a2a4d068cc96975935e982061a8097a9f5",
+          "reviewedMyanmarSHA256": "7bfe3ed826c1f14df4c9f96ff535dd69f14d2e7f14a9eb1b59b3848f30417e62",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "970de31b877c6e5bc8ed483ce91245ec43d023418a10fec88b08389b04658f9a",
+          "reviewedMyanmarSHA256": "381664c7257ccbb431f4c0c806498e274df1668b91d06545726429f50979f342",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": [
+            "<name>"
+          ]
+        }
+      ],
+      "objectiveTables": [
+        "Broken Tears (3)\n Magram Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Broken Tears",
+        "objective": null,
+        "detail": "The Gelkis think our centaur mother, Theradras, protects us.  They are stupid.  No one protects the centaur.  The Magram do not need protection!  We are the strongest!\n\nShow the Gelkis they are stupid.  Go to the cave in their village.  They hoard crystals in that cave, the tears of Theradras.  Destroy the tears and bring me the broken pieces!",
+        "progress": "If you are not our enemy, then you will do what I ask!",
+        "complete": "You got the tears! Now the Gelkis will know that Theradras will not help them. She will not cry when we crush them! The Magram will rule!\n\nYou are smart to help us, <name>. We are the strongest."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Magram, and bring 3 <a href=\"/forever/item=6083/broken-tears\">Broken Tears</a> to <a href=\"/forever/npc=5398/warug\">Warug</a> in the Magram Village.",
+          "sha256": "878bebb5eb100b89db6cb280f4445d9e607f4cf64cf895b44e26f81bf1ec108a"
+        },
+        "detail": {
+          "html": "The Gelkis think our centaur mother, Theradras, protects us.  They are stupid.  No one protects the centaur.  The Magram do not need protection!  We are the strongest!<br /><br />Show the Gelkis they are stupid.  Go to the cave in their village.  They hoard crystals in that cave, the tears of Theradras.  Destroy the tears and bring me the broken pieces!",
+          "sha256": "2a8961d3dc3a6d585fd7119dacc626b22ef8ed2dc4b4af41423109adfaf5271f"
+        },
+        "progress": {
+          "html": "If you are not our enemy, then you will do what I ask!",
+          "sha256": "bd2892149f9d574262fbaafcfc20e9a2a4d068cc96975935e982061a8097a9f5"
+        },
+        "complete": {
+          "html": "You got the tears! &nbsp;Now the Gelkis will know that Theradras will not help them. &nbsp;She will not cry when we crush them! &nbsp;The Magram will rule!<br /><br />You are smart to help us, &lt;name&gt;. &nbsp;We are the strongest.",
+          "sha256": "24e6777d8e92530fd55efbfe6976718f023d40cd21895f6a3a22e4f9cb995d39"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Розбиті сльози",
+          "detail": "Ґелкіси думають, що наша мати кентаврів, Терадрас, захищає нас. Вони дурні. Кентавра ніхто не захищає. Маґрами не потребують захисту! Ми найсильніші!\n\nПокажи Ґелкісам, що вони дурні. Йди до печери в їхньому селищі. У тій печері вони зберігають кристали, сльози Терадрас. Знищи сльози та принеси мені осколки!",
+          "objective": "Для підтримки відносин з Маґрамами принесіть 3 розбиті сльози до Варуґа в поселення Маґрамів.",
+          "progress": "Якщо ти нам не ворог, то зробиш те, що я прошу!",
+          "complete": "Ти {стать:дістав:дістала} сльози! Тепер Ґелкіси знатимуть, що Терадрас їм не допоможе. Вона не буде плакати, коли ми їх розтрощимо! Маґрами правитимуть!\n\nТи розумно {стать:вчинив:вчинила}, коли {стать:допоміг:допомогла} нам, {ім'я}. Ми найсильніші.",
+          "en": "Broken Tears",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 1382,
+      "primaryHTMLSHA256": "9528246aa995130c85885cd69d2056a22c4e0acfe88627c67175a70b6bf6998e",
+      "secondaryHTMLSHA256": "e502af2f0952464e79da026c07671ce9f01bda507fb6b7ee826743eb14eab291",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1382,
+        "level": 35,
+        "name": "Strange Alliance",
+        "reprewards": [
+          [
+            92,
+            250
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 2050,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Gelkis Clan Centaur +250 reputation",
+            "Rewards: no longer Gelkis Clan Centaur +100 reputation, Magram Clan Centaur -500 reputation"
+          ],
+          "notShown": [
+            "Rewards: adds Gelkis Clan Centaur +250 reputation",
+            "Rewards: no longer Gelkis Clan Centaur +100 reputation, Magram Clan Centaur -500 reputation"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Strange Alliance",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Strange Alliance",
+        "4": 30,
+        "5": 35,
+        "6": 4294967373,
+        "17": 405,
+        "22": 1384,
+        "23": 8,
+        "p": 301990534
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "c723803243002869d423f108e2c40ff8945890a5fcaefe5d65ff2801a3ca8a4f",
+          "reviewedMyanmarSHA256": "19bf46e3e0b60e9a1a67c934c7eef072d0572e6c4885939d37626f85dd2d51c7",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "17bb00d3292f51c03a895814c88ddb9bc34c405c6dc9605b1bde6d78d59da274",
+          "reviewedMyanmarSHA256": "7f340873b86217b29f3ba47925874825c65bea1f97d10be0f553834515466429",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "747149a0fd8496052b1310812be4882e3c2124908c5441ef7da019e91f434ea5",
+          "reviewedMyanmarSHA256": "9ff5ed860acb2a75582672be41eee3302831640fb6a07d6203098177d83aee7b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "fd9c8e59b6d2712f25f1b28d896ccef8c67da3728f226e3d7a22cb7473464ea9",
+          "reviewedMyanmarSHA256": "0cde35b62ee137e5fb114385f5ae532777379cf1b5dc1413b31b98458dcb6fc0",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "545822f547ddc65f0b8edc4b1ac85715838c90eb3cac7391996425bc0aaff892",
+          "reviewedMyanmarSHA256": "49a923ebf16c2205c5eff87ba2a9011264df3eb493864e57f24437c32307735b",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Gelkis Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Strange Alliance",
+        "objective": "Gain a Friendly reputation with the Gelkis, then speak with Uthek the Wise.",
+        "detail": "We are fortunate the centaur clans fight among themselves, for if they joined into a single force then they would be unstoppable.  Yes, we are fortunate, and we should press our advantage.\n\nOne of the centaur clans, the Gelkis clan, is in brutal war with the Magram clan.  If we attack the Magram, then perhaps an alliance may be struck with the Gelkis.\n\nSpeak with Uthek the Wise, in the outskirts of the Gelkis camps in southwestern Desolace.  Through her we might strike an alliance with the Gelkis.",
+        "progress": "Be gone! The Gelkis do not want you here. Leave now!!\n\nReturn after killing many Magram, and then I will speak with you.",
+        "complete": "Your name is whispered among the Gelkis. You have much Magram blood on your hands. This is good.\n\nMaybe it is also good if we speak. Speak of what you can do for the Gelkis, and what we can do for you."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Gain a Friendly reputation with the Gelkis, then speak with <a href=\"/forever/npc=5397/uthek-the-wise\">Uthek the Wise</a>.",
+          "sha256": "cf114e9f06b99052d4c47fd57139d38e3b3ed1c9ab8341358d02d9e78d287e11"
+        },
+        "detail": {
+          "html": "We are fortunate the centaur clans fight among themselves, for if they joined into a single force then they would be unstoppable.  Yes, we are fortunate, and we should press our advantage.<br /><br />One of the centaur clans, the Gelkis clan, is in brutal war with the Magram clan.  If we attack the Magram, then perhaps an alliance may be struck with the Gelkis.<br /><br />Speak with <a href=\"/forever/npc=5397/uthek-the-wise\">Uthek the Wise</a>, in the outskirts of the Gelkis camps in southwestern <a href=\"/forever/zone=405/desolace\">Desolace</a>.  Through her we might strike an alliance with the Gelkis.",
+          "sha256": "19733359d9732a5d4b60db39893839316c3abe5ff8d9d7f8a5a4aec9fb8cbb6c"
+        },
+        "progress": {
+          "html": "Be gone! &nbsp;The Gelkis do not want you here. &nbsp;Leave now!!<br /><br />Return after killing many Magram, and then I will speak with you.",
+          "sha256": "2002fcb35c1b5515fbb77ae073d33951d855b1a63652178be645c00afe786da4"
+        },
+        "complete": {
+          "html": "Your name is whispered among the Gelkis. &nbsp;You have much Magram blood on your hands. &nbsp;This is good.<br /><br />Maybe it is also good if we speak. &nbsp;Speak of what you can do for the Gelkis, and what we can do for you.",
+          "sha256": "f990b497086701f704e4dd10cccb97bdcdadb7c05db6bfb6b1aece8010338329"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Дивний союз",
+          "detail": "Нам пощастило, що клани кентаврів воюють між собою, бо якби вони об'єдналися, їх було б не зупинити. Так, нам пощастило, і ми повинні використати нашу перевагу.\n\nОдин з кланів кентаврів, клан Ґелкісів, веде жорстоку війну з кланом Маґрамів. Якщо ми нападемо на Маґрамів, то, можливо, вдасться укласти союз з Гелкісами.\n\nПоговори з Утекою Розсудливою, ти зможеш її знайти в околицях табору Ґелкісів на південному заході Спустошища. Через неї ми можемо укласти союз з Ґелкісами.",
+          "objective": "Досягніть дружніх відносин з Ґелкісами та поговоріть з Утекою Розсудливою.",
+          "progress": "Йди геть! Ґелкіси не хочуть бачити тебе тут. Іди негайно!!!\n\nПовертайся, коли вб'єш багато Маґрамів, тоді й поговоримо.",
+          "complete": "Ґелкіси говорять про тебе. На твоїх руках багато крові Маґрамів. Це добре.\n\nМожливо, буде також добре, якщо ми поговоримо. Скажи, що ти можеш зробити для Ґелкісів і що ми можемо зробити для тебе.",
+          "en": "Strange Alliance",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 1384,
+      "primaryHTMLSHA256": "3e3366a1d1c4f1e0998cdc11123303987e47cc16c45e29217e96cc44e743ce6f",
+      "secondaryHTMLSHA256": "e3f7425e4b9d0a2917e518e70d667ee9a3bdafc81a2a9780b0374e07f53abc05",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1384,
+        "level": 32,
+        "name": "Raid on the Kolkar",
+        "reprewards": [
+          [
+            92,
+            500
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 2550,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Gelkis Clan Centaur +500 reputation"
+          ],
+          "notShown": [
+            "Rewards: adds Gelkis Clan Centaur +500 reputation"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Raid on the Kolkar",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Raid on the Kolkar",
+        "4": 30,
+        "5": 32,
+        "6": 4294967373,
+        "17": 405,
+        "22": 1370,
+        "23": 8,
+        "p": 266886
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "737f20a8a523e635ded16041dac593ed3d5287a3c634823a614bfcf44ecf3246",
+          "reviewedMyanmarSHA256": "d3370262c4887084f7b9ac68a58ddaab827e0eed4648d2c89a8657ee8ebd72fd",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "cf0504b8734a1599b48c9f1819b34ed8db666fdf6e87677f382e71d8a8ca2cb1",
+          "reviewedMyanmarSHA256": "47fffa5e5f86b5ee8d3c36e3dc0d2239e3bd9d621a914eea363e7ae5c5466c90",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "3a66f4d71b3441f95c1d62d6a077b5a1eb50a1cb3c9ecb2636d8ad857edc786d",
+          "reviewedMyanmarSHA256": "7987e6c761c7d0a22c520fba3436bcef1e3a471979d4f6b1d91dd5cfd2cf7ec1",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "17a70ea93f04cdd5598df30ecd7efc7ec1d4ce6ed22173e40a003188278e129e",
+          "reviewedMyanmarSHA256": "652147d9db74c1da1ea43c117b3c944e9ae054ebb53c07ad8ad948136058482a",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "d0ffa30f4341471fbb69ff64a250a396ba89170716ce29e8e549baac018a3dd0",
+          "reviewedMyanmarSHA256": "600e6028ad90570d848abb6750a4d2349444b28fe2534f775136d46d92da5663",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Crude Charm (10)\n Gelkis Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Raid on the Kolkar",
+        "objective": null,
+        "detail": "The Kolkar centaurs think their magic is strong.  They do not know magic!  They would not know magic if it bit them!\n\nYou will show them their magic is weak.  Go to the Kolkar  to the northeast and kill them.  Take their charms.  Bring me the charms and I will throw them in the fire and laugh!",
+        "progress": "You have the charms? You showed the Kolkar they are weak?",
+        "complete": "You do a good thing for the Gelkis. The Kolkar are weak and will die. Their magic is pathetic and will not save them. You showed them this, and their fear will make them even more feeble!\n\nAnd in our lands, the feeble soon die."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Gelkis, and bring 10 <a href=\"/forever/item=6079/crude-charm\">Crude Charms</a> to <a href=\"/forever/npc=5397/uthek-the-wise\">Uthek the Wise</a> in the Gelkis Village in <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "693cdfe7308f8762184309efedc4249cb2914509d8e7a4747db8d182ae635e37"
+        },
+        "detail": {
+          "html": "The Kolkar centaurs think their magic is strong.  They do not know magic!  They would not know magic if it bit them!<br /><br />You will show them their magic is weak.  Go to the Kolkar  to the northeast and kill them.  Take their charms.  Bring me the charms and I will throw them in the fire and laugh!",
+          "sha256": "b925563b0624ab8f12ded9a5c3387d418fd2afbdecf90b49de23a736f3f2910c"
+        },
+        "progress": {
+          "html": "You have the charms? &nbsp;You showed the Kolkar they are weak?",
+          "sha256": "72a420c7fb09cad4b69aac89a316e4b16b3c51f9f1564052e07b59d9c9b0443a"
+        },
+        "complete": {
+          "html": "You do a good thing for the Gelkis. &nbsp;The Kolkar are weak and will die. &nbsp;Their magic is pathetic and will not save them. &nbsp;You showed them this, and their fear will make them even more feeble!<br /><br />And in our lands, the feeble soon die.",
+          "sha256": "a6e75a1c709c8e00a616f07d80352b202f62bcd8ecbd14dfa8dd78176fb81bef"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Наліт на клан Колкар",
+          "detail": "Колкарські кентаври думають, що їхня магія сильна. Але вони нічого не розуміють в магії! Вони б не пізнали магію, навіть якби вона їх вкусила!\n\nТи маєш показати їм, що їхня магія слабка. Йди на північний схід знайди Колкарів та вбий їх. Відбери в них їхні обереги та принеси мені, а я кину їх у вогонь і сміятимусь!",
+          "objective": "Для підтримки відносин з Ґелкісами принесіть 10 грубих оберегів Утеці Розсудливій в поселення Ґелкісів у Спустошищі.",
+          "progress": "Ти {стать:дістав:дістала} обереги? Ти {стать:показав:показала} Колкарам які вони слабкі?",
+          "complete": "Ти {стать:зробив:зробила} добру справу для Ґелкісів. Колкари слабкі й через це помруть. Їхня жалюгідна магія не врятує їх. Ти {стать:показав:показала} їм це і страх зробить їх ще слабшими!\n\nА на наших землях слабаки швидко вмирають.",
+          "en": "Raid on the Kolkar",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 1385,
+      "primaryHTMLSHA256": "1d63eb2205c0dcdcce03821bdc270fb89f8fd83bf451438e46fd1244b8d4e0d7",
+      "secondaryHTMLSHA256": "a7660b6f0c7944ec69abfa9b18365cef028b69e55f2c5c301e07f9d3b8940877",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1385,
+        "level": 35,
+        "name": "Brutal Politics",
+        "reprewards": [
+          [
+            93,
+            250
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 2050,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Magram Clan Centaur +250 reputation",
+            "Rewards: no longer Gelkis Clan Centaur -500 reputation, Magram Clan Centaur +100 reputation"
+          ],
+          "notShown": [
+            "Rewards: adds Magram Clan Centaur +250 reputation",
+            "Rewards: no longer Gelkis Clan Centaur -500 reputation, Magram Clan Centaur +100 reputation"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Brutal Politics",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Brutal Politics",
+        "4": 30,
+        "5": 35,
+        "6": 4294967373,
+        "17": 405,
+        "22": 1386,
+        "23": 8,
+        "p": 301990534
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "d6d0523e162fc4e65128585ee3168c4260b4964adb3cc14c82d990eea34d7354",
+          "reviewedMyanmarSHA256": "ea8907f0011bd84dc9240c5ca72491b806d3f3195fd77ba6ac0639d61c562557",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "3799a779d51156241f4da5b6649b571057e594d072d1435d6e63194d1c13a75d",
+          "reviewedMyanmarSHA256": "92c2a39f05af05d8fa0f5df7b17251b1a603a37e0c18be5b4f01f0ceda351c4d",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "af4d2bd5f8a30b42d61a8f9549c8e4437fb027e46657f60e47ab86e5c1b68ac7",
+          "reviewedMyanmarSHA256": "6dac2dcade82eeafef258e9814327b0193278d589f80b3a723a167b9aaac3936",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "eb0483a24acb8041f8b740bccd5c001bb1a3037b1101e8be709e50fe10013b6b",
+          "reviewedMyanmarSHA256": "405e29d12469e85804553e56b877fae746c4e8c576f3a565afefc259624dfa57",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "2f83588f97198ce135c54b1e0d479dbd05279a76c2860d5241ce8edc232427e9",
+          "reviewedMyanmarSHA256": "ef008b8291c6ec0a90daf263141b0cd27a64cb537502eb097cefda5648c0b43b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Magram Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Brutal Politics",
+        "objective": "Gain a Friendly reputation with the Magram, then speak with Warug.",
+        "detail": "Desolace is a land at war.  The centaurs wage war with each other, and we believe the victor among them will spill out and threaten our strongholds.  That, we cannot allow\n\nWe must learn how to beat the centaurs, and to do that... we must ally with one of the clans.  The Magram centaurs war with the Gelkis.  If you fight the Gelkis then the Magram might consider an alliance.\n\nEarn the favor of the Magrams then speak with Warug, in the Magram village in southeastern Desolace.",
+        "progress": "You will go now, or the Magram will crush you! To be our friend, you must kill Gelkis.",
+        "complete": "Many Gelkis fall to you. I like that. Maybe you can do more things I like. Maybe you and the Magram can be friends."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Gain a Friendly reputation with the Magram, then speak with <a href=\"/forever/npc=5398/warug\">Warug</a>.",
+          "sha256": "fde03c9687e1019c51b9eaec60936186f4971240b4cf7e3b7c88f3f5f828e125"
+        },
+        "detail": {
+          "html": "<a href=\"/forever/zone=405/desolace\">Desolace</a> is a land at war.  The centaurs wage war with each other, and we believe the victor among them will spill out and threaten our strongholds.  That, we cannot allow<br /><br />We must learn how to beat the centaurs, and to do that... we must ally with one of the clans.  The Magram centaurs war with the Gelkis.  If you fight the Gelkis then the Magram might consider an alliance.<br /><br />Earn the favor of the Magrams then speak with <a href=\"/forever/npc=5398/warug\">Warug</a>, in the Magram village in southeastern <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "092cc4f56997aa67b090e799fc5361abbe5ff903162a4540000669bfe5b30c6d"
+        },
+        "progress": {
+          "html": "You will go now, or the Magram will crush you! &nbsp;To be our friend, you must kill Gelkis.",
+          "sha256": "78febf97b68637e1e0c7fb7d544a053c7f367d71dad3467a4d01792cb4b6e0c9"
+        },
+        "complete": {
+          "html": "Many Gelkis fall to you. &nbsp;I like that. &nbsp;Maybe you can do more things I like. &nbsp;Maybe you and the Magram can be friends.",
+          "sha256": "38980856306c2384852f6ae347fcda7be922d835a98a0fc04e9fba547c353f19"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Політика жорстокості",
+          "detail": "Спустошище — це земля, охоплена війною. Кентаври ведуть війну один з одним, і ми боїмося того, що переможна сторона нападе на нас та зруйнує наші фортеці. Ми не можемо цього допустити.\n\nМи повинні навчитися перемагати кентаврів, а для цього... нам потрібно об'єднатися з одним із кланів. Маґрамські кентаври воюють з Ґелкісами. Якщо ти битимешся проти Ґелкісів, Маґрами можуть розглянути можливість союзу з нами.\n\nЗаслужи прихильність Маґрамів і поговори з Варуґом у селищі Маґрамів на південному сході Спустошища.",
+          "objective": "Досягніть дружніх відносин з Маґрамами та поговоріть з Варуґом.",
+          "progress": "Іди геть, або Маґрами розчавлять тебе! Щоб стати нашим другом, ти маєш вбити Ґелкісів.",
+          "complete": "Багато Ґелкісів загинули від твоєї руки. Мені це подобається. Можливо, ти зробиш щось ще, що мені сподобається. Можливо, ти зможеш здружитися з Маґрамами.",
+          "en": "Brutal Politics",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 1386,
+      "primaryHTMLSHA256": "1a4759d33562d2abaf8e1def8947de5f6824f05a1753d14871f0ae745fb62121",
+      "secondaryHTMLSHA256": "a7db4f385b8c2b93b156353ced981bef331e26c2f12aa67d3162dd465edb905e",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1386,
+        "level": 32,
+        "name": "Assault on the Kolkar",
+        "reprewards": [
+          [
+            93,
+            500
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 2550,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Magram Clan Centaur +500 reputation"
+          ],
+          "notShown": [
+            "Rewards: adds Magram Clan Centaur +500 reputation"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Assault on the Kolkar",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Assault on the Kolkar",
+        "4": 30,
+        "5": 32,
+        "6": 4294967373,
+        "17": 405,
+        "22": 1369,
+        "23": 8,
+        "p": 266886
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "c84014f94fdef2e23002f3dacc6b84d6e2a804af6d58a7064ae0b07cdd557b25",
+          "reviewedMyanmarSHA256": "c995ec3a4c7fff06018691b4fd6caf63517807df2e9217a1e2ae0cecfd63d9fd",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "972f8b8b2e9b713e1690b7cea414972c501da80d6ac73d879f3066104249c20b",
+          "reviewedMyanmarSHA256": "02a129391f82e9373b888f314bff90c00b19dd9534c21fb5bd513635904fcfb0",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "5e7544c3bfbbf79dab113535005207cb0fffd08af5a3287873e3990dab4c0312",
+          "reviewedMyanmarSHA256": "86c6b0232f8dc9bb8abdff689e26dc124843ac33a6eb15ce53fa35fc76a8ff21",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "503634de4f90b0611c1091012d2f76e1f80841778bb7f382547f9c2d548638c8",
+          "reviewedMyanmarSHA256": "1817aea89114442e9bdc93fa86371df3ad32a894164de4ab219ad1d23fcef40b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "7a5e20ede3b476d7a27124b416510891395cfd61ab518013e48798575d574dc5",
+          "reviewedMyanmarSHA256": "38ec72c57e2f83ed2d1a5fbde781f3da41971306f78321e6fca58a4509fde1da",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Kolkar Centaur slain (12)\n Kolkar Scout slain (12)\n Kolkar Mauler slain (6)\n Magram Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Assault on the Kolkar",
+        "objective": "Maintain your reputation with the Magram. Kill 12 Kolkar Centaurs, 12 Kolkar Scouts and 6 Kolkar Maulers, then return to Warug in the Magram Village in Desolace.",
+        "detail": "The Kolkar think they are strong, but we laugh at them!  We laugh and we kill them!  You kill them too.  Show me you can kill Kolkar like we do. Head north and slay them all!",
+        "progress": "Are you afraid of the Kolkar? Why do you not kill them? Maybe you forgot how to kill. Hurry and kill Kolkar before they are dead!",
+        "complete": "The Kolkar fear you now! I hope you laughed when you killed them. It is better to laugh when you kill, so the enemy can see he is weak."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Magram. Kill 12 <a href=\"/forever/npc=4632/kolkar-centaur\">Kolkar Centaurs</a>, 12 <a href=\"/forever/npc=4633/kolkar-scout\">Kolkar Scouts</a> and 6 <a href=\"/forever/npc=4634/kolkar-mauler\">Kolkar Maulers</a>, then return to <a href=\"/forever/npc=5398/warug\">Warug</a> in the Magram Village in <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "76247194905edee59d56e4600b9a8cfe82c74ddbaced4d5c2743455764fe31e0"
+        },
+        "detail": {
+          "html": "The Kolkar think they are strong, but we laugh at them!  We laugh and we kill them!  You kill them too.  Show me you can kill Kolkar like we do. Head north and slay them all!",
+          "sha256": "972f8b8b2e9b713e1690b7cea414972c501da80d6ac73d879f3066104249c20b"
+        },
+        "progress": {
+          "html": "Are you afraid of the Kolkar? &nbsp;Why do you not kill them? &nbsp;Maybe you forgot how to kill. &nbsp;Hurry and kill Kolkar before they are dead!",
+          "sha256": "939d3e02cd3e37b9604c5a04e4253df0a07000a17ed59eb3744d17017387c8f9"
+        },
+        "complete": {
+          "html": "The Kolkar fear you now! &nbsp;I hope you laughed when you killed them. &nbsp;It is better to laugh when you kill, so the enemy can see he is weak.",
+          "sha256": "053015ccdb3e7d2b9cf2031c525cef28529f526533d12618688a0e10b65cb3b1"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Напад на клан Колкар",
+          "detail": "Колкари думають, що вони сильні, але ми насміхаємося з них! Ми сміємось та вбиваємо їх! Ти вбиваєш їх також. Покажи, що ти можеш вбивати Колкарів не гірше нас. Прямуй на північ та вбий їх усіх!",
+          "objective": "Для підтримки відносин з Маґрамами вбийте 12 колкарських кентаврів, 12 колкарських розвідників і 6 колкарських молотобоїв, потім поверніться до Варуґа в поселення Маґрамів в Спустошище.",
+          "progress": "Ти боїшся Колкарів? Чому ти не {стать:вбив:вбила} їх? Може, ти {стать:забув:забула} як вбивати? Поквапся та вбий Колкарів, поки вони не загинули!",
+          "complete": "Тепер Колкари бояться тебе! Сподіваюсь, ти {стать:сміявся:сміялась}, коли {стать:вбивав:вбивала} їх. Краще сміятись, коли вбиваєш, щоб ворог бачив який він слабкий.",
+          "en": "Assault on the Kolkar",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 1370,
+      "primaryHTMLSHA256": "b24dba78e7a861c78c7e8aeed131f27e33490e2ae11faf11347cb63196f07df3",
+      "secondaryHTMLSHA256": "4c0f2e3a910c5263e3178a240729ed53878cd827c31dc8eff896026edc0c9e1f",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1370,
+        "itemchoices": [
+          [
+            3463,
+            1
+          ],
+          [
+            3464,
+            200
+          ],
+          [
+            3465,
+            200
+          ]
+        ],
+        "level": 35,
+        "name": "Stealing Supplies",
+        "reprewards": [
+          [
+            92,
+            500
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 1350,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed",
+            "faction_changed"
+          ],
+          "lines": [
+            "Side Alliance instead of none",
+            "Rewards: adds Choice of Silver Star, Gelkis Clan Centaur +500 reputation",
+            "Rewards: no longer Choice of Silver Star x200"
+          ],
+          "notShown": [
+            "Side Alliance instead of none",
+            "Rewards: adds Choice of Silver Star, Gelkis Clan Centaur +500 reputation",
+            "Rewards: no longer Choice of Silver Star x200"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Stealing Supplies",
+          "icon": "quest-start",
+          "_side": 1,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Stealing Supplies",
+        "4": 30,
+        "5": 35,
+        "17": 405,
+        "22": 1373,
+        "23": 8,
+        "p": 266886
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "2f6f5306bcc4a275e90dd8474f93e50525c2c1c63778f4df65df57cdb0a0cfa5",
+          "reviewedMyanmarSHA256": "a0958cad1f6505a382ee745a846c7895fb74dc2e3d429dcea9091024f90ca46b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "45a931dda4c7099acb3c99f3d392a411a89856c0d211609979773073dc5ce70b",
+          "reviewedMyanmarSHA256": "5b8606a27799e249dac572bbce1ba582e6304c6c87ce80b8634e4fe4420365f4",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "671bbe4a522cb32fd22634d3f0fc6cd51ec42d0bd02960a0f8befaf72b5a7a4a",
+          "reviewedMyanmarSHA256": "23f3f25d597b7c8a7d0d644a01b56c477bb1fdd0a8f06547c8742be3ee91c76b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "406954178013d4aec3f869b251036f56a3d5ac82ce7172725b72548da06b76a1",
+          "reviewedMyanmarSHA256": "fe9adee4c9a779d435c5fb06a18e5215b937e60b9bc8265585086d7255df6e34",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "bbdefa4f04c22b33fade82f90e5aec96db0b36cb911bda9a6464b7bfcf7862d8",
+          "reviewedMyanmarSHA256": "6f75a1f85ab5edc3c453fb1f9ade6a7654eb6ad951432e93b934b47885bd2489",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": [
+            "<name>"
+          ]
+        }
+      ],
+      "objectiveTables": [
+        "Crudely Dried Meat (6)\n Gelkis Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Stealing Supplies",
+        "objective": "Bring 6 bags of Crudely Dried Meat to Uthek the Wise in the Gelkis Village.",
+        "detail": "When we are not at war, we hunt for meat.  Meat gives us strength, and full bellies fight harder than empty ones.\n\nIt is the same with the Magram.  They store extra meat so they may fight longer between hunts.  If you raid their village to the east and take their stores of meat, then their strength will fail.",
+        "progress": "Return after you further prove your worth to the Gelkis!",
+        "complete": "Good. I can hear the loud Magram bellies grumble from their village, far away!\n\nI will give this meat to the Gelkis. And we will fight for many days without rest.\n\nWhat you did is good for the Gelkis, <name>."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Bring 6 bags of <a href=\"/forever/item=6069/crudely-dried-meat\">Crudely Dried Meat</a> to <a href=\"/forever/npc=5397/uthek-the-wise\">Uthek the Wise</a> in the Gelkis Village.",
+          "sha256": "1395a67bc920f77b6beba230a76fecd222fa9de627c38e27bcd6823bf6bdf8f5"
+        },
+        "detail": {
+          "html": "When we are not at war, we hunt for meat.  Meat gives us strength, and full bellies fight harder than empty ones.<br /><br />It is the same with the Magram.  They store extra meat so they may fight longer between hunts.  If you raid their village to the east and take their stores of meat, then their strength will fail.",
+          "sha256": "607accfe5a574af339bf6c13221fc3fc237ef7f3cb61a3015d2460613523f61d"
+        },
+        "progress": {
+          "html": "Return after you further prove your worth to the Gelkis!",
+          "sha256": "406954178013d4aec3f869b251036f56a3d5ac82ce7172725b72548da06b76a1"
+        },
+        "complete": {
+          "html": "Good. &nbsp;I can hear the loud Magram bellies grumble from their village, far away!<br /><br />I will give this meat to the Gelkis. &nbsp;And we will fight for many days without rest.<br /><br />What you did is good for the Gelkis, &lt;name&gt;.",
+          "sha256": "1d16cafa787eab2be9c14fbbf5d26ed1c2f93e80510c55734eb12b81bbe44ac7"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Викрадення припасів",
+          "detail": "Коли ми не воюємо, ми полюємо заради м'яса. М'ясо дає нам силу, а з повним шлунком воювати набагато краще, ніж з порожнім.\n\nТак само і з Маґрами. Вони запасаються м'ясом, щоб довше воювати. Якщо ти нападеш на їхнє селище на сході й викрадеш запаси м'яса, то вони стануть слабшими.",
+          "objective": "Принесіть 6 мішків грубо в'яленого м'яса та віддайте Утеці Розсудливій в поселенні Ґелкісів.",
+          "progress": "Повертайся тоді, коли доведеш свою цінність для Ґелкісів!",
+          "complete": "Добре. Я чую, як гучно буркотять животи Маґрамів в їхньому селищі. Чую це навіть тут!\n\nЯ віддам м'ясо Ґелкісам. І ми будемо довго воювати без відпочинку.\n\nТе, що ти {стать:зробив:зробила}, добре для Ґелкісів, {ім'я}.",
+          "en": "Stealing Supplies",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 1371,
+      "primaryHTMLSHA256": "ead5927b4ffdc63e6fbeedb80c993622c09d8dcf327082ec182620cbe236d58c",
+      "secondaryHTMLSHA256": null,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1371,
+        "itemchoices": [
+          [
+            269903,
+            1
+          ],
+          [
+            269901,
+            1
+          ]
+        ],
+        "level": 35,
+        "name": "Gizmo for Warug",
+        "reprewards": [
+          [
+            93,
+            1000
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2050,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Choice of Schematic: Centaur Banner Deployment Device, Choice of Schematic: Hoof-Shaped Foot Pedal, Magram Clan Centaur +1000 reputation"
+          ],
+          "notShown": [
+            "Rewards: adds Choice of Schematic: Centaur Banner Deployment Device, Choice of Schematic: Hoof-Shaped Foot Pedal, Magram Clan Centaur +1000 reputation"
+          ]
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Gizmo for Warug",
+          "icon": "quest-start",
+          "_side": 3,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Gizmo for Warug",
+        "4": 30,
+        "5": 35,
+        "17": 405,
+        "22": 1375,
+        "23": 8,
+        "p": 266886
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "ce4e536ea5674b19551277d962cd7210d97d6e7186b4b043a4086accdcb276c9",
+          "reviewedMyanmarSHA256": "4e1dafcd456fc58ddddbd1ca4f16e844c0b0cc3c15ead3584681ac34856dc2e5",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "42708eba55534568b21f883f67cbb6d99da48a5e69747ac8896f938b9f2c3267",
+          "reviewedMyanmarSHA256": "9050b242cf34b02613b764f984bb046e3d786245ea8760b9a3c03bb69abf734b",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "87749bf40caf1f784034a0db2e4acd6bf0e74a931ef24e8e6a9cbb8408d2d6a4",
+          "reviewedMyanmarSHA256": "b78462299611dd3a20256dee59da09e38490ef5d6b7b2fc0b5c4845dfa1909c6",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "bd2892149f9d574262fbaafcfc20e9a2a4d068cc96975935e982061a8097a9f5",
+          "reviewedMyanmarSHA256": "7bfe3ed826c1f14df4c9f96ff535dd69f14d2e7f14a9eb1b59b3848f30417e62",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "9e803f0710dde71ca75efaf471dd389950c99997f1da171f6a69580d5944cf1e",
+          "reviewedMyanmarSHA256": "81edf166dadad5db1f5497db02c912e0331987252be4b4d4fe658722e0285ca3",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Advanced Target Dummy (1)\n Magram Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": null,
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Magram, and bring an <a href=\"/forever/item=4392/advanced-target-dummy\">Advanced Target Dummy</a> to <a href=\"/forever/npc=5398/warug\">Warug</a> in the Magram Village in <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "d3c0ae60573edc081d83587bbc5eace43f9fe43aa040f02f334d0b7b75fbc777"
+        },
+        "detail": {
+          "html": "Long ago, a little gnome came to <a href=\"/forever/zone=405/desolace\">Desolace</a>.  He had horses and a cart, and the cart held strange things.  Funny things.  Things that burned different colors.  Things that moved and weren't alive.  I killed the little gnome, but before that... he made me laugh.<br /><br />I kept my favorite thing from his cart.  It was a human made of wood and it waved at me until I hit it and broke it.<br /><br />I want a new one.  Get me a new one!",
+          "sha256": "7d613228876faffc258f93ddffd10158a67d31b0ff09bf237203de881405f7ff"
+        },
+        "progress": {
+          "html": "If you are not our enemy, then you will do what I ask!",
+          "sha256": "bd2892149f9d574262fbaafcfc20e9a2a4d068cc96975935e982061a8097a9f5"
+        },
+        "complete": {
+          "html": "Yes, this is what I had! &nbsp;I will make it move again. &nbsp;It makes me laugh!",
+          "sha256": "e39ae142e89c378efc3922475678423c11efe963c27eda6382bfffb36e983bc6"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Штучка для Варуґа",
+          "detail": "Давним-давно до Спустошища прийшов маленький гном. У нього були коні та візок з дивними речами. Кумедними речами. Деякі світились різними кольорами. Деякі рухалися і при цьому не були живими. Я вбив цього маленького гнома, але перед тим... він змусив мене сміятися.\n\nЯ забрав свою улюблену річ з його возика. Це був дерев'яний чоловічок, який махав мені рукою, поки я не вдарив його і не зламав.\n\nЯ хочу нового дерев'яного чоловічка. Дістань мені ще одного!",
+          "objective": "Для підтримки відносин з Маґрамами принесіть вдосконалений манекен-мішень Варуґу в поселення Маґрамів у Спустошище.",
+          "progress": "Якщо ти нам не ворог, то зробиш те, що я прошу!",
+          "complete": "Так, саме такий чоловічок у мене був! Я змушу його рухатися знову. Це веселить мене!",
+          "en": "Gizmo for Warug",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 92754,
+      "primaryHTMLSHA256": "748b751a8fb5cf645b8db66eea5a13083f94372c580e3273ae0d44025f567532",
+      "secondaryHTMLSHA256": "4580ed9e4ed6904abd5371c16cd5bf0defcd6e2fef27efa0d682782b8abee9e0",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 92754,
+        "itemchoices": [
+          [
+            250979,
+            1
+          ],
+          [
+            250985,
+            1
+          ]
+        ],
+        "level": 35,
+        "money": 1800,
+        "name": "A New Need for Shadow Protection",
+        "reprewards": [
+          [
+            93,
+            1000
+          ]
+        ],
+        "reqlevel": 30,
+        "xp": 2050,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "A New Need for Shadow Protection",
+          "icon": "quest-start",
+          "_side": 0,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "A New Need for Shadow Protection",
+        "4": 30,
+        "5": 35,
+        "17": 405,
+        "p": 33821318
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "33fef875ee726ea5ce10286bacff9b0f3bcbfb1b5fc1c86046ba6c15f8af0f7c",
+          "reviewedMyanmarSHA256": "151901bb74e4f7e45be9b05f1ecb78d780272f8587cb274612041c10988c48b5",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "dc9300532d7c313803fa47ec7103ceecf3d30f746f6f2c674abe4cc99980485e",
+          "reviewedMyanmarSHA256": "6eb469435a34dc424186157c4895ce4e07fde4d089854ee52b6b1e735ffe4caf",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "8ca453383456905d1eb4e5a0e08a093704f699dac24312fd94132cb1fc972db3",
+          "reviewedMyanmarSHA256": "56abe51c823323650506ceb5470aa9bc60225a3eacd6cdf94f9a28f18ec6650e",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "81cc3c56d822ce0b91b0173faac7d076471e63e67cb294a453ee02f88e46c155",
+          "reviewedMyanmarSHA256": "c9896643981ed2a6bf2b9d366505f9d736121960d19177bf354ec863b40ce865",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "2968466ea0bd6f8345c2a83593af7718f8cebe612d410844975853d07b181646",
+          "reviewedMyanmarSHA256": "3e1cd30f0e6d146041b8131bdcbbaf85c3a5b605703a592e7371ce0f5a829ba5",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Greater Shadow Protection Potion (3)\n Magram Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "A New Need for Shadow Protection",
+        "objective": "Maintain your reputation with the Magram, and bring 3 Greater Shadow Protection Potions to Mirda in the Magram Village in Desolace.",
+        "detail": "Our clanmates continue to venture further south, to and beyond the cursed Valley of Bones.\n\nDespite your standing with our clan, I do not trust you enough to share the details of their ventures. They would be boring to you anyway, outsider.\n\nWhat matters to you is our need for Greater Shadow Protection Potions, in bulk, to ensure their continued survival. Bring some to me, and I will put in a good word for you.",
+        "progress": null,
+        "complete": null
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Magram, and bring 3 <a href=\"/forever/item=13459/greater-shadow-protection-potion\">Greater Shadow Protection Potions</a> to <a href=\"/forever/npc=253097/mirda\">Mirda</a> in the Magram Village in <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "658fcced269e93246048a1313334d57a0273eb5268e103b94753ac34bbb30418"
+        },
+        "detail": {
+          "html": "Our clanmates continue to venture further south, to and beyond the cursed Valley of Bones.\n\nDespite your standing with our clan, I do not trust you enough to share the details of their ventures. They would be boring to you anyway, outsider.\n\nWhat matters to you is our need for <a href=\"/forever/item=13459/greater-shadow-protection-potion\">Greater Shadow Protection Potions</a>, in bulk, to ensure their continued survival. Bring some to me, and I will put in a good word for you.",
+          "sha256": "848d4c68ce7629761b02984a77d6f2e3300638109b5ad5fef430f36f86203179"
+        },
+        "progress": {
+          "html": "My patience runs thin, outsider.",
+          "sha256": "81cc3c56d822ce0b91b0173faac7d076471e63e67cb294a453ee02f88e46c155"
+        },
+        "complete": {
+          "html": "Ah, you came through for us. The Magram clan will never forget your contributions. When we come to rule over <a href=\"/forever/zone=405/desolace\">Desolace</a>, you and your kind will be spared from our wrath.",
+          "sha256": "3fe55f91a7cccf2a0dd2050925abedb3fab0a62724c8741e0a1e68dd36100db5"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Знову потрібен захист від тіні",
+          "detail": "Наші одноплемінники й далі просуваються на південь, до проклятої долини Кісток і ще далі.\n\nПопри твоє становище в нашому клані, я недостатньо тобі довіряю, щоб ділитися подробицями їхніх походів. Та тобі, {стать:чужинцю:чужинко}, все одно було б нецікаво.\n\nДля тебе важливо, що нам потрібні великі зілля тіньового захисту, і багато, щоб наші люди й надалі лишалися живими. Принеси мені трохи, і я замовлю за тебе добре слово.",
+          "objective": "Підтримуйте свою репутацію серед Маґрамів і принесіть 3 великі зілля тіньового захисту Мірді в поселення Маґрамів у Спустошищі.",
+          "progress": null,
+          "complete": null,
+          "en": "A New Need for Shadow Protection",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 92755,
+      "primaryHTMLSHA256": "de030ffe6006d43970caf2d1a32736b2a537bfaaf6bb30a9ce3014c98ab25ddc",
+      "secondaryHTMLSHA256": "549127612315ed1ae57515721f09884852877a50823848c8c0955fd3ac97cd03",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 92755,
+        "itemchoices": [
+          [
+            249486,
+            1
+          ],
+          [
+            249489,
+            1
+          ]
+        ],
+        "level": 35,
+        "money": 1800,
+        "name": "Mysterious Mysticism",
+        "reprewards": [
+          [
+            92,
+            1000
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2050,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Mysterious Mysticism",
+          "icon": "quest-start",
+          "_side": 3,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Mysterious Mysticism",
+        "4": 30,
+        "5": 35,
+        "17": 405,
+        "p": 33821318
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "1bee0b8b0a28b486ee898e89d5b359caeb0955b67532065fabbbce7dd0051f55",
+          "reviewedMyanmarSHA256": "e371c21ee15a1553d4d18754de4ab169745c5e103df0cb551b542f0b83e8f710",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "0e808185418842ae1c0e96feb5660f034a34faf62b3c9ff025a69933c2be504a",
+          "reviewedMyanmarSHA256": "102bc9e92f18d3cfbb2370516ad44ee9eeb1300e9e8724c8e919a1f7ec064eb8",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "bf59f43f8782d13eb303d3cac8b7de352bdda289af6b45f4aeee7cae0d40e5a6",
+          "reviewedMyanmarSHA256": "467de2ac93b5687a22600ddd62f6cd8f954906e351205f6db4646d0be091335b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "4184a666a5bfd534bfc21b84d40be0dbcaa62182777af1e13a46adc096357720",
+          "reviewedMyanmarSHA256": "853bef55ac3de4ff671c63982f2498cb04e708d19449295795f05b24e277fae9",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "3bba104a6a45784f8893f860d631092dfc3ae805a64c8b4789c2cbf424283459",
+          "reviewedMyanmarSHA256": "6c6e98bf203a0015f2898067a002ceb0441d5f15f7a5bcb6b7e500c695ed5b31",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Greater Mystic Essence (3)\n Gelkis Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Mysterious Mysticism",
+        "objective": null,
+        "detail": "With each passing day, our scavengers return with fewer and fewer armaments from fallen adventurers.\n\nWhile we cannot use these pieces directly, we do salvage them for scraps. The most magical of the armaments go to me, as I can disenchant them and make use of the mysterious remnants to enchant our weapons, particularly those of our windchasers.\n\nI am in need of Greater Mystic Essences if I am to supply our next raiding party with worthwhile equipment.",
+        "progress": null,
+        "complete": null
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Gelkis, and bring 3 <a href=\"/forever/item=11135/greater-mystic-essence\">Greater Mystic Essences</a> to <a href=\"/forever/npc=253096/halea\">Halea</a> in the Gelkis Village in <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "304baa747a7cb6e8b5666d5b173d44d7e7ef914fd489f067dc83abc5803ca264"
+        },
+        "detail": {
+          "html": "With each passing day, our scavengers return with fewer and fewer armaments from fallen adventurers.\n\nWhile we cannot use these pieces directly, we do salvage them for scraps. The most magical of the armaments go to me, as I can disenchant them and make use of the mysterious remnants to enchant our weapons, particularly those of our windchasers.\n\nI am in need of <a href=\"/forever/item=11135/greater-mystic-essence\">Greater Mystic Essences</a> if I am to supply our next raiding party with worthwhile equipment.",
+          "sha256": "19267d8880cf0458f89762919a97972dda66c398a4bec0a56487102263d28bef"
+        },
+        "progress": {
+          "html": "Our clan draws most of our power from the Tears of Theradras, many of which you may have seen scattered about the walls of the khan's cave. But as time passes, some are lost, destroyed, or simply depleted.<br /><br />These types of reagents are new to me, though the enchantments themselves are not.",
+          "sha256": "412a2fb8c618fb3e280d6ed25c9dc17203549946d53784d3cfe656559e958bb8"
+        },
+        "complete": {
+          "html": "Your kindness is strange, nearly unheard of in these lands.<br /><br />Disenchanting equipment is still a foreign concept to me, and I often feel as though I am not drawing the full potential from these old items. These essences you provided help recover some of my losses.<br /><br />The Gelkis Clan, and especially our mystics, thank you.",
+          "sha256": "f9694036ff972a9556778b4bd5bc1f9712d6666f1e23e96e09b8dd452f34673d"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Таємнича містика",
+          "detail": "Щодня наші збирачі повертаються з дедалі меншою кількістю зброї та обладунків загиблих шукачів пригод.\n\nМи не можемо користуватися цими речами, проте розбираємо їх на матеріали. Найбільш насичені магією дістаються мені: я можу розпорошити їх, а таємничі залишки використати, щоб накласти чари на нашу зброю, особливо зброю вітроловок.\n\nМені потрібні великі містичні субстанції, щоб забезпечити наш наступний набіг гідним спорядженням.",
+          "objective": "Підтримуйте свою репутацію серед Ґелкісів і принесіть 3 великі містичні субстанції Галеї в поселення Ґелкісів у Спустошищі.",
+          "progress": "Наш клан черпає більшу частину сили зі сліз Терадрас. Мабуть, ти вже {стать:бачив:бачила} чимало їх на стінах ханської печери. Та з плином часу деякі губляться, руйнуються або просто вичерпуються.\n\nТакі реагенти для мене нові, хоча самі чари — ні.",
+          "complete": "Твоя доброта незвична, майже нечувана в цих землях.\n\nРозпорошення спорядження для мене досі незвична річ, і мені часто здається, що я не використовую весь потенціал цих старих предметів. Принесені тобою субстанції допоможуть надолужити частину втрат.\n\nКлан Ґелкіс, а особливо наші містики, дякують тобі.",
+          "en": "Mysterious Mysticism",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 92814,
+      "primaryHTMLSHA256": "7cde32189f46dba133b1fc228a0cf48e95bd0631e2cf2a960d4c0528a4209b76",
+      "secondaryHTMLSHA256": "dc95aa2957a2957deb67f3180e598ec62b5957e1ecdf0542b234ca60c0bd9d80",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 92814,
+        "itemchoices": [
+          [
+            254682,
+            1
+          ],
+          [
+            253974,
+            1
+          ]
+        ],
+        "level": 35,
+        "money": 1800,
+        "name": "I Need a Tailor",
+        "reprewards": [
+          [
+            92,
+            1000
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2050,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "I Need a Tailor",
+          "icon": "quest-start",
+          "_side": 3,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "I Need a Tailor",
+        "4": 30,
+        "5": 35,
+        "17": 405,
+        "p": 33821318
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "8cb8cedb92ebf4f9d7c7bc07db1ce4ba58e9ba676accb5861e63c5665511fdde",
+          "reviewedMyanmarSHA256": "59e8c7219c384185fce837f3be05a2cadcccf68d89f9329b7f96a9fd54c417da",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "2ecb69203cee4f3d65f1647fd2a0ceef4b5aaddf253873abad2ba2996b8ac29c",
+          "reviewedMyanmarSHA256": "431db9af73ea9c376443c5f51b4e3d5b99468059e797b0f665d723ee0f67b8c6",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "a40e9801241f113a8e8bde5bb6bd42eff7de5d6687b397e1fa472a964088f714",
+          "reviewedMyanmarSHA256": "707998b60ca3790588c980948726f07ca9c01f118010c1b8e583f373591de26b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "d13225127e488d666dcfa3d07fb73477470192d6cd670947b524df9702adf681",
+          "reviewedMyanmarSHA256": "748728b16be272f4a34fe2eba3efd5f4ba4214c2996156592ddcee3b2ef4c558",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "df85d027fc95708e4f6d7801d3bcbe27c04f39483f30a68229212e81d2a045a8",
+          "reviewedMyanmarSHA256": "4bde87530d6a4e5ec752411b0a1a5b6e1209c34f240b3a1a9c497ed2ad1ddcde",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "White Bandit Mask (1)\n Gelkis Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "I Need a Tailor",
+        "objective": null,
+        "detail": "My mate, Halea, is tasked with ensuring our armaments are empowered with appropriate magical energy.\n\nThe whole concept of enchanting is far beyond my understanding, but as the centaur whose job is to keep our village well supplied and equipped, I know that Halea is often behind on her duties--to no fault of her own.\n\nI would like to gift her some simple clothes to practice her craft on. I see some adventurers wandering through sandstorms with simple facemasks. Could you get me a few of those?",
+        "progress": null,
+        "complete": null
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Gelkis, and bring a <a href=\"/forever/item=10008/white-bandit-mask\">White Bandit Mask</a> to <a href=\"/forever/npc=253140/molkar\">Molkar</a> in the Gelkis Village in <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "cf7dfe1b90d4b1ab7cc39be00bee0d638e56b4dcca181393ac094b03321234e6"
+        },
+        "detail": {
+          "html": "My mate, Halea, is tasked with ensuring our armaments are empowered with appropriate magical energy.\n\nThe whole concept of enchanting is far beyond my understanding, but as the centaur whose job is to keep our village well supplied and equipped, I know that Halea is often behind on her duties--to no fault of her own.\n\nI would like to gift her some simple clothes to practice her craft on. I see some adventurers wandering through sandstorms with simple facemasks. Could you get me a few of those?",
+          "sha256": "2ecb69203cee4f3d65f1647fd2a0ceef4b5aaddf253873abad2ba2996b8ac29c"
+        },
+        "progress": {
+          "html": "Your assistance here would be like impaling two Magram on one pike! You aid the Gelkis in our war effort, and you help Halea improve her skills.",
+          "sha256": "d13225127e488d666dcfa3d07fb73477470192d6cd670947b524df9702adf681"
+        },
+        "complete": {
+          "html": "These are a little tattered and I see some frayed stitching, but nonetheless great quality. Better than most of the torn, battered, bloodied equipment she gets handed to her daily.<br /><br />You have my thanks.",
+          "sha256": "7fd14112edd98b4e296645a616b68250b9cdb61fd1c06c4390b9ac37e0542fe2"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Потрібен кравець",
+          "detail": "Моя подруга Галея має дбати, щоб наша зброя та обладунки були посилені належною магічною енергією.\n\nЯ зовсім не тямлю в накладанні чар, але відповідаю за припаси й спорядження для нашого поселення, тож знаю: Галея часто не встигає впоратися зі своїми обов’язками, хоча сама в цьому не винна.\n\nХочу подарувати їй простий одяг, на якому вона могла б удосконалювати свою майстерність. Деякі шукачі пригод мандрують крізь піщані бурі у простих масках на обличчі. Дістанеш мені кілька таких?",
+          "objective": "Підтримуйте свою репутацію серед Ґелкісів і принесіть білу бандитську маску Молкару в поселення Ґелкісів у Спустошищі.",
+          "progress": "Твоя допомога — це як двох Маґрамів одним списом простромити! І Ґелкісам у війні допоможеш, і Галеї — вдосконалити її вміння.",
+          "complete": "Трохи пошарпані, подекуди шви розійшлися, але якість усе одно чудова. Кращі за більшість подертого, побитого й закривавленого спорядження, яке їй щодня приносять.\n\nДякую тобі.",
+          "en": "I Need a Tailor",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 92817,
+      "primaryHTMLSHA256": "ab871709badaaf1dd8d64948e238153f2c9066eedff25224407097f565f7f914",
+      "secondaryHTMLSHA256": "d54c7dc5c6c32165a91d32570f43eb03d0f1451738c1be48691d3968b0810fcf",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 92817,
+        "itemchoices": [
+          [
+            252833,
+            1
+          ],
+          [
+            252883,
+            1
+          ]
+        ],
+        "level": 35,
+        "money": 1800,
+        "name": "Leather Technique",
+        "reprewards": [
+          [
+            92,
+            1000
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2050,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Leather Technique",
+          "icon": "quest-start",
+          "_side": 3,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Leather Technique",
+        "4": 30,
+        "5": 35,
+        "17": 405,
+        "p": 33821318
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "022980e408cd9ab9894915c30c629d3914c842afb776f6a357a62fe4682d32c2",
+          "reviewedMyanmarSHA256": "e9fc7d13eccc05eb1d486bded60c228015ea6b75ca78f0b18bb04be784dd2349",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "44400eeb77872bdea0ee9a05954dda25a31f617864047e1526f6d2fdf30db0cd",
+          "reviewedMyanmarSHA256": "af6073a3939323d2b8cf00bb975486aad71a28bde7f67936765486febcd7ca45",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "7808be145b83b2acc2aacdcacafe51266816a6c53fbacc88f7a0c8de0ebd1d25",
+          "reviewedMyanmarSHA256": "4b91b87cb5e51bbe6939d33ff7611bd25492e49fe932fa82cfbb508633db1c2b",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "f87d853ed189d0e964d2020d3ffc3cc8f0581f28ce84b02ecd326328a9ec061b",
+          "reviewedMyanmarSHA256": "86365c2ccdb1a33c25bcae983c1d384d526cd5bd08c0e4718d9b441fa4245339",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "5e08070de52077ebce090337eaef83cc636aef582daebde003f5065964c33378",
+          "reviewedMyanmarSHA256": "331e68898c1627d0c3d1b7dea15baaf4c50e3eca6762a787410dbc34afdd9e0f",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Barbaric Harness (1)\n Gelkis Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Leather Technique",
+        "objective": null,
+        "detail": "Convincing my Gelkis clanmates to put on armor is nigh impossible, despite the numerous losses we have suffered with blades or bolts through the chest.\n\nI have been tasked with designing a vest that offers some reasonable protection, without the supposed 'itchiness' that they complain about. Supplies are scarce, so I dare not waste precious leather on junk.\n\nOutsider, would you bring me a harness fit to a brutish centaur? I would like to learn from your technique.",
+        "progress": null,
+        "complete": null
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Gelkis, and bring a <a href=\"/forever/item=5739/barbaric-harness\">Barbaric Harness</a> to <a href=\"/forever/npc=253166/talra\">Talra</a> in the Gelkis Village in <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "29cfc08c4f813ffefba1b0060f11bd158e93eb55d1f4f2db21646b4054e6bf68"
+        },
+        "detail": {
+          "html": "Convincing my Gelkis clanmates to put on armor is nigh impossible, despite the numerous losses we have suffered with blades or bolts through the chest.\n\nI have been tasked with designing a vest that offers some reasonable protection, without the supposed 'itchiness' that they complain about. Supplies are scarce, so I dare not waste precious leather on junk.\n\nOutsider, would you bring me a harness fit to a brutish centaur? I would like to learn from your technique.",
+          "sha256": "44400eeb77872bdea0ee9a05954dda25a31f617864047e1526f6d2fdf30db0cd"
+        },
+        "progress": {
+          "html": "You may have all the time in the world, outsider, but my kind is in the midst of war. If you intend to help, do hurry.",
+          "sha256": "f87d853ed189d0e964d2020d3ffc3cc8f0581f28ce84b02ecd326328a9ec061b"
+        },
+        "complete": {
+          "html": "Hm. I suppose I was not specific enough in my request. Maybe there is still some knowledge to be gained here by studying this.<br /><br />Regardless, you continue to provide assistance to the Gelkis, so I will inform the others of your help.",
+          "sha256": "1a28005c0d3cce9d1648fb17f22cf9542b749fcc483bafe33b1e451e5c77e308"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Шкірярська техніка",
+          "detail": "Переконати моїх однокланців із Ґелкісів одягати обладунки майже неможливо, хоча чимало наших уже загинуло від клинка чи арбалетного болта в груди.\n\nМені доручили розробити жилет, який давав би пристойний захист і не спричиняв того «свербіння», на яке вони скаржаться. Припасів обмаль, тож я не можу марнувати цінну шкіру на непотріб.\n\n{стать:Чужинцю:Чужинко}, принесеш мені портупею, що пасувала б дужому кентаврові? Хочу повчитися твоєї техніки.",
+          "objective": "Підтримуйте свою репутацію серед Ґелкісів і принесіть варварську портупею Талрі в поселення Ґелкісів у Спустошищі.",
+          "progress": "Може, у тебе й безліч часу, {стать:чужинцю:чужинко}, але мій народ веде війну. Якщо збираєшся допомагати — поквапся.",
+          "complete": "Гм. Схоже, моє прохання було недостатньо точним. Можливо, вивчивши цю річ, усе ж вдасться дізнатися щось корисне.\n\nХай там як, ти й далі допомагаєш Ґелкісам, тож я розповім про це іншим.",
+          "en": "Leather Technique",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 92818,
+      "primaryHTMLSHA256": "9f083bb768450cf001eb310f556e9f1e4a475c8ca4ae183704f928a3238d9645",
+      "secondaryHTMLSHA256": "ad664862b25179c039d3c40ba783a7ec1345b92baff1c1844c4e7b398bf05737",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 92818,
+        "itemchoices": [
+          [
+            251390,
+            1
+          ],
+          [
+            251458,
+            1
+          ]
+        ],
+        "level": 35,
+        "money": 1800,
+        "name": "Big, No, MASSIVE Iron Axes",
+        "reprewards": [
+          [
+            93,
+            1000
+          ]
+        ],
+        "reqlevel": 30,
+        "xp": 2050,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Big, No, MASSIVE Iron Axes",
+          "icon": "quest-start",
+          "_side": 0,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Big, No, MASSIVE Iron Axes",
+        "4": 30,
+        "5": 35,
+        "17": 405,
+        "p": 33821318
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "4df86454a2d6080320a71156d9c37e3c6b2cb2fd5c239273695a4cc0869ef744",
+          "reviewedMyanmarSHA256": "25636613fd95f38631ab7a26be4c01d03baf7606217870702acd1c6738666076",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "9ca6fd4dd6bad19ed2f9cbfb761ce85b5dc97cb46cf4826dd3dc4fd9c184e0ff",
+          "reviewedMyanmarSHA256": "9fd21ec9123eefaf8188f80c50bd3e7a04cbfbf71a97a5a5dba31e4f32ca67b9",
+          "sourcePresent": true,
+          "paragraphs": 5,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "4bbb9409d75dbc91e5ae87b935d0c4b73ff3311d9c7d716a14903f50dc3313a6",
+          "reviewedMyanmarSHA256": "39b858f50dbd166309f07704d33c5aededda35f4f698004084c234c1fda71df8",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "1facd32d3df8db415ffd0bb14f3bfd73495a1f35a409dd7592741c7d5e96f081",
+          "reviewedMyanmarSHA256": "54aa6eaa43d94c4610d85eb12f113867e14537aa40c19586645998f6c7df9e6f",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "68a215429bf4a8b27a5627a6e6e15b9e99ffaa71d8935ac832544c259a54e430",
+          "reviewedMyanmarSHA256": "f469526109b8c23524742afc28fb7263b50623a51f078c34b1dd71324b3272c3",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Massive Iron Axe (2)\n Magram Clan Centaur (Friendly)"
+      ],
+      "secondaryParsed": {
+        "title": "Big, No, MASSIVE Iron Axes",
+        "objective": "Maintain your reputation with the Magram, and bring 2 Massive Iron Axes to Grolkar in the Magram Village in Desolace.",
+        "detail": "WE NEED MORE WEAPONS.\n\nMORE. WEAPONS.\n\nHOW ELSE IS THE MAGRAM GOING TO SMASH PUNY GELKIS?\n\nI WANT TO SEE WHAT YOU CAN MAKE, OUTSIDER. BRING ME AXES. BIG, NO, MASSIVE ONES.\n\nHURRY UP.",
+        "progress": null,
+        "complete": null
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Maintain your reputation with the Magram, and bring 2 <a href=\"/forever/item=3855/massive-iron-axe\">Massive Iron Axes</a> to <a href=\"/forever/npc=253163/grolkar\">Grolkar</a> in the Magram Village in <a href=\"/forever/zone=405/desolace\">Desolace</a>.",
+          "sha256": "a700a80258255f73a854344e7a603187fa439ebb40e8bccd30c72bdbbc15b76c"
+        },
+        "detail": {
+          "html": "WE NEED MORE WEAPONS.\n\nMORE. WEAPONS.\n\nHOW ELSE IS THE MAGRAM GOING TO SMASH PUNY GELKIS?\n\nI WANT TO SEE WHAT YOU CAN MAKE, OUTSIDER. BRING ME AXES. BIG, NO, MASSIVE ONES.\n\nHURRY UP.",
+          "sha256": "9ca6fd4dd6bad19ed2f9cbfb761ce85b5dc97cb46cf4826dd3dc4fd9c184e0ff"
+        },
+        "progress": {
+          "html": "I SAID HURRY UP.",
+          "sha256": "1facd32d3df8db415ffd0bb14f3bfd73495a1f35a409dd7592741c7d5e96f081"
+        },
+        "complete": {
+          "html": "THESE ARE PERFECT. BETTER THAN MINE. I HATE THAT.<br /><br />MAGRAM THANK YOU NOW. YOU TEACH ME LATER.",
+          "sha256": "ee3b2048f9fff53985cd7cfdf6c692bae9303e95cf84835373343ec623af257a"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Великі, ні, МАСИВНІ залізні сокири",
+          "detail": "НАМ ПОТРІБНО БІЛЬШЕ ЗБРОЇ.\n\nБІЛЬШЕ. ЗБРОЇ.\n\nЯК ІНАКШЕ МАҐРАМИ РОЗТРОЩАТЬ ЖАЛЮГІДНИХ ҐЕЛКІСІВ?\n\nЯ ХОЧУ ПОБАЧИТИ, ЩО ТИ МОЖЕШ ВИГОТОВИТИ, ЧУЖИНЦЮ. ПРИНЕСИ МЕНІ СОКИРИ. ВЕЛИКІ, НІ, МАСИВНІ.\n\nПОКВАПСЯ.",
+          "objective": "Підтримуйте свою репутацію серед Маґрамів і принесіть 2 масивні залізні сокири Ґролкару в поселення Маґрамів у Спустошищі.",
+          "progress": null,
+          "complete": null,
+          "en": "Big, No, MASSIVE Iron Axes",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 97265,
+      "primaryHTMLSHA256": "46e82b120568e477d512e1905509715f6ba1a54058a9f596c1c5413fe9f92cb4",
+      "secondaryHTMLSHA256": "9df564983155c27b81dc8440b151cf308a56fe26e74be7c8c2bbe502c6743cd6",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 97265,
+        "itemchoices": [
+          [
+            277514,
+            1
+          ],
+          [
+            277515,
+            1
+          ]
+        ],
+        "level": 33,
+        "money": 3500,
+        "name": "Hate the Hatefury",
+        "reqlevel": 28,
+        "side": 2,
+        "xp": 2650,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Hate the Hatefury",
+          "icon": "quest-start",
+          "_side": 2,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Hate the Hatefury",
+        "4": 28,
+        "5": 33,
+        "6": 8589934770,
+        "17": 405,
+        "p": 646
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "2a66a2d871b26e9be8fd4ef39f2b4f67563367eaf1a9b556882bdea5b2784771",
+          "reviewedMyanmarSHA256": "fb9beaa98bb001c43cfcb14dec54eee05d951eb2e1a7209e15ab1722c86c7b4f",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "4f18a181dd40a9e04b7f8cfa073c3d90af71d959360639010864210c9f62b1bd",
+          "reviewedMyanmarSHA256": "15c07523a47d545dd0b09000edbf81bf1ba0f8c57f8bf5d895505d1457621901",
+          "sourcePresent": true,
+          "paragraphs": 4,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "8ddad798f4629eb44aa866a9daf983aed31788ab0fc0c6bafccf3bba105b1a4f",
+          "reviewedMyanmarSHA256": "fd59b9a951759f5992c9e930eca5058a68adb3dc318edb593c1f691a0cddbcae",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": null,
+          "reviewedMyanmarSHA256": null,
+          "sourcePresent": false,
+          "paragraphs": 0,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "daaba99a23fbb5ca95fc890374e60e333c8b163c3d4997af7a7ee4055eda357f",
+          "reviewedMyanmarSHA256": "6d488b9a2749956d01f077ee8be428a6b9df2f820ce259cbb6f5ca8b7a7e163a",
+          "sourcePresent": true,
+          "paragraphs": 3,
+          "markers": []
+        }
+      ],
+      "objectiveTables": [
+        "Hatefury Trickster slain (2)\n Hatefury Hellcaller slain (2)\n Hatefury Shadowstalker slain (2)\n Hatefury Felsworn slain (2)\n Hatefury Rogue slain (2)"
+      ],
+      "secondaryParsed": {
+        "title": "Hate the Hatefury",
+        "objective": "Defeat a variety of Hatefury satyr at Sargeron in Desolace and then return to Aka'rai in Shadowprey Village.",
+        "detail": "Ever strike a deal with a satyr, mon?\n\nI have. How could I resist? The promise of power, knowledge far exceeding what any ordinary tome could offer... all alongside an eager and charismatic minion. What more could I ask for?\n\nBah, of course they would never bend the knee to a mortal. I bargained when I had nothing, only to be cast aside with even less.\n\nNow, I want revenge. Revenge against the Hatefury. Raid their camp to the northeast! Stain the dirt with their foul blood.",
+        "progress": null,
+        "complete": null
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Defeat a variety of Hatefury satyr at Sargeron in <a href=\"/forever/zone=405/desolace\">Desolace</a> and then return to <a href=\"/forever/npc=268705/akarai\">Aka'rai</a> in Shadowprey Village.",
+          "sha256": "8b625df71881d4117265c4a1f42be8492aa3d46815984750abae1d19808f5e59"
+        },
+        "detail": {
+          "html": "Ever strike a deal with a satyr, mon?\n\nI have. How could I resist? The promise of power, knowledge far exceeding what any ordinary tome could offer... all alongside an eager and charismatic minion. What more could I ask for?\n\nBah, of course they would never bend the knee to a mortal. I bargained when I had nothing, only to be cast aside with even less.\n\nNow, I want revenge. Revenge against the Hatefury. Raid their camp to the northeast! Stain the dirt with their foul blood.",
+          "sha256": "4f18a181dd40a9e04b7f8cfa073c3d90af71d959360639010864210c9f62b1bd"
+        },
+        "progress": {
+          "html": null,
+          "sha256": null
+        },
+        "complete": {
+          "html": "I wish I had been able to watch your battles unfold and hear their wretched screams as they fell to your might.<br /><br />But one of them surely eluded your slaughter. The one whose hand I shook in a ritual of spilled blood. So long as he roams the <a href=\"/forever/zone=405/desolace\">Desolace</a>, I cannot risk stepping foot outside of Shadowprey. He would soon find me again, and with my soulstone in his possession... not even death would be an escape.<br /><br />Eventually, I will have it back. But for now, your work is done.",
+          "sha256": "209031c0551654031c18c52d411761b51443cae976784cc212a494980c6cc4bb"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Ненависть до Скаженолютих",
+          "detail": "Колись {стать:укладав:укладала} угоду із сатиром, га?\n\nА я укладав. Як було встояти? Обіцянка сили, знань, яких не знайти в жодному звичайному фоліанті... І все це разом із завзятим, харизматичним посіпакою. Чого ще бажати?\n\nБа! Звісно, вони ніколи не схилять коліна перед смертним. Я торгувався, коли не мав нічого, а коли мене відкинули — лишилося ще менше.\n\nТепер я хочу помсти. Помсти Скаженолютим. Напади на їхній табір на північному сході! Залий землю їхньою паскудною кров'ю.",
+          "objective": "Здолайте різних скаженолютих сатирів у Сарґероні в Спустошищі, а потім поверніться до Ака'рая в селище Тінездобич.",
+          "progress": "Не піддавайся спокусі, {раса:к}. Є куди кращі способи укладати угоди з демонами — мені це вже давно відомо.",
+          "complete": "Шкода, що мені не вдалося побачити твої бої й почути їхні жалюгідні крики, коли вони падали перед твоєю силою.\n\nТа один із них, безперечно, уникнув різанини. Той, із ким я потиснув руку під час ритуалу пролитої крові. Поки він блукає Спустошищем, я не можу ризикнути й ступити за межі Тінездобичі. Він швидко знайшов би мене знову, а коли мій камінь душі в його руках... навіть смерть не стала б порятунком.\n\nЗрештою я його поверну. А поки що твою роботу завершено.",
+          "en": "Hate the Hatefury",
+          "faction": "Both"
+        }
+      ]
+    },
+    {
+      "id": 5741,
+      "primaryHTMLSHA256": "d128234eafbf4acdc810283498a91b3180da91220968f37d9cd875b0ce643cee",
+      "secondaryHTMLSHA256": "5cbfda675771fa95af6c1e1d8d0c762c725e6a6cfd25619aac01baf3419f8e7f",
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 5741,
+        "level": 33,
+        "money": 3500,
+        "name": "Sceptre of Light",
+        "reprewards": [
+          [
+            529,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2650,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGathererRecords": [
+        {
+          "name_enus": "Sceptre of Light",
+          "icon": "quest-start",
+          "_side": 3,
+          "reqclass": 0,
+          "reqrace": 0
+        }
+      ],
+      "installedSummary": {
+        "1": "Sceptre of Light",
+        "4": 30,
+        "5": 33,
+        "17": 405,
+        "22": 6027,
+        "23": 8,
+        "p": 33555078
+      },
+      "fields": [
+        {
+          "field": "title",
+          "englishSHA256": "2d9f27398ecebaaa505beff8b2db0b2ca5ed29e4d49883063e36cd9c0deb61c7",
+          "reviewedMyanmarSHA256": "45f6c6005f09c8a9b6da63b93da9c965ed6334b1f9cc44e76a0d28be6df08240",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "detail",
+          "englishSHA256": "6b7e2c74069349dfeded084d4a7c1871b5531b55b28bd3622bdef569c4c6d942",
+          "reviewedMyanmarSHA256": "e5797b2fa13aafeb9423a5283cded54b7f317b713147ac4ce74fcb94682d1eb7",
+          "sourcePresent": true,
+          "paragraphs": 2,
+          "markers": []
+        },
+        {
+          "field": "objective",
+          "englishSHA256": "930a1f9d891c5661c31cd53babbf9eeea1a2e07e4d836a7f12537c8d34e8a94a",
+          "reviewedMyanmarSHA256": "d131b9165cab437ba6bb327b1afc2e9e713f0665a0456049f7bb7b908d708bbc",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "progress",
+          "englishSHA256": "8ab3a4c0bf71769a81ce4777930609df140f4f4291e447520435e763fd700040",
+          "reviewedMyanmarSHA256": "bb848ce7542f23beef00dccf1c9debdfe12f1efc94fd8c1ba496bf27116cf076",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": []
+        },
+        {
+          "field": "complete",
+          "englishSHA256": "7c73953acc32b9fbf008d5a46017021590c52a1fa0f8bfa3e2804b7a80226f7b",
+          "reviewedMyanmarSHA256": "891f37eced57ee22a82e6e90481351b31c48656a7208fc1745696ba62b103653",
+          "sourcePresent": true,
+          "paragraphs": 1,
+          "markers": [
+            "<class>"
+          ]
+        }
+      ],
+      "objectiveTables": [
+        "Sceptre of Light (1)"
+      ],
+      "secondaryParsed": {
+        "title": "Sceptre of Light",
+        "objective": "Get the Sceptre of Light and then return it to Azore Aldamort at the tower in Ethel Rethor.",
+        "detail": "The Burning Blade in Thunder Axe Fortress to the east is rumored to have acquired the Sceptre of Light from the Naga. Legend tells that the sceptre is able to sink entire cities under the great seas. The Burning Blade must not be allowed to possess such power.\n\nTo that end, you must retrieve the sceptre yourself!  It is held by a Burning Blade seer, who studies the sceptre from atop one of the Thunder Axe watchtowers.",
+        "progress": "Do you have the Sceptre of Light?",
+        "complete": "The elusive Sceptre of Light! Your acquisition of it has removed a grave threat to the world. Well done, <class>, well done."
+      },
+      "rawBoundaries": {
+        "objective": {
+          "html": "Get the <a href=\"/forever/item=15750/sceptre-of-light\">Sceptre of Light</a> and then return it to <a href=\"/forever/npc=11863/azore-aldamort\">Azore Aldamort</a> at the tower in Ethel Rethor.",
+          "sha256": "e103beb7601259a8d9b1bcee76949168f1b96a5cf09a0a8ddd342c0717ced7da"
+        },
+        "detail": {
+          "html": "The Burning Blade in Thunder Axe Fortress to the east is rumored to have acquired the <a href=\"/forever/item=15750/sceptre-of-light\">Sceptre of Light</a> from the Naga. Legend tells that the sceptre is able to sink entire cities under the great seas. The Burning Blade must not be allowed to possess such power.<br /><br />To that end, you must retrieve the sceptre yourself!  It is held by a Burning Blade seer, who studies the sceptre from atop one of the Thunder Axe watchtowers.",
+          "sha256": "f3f6679c16964fc23ccea1f3e3809336aaee454a680e13c085ce29b2c4398507"
+        },
+        "progress": {
+          "html": "Do you have the <a href=\"/forever/item=15750/sceptre-of-light\">Sceptre of Light</a>?",
+          "sha256": "3afd9f3d441772f1b9517b94c1af6882d8cd1e52631c5acfd76e253624353666"
+        },
+        "complete": {
+          "html": "The elusive <a href=\"/forever/item=15750/sceptre-of-light\">Sceptre of Light</a>! &nbsp;Your acquisition of it has removed a grave threat to the world. &nbsp;Well done, &lt;class&gt;, well done.",
+          "sha256": "ef60211a458ac817254acbd1179d98f804a8e6f4102b9abbc53acc8ab8fd5f8e"
+        }
+      },
+      "upstreamVariants": [
+        {
+          "title": "Скіпетр світла",
+          "detail": "Ходять чутки, що клан Палаючого Леза, який розташований на сході у фортеці Грозової Сокири відібрав скіпетр світла у наг. Якщо вірити легенді, скіпетр здатен відправити цілі міста на морське дно. Не можна допустити, щоб Палаюче Лезо опанувало таку силу.\n\nТи маєш повернути скіпетр! Зараз він у провидця Палаючого Леза, він вивчає скіпетр на вершині однієї з вартових фортець Грозової Сокири.",
+          "objective": "Дістаньте скіпетр світла та поверніть його Азору Альдаморту у вежу в Етель Ретор.",
+          "progress": "Ти {стать:дістав:дістала} скіпетр світла?",
+          "complete": "Невловний скіпетр світла! Повернувши його, ти {стать:позбавив:позбавила} світ від серйозної загрози. Молодець, {клас:к}, молодець.",
+          "en": "Sceptre of Light",
+          "faction": "Both"
+        }
+      ]
+    }
+  ],
+  "linkedIdentities": [
+    {
+      "id": 1361,
+      "links": {
+        "objective": [
+          {
+            "kind": "npc",
+            "id": "3389",
+            "label": "Regthar Deathgate"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "npc",
+            "id": "3389",
+            "label": "Regthar Deathgate"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "progress": [],
+        "complete": [
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ]
+      }
+    },
+    {
+      "id": 1362,
+      "links": {
+        "objective": [
+          {
+            "kind": "npc",
+            "id": "5395",
+            "label": "Felgur Twocuts"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          },
+          {
+            "kind": "npc",
+            "id": "5395",
+            "label": "Felgur Twocuts"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1367,
+      "links": {
+        "objective": [
+          {
+            "kind": "npc",
+            "id": "5398",
+            "label": "Warug"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "npc",
+            "id": "5398",
+            "label": "Warug"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1368,
+      "links": {
+        "objective": [
+          {
+            "kind": "npc",
+            "id": "5397",
+            "label": "Uthek the Wise"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "npc",
+            "id": "5397",
+            "label": "Uthek the Wise"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1369,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "6083",
+            "label": "Broken Tears"
+          },
+          {
+            "kind": "npc",
+            "id": "5398",
+            "label": "Warug"
+          }
+        ],
+        "detail": [],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1382,
+      "links": {
+        "objective": [
+          {
+            "kind": "npc",
+            "id": "5397",
+            "label": "Uthek the Wise"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "npc",
+            "id": "5397",
+            "label": "Uthek the Wise"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1384,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "6079",
+            "label": "Crude Charms"
+          },
+          {
+            "kind": "npc",
+            "id": "5397",
+            "label": "Uthek the Wise"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1385,
+      "links": {
+        "objective": [
+          {
+            "kind": "npc",
+            "id": "5398",
+            "label": "Warug"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          },
+          {
+            "kind": "npc",
+            "id": "5398",
+            "label": "Warug"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1386,
+      "links": {
+        "objective": [
+          {
+            "kind": "npc",
+            "id": "4632",
+            "label": "Kolkar Centaurs"
+          },
+          {
+            "kind": "npc",
+            "id": "4633",
+            "label": "Kolkar Scouts"
+          },
+          {
+            "kind": "npc",
+            "id": "4634",
+            "label": "Kolkar Maulers"
+          },
+          {
+            "kind": "npc",
+            "id": "5398",
+            "label": "Warug"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1370,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "6069",
+            "label": "Crudely Dried Meat"
+          },
+          {
+            "kind": "npc",
+            "id": "5397",
+            "label": "Uthek the Wise"
+          }
+        ],
+        "detail": [],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 1371,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "4392",
+            "label": "Advanced Target Dummy"
+          },
+          {
+            "kind": "npc",
+            "id": "5398",
+            "label": "Warug"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 92754,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "13459",
+            "label": "Greater Shadow Protection Potions"
+          },
+          {
+            "kind": "npc",
+            "id": "253097",
+            "label": "Mirda"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "item",
+            "id": "13459",
+            "label": "Greater Shadow Protection Potions"
+          }
+        ],
+        "progress": [],
+        "complete": [
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ]
+      }
+    },
+    {
+      "id": 92755,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "11135",
+            "label": "Greater Mystic Essences"
+          },
+          {
+            "kind": "npc",
+            "id": "253096",
+            "label": "Halea"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "item",
+            "id": "11135",
+            "label": "Greater Mystic Essences"
+          }
+        ],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 92814,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "10008",
+            "label": "White Bandit Mask"
+          },
+          {
+            "kind": "npc",
+            "id": "253140",
+            "label": "Molkar"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 92817,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "5739",
+            "label": "Barbaric Harness"
+          },
+          {
+            "kind": "npc",
+            "id": "253166",
+            "label": "Talra"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 92818,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "3855",
+            "label": "Massive Iron Axes"
+          },
+          {
+            "kind": "npc",
+            "id": "253163",
+            "label": "Grolkar"
+          },
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ],
+        "detail": [],
+        "progress": [],
+        "complete": []
+      }
+    },
+    {
+      "id": 97265,
+      "links": {
+        "objective": [
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          },
+          {
+            "kind": "npc",
+            "id": "268705",
+            "label": "Aka'rai"
+          }
+        ],
+        "detail": [],
+        "progress": [],
+        "complete": [
+          {
+            "kind": "zone",
+            "id": "405",
+            "label": "Desolace"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5741,
+      "links": {
+        "objective": [
+          {
+            "kind": "item",
+            "id": "15750",
+            "label": "Sceptre of Light"
+          },
+          {
+            "kind": "npc",
+            "id": "11863",
+            "label": "Azore Aldamort"
+          }
+        ],
+        "detail": [
+          {
+            "kind": "item",
+            "id": "15750",
+            "label": "Sceptre of Light"
+          }
+        ],
+        "progress": [
+          {
+            "kind": "item",
+            "id": "15750",
+            "label": "Sceptre of Light"
+          }
+        ],
+        "complete": [
+          {
+            "kind": "item",
+            "id": "15750",
+            "label": "Sceptre of Light"
+          }
+        ]
+      }
+    }
+  ],
+  "secondaryUnavailable": [
+    {
+      "id": 1371,
+      "evidence": {
+        "url": "https://www.60.tools/quests/1371-gizmo-for-warug",
+        "error": "<urlopen error _ssl.c:1018: The handshake operation timed out>"
+      }
+    }
+  ],
+  "all50CurrentLevelsMatchInstalled": true,
+  "authorSemanticPositiveContracts": 52,
+  "authorSemanticNegativeControls": 12,
+  "independentAdditionalNegatives": [
+    {
+      "label": "Magram choice wrong enemy",
+      "id": 1367,
+      "field": "detail",
+      "result": "REJECTED"
+    },
+    {
+      "label": "Gelkis choice wrong spokesman",
+      "id": 1368,
+      "field": "detail",
+      "result": "REJECTED"
+    },
+    {
+      "label": "same digit inventory Scouts/Maulers reversed",
+      "id": 1386,
+      "field": "objective",
+      "result": "REJECTED"
+    },
+    {
+      "label": "rumor made certainty",
+      "id": 5741,
+      "field": "detail",
+      "result": "REJECTED"
+    },
+    {
+      "label": "soulstone death negation reversed",
+      "id": 97265,
+      "field": "complete",
+      "result": "REJECTED"
+    }
+  ],
+  "maintainedTermCount": 5376,
+  "pronunciations": {
+    "total": 59,
+    "matchedExisting": 18,
+    "newNativePending": {
+      "Advanced Target Dummy": "အက်ဒ်ဗန့်စ်တ် တားဂက်တ် ဒမ်မီ",
+      "Aka'rai": "အာကာရိုင်",
+      "Azore Aldamort": "အဇိုးရ် အော်လ်ဒါမော့တ်",
+      "Barbaric Harness": "ဘာဘာရစ်ခ် ဟားနက်စ်",
+      "Broken Tears": "ဘရိုးကန် တီးယားစ်",
+      "Burning Blade seer": "ဘာနင်း ဘလိတ်ဒ် စီးယာ",
+      "Crude Charms": "ခရူးဒ် ချားမ်စ်",
+      "Crudely Dried Meat": "ခရုဒ်လီ ဒရိုင်းဒ် မီးတ်",
+      "Ethel Rethor": "အက်သယ်လ် ရက်သော်",
+      "Friendly": "ဖရန့်ဒ်လီ",
+      "Gelkis": "ဂဲလ်ကစ်စ်",
+      "Gelkis Clan": "ဂဲလ်ကစ်စ် ကလန်",
+      "Gelkis Village": "ဂဲလ်ကစ်စ် ဗီလစ်ဂျ်",
+      "Greater Mystic Essences": "ဂရိတ်တာ မစ်စတစ် အက်ဆန့်စ်စ်",
+      "Greater Shadow Protection Potions": "ဂရိတ်တာ ရှဲဒိုး ပရိုတက်ရှန် ပိုးရှင်းစ်",
+      "Grolkar": "ဂရိုးလ်ကာ",
+      "Halea": "ဟာလီယာ",
+      "Hatefury": "ဟိတ်ဖျူရီ",
+      "Kolkar Centaurs": "ကော်လ်ကာ ဆန်တောစ်",
+      "Kolkar Maulers": "ကော်လ်ကာ မောလာစ်",
+      "Kolkar Scouts": "ကော်လ်ကာ စကောက်တ်စ်",
+      "Magram": "မက်ဂရမ်",
+      "Magram Village": "မက်ဂရမ် ဗီလစ်ဂျ်",
+      "Massive Iron Axes": "မက်ဆစ်ဗ် အိုင်ယန် အက်ဆစ်ဇ်",
+      "Mirda": "မီရ်ဒါ",
+      "Molkar": "မော်လ်ကာ",
+      "Regthar": "ရက်ဂ်သာ",
+      "Sargeron": "ဆာဂျာရွန်",
+      "Sceptre of Light": "ဆက်ပ်တာ အော့ဗ် လိုက်တ်",
+      "Shadow Protection": "ရှဲဒိုး ပရိုတက်ရှန်",
+      "Shadowprey": "ရှဲဒိုးပရေး",
+      "Talra": "တာလ်ရာ",
+      "Tears of Theradras": "တီးယားစ် အော့ဗ် သယ်ရာဒရက်စ်",
+      "Theradras": "သယ်ရာဒရက်စ်",
+      "Uthek the Wise": "ယူသက် ဒ ဝိုက်ဇ်",
+      "Valley of Bones": "ဗယ်လီ အော့ဗ် ဘုန်းစ်",
+      "Warug": "ဝါရုဂ်",
+      "White Bandit Mask": "ဝိုက်တ် ဘန်ဒစ်တ် မတ်စ်ခ်",
+      "khan": "ခါန်",
+      "soulstone": "သိုးလ်စတုန်း",
+      "windchasers": "ဝင်းဒ်ချေးဆာစ်"
+    }
+  },
+  "inputsSHA256": {
+    "selection.json": "afa384e01d4e930d82aa8bd4b15cb017b5236143681c03656c027b99afc3f910",
+    "metadata.json": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "current-primary-own-id-metadata.json": "880ca613664f65e28c06784253fe214d71155341a77f55b51f0287b2d8ff0f5b",
+    "metadata-reference.json": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a",
+    "upstream-reference.json": "3359374ee74ed1a82091f01d934c32b1091a54b9fa4afc5a923264c54112ec2a",
+    "source-evidence-dispositions.json": "5f9374f173b7b5342d5a9a161411d88c456ca5f39b543b071d1a90c11d614f2d",
+    "maintained-pronunciations.json": "38f8f00ae2118dca3e6687ee26f2c5575c04cd664fba9a24f6f095f7df0375ed",
+    "maintained-identity-screen.json": "887cdb631ac768b98e070d8ac6183c9060b123f3f22afd7ef723975868aa59da"
+  },
+  "notes": "Machine source/provenance/structure tests supplement actual independent bilingual reading; not native, live or hardware verification."
+}

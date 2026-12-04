@@ -1,0 +1,230 @@
+{
+  "numeric": [
+    {
+      "id": 1369,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Broken Tears",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": 1384,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Crude Charms",
+          "quantity": 10
+        }
+      ]
+    },
+    {
+      "id": 1386,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Kolkar Centaurs",
+          "quantity": 12
+        },
+        {
+          "term": "Kolkar Scouts",
+          "quantity": 12
+        },
+        {
+          "term": "Kolkar Maulers",
+          "quantity": 6
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1367,
+      "field": "detail",
+      "needles": [
+        "ရွေးချယ်ရင်",
+        "သူတို့ရန်သူ Gelkis",
+        "လုံလောက်တဲ့ လေးစားမှု ရလာတဲ့အခါ"
+      ],
+      "meaning": "Optional Magram alliance requires killing Gelkis then sufficient respect before Warug."
+    },
+    {
+      "id": 1368,
+      "field": "detail",
+      "needles": [
+        "ရွေးချယ်ရင်",
+        "အမုန်းဆုံးပြိုင်ဘက် Magram",
+        "လေးစားမှု ရလာပြီးနောက်"
+      ],
+      "meaning": "Optional Gelkis alliance requires killing Magram then respect before Uthek."
+    },
+    {
+      "id": 1369,
+      "field": "progress",
+      "needles": [
+        "ရန်သူ မဟုတ်ရင်",
+        "ငါခိုင်းတာကို လုပ်"
+      ],
+      "meaning": "Warug conditional enemy negation retained."
+    },
+    {
+      "id": 1382,
+      "field": "detail",
+      "needles": [
+        "ပေါင်းစည်းသွားရင်",
+        "တားလို့ ရမှာ မဟုတ်ဘူး",
+        "ဖွဲ့နိုင်ကောင်း ဖွဲ့နိုင်မယ်"
+      ],
+      "meaning": "Hypothetical unified force and uncertain alliance retained."
+    },
+    {
+      "id": 1368,
+      "field": "progress",
+      "needles": [
+        "ခြေနှစ်ဖက်",
+        "Magram",
+        "စိုရွှဲနေတဲ့အခါမှ ပြန်လာ"
+      ],
+      "meaning": "Two feet and return only when ground wet with Magram blood."
+    }
+  ],
+  "ordered": [
+    {
+      "id": 1369,
+      "field": "detail",
+      "terms": [
+        "ဖျက်ဆီးပြီး",
+        "ကျိုးပဲ့တဲ့ အပိုင်းအစတွေ",
+        "ယူလာ"
+      ],
+      "meaning": "Destroy tears then bring pieces."
+    },
+    {
+      "id": 1386,
+      "field": "objective",
+      "terms": [
+        "သတ်ပြီးနောက်",
+        "Warug",
+        "ပြန်သွားပါ"
+      ],
+      "meaning": "Kill targets before returning to Warug."
+    }
+  ],
+  "directions": [
+    {
+      "id": 1361,
+      "field": "detail",
+      "place": "Crossroads",
+      "direction": "အနောက်ဘက်",
+      "paragraph": 0
+    },
+    {
+      "id": 1367,
+      "field": "detail",
+      "place": "Magram Village",
+      "direction": "အရှေ့တောင်ဘက်",
+      "paragraph": 1
+    },
+    {
+      "id": 1368,
+      "field": "detail",
+      "place": "Gelkis Village",
+      "direction": "အနောက်တောင်ဘက်",
+      "paragraph": 1
+    },
+    {
+      "id": 1382,
+      "field": "detail",
+      "place": "Desolace",
+      "direction": "အနောက်တောင်ပိုင်း",
+      "paragraph": 2
+    },
+    {
+      "id": 1384,
+      "field": "detail",
+      "place": "Kolkar",
+      "direction": "အရှေ့မြောက်ဘက်",
+      "paragraph": 1
+    },
+    {
+      "id": 1386,
+      "field": "detail",
+      "place": "Kolkar",
+      "direction": "မြောက်ဘက်",
+      "paragraph": 0
+    }
+  ],
+  "identities": {
+    "1361": [
+      "objective",
+      [
+        "Regthar Deathgate"
+      ]
+    ],
+    "1362": [
+      "objective",
+      [
+        "Felgur Twocuts",
+        "Ghost Walker Post",
+        "Desolace"
+      ]
+    ],
+    "1367": [
+      "objective",
+      [
+        "Magram",
+        "Friendly",
+        "Warug"
+      ]
+    ],
+    "1368": [
+      "objective",
+      [
+        "Gelkis",
+        "Friendly",
+        "Uthek the Wise"
+      ]
+    ],
+    "1369": [
+      "objective",
+      [
+        "Magram",
+        "Warug",
+        "Broken Tears"
+      ]
+    ],
+    "1382": [
+      "objective",
+      [
+        "Gelkis",
+        "Uthek the Wise"
+      ]
+    ],
+    "1384": [
+      "objective",
+      [
+        "Gelkis",
+        "Uthek the Wise",
+        "Crude Charms"
+      ]
+    ],
+    "1385": [
+      "objective",
+      [
+        "Magram",
+        "Warug"
+      ]
+    ],
+    "1386": [
+      "objective",
+      [
+        "Kolkar Centaurs",
+        "Kolkar Scouts",
+        "Kolkar Maulers",
+        "Warug"
+      ]
+    ]
+  }
+}
