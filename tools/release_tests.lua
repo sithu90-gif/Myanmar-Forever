@@ -1043,7 +1043,8 @@ if A.quests[256] and A.quests[98095] and A.quests[822] then
   end
   for _,h in ipairs({{874,"detail"},{455,"progress"},{470,"complete"}}) do
     questID=h[1];fire(({detail='QUEST_DETAIL',progress='QUEST_PROGRESS',complete='QUEST_COMPLETE'})[h[2]]);flush()
-    assert(not A.window:IsShown() and MMNorthshireCaptures[h[1]].states[h[2]].translationFallback~=nil,'Held branch lost English fallback/capture')
+    if h[1]==470 and h[2]=='complete' and A.quests[540] then assert(A.window:IsShown() and not MMNorthshireCaptures[470].states.complete.translationFallback,'Resolved470completion lost live routing') else
+    assert(not A.window:IsShown() and MMNorthshireCaptures[h[1]].states[h[2]].translationFallback~=nil,'Held branch lost English fallback/capture') end
   end
   assert(not A.quests[5639].detail and not A.quests[5728].detail and not A.quests[95250].detail,'Historical source holds refilled')
   questID=0;fire('QUEST_FINISHED')
@@ -1107,7 +1108,7 @@ if A.quests[256] and A.quests[98095] and A.quests[822] then
     for _,term in ipairs(c[3]) do assert(value:find(term:lower(),1,true),'Source target/recipient/item identity failed:'..c[1]..'/'..term) end
   end
   for _,r in ipairs({{874,"progress"},{468,"progress"},{473,"progress"},{494,"progress"}}) do assert(not A.quests[r[1]][r[2]],'Invented absent primary state:'..r[1]..'/'..r[2]) end
-  for _,h in ipairs({{874,"detail"},{455,"progress"},{470,"complete"},{484,"objective"},{541,"objective"}}) do assert(not A.quests[h[1]][h[2]],'Source-conflicting state refilled:'..h[1]..'/'..h[2]) end
+  for _,h in ipairs({{874,"detail"},{455,"progress"},{470,"complete"},{484,"objective"},{541,"objective"}}) do if h[1]==470 and h[2]=='complete' and A.quests[540] then assert(A.quests[470].complete,'Reviewed470completion missing') else assert(not A.quests[h[1]][h[2]],'Source-conflicting state refilled:'..h[1]..'/'..h[2]) end end
   for _,chain in ipairs({{879,906},{846,849},{3369,3370},{97003,97005},{527,528,529,532,539},{496,499}}) do
     for i=2,#chain do
       local a,b=A.quests[chain[i-1]],A.quests[chain[i]]
@@ -2142,4 +2143,55 @@ if A.quests[690] and A.quests[1253] and A.quests[1796] then
   UnitName=originalName
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:4December afternoon source targets,distinct class/faction steps,source absences and guarded Shaman completion.')
+end
+
+-- 5December morning: exact new-ID state and source-identity regressions.
+if A.quests[540] and A.quests[1218] and A.quests[581] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({500,504,512,523,535,537,540,542,551,554,642,673,682,684,685,1218,1206,1203,1201,1202,1219,1220,1238,1239,1240,1261,1262,7541,1259,1285,1286,1287,1222,1271,1270,616,578,601,602,603,610,611,581,582,584,585,596,629,95748,95770}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'5December quest identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'5December exactID/state routing:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'5December exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','5December null state fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown(),'5December wrongtitle accepted:'..id)
+    assert(MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','5December wrongtitle fallback:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:5DecemberMorning50 records,150 exact dialogue states and50 wrong-title controls.')
+end
+if A.quests[540] and A.quests[1218] and A.quests[581] then
+  for _,c in ipairs({{540,"objective",{"Recovered Tomes","The Arm of Gri'lek","Worn Leather Book","Loremaster Dibbs","Southshore"}},{542,"objective",{"Tomes of Alterac","Milton Sheaf","Stormwind"}},{535,"objective",{"Southshore Stout","Valik","Syndicate"}},{500,"objective",{"Dirty Knucklebones","Crushridge ogres","Alterac Mountains","Marshal Redpath","Southshore"}},{504,"objective",{"Crushridge Warmongers","Marshal Redpath","Southshore"}},{512,"objective",{"Alterac Signet Rings","Magistrate Maleb","Southshore"}},{523,"objective",{"Head of Baron Vardus","Magistrate Maleb","Southshore"}},{537,"objective",{"Argus Shadow Mages","Head of Nagaz","Magistrate Maleb","Southshore"}},{551,"objective",{"Ensorcelled Parchment","Loremaster Dibbs","Southshore"}},{554,"objective",{"Ensorcelled Parchment","Prospector Stormpike","Ironforge"}},{642,"objective",{"Motes of Myzrael","Iridescent Shards","Drywhisker Gorge"}},{682,"objective",{"Stromgarde Badges","Captain Nials","Refuge Pointe"}},{684,"objective",{"Marez's head","Captain Nials","Refuge Pointe"}},{685,"objective",{"Otto's Head","Falconcrest's Head","Captain Nials","Refuge Pointe"}},{673,"objective",{"Marez Cowl","Bloodstone Orb","Tor'gan","Hammerfall"}},{1218,"objective",{"Dustwallow Marsh","Swamp Eye","Jarl","Soothing Spices"}},{1206,"objective",{"Unpopped Darkmist Eyes","Swamp Eye","Jarl","Swamplight Manor"}},{1203,"objective",{"Moonsteel Broadsword","Jarl","Dustwallow Marsh"}},{1201,"objective",{"Theramore Infiltrators","Nazeer Bloodpike","Brackenwall Village"}},{1202,"objective",{"Captain's Documents","Nazeer Bloodpike","Brackenwall Village"}},{1219,"objective",{"Spy's Report","Theramore Lieutenant"}},{1220,"objective",{"Spy's Report","Captain Garran Vimes"}},{1238,"objective",{"Spy's Report","Nazeer Bloodpike","Brackenwall Village"}},{1239,"objective",{"Defiant Orc Head","Nazeer Bloodpike","Brackenwall Village"}},{1240,"objective",{"Defiant Orc Head","Kin'weelay","Grom'gol Base Camp","Stranglethorn Vale"}},{1261,"objective",{"Jeweled Pendant","Nazeer","Brackenwall Village"}},{1262,"objective",{"Jeweled Pendant","Zor Lonetree","Orgrimmar"}},{7541,"complete",{"Horde"}},{1259,"objective",{"Reethe","Adjutant Tesoran","Theramore"}},{1285,"objective",{"Reethe","Captain Garran Vimes","Theramore"}},{1286,"objective",{"Reethe","Balos Jacken","Dustwallow Marsh"}},{1287,"objective",{"Reethe","Captain Garran Vimes","Theramore"}},{1222,"objective",{"Stinky","Ignatz","Morgan Stern","Theramore"}},{1271,"title",{"Blue Recluse"}},{1270,"objective",{"Stinky","Ignatz","Mebok Mizzyrix","Ratchet"}},{616,"objective",{"Baron Revilgaz","Booty Bay"}},{578,"objective",{"Baron Revilgaz","Booty Bay"}},{601,"objective",{"Water Elemental Bracers","Baron Revilgaz","Booty Bay"}},{602,"objective",{"Archmage Ansirem Runeweaver","Dalaran"}},{603,"objective",{"Catelyn","Booty Bay"}},{610,"objective",{"\"Pretty Boy\" Duncan"}},{611,"objective",{"Altar of the Tides","Catelyn's Blade","Gazban","Stone of the Tides","Baron Revilgaz"}},{581,"objective",{"Bloodscalp Tusks","Nimboya","Grom'gol Base Camp"}},{582,"objective",{"Shrunken Heads","Nimboya","Grom'gol Base Camp"}},{584,"objective",{"Gan'zulah's Head","Nezzliok's Head"}},{585,"objective",{"Balia'mah Trophy","Ziata'jai Trophy","Zul'Mamwe Trophy","Bubbling Cauldron","Grom'gol Base Camp"}},{596,"objective",{"Bloody Bone Necklaces","Kin'weelay","Grom'gol Base Camp"}},{629,"objective",{"Tablet Shard","Kin'weelay","Grom'gol Base Camp"}},{95748,"objective",{"Third Troll Legend"}},{95770,"objective",{"Vile Reef"}},{578,"detail",{"Stormwind Library"}},{602,"objective",{"water elemental bracers","Archmage Ansirem Runeweaver"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'5December source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'5December source target lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{7541,"detail"},{7541,"objective"},{7541,"progress"},{1259,"progress"},{1285,"progress"},{1286,"progress"},{1287,"progress"},{1271,"detail"},{1271,"objective"},{1271,"progress"},{1270,"progress"},{616,"progress"},{603,"progress"}}) do assert(not A.quests[r[1]][r[2]],'5December invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({{1222,"detail"},{1270,"detail"}}) do assert(not A.quests[r[1]][r[2]],'5December held source field enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[540].en=='Preserving Knowledge' and A.quests[542].en=='Return to Milton','Captured knowledge handoff IDs changed')
+  assert(A.quests[1286].en==A.quests[1287].en and A.quests[1286].objective~=A.quests[1287].objective,'Deserters same-title task steps collapsed')
+  assert(A.quests[1222].en==A.quests[1270].en and not A.quests[1222].detail and not A.quests[1270].detail,'Stinky faction identities/unsupported buddy-lady holds changed')
+  assert(A.quests[1222].progress,'Supported secondary Stinky progress absent')
+  assert(A.quests[1274].detail and not A.quests[1267].detail and not A.quests[679].objective and not A.quests[511].progress,'Existing source/runtime hold scope changed')
+  local q=assert(A.quests[470]);assert(q.complete and q.progress,'Wetlands completion fill or prior progress changed')
+  local originalName=UnitName;UnitName=function() return 'Test%Hero' end
+  local prefix=assert(q.complete:match('^(.-)<name>'));assert(#prefix>0,'Wetlands source prefix missing')
+  local _,nameEnd=q.complete:find('<name>',1,true)
+  local stage=assert(q.complete:match('(<[^>]+>)',nameEnd+1),'Resolved bag-emptying stage absent')
+  questID=470;fire('QUEST_COMPLETE');flush()
+  assert(A.window:IsShown() and shown.text:find(prefix,1,true) and shown.text:find('Test%Hero',1,true),'Wetlands completion literal player name failed')
+  assert(shown.text:find(stage,1,true),'Resolved bag-emptying stage not rendered')
+  assert(not shown.text:find('<name>',1,true) and MMNorthshireCaptures[470].states.complete.titleMatch and not MMNorthshireCaptures[470].states.complete.translationFallback,'Wetlands marker/capture mismatch')
+  questID=470;fire('QUEST_PROGRESS');flush();assert(A.window:IsShown(),'Existing Wetlands progress hidden after fill')
+  UnitName=originalName
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:5December morning source targets,distinct faction/chain steps,source absences and source-resolved Wetlands completion.')
 end

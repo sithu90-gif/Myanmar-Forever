@@ -1,0 +1,315 @@
+{
+  "result": "Source-supported independent corrections approved under exact source/author hash guards",
+  "acceptedFields": {
+    "northern_routes": [
+      "523.title",
+      "523.detail",
+      "523.objective",
+      "523.progress"
+    ],
+    "dustwallow_routes": [
+      "1240.title",
+      "1240.detail"
+    ],
+    "stranglethorn_routes": [
+      "578.detail",
+      "602.objective",
+      "603.detail",
+      "95770.detail",
+      "596.objective",
+      "629.objective",
+      "95770.complete"
+    ]
+  },
+  "pronunciationOverrides": {
+    "Library Scrip": "လိုင်ဘရီ စခရစ်ပ်",
+    "witchdoctor": "ဝစ်ချ်ဒေါက်တာ",
+    "Troll Witchdoctor": "ထရိုးလ် ဝစ်ချ်ဒေါက်တာ",
+    "Kin'weelay": "ကင်ဝီလေး",
+    "Baron": "ဘဲရန်",
+    "Baron Vardus": "ဘဲရန် ဗားဒပ်စ်",
+    "Head of Baron Vardus": "ဟက်ဒ် အော့ဗ် ဘဲရန် ဗားဒပ်စ်"
+  },
+  "annotationExceptionRemovals": {
+    "northern_routes": [],
+    "dustwallow_routes": [],
+    "stranglethorn_routes": []
+  },
+  "semanticContractChanges": [],
+  "acceptedEvidenceCorrections": [
+    {
+      "partition": "stranglethorn_routes",
+      "file": "source-sanity.json",
+      "authorFileSHA256": "e3d990a4116267c4ecd53f2684da8ddbcc0d5635d46d23ed9034263e27f212e3",
+      "correctedFileSHA256": "f3e9bd7a171a7cc8cc8dfa820041f1001517ea01c12e2e9a74c1059e6db7d6af",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "source-sanity.json",
+          "authorFileSHA256": "e3d990a4116267c4ecd53f2684da8ddbcc0d5635d46d23ed9034263e27f212e3",
+          "jsonPath": [
+            "602",
+            "notes",
+            0
+          ],
+          "oldValue": "Description linked Bag of Water Elemental Bracers 3960 retained as whole item; objective retains source bracers phrase and whole ranked Archmage Ansirem Runeweaver. Secondary fetch timeout does not block complete primary. Gurubashi Empire retained.",
+          "newValue": "Current description and objective item table identify Bag of Water Elemental Bracers3960. Retain that whole provided-item identity independently in the corrected objective, rather than the prior601 unbagged bracer name; preserve the whole ranked Archmage Ansirem Runeweaver. Secondary fetch timeout does not block complete primary. Gurubashi Empire retained.",
+          "sourceEvidence": {
+            "sourceFile": "602-wowhead.html",
+            "sourceHTMLSHA256": "5239483649eb778c5556d7c6809c058162bdf8627a3f020cab7a5ea6b21f1aa4",
+            "englishSHA256": "729dee57b5d44c84b43c05c1640f2faacd69befb9189162d4e4fa3644f16227d",
+            "linkedItem": "/forever/item=3960/bag-of-water-elemental-bracers",
+            "tableLabel": "Bag of Water Elemental Bracers (Provided) (1)",
+            "installedQuestieS11": 3960
+          },
+          "reason": "The old note accepts the shortened objective phrase without recording that its provided-item table resolves it to the whole Bag identity. Guarded root-derived documentary correction accompanies602.objective; immutable author original remains historical."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/stranglethorn_routes/source-sanity.json",
+      "correctedPublicPath": "evidence/stranglethorn_routes/source-sanity.json"
+    },
+    {
+      "partition": "stranglethorn_routes",
+      "file": "semantic-notes.json",
+      "authorFileSHA256": "9e982a976a02002159dd02cfa27dac0ac0dd1294f1e967c4cf89273c0996d030",
+      "correctedFileSHA256": "bf06df580bdce53445f24e186f9e9d4aa6040e22e53ab987168f486258292195",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "semantic-notes.json",
+          "authorFileSHA256": "9e982a976a02002159dd02cfa27dac0ac0dd1294f1e967c4cf89273c0996d030",
+          "jsonPath": [
+            "602",
+            "allFieldReadNotes",
+            0
+          ],
+          "oldValue": "Description linked Bag of Water Elemental Bracers 3960 retained as whole item; objective retains source bracers phrase and whole ranked Archmage Ansirem Runeweaver. Secondary fetch timeout does not block complete primary. Gurubashi Empire retained.",
+          "newValue": "Current description and objective item table identify Bag of Water Elemental Bracers3960. Retain that whole provided-item identity independently in the corrected objective, rather than the prior601 unbagged bracer name; preserve the whole ranked Archmage Ansirem Runeweaver. Secondary fetch timeout does not block complete primary. Gurubashi Empire retained.",
+          "sourceEvidence": {
+            "sourceFile": "602-wowhead.html",
+            "sourceHTMLSHA256": "5239483649eb778c5556d7c6809c058162bdf8627a3f020cab7a5ea6b21f1aa4",
+            "englishSHA256": "729dee57b5d44c84b43c05c1640f2faacd69befb9189162d4e4fa3644f16227d",
+            "linkedItem": "/forever/item=3960/bag-of-water-elemental-bracers",
+            "tableLabel": "Bag of Water Elemental Bracers (Provided) (1)",
+            "installedQuestieS11": 3960
+          },
+          "reason": "The old note accepts the shortened objective phrase without recording that its provided-item table resolves it to the whole Bag identity. Guarded root-derived documentary correction accompanies602.objective; immutable author original remains historical."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/stranglethorn_routes/semantic-notes.json",
+      "correctedPublicPath": "evidence/stranglethorn_routes/semantic-notes.json"
+    }
+  ],
+  "independentReportSHA256": {
+    "northern_routes": "9472093dc776ebbc6480c78d6a6998b9db7f85ebc91ed432d5682459ce632d0c",
+    "dustwallow_routes": "9d94b125ce2ec46b146a930dee9795c9e4c88c81e593c41004df9a44ff290f1e",
+    "stranglethorn_routes": "87a8e064e1dbb1a4cacff4e0bf3d42d9d92b81d2d4ae1cdaba694c15cf3b4d9c"
+  },
+  "additionalHolds": [],
+  "semanticContractExclusions": [],
+  "additionalSemanticContracts": [
+    {
+      "id": 603,
+      "field": "detail",
+      "englishTerms": [
+        "the Stone",
+        "amplifying its power"
+      ],
+      "terms": [
+        "အဲဒီ Stone ရဲ့ စွမ်းအားကို မြှင့်တင်နေတယ်"
+      ],
+      "forbidden": [
+        "သူ့စွမ်းအားကို မြှင့်တင်နေတယ်"
+      ],
+      "englishSHA256": "159f14f09e48690ef2c6149013aa29c0312abbe79860a166e15e8235acba63c3",
+      "reviewedMyanmarSHA256": "18fd3bdfce3d8ebdfe61dae9082c6a2067a16d9c88d3f25f71434f4669035174",
+      "proposedMyanmarSHA256": "b2d9454cf2e7b04233d950489c5d5c33841bee1e26778339f90acf023a031459",
+      "sourceFile": "603-wowhead.html",
+      "sourceHTMLSHA256": "9d6017da936d71c381e4830afbb02d61a6e95277efbf2f68cd80e7582400afc7",
+      "sourceEvidence": [
+        "English: The mage that is in possession of the Stone is amplifying its power through some focal point... an altar of some sort.",
+        "The saved secondary English description agrees exactly with the current primary description.",
+        "Stone already receives its whole first-use pronunciation at the start of this field; the later short reference needs no duplicate annotation."
+      ],
+      "positiveControl": "Proposed complete field passes",
+      "negativeControl": {
+        "description": "Attribute power to the mage with the original ambiguous pronoun; keep the Stone, mage, focal point and overpowering words.",
+        "badTextSHA256": "18fd3bdfce3d8ebdfe61dae9082c6a2067a16d9c88d3f25f71434f4669035174",
+        "result": "REJECTED"
+      },
+      "status": "Proposed guard pending root application and affected independent rereview"
+    },
+    {
+      "id": 95770,
+      "field": "detail",
+      "englishTerms": [
+        "Go and explore just west of the Vile Reef and return to me with any news."
+      ],
+      "terms": [
+        "ရသမျှသတင်းကို ငါ့ဆီ ပြန်လာပြောပါ။"
+      ],
+      "forbidden": [
+        "သတင်းတစ်ခုခုရရင် ငါ့ဆီ ပြန်လာပါ။"
+      ],
+      "englishSHA256": "b693c9b504a8bf8a461877f87746cdf32753cbbe4d66a8b083a4c31dcea4ccfe",
+      "reviewedMyanmarSHA256": "d164a7c1c089a6e862c8dbd38fd2bbab950b01e93b44d92fff7f0d7ff79199e6",
+      "proposedMyanmarSHA256": "0944c2cd4feb6b5a36822c641eb404c29168631c607b6e5b3a5bb15b085d9a23",
+      "sourceFile": "95770-wowhead.html",
+      "sourceHTMLSHA256": "b69c1d071e5d96349dfcebbdf9a35c14c3062a3340a5dff943a0f90ccb100daa",
+      "sourceEvidence": [
+        "English final paragraph: Go and explore just west of the Vile Reef and return to me with any news.",
+        "The saved secondary English final paragraph agrees exactly.",
+        "Objective remains Explore the Vile Reef and find the cavern entrance; no new completion or certainty is invented."
+      ],
+      "positiveControl": "Proposed complete field passes",
+      "negativeControl": {
+        "description": "Retain the westward destination and all names but restore the unsupported if-news return condition.",
+        "badTextSHA256": "d164a7c1c089a6e862c8dbd38fd2bbab950b01e93b44d92fff7f0d7ff79199e6",
+        "result": "REJECTED"
+      },
+      "status": "Proposed guard pending root application and affected independent rereview"
+    }
+  ],
+  "additionalIdentityContracts": [
+    {
+      "id": 578,
+      "field": "detail",
+      "englishTerms": [
+        "this scrip",
+        "Stormwind Library"
+      ],
+      "terms": [
+        "Library Scrip (လိုင်ဘရီ စခရစ်ပ်)"
+      ],
+      "forbidden": [],
+      "englishSHA256": "13264faef8024aaaf4b9a10c78a49a2756de5c40e2a73fbab4e953826cb23884",
+      "reviewedMyanmarSHA256": "f90886a3eabb6c72ae6bcbbc25c7960e3e30ee55684dbef9ef14b9c06bc7ba10",
+      "proposedMyanmarSHA256": "22cc20638c433643f6175e1a40c165e4500d0130bc7784e440310c71b4b2c4c7",
+      "sourceFile": "578-wowhead.html",
+      "sourceHTMLSHA256": "453cf68c9a70ddccb6116617756c5d6f05b1ee1acb828aff7c1cdc1b338fa555",
+      "sourceEvidence": [
+        "Narrative: take this scrip to the Stormwind Library.",
+        "Current icon-list reward table: /forever/item=3898/library-scrip, Library Scrip (1). This is a reward table, not a Provided label.",
+        "Installed Questie metadata S11=3898.",
+        "Maintained library scrip = လိုင်ဘရီ စခရစ်ပ်; case alias only, not a new phonetic invention."
+      ],
+      "positiveControl": "Proposed complete field passes",
+      "negativeControl": {
+        "description": "Replace the specific reward item with generic paper, preserving all characters, quantities and the optional branch.",
+        "badTextSHA256": "f90886a3eabb6c72ae6bcbbc25c7960e3e30ee55684dbef9ef14b9c06bc7ba10",
+        "result": "REJECTED"
+      },
+      "status": "Proposed guard pending root application and affected independent rereview"
+    },
+    {
+      "id": 602,
+      "field": "objective",
+      "englishTerms": [
+        "water elemental bracers",
+        "Archmage Ansirem Runeweaver"
+      ],
+      "terms": [
+        "Bag of Water Elemental Bracers (ဘက်ဂ် အော့ဗ် ဝေါတာ အယ်လီမန်တယ်လ် ဘရေးဆာဇ်)"
+      ],
+      "forbidden": [],
+      "englishSHA256": "729dee57b5d44c84b43c05c1640f2faacd69befb9189162d4e4fa3644f16227d",
+      "reviewedMyanmarSHA256": "730259e35f7ae4b01e3c6a12f5acd68afdaf7b922bf76cb68483f85f7395e75f",
+      "proposedMyanmarSHA256": "327e906164e310b9cde241293e8f6043a6cfdc09e1a9e4570dc0ae65cd83d8f4",
+      "sourceFile": "602-wowhead.html",
+      "sourceHTMLSHA256": "5239483649eb778c5556d7c6809c058162bdf8627a3f020cab7a5ea6b21f1aa4",
+      "sourceEvidence": [
+        "Current objective icon-list: /forever/item=3960/bag-of-water-elemental-bracers, Bag of Water Elemental Bracers (Provided) (1).",
+        "602.detail links bag of water elemental bracers directly to item3960.",
+        "Installed Questie S11=3960, prerequisite601.",
+        "601 objective icon-list Water Elemental Bracers (6); keep these distinct from the delivered bag."
+      ],
+      "positiveControl": "Proposed complete field passes",
+      "negativeControl": {
+        "description": "Use prior601 unbagged Water Elemental Bracers while preserving the correct NPC, location and delivery verb.",
+        "badTextSHA256": "730259e35f7ae4b01e3c6a12f5acd68afdaf7b922bf76cb68483f85f7395e75f",
+        "result": "REJECTED"
+      },
+      "status": "Proposed guard pending root application and affected independent rereview"
+    }
+  ],
+  "priorCatalogTextChanges": false,
+  "renderedCompanionDisposition": "Frozen author HTML stays historical in source work; not published. Final download HTML is generated from corrected candidate fields, not stale author notes.",
+  "nativeMyanmarProofreading": "pending",
+  "liveClientVerification": "not tested",
+  "supplementaryIssueReports": {
+    "dustwallow_routes": [
+      "dustwallow_routes-maintained-core-fixes.json"
+    ],
+    "stranglethorn_routes": [
+      "stranglethorn_routes-maintained-core-fixes.json"
+    ],
+    "northern_routes": [
+      "northern_routes-rank-core-root-approved.json"
+    ]
+  },
+  "supplementaryReportHashes": {
+    "dustwallow_routes-maintained-core-fixes.json": "d9b7980b9dd0cf8a9390066371471f6a2822926ccc6518d91803aa7d75319b45",
+    "stranglethorn_routes-maintained-core-fixes.json": "edef3a5275cbee5a854c7a157c28befd521de944f84ea117645663b142c461aa",
+    "northern_routes-rank-core-root-approved.json": "f4a81866193a051c495d425721d5f03e17d2e7b2f4ffd0f09f8d0f940e29938e"
+  },
+  "candidateReplacementGuards": {
+    "dustwallow_routes": {
+      "edited.json": "73c351381320786d3a1483322546da67bd5e8a215018584c8a7c7afca5c87a72",
+      "pronunciations.json": "c9d4b8771e308ade60154337b0bc201c379cd5728f8ccd58393c659e03fdf9c4",
+      "review-audit.json": "28343c11550dc895d62abfb5a381d3830c65beca5da6bf861440a47bc8a9f051",
+      "annotation-exceptions.json": "940b9b6634c5cec63065a47d6c3a69f8647e7e6eef216357fd3f750563d443f3",
+      "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+    },
+    "stranglethorn_routes": {
+      "edited.json": "5c404f1b575c1a2b6141c5909759a0c38ede8a2409f5717a78093bd89319f417",
+      "pronunciations.json": "fdbbc206c52c94b4e4bf8e669b86fe13afe02dae62be791e6055054bb6228d0a",
+      "review-audit.json": "873f9f71e0f48607240957d3c6d4265e4c96077a530a61fb12a5c3ff89995ec7",
+      "annotation-exceptions.json": "ac77ee30ac6c7c2a29089afb893ee6247eba2a0c3c6629dec0a1dd5c856550c1",
+      "accepted-corrections.json": "4099b32127aa86fdef2df5ec6b6addd43be66390f2b277420a8c9e02f28c92a2"
+    },
+    "northern_routes": {
+      "edited.json": "529b34a9054e86f36584299a93b8485795eab603b8015bf2b353101d63742316",
+      "pronunciations.json": "a73911424d2f677f51f7d53aa256d995e26fe625bb27ee29ce3c736d243e12bd",
+      "review-audit.json": "2d3a57ff41244d0e51249be7d148eeb5f83b1761689f2a9a5f74e5cac5c859bd",
+      "annotation-exceptions.json": "3ace96edbc8189205b5da511fa6c1a10442f163be09aa3fed9e8f95c1edf4c29",
+      "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+    }
+  },
+  "crossPartitionPronunciationDecisions": {
+    "Kin'weelay": {
+      "decision": "ကင်ဝီလေး",
+      "basis": "NEW editorialcross-authorproposal fromDustwallow, chosenforconsistencyacrosssameNPCroutes; notpresent5594releasedseed. Nativeapprovalpending.",
+      "changedFields": [
+        "596.objective",
+        "629.objective",
+        "95770.complete"
+      ]
+    },
+    "witchdoctor": {
+      "decision": "ဝစ်ချ်ဒေါက်တာ",
+      "basis": "Maintainedcompound/pluralcore inreleased5594 Witchdoctor Zalazane/witchdoctor Zalazane/Witchdoctors; standaloneentryisnew. AlignnewDustwholeTrollWitchdoctorandstandalonewithcore; keepStrangle584unchanged. Nativeapprovalpending.",
+      "changedFields": [
+        "1240.title",
+        "1240.detail"
+      ]
+    },
+    "priorCatalogChanges": false,
+    "sourceOriginCorrection": "Rootinitiallymisattributedmergedcross-authorentries toseed; independentreviewidentifiedactualorigin. Supplementalreports preserveaccurateproof.",
+    "Baron": {
+      "decision": "ဘဲရန်",
+      "basis": "NEWstandalonecross-caseproposalsreconciledto releasedBaronRevilgaz/BaronMarinouscompoundcore usedbyStranglethorn; historicalLongshore/Aquanisunchanged. ActualsourceVardus retained. Nativeapprovalpending.",
+      "changedFields": [
+        "523.title",
+        "523.detail",
+        "523.objective",
+        "523.progress"
+      ],
+      "dictionaryOverrides": {
+        "Baron": "ဘဲရန်",
+        "Baron Vardus": "ဘဲရန် ဗားဒပ်စ်",
+        "Head of Baron Vardus": "ဟက်ဒ် အော့ဗ် ဘဲရန် ဗားဒပ်စ်"
+      },
+      "originalReviewSHA256": "ab6b424d3baebfdd5397f0a0b54d61d64f69b62e9fc3a37f0ab933f35d624f76"
+    }
+  }
+}

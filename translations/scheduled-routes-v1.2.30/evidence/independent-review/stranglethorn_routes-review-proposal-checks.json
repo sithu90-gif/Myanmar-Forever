@@ -1,0 +1,68 @@
+{
+  "result": "PASS",
+  "reviewFileSHA256": "87a8e064e1dbb1a4cacff4e0bf3d42d9d92b81d2d4ae1cdaba694c15cf3b4d9c",
+  "inMemoryOnly": true,
+  "requiredCorrections": [
+    {
+      "id": 578,
+      "field": "detail",
+      "englishSHA256": "13264faef8024aaaf4b9a10c78a49a2756de5c40e2a73fbab4e953826cb23884",
+      "priorMyanmarSHA256": "f90886a3eabb6c72ae6bcbbc25c7960e3e30ee55684dbef9ef14b9c06bc7ba10",
+      "proposedMyanmarSHA256": "22cc20638c433643f6175e1a40c165e4500d0130bc7784e440310c71b4b2c4c7"
+    },
+    {
+      "id": 602,
+      "field": "objective",
+      "englishSHA256": "729dee57b5d44c84b43c05c1640f2faacd69befb9189162d4e4fa3644f16227d",
+      "priorMyanmarSHA256": "730259e35f7ae4b01e3c6a12f5acd68afdaf7b922bf76cb68483f85f7395e75f",
+      "proposedMyanmarSHA256": "327e906164e310b9cde241293e8f6043a6cfdc09e1a9e4570dc0ae65cd83d8f4"
+    },
+    {
+      "id": 603,
+      "field": "detail",
+      "englishSHA256": "159f14f09e48690ef2c6149013aa29c0312abbe79860a166e15e8235acba63c3",
+      "priorMyanmarSHA256": "18fd3bdfce3d8ebdfe61dae9082c6a2067a16d9c88d3f25f71434f4669035174",
+      "proposedMyanmarSHA256": "b2d9454cf2e7b04233d950489c5d5c33841bee1e26778339f90acf023a031459"
+    },
+    {
+      "id": 95770,
+      "field": "detail",
+      "englishSHA256": "b693c9b504a8bf8a461877f87746cdf32753cbbe4d66a8b083a4c31dcea4ccfe",
+      "priorMyanmarSHA256": "d164a7c1c089a6e862c8dbd38fd2bbab950b01e93b44d92fff7f0d7ff79199e6",
+      "proposedMyanmarSHA256": "0944c2cd4feb6b5a36822c641eb404c29168631c607b6e5b3a5bb15b085d9a23"
+    }
+  ],
+  "supplementalControls": [
+    {
+      "id": 578,
+      "field": "detail",
+      "positive": "PASS",
+      "meaningfulBadControl": "REJECTED",
+      "noAuthorOrCandidateMutation": true
+    },
+    {
+      "id": 602,
+      "field": "objective",
+      "positive": "PASS",
+      "meaningfulBadControl": "REJECTED",
+      "noAuthorOrCandidateMutation": true
+    },
+    {
+      "id": 603,
+      "field": "detail",
+      "positive": "PASS",
+      "meaningfulBadControl": "REJECTED",
+      "noAuthorOrCandidateMutation": true
+    },
+    {
+      "id": 95770,
+      "field": "detail",
+      "positive": "PASS",
+      "meaningfulBadControl": "REJECTED",
+      "noAuthorOrCandidateMutation": true
+    }
+  ],
+  "rootScreenRows": 12,
+  "rootScreenTerms": 15,
+  "frozen68After": "PASS"
+}

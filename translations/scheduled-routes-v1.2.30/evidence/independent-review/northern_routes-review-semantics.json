@@ -1,0 +1,289 @@
+{
+  "result": "PASS",
+  "positiveIdentityContracts": 15,
+  "positiveSemanticContracts": 31,
+  "negativeControls": [
+    {
+      "name": "wrong-mote-count",
+      "questID": 642,
+      "field": "objective",
+      "expectedFailure": "numeric-target",
+      "detectedIssues": [
+        [
+          "642",
+          "objective",
+          "numeric-target",
+          {
+            "term": "Motes of Myzrael",
+            "quantity": 12
+          }
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "7d638bfc717e28fa6e8f8b506e7cddb7ed8fa7ad622a25352994a97a1033f9ac",
+      "mutatedSHA256": "c56d8830f7d097ba666a6f15e95bd6ce8bcfb20f09b382b5b8e543e7d491aaa3"
+    },
+    {
+      "name": "same-digit-wrong-target-five-on-leather-book",
+      "questID": 540,
+      "field": "objective",
+      "expectedFailure": "numeric-target",
+      "detectedIssues": [
+        [
+          "540",
+          "objective",
+          "numeric-target",
+          {
+            "term": "Recovered Tomes",
+            "quantity": 5
+          }
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "0e94ccc62a2d4d5ca91d11452ff39e916cebec0e4dfa1c40224b77925a261079",
+      "mutatedSHA256": "f61c196165a851fdaa341ccad9fde5b38e40e75f3917bd9a5809d67c022a642a"
+    },
+    {
+      "name": "same-count-wrong-target-warmongers",
+      "questID": 504,
+      "field": "objective",
+      "expectedFailure": "numeric-target",
+      "detectedIssues": [
+        [
+          "504",
+          "objective",
+          "identity",
+          "Crushridge Warmongers"
+        ],
+        [
+          "504",
+          "objective",
+          "numeric-target",
+          {
+            "term": "Crushridge Warmongers",
+            "quantity": 15
+          }
+        ],
+        [
+          "504",
+          "objective",
+          "order",
+          [
+            -1,
+            53,
+            96
+          ]
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "7bec9bffaa7f364dc166e74e79f31f1cf20cbb504a96d908980f3595fc0e1a06",
+      "mutatedSHA256": "7e512721ec48bff846c69941e0e8f86f6ae8c5748444ba19899f64112566d565"
+    },
+    {
+      "name": "north-to-south",
+      "questID": 537,
+      "field": "detail",
+      "expectedFailure": "direction",
+      "detectedIssues": [
+        [
+          "537",
+          "detail",
+          "direction",
+          {
+            "place": "Strahnbrad",
+            "direction": "မြောက်ဘက်",
+            "span": "အဲဒါ Strahnbrad (စထရန်ဘရက်ဒ်) ရဲ့ မြောက်ဘက်မှာ ရှိတယ်"
+          }
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "c517a11446c8a42968759c53da643acf91f31bf3bae96d5d7ced651474e634e5",
+      "mutatedSHA256": "9de61e7be088cd7ad946a7bf85dcd8a1a603b24b29ac0ca7d386b0139413b2cd"
+    },
+    {
+      "name": "east-to-west",
+      "questID": 642,
+      "field": "detail",
+      "expectedFailure": "direction",
+      "detectedIssues": [
+        [
+          "642",
+          "detail",
+          "direction",
+          {
+            "place": "Drywhisker Gorge",
+            "direction": "အရှေ့ဘက်",
+            "span": "အရှေ့ဘက်၊ သူတို့ရဲ့ Drywhisker Gorge (ဒရိုင်ဝစ်စ်ကာ ဂေါ့ဂျ်) မှာ"
+          }
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "3f3bffce92fa87af831157d13315546ee72997e2a782b9f00e6a1323966a8df8",
+      "mutatedSHA256": "f945d05311135e9092b31e8c05074e83e39324615e61b8fbe1f99479e3e79866"
+    },
+    {
+      "name": "stout-condition-inverted",
+      "questID": 535,
+      "field": "detail",
+      "expectedFailure": "actions",
+      "detectedIssues": [
+        [
+          "535",
+          "detail",
+          "actions",
+          "missing ယူလာပေးရင်"
+        ],
+        [
+          "535",
+          "detail",
+          "actions",
+          "forbidden ယူမလာပေးရင်"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "a4da5680061baaa3272da067648b018911bd8271bc1dd80ff02c0e1bf5a10630",
+      "mutatedSHA256": "76ab13f8300ed670b60885817d7b17ad23077dee4064499e9e623a7bc255ace2"
+    },
+    {
+      "name": "rumor-made-certain",
+      "questID": 684,
+      "field": "complete",
+      "expectedFailure": "actions",
+      "detectedIssues": [
+        [
+          "684",
+          "complete",
+          "actions",
+          "missing ကောလာဟလ ရှိတယ်"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "9abf237e3029fa8cc7c7519c9a1cf2fb5a038e6fae8d483ddafdcec7ee80fcb8",
+      "mutatedSHA256": "1e3f6cac2742773b30ade250acbde9c9537b63cacd16d48e0ed0bd2a9c8da864"
+    },
+    {
+      "name": "princess-incorrectly-freed",
+      "questID": 642,
+      "field": "complete",
+      "expectedFailure": "actions",
+      "detectedIssues": [
+        [
+          "642",
+          "complete",
+          "actions",
+          "missing လွတ်မြောက်ဖို့တော့ အဝေးကြီး လိုသေးတယ်"
+        ],
+        [
+          "642",
+          "complete",
+          "actions",
+          "forbidden လွတ်မြောက်သွားပြီ"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "f750069b58321b4bd72205e96c4ec49e8935e7f9250a8223ff5e5e03023c6d71",
+      "mutatedSHA256": "20204b45c930344b5f567c73e1e310b69b86ed028fc6a07fdbaf6af00c6ab165"
+    },
+    {
+      "name": "forbidden-count-injection-from-conflicting-source",
+      "questID": 682,
+      "field": "objective",
+      "expectedFailure": "actions",
+      "detectedIssues": [
+        [
+          "682",
+          "objective",
+          "actions",
+          "forbidden 7"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "3d2be62a4807b554ad5fc3d13283966334c0c578d895658c6d6438912beafd1e",
+      "mutatedSHA256": "b8a3925a7902f0edfc604af157e441179a764f13837b71648b337795d81eac06"
+    },
+    {
+      "name": "reversed-mage-head-stages",
+      "questID": 537,
+      "field": "objective",
+      "expectedFailure": "order",
+      "detectedIssues": [
+        [
+          "537",
+          "objective",
+          "order",
+          [
+            130,
+            185,
+            128,
+            0
+          ]
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "f852a6b6703e7f82f30445fb72c8eaa2782ea6143957a070a748b73c018eb751",
+      "mutatedSHA256": "1a92014404c63c5c787a544860f95484cbf2046af7776ace2cdb423a0c8a0717"
+    },
+    {
+      "name": "different-loremaster-identity",
+      "questID": 540,
+      "field": "objective",
+      "expectedFailure": "identity",
+      "detectedIssues": [
+        [
+          "540",
+          "objective",
+          "identity",
+          "Loremaster Dibbs"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "0e94ccc62a2d4d5ca91d11452ff39e916cebec0e4dfa1c40224b77925a261079",
+      "mutatedSHA256": "ea98ff53321a5ebd8cf4ca6e65b7ff241567fa948cb9e225e348f14f2465a04b"
+    },
+    {
+      "name": "dozens-dropped",
+      "questID": 685,
+      "field": "detail",
+      "expectedFailure": "written",
+      "detectedIssues": [
+        [
+          "685",
+          "detail",
+          "written",
+          "missing ဒါဇင်ပေါင်းများစွာ"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "0a7c4d854615f114ece71820a9f96e2ebce4087da869d7dfea25124775c848d7",
+      "mutatedSHA256": "fa31595499f2abdd029e67727c083699307a97f2e219d59df1e35f210826216c"
+    },
+    {
+      "name": "separated-readable-clue-collapsed",
+      "questID": 551,
+      "field": "detail",
+      "expectedFailure": "written",
+      "detectedIssues": [
+        [
+          "551",
+          "detail",
+          "written",
+          "missing \n\n\n      Nagaz"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED",
+      "oldSHA256": "400be94f26e9fe26cf7a1c18b19274198f8991e9a0136196741810ddc8fb98d9",
+      "mutatedSHA256": "002e7e2d3a02def46addec0c998d16b645763cf9645a2d728a43cd9aa1a7a9c5"
+    },
+    {
+      "name": "player-class-marker-dropped",
+      "result": "REJECTED_AS_EXPECTED",
+      "validatorError": "('684', 'progress', 'Changed placeholder')"
+    }
+  ],
+  "actualLinguisticLint": "PASS",
+  "actualBuildReleaseValidateFields": "PASS",
+  "scope": "Myanmar Unicode before fontencoding; root owns runtime/ASCII probes",
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested",
+  "checkedAtUTC": "2026-12-04T20:58:26.438514+00:00"
+}

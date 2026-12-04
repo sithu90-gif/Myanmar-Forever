@@ -1,0 +1,178 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T20:52:28.659958+00:00",
+  "questIDs": 20,
+  "sourcedFields": 89,
+  "enabledFields": 87,
+  "formalHolds": [
+    [
+      1222,
+      "detail"
+    ],
+    [
+      1270,
+      "detail"
+    ]
+  ],
+  "unavailableSlots": 11,
+  "identityContracts": 20,
+  "negativeControls": [
+    {
+      "label": "40 eyes changed to4",
+      "result": "rejected",
+      "id": 1206,
+      "field": "objective",
+      "mutationFrom": "40 လုံး",
+      "mutationTo": "4 လုံး"
+    },
+    {
+      "label": "9 infiltrators changed to8",
+      "result": "rejected",
+      "id": 1201,
+      "field": "objective",
+      "mutationFrom": "9 ယောက်",
+      "mutationTo": "8 ယောက်"
+    },
+    {
+      "label": "same3 count moved to wrong item",
+      "result": "rejected",
+      "id": 1218,
+      "field": "objective",
+      "mutationFrom": "Soothing Spices",
+      "mutationTo": "Frog Leg Stew"
+    },
+    {
+      "label": "west cave changed east",
+      "result": "rejected",
+      "id": 1206,
+      "field": "detail",
+      "mutationFrom": "အနောက်ဘက်",
+      "mutationTo": "အရှေ့ဘက်"
+    },
+    {
+      "label": "east village changed west",
+      "result": "rejected",
+      "id": 1201,
+      "field": "detail",
+      "mutationFrom": "အရှေ့ဘက်",
+      "mutationTo": "အနောက်ဘက်"
+    },
+    {
+      "label": "northeast isle changed northwest",
+      "result": "rejected",
+      "id": 1220,
+      "field": "detail",
+      "mutationFrom": "အရှေ့မြောက်ဘက်",
+      "mutationTo": "အနောက်မြောက်ဘက်"
+    },
+    {
+      "label": "southeast inn changed southwest",
+      "result": "rejected",
+      "id": 1286,
+      "field": "detail",
+      "mutationFrom": "အရှေ့တောင်ဘက်",
+      "mutationTo": "အနောက်တောင်ဘက်"
+    },
+    {
+      "label": "eat staring eyes first not last",
+      "result": "rejected",
+      "id": 1206,
+      "field": "complete",
+      "mutationFrom": "နောက်ဆုံးမှ စား",
+      "mutationTo": "အရင်ဆုံး စား"
+    },
+    {
+      "label": "feared death hardened certainty",
+      "result": "rejected",
+      "id": 1238,
+      "field": "complete",
+      "mutationFrom": "ဖြစ်သွားနိုင်တယ်",
+      "mutationTo": "ဖြစ်သွားပြီ"
+    },
+    {
+      "label": "Alliance culpability asserted not queried",
+      "result": "rejected",
+      "id": 1239,
+      "field": "complete",
+      "mutationFrom": "ဟုတ်မဟုတ်",
+      "mutationTo": "ဖြစ်တယ်ဆိုတာ"
+    },
+    {
+      "label": "spirit about player becomes possession",
+      "result": "rejected",
+      "id": 1240,
+      "field": "progress",
+      "mutationFrom": "မင်းအနားမှာ",
+      "mutationTo": "မင်းထဲမှာ"
+    },
+    {
+      "label": "killed after reaching camp not en route",
+      "result": "rejected",
+      "id": 1261,
+      "field": "detail",
+      "mutationFrom": "စခန်းကို အပြန်လမ်းမှာ",
+      "mutationTo": "စခန်းကို ပြန်ရောက်ပြီးမှ"
+    },
+    {
+      "label": "disguise possibility hardened certainty",
+      "result": "rejected",
+      "id": 1262,
+      "field": "detail",
+      "mutationFrom": "ရုပ်ဖျက်ထားတာ ဖြစ်နိုင်သလို",
+      "mutationTo": "ရုပ်ဖျက်ထားတာ သေချာသလို"
+    },
+    {
+      "label": "recruit age sixteen changed seventeen",
+      "result": "rejected",
+      "id": 1285,
+      "field": "detail",
+      "mutationFrom": "ဆယ့်ခြောက်နှစ်",
+      "mutationTo": "ဆယ့်ခုနစ်နှစ်"
+    },
+    {
+      "label": "too few to face ogres reversed",
+      "result": "rejected",
+      "id": 1287,
+      "field": "detail",
+      "mutationFrom": "လူအင်အား မရှိဘူး",
+      "mutationTo": "လူအင်အား ရှိတယ်"
+    },
+    {
+      "label": "uncle changed brother",
+      "result": "rejected",
+      "id": 1222,
+      "field": "complete",
+      "mutationFrom": "ဦးလေး",
+      "mutationTo": "အစ်ကို"
+    },
+    {
+      "label": "gift even if never meeting player",
+      "result": "rejected",
+      "id": 1270,
+      "field": "complete",
+      "mutationFrom": "မင်းကို တွေ့ဖြစ်ရင်",
+      "mutationTo": "မင်းကို မတွေ့ဖြစ်လည်း"
+    },
+    {
+      "label": "walk south toward marsh reversed north",
+      "result": "rejected",
+      "id": 1270,
+      "field": "complete",
+      "mutationFrom": "တောင်ဘက်",
+      "mutationTo": "မြောက်ဘက်"
+    },
+    {
+      "label": "same English names but escort/report roles swapped",
+      "result": "rejected",
+      "id": 1222,
+      "field": "objective"
+    }
+  ],
+  "realLinguisticLint": "PASS",
+  "realValidateFields": "PASS",
+  "primaryReparseAndOverrides": "PASS",
+  "paragraphsMarkersDigitsAndSourcePins": "PASS",
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested"
+}

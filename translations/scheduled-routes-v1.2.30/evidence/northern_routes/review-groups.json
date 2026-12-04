@@ -1,0 +1,258 @@
+[
+  {
+    "group": 1,
+    "questIDs": [
+      540,
+      542,
+      535,
+      500,
+      504,
+      512,
+      523,
+      537
+    ],
+    "status": "source review, editorial corrections and separate full English/Myanmar reread complete",
+    "readFields": {
+      "540": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "542": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "535": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "500": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "504": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "512": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "523": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "537": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ]
+    },
+    "sourcePins": {
+      "upstream": {
+        "repository": "sysrover/UA_Forever",
+        "version": "1.2.1",
+        "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+        "checkedAt": "2026-12-04T20:28:20.314029+00:00",
+        "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+        "publishedAtUTC": "2026-12-04T18:53:00Z",
+        "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+        "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+        "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+      },
+      "metadata": {
+        "version": "1.1.10",
+        "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+        "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+        "questCount": 6098,
+        "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+        "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+        "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+      }
+    },
+    "checks": {
+      "result": "PASS",
+      "actualChecks": [
+        "linguistic_lint.lint",
+        "build_release.validate_fields",
+        "all raw primary reparsed",
+        "paragraph boundaries",
+        "placeholders and ASCII quantities via validator"
+      ],
+      "reviewedQuestCount": 15,
+      "reviewedFieldCount": 75,
+      "identityContracts": 15,
+      "semanticContracts": 31,
+      "meaningfulNegativeControls": 14,
+      "semanticControlResult": "PASS",
+      "maintainedTermScreenUnresolved": 0,
+      "actualScopedVerifyWorkers": "PASS"
+    },
+    "artifactSHA256": {
+      "english-sources.json": "5cbba2b4351ab1db201df9001f90e18b86a00d82b0837bf88702e73698f2f4d8",
+      "edited.json": "529b34a9054e86f36584299a93b8485795eab603b8015bf2b353101d63742316",
+      "review-audit.json": "2d3a57ff41244d0e51249be7d148eeb5f83b1761689f2a9a5f74e5cac5c859bd",
+      "comparison-provenance.json": "67a17a6bd67e062fac8fe1da8745f97445e4f75df326c0893cca8538c3604d72",
+      "pronunciations.json": "a73911424d2f677f51f7d53aa256d995e26fe625bb27ee29ce3c736d243e12bd",
+      "annotation-exceptions.json": "3ace96edbc8189205b5da511fa6c1a10442f163be09aa3fed9e8f95c1edf4c29",
+      "author-machine-checks.json": "99e2f4ac07fc37ad52bd1cf57f91fdaa00793b00148fa63c02cdea164feb66b4",
+      "source-boundaries.json": "0fcafbcca833d8bfe336dd4bd94add047372d869fa77e26c5b4226e060e8b3c0",
+      "source-sanity.json": "ae95181e04dadf17b90713d97429680c00569f30894193532e83b51d5d5c7cc2",
+      "semantic-notes.json": "9bdd39420c166127c6852d02b8b575cb08282f95b74813672be6a41e235fb59e",
+      "identity-contracts.json": "135285e909baeaf54a9b584850dd38560e74e97bdb79a6bbd3aec9aaea913ef9",
+      "semantic-contracts.json": "b94005af792c6b0f1a2ea2afebd7b1e07ecaffd48956ff3144c2f356cbd8c56f",
+      "maintained-identity-screen.json": "cc20783fde1d86d8469b5a025d66adfcf97ea5f7c1e3bf44e4b9ebeff5ec3015",
+      "semantic-check-receipt.json": "bf9ebc600362f097dda369c2f8e92fdb60947e1d677a2715f9f113637527ef4d",
+      "author-summary.json": "8005a62faecadb0a19e9e265c86476f095415d9c99e4ccdf5cfe2ccad59ed6e7"
+    },
+    "nativeMyanmarProofreading": "pending",
+    "currentLiveVerification": "not tested",
+    "checkedAtUTC": "2026-12-04T20:51:41.928602+00:00"
+  },
+  {
+    "group": 2,
+    "questIDs": [
+      551,
+      554,
+      642,
+      682,
+      684,
+      685,
+      673
+    ],
+    "status": "source review, editorial corrections and separate full English/Myanmar reread complete",
+    "readFields": {
+      "551": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "554": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "642": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "682": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "684": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "685": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "673": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ]
+    },
+    "sourcePins": {
+      "upstream": {
+        "repository": "sysrover/UA_Forever",
+        "version": "1.2.1",
+        "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+        "checkedAt": "2026-12-04T20:28:20.314029+00:00",
+        "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+        "publishedAtUTC": "2026-12-04T18:53:00Z",
+        "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+        "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+        "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+      },
+      "metadata": {
+        "version": "1.1.10",
+        "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+        "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+        "questCount": 6098,
+        "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+        "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+        "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+      }
+    },
+    "checks": {
+      "result": "PASS",
+      "actualChecks": [
+        "linguistic_lint.lint",
+        "build_release.validate_fields",
+        "all raw primary reparsed",
+        "paragraph boundaries",
+        "placeholders and ASCII quantities via validator"
+      ],
+      "reviewedQuestCount": 15,
+      "reviewedFieldCount": 75,
+      "identityContracts": 15,
+      "semanticContracts": 31,
+      "meaningfulNegativeControls": 14,
+      "semanticControlResult": "PASS",
+      "maintainedTermScreenUnresolved": 0,
+      "actualScopedVerifyWorkers": "PASS"
+    },
+    "artifactSHA256": {
+      "english-sources.json": "5cbba2b4351ab1db201df9001f90e18b86a00d82b0837bf88702e73698f2f4d8",
+      "edited.json": "529b34a9054e86f36584299a93b8485795eab603b8015bf2b353101d63742316",
+      "review-audit.json": "2d3a57ff41244d0e51249be7d148eeb5f83b1761689f2a9a5f74e5cac5c859bd",
+      "comparison-provenance.json": "67a17a6bd67e062fac8fe1da8745f97445e4f75df326c0893cca8538c3604d72",
+      "pronunciations.json": "a73911424d2f677f51f7d53aa256d995e26fe625bb27ee29ce3c736d243e12bd",
+      "annotation-exceptions.json": "3ace96edbc8189205b5da511fa6c1a10442f163be09aa3fed9e8f95c1edf4c29",
+      "author-machine-checks.json": "99e2f4ac07fc37ad52bd1cf57f91fdaa00793b00148fa63c02cdea164feb66b4",
+      "source-boundaries.json": "0fcafbcca833d8bfe336dd4bd94add047372d869fa77e26c5b4226e060e8b3c0",
+      "source-sanity.json": "ae95181e04dadf17b90713d97429680c00569f30894193532e83b51d5d5c7cc2",
+      "semantic-notes.json": "9bdd39420c166127c6852d02b8b575cb08282f95b74813672be6a41e235fb59e",
+      "identity-contracts.json": "135285e909baeaf54a9b584850dd38560e74e97bdb79a6bbd3aec9aaea913ef9",
+      "semantic-contracts.json": "b94005af792c6b0f1a2ea2afebd7b1e07ecaffd48956ff3144c2f356cbd8c56f",
+      "maintained-identity-screen.json": "cc20783fde1d86d8469b5a025d66adfcf97ea5f7c1e3bf44e4b9ebeff5ec3015",
+      "semantic-check-receipt.json": "bf9ebc600362f097dda369c2f8e92fdb60947e1d677a2715f9f113637527ef4d",
+      "author-summary.json": "8005a62faecadb0a19e9e265c86476f095415d9c99e4ccdf5cfe2ccad59ed6e7"
+    },
+    "nativeMyanmarProofreading": "pending",
+    "currentLiveVerification": "not tested",
+    "checkedAtUTC": "2026-12-04T20:51:41.935074+00:00"
+  }
+]

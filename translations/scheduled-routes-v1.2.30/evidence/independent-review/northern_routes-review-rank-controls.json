@@ -1,0 +1,374 @@
+{
+  "result": "PASS",
+  "positiveIdentityContracts": 15,
+  "positiveSemanticContracts": 31,
+  "meaningfulBadControls": [
+    {
+      "name": "wrong-mote-count",
+      "id": 642,
+      "field": "objective",
+      "expectedFailure": "numeric-target",
+      "detected": [
+        [
+          "642",
+          "objective",
+          "numeric-target",
+          {
+            "term": "Motes of Myzrael",
+            "quantity": 12
+          }
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "same-digit-wrong-target-five-on-leather-book",
+      "id": 540,
+      "field": "objective",
+      "expectedFailure": "numeric-target",
+      "detected": [
+        [
+          "540",
+          "objective",
+          "numeric-target",
+          {
+            "term": "Recovered Tomes",
+            "quantity": 5
+          }
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "same-count-wrong-target-warmongers",
+      "id": 504,
+      "field": "objective",
+      "expectedFailure": "numeric-target",
+      "detected": [
+        [
+          "504",
+          "objective",
+          "identity",
+          "Crushridge Warmongers"
+        ],
+        [
+          "504",
+          "objective",
+          "numeric-target",
+          {
+            "term": "Crushridge Warmongers",
+            "quantity": 15
+          }
+        ],
+        [
+          "504",
+          "objective",
+          "order",
+          [
+            -1,
+            53,
+            96
+          ]
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "north-to-south",
+      "id": 537,
+      "field": "detail",
+      "expectedFailure": "direction",
+      "detected": [
+        [
+          "537",
+          "detail",
+          "direction",
+          {
+            "place": "Strahnbrad",
+            "direction": "မြောက်ဘက်",
+            "span": "အဲဒါ Strahnbrad (စထရန်ဘရက်ဒ်) ရဲ့ မြောက်ဘက်မှာ ရှိတယ်"
+          }
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "east-to-west",
+      "id": 642,
+      "field": "detail",
+      "expectedFailure": "direction",
+      "detected": [
+        [
+          "642",
+          "detail",
+          "direction",
+          {
+            "place": "Drywhisker Gorge",
+            "direction": "အရှေ့ဘက်",
+            "span": "အရှေ့ဘက်၊ သူတို့ရဲ့ Drywhisker Gorge (ဒရိုင်ဝစ်စ်ကာ ဂေါ့ဂျ်) မှာ"
+          }
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "stout-condition-inverted",
+      "id": 535,
+      "field": "detail",
+      "expectedFailure": "actions",
+      "detected": [
+        [
+          "535",
+          "detail",
+          "actions",
+          "missing ယူလာပေးရင်"
+        ],
+        [
+          "535",
+          "detail",
+          "actions",
+          "forbidden ယူမလာပေးရင်"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "rumor-made-certain",
+      "id": 684,
+      "field": "complete",
+      "expectedFailure": "actions",
+      "detected": [
+        [
+          "684",
+          "complete",
+          "actions",
+          "missing ကောလာဟလ ရှိတယ်"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "princess-incorrectly-freed",
+      "id": 642,
+      "field": "complete",
+      "expectedFailure": "actions",
+      "detected": [
+        [
+          "642",
+          "complete",
+          "actions",
+          "missing လွတ်မြောက်ဖို့တော့ အဝေးကြီး လိုသေးတယ်"
+        ],
+        [
+          "642",
+          "complete",
+          "actions",
+          "forbidden လွတ်မြောက်သွားပြီ"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "conflicting-count-injection",
+      "id": 682,
+      "field": "objective",
+      "expectedFailure": "actions",
+      "detected": [
+        [
+          "682",
+          "objective",
+          "actions",
+          "forbidden 7"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "reversed-mage-head-stages",
+      "id": 537,
+      "field": "objective",
+      "expectedFailure": "order",
+      "detected": [
+        [
+          "537",
+          "objective",
+          "order",
+          [
+            130,
+            185,
+            128,
+            0
+          ]
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "wrong-loremaster-identity",
+      "id": 540,
+      "field": "objective",
+      "expectedFailure": "identity",
+      "detected": [
+        [
+          "540",
+          "objective",
+          "identity",
+          "Loremaster Dibbs"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "dozens-dropped",
+      "id": 685,
+      "field": "detail",
+      "expectedFailure": "written",
+      "detected": [
+        [
+          "685",
+          "detail",
+          "written",
+          "missing ဒါဇင်ပေါင်းများစွာ"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "readable-clue-layout-collapsed",
+      "id": 551,
+      "field": "detail",
+      "expectedFailure": "written",
+      "detected": [
+        [
+          "551",
+          "detail",
+          "written",
+          "missing \n\n\n      Nagaz"
+        ]
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "class-marker-dropped",
+      "result": "REJECTED_AS_EXPECTED",
+      "error": "('684', 'progress', 'Changed placeholder')"
+    },
+    {
+      "name": "old-Baron-core-restored-title",
+      "id": 523,
+      "field": "title",
+      "actualLinguisticLintIssues": [
+        {
+          "id": "523",
+          "field": "title",
+          "term": "Baron",
+          "annotation": "ဘဲရွန်",
+          "canonical": "ဘဲရန်",
+          "problem": "glossary_mismatch"
+        }
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "old-Baron-core-restored-detail",
+      "id": 523,
+      "field": "detail",
+      "actualLinguisticLintIssues": [
+        {
+          "id": "523",
+          "field": "detail",
+          "term": "Baron Vardus",
+          "annotation": "ဘဲရွန် ဗားဒပ်စ်",
+          "canonical": "ဘဲရန် ဗားဒပ်စ်",
+          "problem": "glossary_mismatch"
+        }
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "old-Baron-core-restored-objective",
+      "id": 523,
+      "field": "objective",
+      "actualLinguisticLintIssues": [
+        {
+          "id": "523",
+          "field": "objective",
+          "term": "Head of Baron Vardus",
+          "annotation": "ဟက်ဒ် အော့ဗ် ဘဲရွန် ဗားဒပ်စ်",
+          "canonical": "ဟက်ဒ် အော့ဗ် ဘဲရန် ဗားဒပ်စ်",
+          "problem": "glossary_mismatch"
+        }
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "old-Baron-core-restored-progress",
+      "id": 523,
+      "field": "progress",
+      "actualLinguisticLintIssues": [
+        {
+          "id": "523",
+          "field": "progress",
+          "term": "Baron Vardus",
+          "annotation": "ဘဲရွန် ဗားဒပ်စ်",
+          "canonical": "ဘဲရန် ဗားဒပ်စ်",
+          "problem": "glossary_mismatch"
+        }
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "old-Baron-dictionary-restored-Baron",
+      "actualLinguisticLintIssues": [
+        {
+          "id": "523",
+          "field": "title",
+          "term": "Baron",
+          "annotation": "ဘဲရန်",
+          "canonical": "ဘဲရွန်",
+          "problem": "glossary_mismatch"
+        }
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "old-Baron-dictionary-restored-Baron Vardus",
+      "actualLinguisticLintIssues": [
+        {
+          "id": "523",
+          "field": "detail",
+          "term": "Baron Vardus",
+          "annotation": "ဘဲရန် ဗားဒပ်စ်",
+          "canonical": "ဘဲရွန် ဗားဒပ်စ်",
+          "problem": "glossary_mismatch"
+        },
+        {
+          "id": "523",
+          "field": "progress",
+          "term": "Baron Vardus",
+          "annotation": "ဘဲရန် ဗားဒပ်စ်",
+          "canonical": "ဘဲရွန် ဗားဒပ်စ်",
+          "problem": "glossary_mismatch"
+        }
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    },
+    {
+      "name": "old-Baron-dictionary-restored-Head of Baron Vardus",
+      "actualLinguisticLintIssues": [
+        {
+          "id": "523",
+          "field": "objective",
+          "term": "Head of Baron Vardus",
+          "annotation": "ဟက်ဒ် အော့ဗ် ဘဲရန် ဗားဒပ်စ်",
+          "canonical": "ဟက်ဒ် အော့ဗ် ဘဲရွန် ဗားဒပ်စ်",
+          "problem": "glossary_mismatch"
+        }
+      ],
+      "result": "REJECTED_AS_EXPECTED"
+    }
+  ],
+  "candidateEditedSHA256": "776b445ac17ba1dfe789c87cae928c8aa13447fb4ae700d3644bbbda096fc23e",
+  "candidatePronunciationsSHA256": "e3d61cdd7499c052ebd503f42585b4786ebbdbb9d85fa95711794540b1fa8218",
+  "checkedAtUTC": "2026-12-04T21:32:52.869474+00:00"
+}

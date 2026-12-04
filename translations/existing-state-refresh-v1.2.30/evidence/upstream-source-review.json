@@ -1,0 +1,1119 @@
+{
+  "result": "RootsourceassistedreviewPASS;independentreviewpending",
+  "checkedAtUTC": "2026-12-04T20:41:56.086098+00:00",
+  "upstreamReference": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-04T20:28:20.314029+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "changedUpstreamRecords": [
+    {
+      "id": 4904,
+      "field": "progress",
+      "oldUA": null,
+      "newUA": "Талія Бурштиношкура:",
+      "currentEnglish": null,
+      "priorMyanmar": null,
+      "decision": "UA adds only NPCspeaker label; currentprimary andsecondary have noProgress dialogue. Preserve null; no backtranslation/inventedstate."
+    },
+    {
+      "id": 98298,
+      "field": "objective",
+      "oldUA": "Принесіть 6 шматочків Воргена Далару Світанковому Ткачу в Гробниці.",
+      "newUA": "Принесіть 6 шматочків воргена Далару Світанковому Ткачу в Гробниці.",
+      "caseOnlyChange": true,
+      "currentEnglish": "Bring 6 Worgen Bits to Dalar Dawnweaver in The Sepulcher.",
+      "priorMyanmar": "Worgen Bits (ဝေါဂန် ဘစ်တ်စ်) ၆ ခုကို Sepulcher (ဆက်ပါလ်ကာ) ရှိ Dalar Dawnweaver (ဒါလာ ဒေါန်ဝီးဗာ) ထံ ယူလာပါ။",
+      "decision": "Only Ukrainianword capitalization changes; currentEnglish exactsame,6WorgenBits recipient/location and currentMy preserved."
+    },
+    {
+      "id": 94219,
+      "field": "detail",
+      "oldUA": "<Написана вицвілим чорнилом записка вимагає $2oa Ковток води для дихання, а також інформацію про місце доставки та оплату. Внизу є текст, що вказує на те, що цей ордер може бути переданий.>",
+      "newUA": "<У записці, написаній вицвілим чорнилом, замовляють настій підводного дихання ($2oa шт.). Там же вказано місце доставки й умови оплати. Унизу зазначено, що це замовлення можна передати іншому.>",
+      "currentEnglish": "<Penned in faded ink, the note is requesting 1 Draught of Water Breathing, along with information about delivery location and payment. At the bottom appears text denoting this writ is transferable.>",
+      "priorMyanmar": null,
+      "decision": "UA rephrases writgrammar; currentEnglish requests1DraughtofWaterBreathing andtransferability. Uncoveredendgamewritnotaddedtothis50; no priorMy tochange."
+    }
+  ],
+  "existingOverlapQuestIDs": [
+    4904,
+    98298
+  ],
+  "existingFieldSlotsReadAgainstCurrentEnglish": 10,
+  "existingTextChanges": [],
+  "ownIDMetadata": {
+    "470": {
+      "sourceHTMLSHA256": "b5b513df81cf9a3ef32a32db157b16ae5cf4ebe9db0f5a9d6b7615c64c72d502",
+      "ownQuest": {
+        "category": 11,
+        "category2": 0,
+        "id": 470,
+        "itemrewards": [
+          [
+            3352,
+            1
+          ]
+        ],
+        "level": 24,
+        "money": 3500,
+        "name": "Digging Through the Ooze",
+        "reprewards": [
+          [
+            47,
+            150
+          ]
+        ],
+        "reqlevel": 19,
+        "side": 1,
+        "xp": 2400,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Digging Through the Ooze",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            2111
+          ]
+        ],
+        "3": [
+          [
+            2111
+          ]
+        ],
+        "8": [
+          "One of the oozes at Ironbeard's Tomb has Sida's bag, retrieve it and bring it back to her in Menethil Harbor."
+        ],
+        "10": {
+          "3": [
+            [
+              3349,
+              null,
+              0
+            ]
+          ]
+        },
+        "26": [
+          [
+            47,
+            150
+          ]
+        ],
+        "S": {
+          "1": "Digging Through the Ooze",
+          "4": 19,
+          "5": 24,
+          "6": 4294967373,
+          "17": 11,
+          "23": 8,
+          "p": 33555078
+        }
+      },
+      "english": {
+        "title": "Digging Through the Ooze",
+        "objective": "One of the oozes at Ironbeard's Tomb has Sida's bag, retrieve it and bring it back to her in Menethil Harbor.",
+        "progress": "Did you find my bag?",
+        "complete": "Oh, thank you, <name>! I was afraid that it was lost for good!\n\n\n\nHm, I don't have much use for this anymore, but wash it off and I'm sure you could make use of it.",
+        "detail": "On my weekly visit to Ironbeard's Tomb I was attacked by dreadful, dripping oozes! Naturally, I panicked.\n\nI threw my bag at one, but it didn't do anything! The ooze just sucked it right up... Luckily, it did give me enough time to get away.\n\nThe bad news is that I really need to get the contents of my bag!\n\nI don't know which ooze I threw my bag at; they all looked the same! Ironbeard's Tomb is northeast of here, near Dun Modr. Thank you so much!"
+      },
+      "reviewedFieldSlots": 5,
+      "priorMyanmar": {
+        "title": "အကျိအချွဲတွေကြား ရှာဖွေခြင်း",
+        "detail": "အပတ်တိုင်းလိုပဲ Ironbeard's Tomb (အိုင်ယန်ဘီးယာ့ဒ်စ် တူးမ်) ကို သွားလည်တုန်းက ကြောက်စရာကောင်းပြီး အကျိအချွဲတွေ တစက်စက်ကျနေတဲ့ သတ္တဝါတွေ ငါ့ကို တိုက်ကြတယ်! ငါလည်း ထိတ်လန့်သွားတာပေါ့။\n\nတစ်ကောင်ကို ငါ့အိတ်နဲ့ ပစ်ပေါက်လိုက်ပေမယ့် ဘာမှမဖြစ်ဘူး! အဲဒီအကောင်က အိတ်ကို စုပ်ယူလိုက်ရော... ကံကောင်းလို့ ငါထွက်ပြေးဖို့ အချိန်တော့ ရလိုက်တယ်။\n\nခက်တာက ငါ့အိတ်ထဲက ပစ္စည်းတွေကို ငါတကယ်လိုနေတာ!\n\nဘယ်အကောင်ကို အိတ်နဲ့ပစ်ခဲ့မိလဲဆိုတာ ငါမသိဘူး။ သူတို့အားလုံးက ပုံစံတူတူပဲ! Ironbeard's Tomb က ဒီကနေ အရှေ့မြောက်ဘက်၊ Dun Modr (ဒန်မိုဒါ) နားမှာရှိတယ်။ ကျေးဇူးအများကြီးတင်ပါတယ်!",
+        "objective": "Ironbeard's Tomb (အိုင်ယန်ဘီးယာ့ဒ်စ် တူးမ်) ရှိ အကျိအချွဲသတ္တဝါတစ်ကောင်ထဲမှာ Sida (ဆီဒါ) ရဲ့အိတ်ရှိနေသည်။ အိတ်ကို ရှာယူပြီး Menethil Harbor (မဲနသီလ် ဟာဘာ) ရှိ သူမထံ ပြန်ပို့ပါ။",
+        "progress": "ငါ့အိတ်ကို တွေ့ပြီလား။",
+        "complete": null
+      },
+      "fieldEnglishSHA256": {
+        "title": "4ea88b2671d1bead508c8c691015644c5bc6205df383f0912cf2f095b2d0186d",
+        "objective": "d9158fe9b6297a5d5f1e80a6bd4808024ccf32fbaaa8ef3659843e1d0347e5ad",
+        "progress": "a751c2876f6afd01f9a06e29c7677175e93843617bb467f873052a7fedd67549",
+        "complete": "748acd899f752f6173d7a673e98f510fe1f62b87724abe9918af0d64516a04f9",
+        "detail": "4f7569289b96cd412d7b99ef028ff157147f98044a511ad6a47a522cf173491f"
+      }
+    },
+    "463": {
+      "sourceHTMLSHA256": "6d4fe3b0a425f6bf8d4edad7eba4629a78fc3ec1a31464a697528dbecb4a14b3",
+      "ownQuest": {
+        "category": 11,
+        "category2": 0,
+        "id": 463,
+        "level": 21,
+        "name": "The Greenwarden",
+        "reqlevel": 20,
+        "side": 1,
+        "xp": 830,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "The Greenwarden",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            1239
+          ]
+        ],
+        "3": [
+          [
+            1244
+          ]
+        ],
+        "8": [
+          "Find the Greenwarden."
+        ],
+        "S": {
+          "1": "The Greenwarden",
+          "4": 20,
+          "5": 21,
+          "6": 4294967373,
+          "17": 11,
+          "22": 276,
+          "23": 8,
+          "27": 276,
+          "p": 134
+        }
+      },
+      "english": {
+        "title": "The Greenwarden",
+        "objective": "Find the Greenwarden.",
+        "progress": null,
+        "complete": "The roots and ferns speak well of you, small one.  Although I have many names, I answer to only a few.  But you may call me Rethiel.\n\nAnd you must harken...for these lands weep from festered wounds, and I would charge you to heal them.",
+        "detail": "You've heard of the Greenwarden? You're not looking for him, are you? Well I say you're crazy if you are, but who am I to keep a fool from <his/her> death?\n\nIf you are seeking that beast, then I hear he is in the marsh, east of the road where it forks to Dun Modr. He's lurking there among the crocs...and worse!\n\nAnd leave your money here. You won't need it where you're going...and you don't want to chip ol' Greenie's tooth on your gold when he bites you in half, do you?"
+      },
+      "reviewedFieldSlots": 5,
+      "priorMyanmar": {
+        "title": "Greenwarden (ဂရင်းဝေါ်ဒန်)",
+        "detail": null,
+        "objective": "Greenwarden (ဂရင်းဝေါ်ဒန်) ကို ရှာပါ။",
+        "progress": null,
+        "complete": "အမြစ်တွေနဲ့ ဖန်းပင်တွေက မင်းအကြောင်း ကောင်းကောင်းပြောကြတယ်၊ သေးငယ်သူလေး။ ငါ့မှာ နာမည်တွေ အများကြီးရှိပေမယ့် အနည်းငယ်ကိုပဲ ထူးတယ်။ မင်းကတော့ ငါ့ကို Rethiel (ရက်သီယယ်လ်) လို့ ခေါ်နိုင်တယ်။\n\nနားစွင့်ရမယ်နော်... ဒီမြေတွေဟာ ပြည်တည်နေတဲ့ ဒဏ်ရာတွေကြောင့် ငိုကြွေးနေကြတယ်။ အဲဒီဒဏ်ရာတွေကို ကုစားဖို့ မင်းကို တာဝန်ပေးချင်တယ်။"
+      },
+      "fieldEnglishSHA256": {
+        "title": "1d314409a80108b46c06e050c9ff73a9ce91160f63ad873125eedee9a8cce3be",
+        "objective": "f4c23ba7de818d1458341b1abf78f39e60a81f449882c22bd53e91d185cd62e1",
+        "progress": null,
+        "complete": "9b61d43c012f78129c7415c51ad4d95c980c55674ed701e46251871e90ba9332",
+        "detail": "2f71905d882bc9ccb4b72a647b7843a5732151217b472f6b705c504f0223d907"
+      }
+    },
+    "464": {
+      "sourceHTMLSHA256": "525286b9342e72c7be791ba4b379856ed22bf3d0936c549ea3599096e98db1d7",
+      "ownQuest": {
+        "category": 11,
+        "category2": 0,
+        "id": 464,
+        "level": 28,
+        "money": 2500,
+        "name": "War Banners",
+        "reprewards": [
+          [
+            47,
+            100
+          ]
+        ],
+        "reqlevel": 23,
+        "side": 1,
+        "xp": 2300,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "War Banners",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            2104
+          ]
+        ],
+        "3": [
+          [
+            2104
+          ]
+        ],
+        "8": [
+          "Bring 8 Dragonmaw War Banners to Captain Stoutfist."
+        ],
+        "10": {
+          "3": [
+            [
+              3337,
+              null,
+              0
+            ]
+          ]
+        },
+        "26": [
+          [
+            47,
+            100
+          ]
+        ],
+        "28": [
+          473
+        ],
+        "S": {
+          "1": "War Banners",
+          "4": 23,
+          "5": 28,
+          "6": 4294967373,
+          "17": 11,
+          "22": 465,
+          "23": 8,
+          "p": 167772806
+        }
+      },
+      "english": {
+        "title": "War Banners",
+        "objective": "Bring 8 Dragonmaw War Banners to Captain Stoutfist.",
+        "progress": "Have you attacked the Dragonmaw encampment?",
+        "complete": "Well fought, <name>.  The Dragonmaws are not the same threat they were when they had dragons, but they're still fierce opponents.\n\nThe Dragonmaws are led by Nek'rosh, son of Nekros, who was the former head of the Dragonmaws years ago.  Nekros used powerful magic to tame the Red Dragons, but when that magic failed him...the dragons were not happy.\n\nNekros was killed, and his son has vowed revenge against the dragons who slew his father.",
+        "detail": "The Dragonmaw orc clan was all but destroyed by the end of the Second War, after they lost control of their red dragon pets. The dragons were not very happy with their old masters, and fiercely hunted the Dragonmaws. What few remained fled from Grim Batol and into the Mountains east of Whelgar's Excavation.\n\nNow they've gained strength, and have an encampment northeast of Menethil.\n\nWe want you to attack that encampment. Gather and bring me their war banners as proof."
+      },
+      "reviewedFieldSlots": 5,
+      "priorMyanmar": {
+        "title": "စစ်အလံများ",
+        "detail": "Dragonmaw (ဒရက်ဂန်မော) အော့်ခ်မျိုးနွယ်စုဟာ သူတို့မွေးထားတဲ့ နဂါးနီတွေကို ထိန်းချုပ်မရတော့တဲ့နောက် Second War (ဆက်ကန်ဒ် ဝေါ) အဆုံးမှာ အလုံးစုံနီးပါး ပျက်စီးသွားခဲ့တယ်။ နဂါးတွေက သခင်ဟောင်းတွေကို မကျေနပ်လို့ Dragonmaw တွေကို အပြင်းအထန် လိုက်လံနှိမ်နင်းကြတယ်။ ကျန်ရစ်သူအနည်းငယ်က Grim Batol (ဂရင်မ် ဘတောလ်) မှ ထွက်ပြေးပြီး Whelgar's Excavation (ဝဲလ်ဂါဇ် အက်စ်ကဗေးရှင်) ရဲ့ အရှေ့ဘက် တောင်တန်းတွေထဲ တိမ်းရှောင်သွားကြတယ်။\n\nအခု သူတို့ အင်အားပြန်ကောင်းလာပြီး Menethil (မဲနသီလ်) ရဲ့ အရှေ့မြောက်ဘက်မှာ စခန်းတည်ထားကြတယ်။\n\nအဲဒီစခန်းကို မင်းတိုက်ခိုက်စေချင်တယ်။ သက်သေအဖြစ် သူတို့ရဲ့ စစ်အလံတွေကို စုဆောင်းပြီး ငါ့ဆီ ယူလာပါ။",
+        "objective": "Dragonmaw War Banners (ဒရက်ဂန်မော ဝေါ ဘန်နာဇ်) 8 ခုကို Captain Stoutfist (ကပ်တင် စတောက်တ်ဖစ်စ်) ထံ ယူလာပါ။",
+        "progress": "Dragonmaw (ဒရက်ဂန်မော) စခန်းကို တိုက်ခိုက်ပြီးပြီလား။",
+        "complete": "တိုက်တာကောင်းတယ်၊ <name>။ Dragonmaws (ဒရက်ဂန်မောဇ်) တွေဟာ နဂါးတွေရှိတုန်းကလို ခြိမ်းခြောက်မှုမျိုး မဟုတ်တော့ပေမယ့် အခုထိ ပြင်းထန်တဲ့ ရန်သူတွေပါပဲ။\n\nDragonmaws တွေကို ဦးဆောင်နေတာက Nek'rosh (နက်ခရော့ရှ်)၊ လွန်ခဲ့တဲ့နှစ်တွေက Dragonmaws ခေါင်းဆောင်ဟောင်း Nekros (နက်ခရော့စ်) ရဲ့ သားပဲ။ Nekros က နဂါးနီတွေကို ယဉ်ပါးအောင် အစွမ်းထက်မှော်ပညာ သုံးခဲ့တယ်။ ဒါပေမယ့် အဲဒီမှော်ပညာ အသုံးမဝင်တော့တဲ့အခါ... နဂါးတွေက မကျေနပ်ခဲ့ကြဘူး။\n\nNekros အသတ်ခံရပြီး သူ့သားက ဖခင်ကိုသတ်တဲ့ နဂါးတွေကို လက်စားချေမယ်လို့ ကျိန်ဆိုထားတယ်။"
+      },
+      "fieldEnglishSHA256": {
+        "title": "6bdf30b0af4d0381785622ee02d52264f851f3e650678ad257c1aebd1f292452",
+        "objective": "424d19f5e01324079838835903fe52362b4ff55be1652d3cf38565ac2f57c5cb",
+        "progress": "9114ab57b01874ada820f617bc25dfe2ec112018f1df6eb54648833df0776a87",
+        "complete": "689a1959b3ce827c3fdd5911ced48511d7874fcd044aab396448052f738c85ac",
+        "detail": "104a8470dd5c42aa9509ed546181f59f689a7225ab839570c41a9a7020ea2b8b"
+      }
+    },
+    "465": {
+      "sourceHTMLSHA256": "e509b28f8db9b8ac8ba5ee769426283a814067e1583dec65a3d04eb44108ce33",
+      "ownQuest": {
+        "category": 11,
+        "category2": 0,
+        "id": 465,
+        "level": 31,
+        "name": "Nek'rosh's Gambit",
+        "reprewards": [
+          [
+            47,
+            75
+          ]
+        ],
+        "reqlevel": 23,
+        "side": 1,
+        "xp": 1900,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "reworded"
+          ],
+          "lines": [
+            "Description reworded"
+          ],
+          "notShown": [
+            "Description reworded"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Nek'rosh's Gambit",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            2104
+          ]
+        ],
+        "3": [
+          null,
+          [
+            1609,
+            630696
+          ]
+        ],
+        "8": [
+          "Destroy the Dragonmaw catapults."
+        ],
+        "12": [
+          464,
+          98221
+        ],
+        "26": [
+          [
+            47,
+            75
+          ]
+        ],
+        "S": {
+          "1": "Nek'rosh's Gambit",
+          "4": 23,
+          "5": 31,
+          "6": 4294967373,
+          "11": 3339,
+          "17": 11,
+          "p": 33556614
+        }
+      },
+      "english": {
+        "title": "Nek'rosh's Gambit",
+        "objective": "Destroy the Dragonmaw catapults.",
+        "progress": "The first catapult is before you.  Will you set it aflame?",
+        "complete": "You place some of the tinder on the catapult then strike a spark onto it.\n\nFlame erupts and quickly spreads!",
+        "detail": "The Dragonmaw are closer to enacting their attack plans than we thought.\n\nNek'rosh has built catapults and aims to lay siege to Menethil! And with the fighting in Dun Algaz, we're effectively blocked from reinforcements!\n\nYou need to take out those catapults. They're in the Dragonmaw encampment.\n\nHere, take this tinder. Fight your way to the catapults and light them with the tinder.\n\nAnd after you've done that, find and kill Nek'rosh. We need to cut this Dragonmaw beast down...at its neck."
+      },
+      "reviewedFieldSlots": 5,
+      "priorMyanmar": {
+        "title": "Nek'rosh (နက်ခရော့ရှ်) ၏ အရဲစွန့်ကစားကွက်",
+        "detail": "Dragonmaw (ဒရက်ဂန်မော) တွေဟာ ငါတို့ထင်ထားတာထက် သူတို့တိုက်ခိုက်ရေးအစီအစဉ်တွေကို အကောင်အထည်ဖော်ဖို့ ပိုနီးကပ်နေပြီ။\n\nNek'rosh (နက်ခရော့ရှ်) ဟာ ကျောက်ပစ်စက်တွေ ဆောက်ထားပြီး Menethil (မဲနသီလ်) ကို ဝိုင်းရံတိုက်ခိုက်ဖို့ ရည်ရွယ်နေတယ်။ Dun Algaz (ဒန် အယ်လ်ဂက်ဇ်) မှာ တိုက်ပွဲတွေ ဖြစ်နေလို့ ငါတို့ဆီ စစ်ကူလာမယ့်လမ်းလည်း ထိထိရောက်ရောက် ပိတ်နေပြီ။\n\nမင်း အဲဒီကျောက်ပစ်စက်တွေကို ဖျက်ဆီးရမယ်။ Dragonmaw စခန်းထဲမှာ ရှိတယ်။\n\nဒီမှာ၊ ဒီမီးစာကို ယူပါ။ ကျောက်ပစ်စက်တွေဆီ တိုက်ခိုက်ထိုးဖောက်သွားပြီး ဒီမီးစာနဲ့ မီးရှို့ပါ။\n\nပြီးရင် Nek'rosh ကို ရှာပြီး သတ်ပါ။ ဒီ Dragonmaw သားရဲကြီးကို ငါတို့ လှဲရမယ်... လည်ပင်းကနေ ဖြတ်ရမယ်။",
+        "objective": "Dragonmaw (ဒရက်ဂန်မော) ကျောက်ပစ်စက်များကို ဖျက်ဆီးပါ။",
+        "progress": "ပထမကျောက်ပစ်စက်သည် သင့်ရှေ့တွင် ရှိသည်။ ၎င်းကို မီးရှို့မည်လား။",
+        "complete": "သင်သည် ကျောက်ပစ်စက်ပေါ် မီးစာအနည်းငယ် တင်ပြီး မီးပွားဖြင့် မီးညှိလိုက်သည်။\n\nမီးတောက်များ ထွက်လာပြီး လျင်မြန်စွာ ကူးစက်ပျံ့နှံ့သွားသည်။"
+      },
+      "fieldEnglishSHA256": {
+        "title": "46cb438fec8f230a1f7b63fd28de2de17014d5cd334356630f1079706a96b0db",
+        "objective": "96ebf34494eefb11e33b0a7917c8eac564e838b1fda123e21137eeecf57c863a",
+        "progress": "8f70b8b92e5211b8039c0770bcab2e3509c9edcfd5332b14e6d27a4f65837b8a",
+        "complete": "9afa3ae91b0512fb40568d4533e4b600269a610102f8465dd478e813540f9d24",
+        "detail": "d21ecc041e3b3751d1d899f9b8e56070179ac6c87ec5a63ff1dd7ca603cc91ce"
+      }
+    },
+    "469": {
+      "sourceHTMLSHA256": "38e19433b36e4081de769b08a07e2a61f9b98a5799ac4ecf8d7f3cf28f2c1b1b",
+      "ownQuest": {
+        "category": 11,
+        "category2": 0,
+        "id": 469,
+        "level": 21,
+        "money": 700,
+        "name": "Daily Delivery",
+        "reprewards": [
+          [
+            72,
+            50
+          ]
+        ],
+        "reqlevel": 18,
+        "side": 1,
+        "xp": 830,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Daily Delivery",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            2093
+          ]
+        ],
+        "3": [
+          [
+            2094
+          ]
+        ],
+        "8": [
+          "Deliver the Bundle of Crocolisk Skins to James Halloran, the tanner, in Menethil Harbor."
+        ],
+        "26": [
+          [
+            72,
+            50
+          ]
+        ],
+        "S": {
+          "1": "Daily Delivery",
+          "4": 18,
+          "5": 21,
+          "6": 4294967373,
+          "11": 3347,
+          "17": 11,
+          "27": 484,
+          "p": 33554566
+        }
+      },
+      "english": {
+        "title": "Daily Delivery",
+        "objective": "Deliver the Bundle of Crocolisk Skins to James Halloran, the tanner, in Menethil Harbor.",
+        "progress": "Hello there, <class>. Could I interest you in a pair of boots?  Perhaps some newly cured skins?",
+        "complete": "Hmm, this is from Einar, right? Hasn't delivered his skins to me in person for almost a week now. No doubt it's some differences with the wife!\n\nMaybe I'll have my wife go speak with Sida sometime...",
+        "detail": "Greetings, traveler!\n\nDon't suppose you might be heading in the direction of Menethil, would you? If you're not, I'd suggest you stop there, it's a good place to purchase goods and even have a pint and relax.\n\nNow, if it just so happens that you're heading in that direction, I don't suppose you'd mind taking this bundle of crocolisk skins to James Halloran, the tanner?\n\nI'd do it myself, but my wife's been in quite a mood lately, and I'd like to put off facing her as long as possible."
+      },
+      "reviewedFieldSlots": 5,
+      "priorMyanmar": {
+        "title": "နေ့စဉ်ပစ္စည်းပို့ခြင်း",
+        "detail": "ခရီးသွားကြီးရေ၊ မင်္ဂလာပါ!\n\nမင်း Menethil (မဲနသီလ်) ဘက်ကို သွားမလို့များလား။ မသွားဘူးဆိုရင်လည်း ဝင်ကြည့်ဖို့ ငါအကြံပေးချင်တယ်။ ပစ္စည်းဝယ်လို့ကောင်းသလို ဘီယာတစ်ပိုင့်လောက် သောက်ပြီး အနားယူလို့လည်း ကောင်းတဲ့နေရာပဲ။\n\nအဲဒီဘက်ကို တကယ်သွားမယ်ဆိုရင် ဒီ crocolisk (ခရိုကိုလစ်စ်ခ်) အရေခွံထုပ်ကို သားရေနယ်သမား James Halloran (ဂျိမ်းစ် ဟယ်လိုရန်) ဆီ ယူသွားပေးလို့ ရမလား။\n\nငါကိုယ်တိုင် သွားပို့မလို့ပါပဲ။ ဒါပေမယ့် အခုတလော ငါ့မိန်းမ စိတ်သိပ်မကြည်လို့ သူနဲ့မျက်နှာချင်းဆိုင်ရမယ့်အချိန်ကို ကြာနိုင်သမျှကြာအောင် နောက်ဆုတ်ထားချင်တာ။",
+        "objective": "Bundle of Crocolisk Skins (ဘန်ဒယ်လ် အော့ဗ် ခရိုကိုလစ်စ်ခ် စကင်ဇ်) ကို Menethil Harbor (မဲနသီလ် ဟာဘာ) ရှိ သားရေနယ်သမား James Halloran (ဂျိမ်းစ် ဟယ်လိုရန်) ထံ ပို့ပေးပါ။",
+        "progress": "မင်္ဂလာပါ၊ <class>။ ဘွတ်ဖိနပ်တစ်စုံလောက် စိတ်ဝင်စားမလား။ အသစ်နယ်ထားတဲ့ သားရေတွေများ ယူဦးမလား။",
+        "complete": "အင်း၊ ဒါ Einar (အိုင်နာ) ဆီက မဟုတ်လား။ သူ့အရေခွံတွေကို ငါ့ဆီ ကိုယ်တိုင်လာမပို့တာ တစ်ပတ်တောင် ပြည့်တော့မယ်။ မိန်းမနဲ့ သဘောမတိုက်တာ တစ်ခုခုကြောင့်ပဲ ဖြစ်ရမယ်!\n\nနောက်တစ်ခါကျရင် ငါ့မိန်းမကို Sida (ဆီဒါ) ဆီ စကားသွားပြောခိုင်းရင် ကောင်းမလား..."
+      },
+      "fieldEnglishSHA256": {
+        "title": "6220c6de020823f98c5794bf2a6be906ff68a85646e6541fa0a09aa49c01c6d8",
+        "objective": "10e18566db6b272c667fbfdc8ccab76dc86cdcc0cd00ad4681a91b48bad0104c",
+        "progress": "eaf082f3acd728f0d5404cebbac50c1bb78e1ae1ead303ae1fe5b48223b8f06c",
+        "complete": "16d0b41ae4a7777f006e7daadf8b654ef30b17a0b27325e69bdad7fe777b0127",
+        "detail": "f108aba989a67a1440861598db55863c0a86fdef1938466b33bb7a11cee06f9e"
+      }
+    },
+    "4904": {
+      "sourceHTMLSHA256": "471c02e2bd45643378d22663a061c788edc3132397e8b88482f54f7cc0951638",
+      "ownQuest": {
+        "category": 400,
+        "category2": 1,
+        "id": 4904,
+        "itemchoices": [
+          [
+            15469,
+            1
+          ],
+          [
+            15468,
+            1
+          ]
+        ],
+        "level": 29,
+        "name": "Free at Last",
+        "reprewards": [
+          [
+            81,
+            100
+          ]
+        ],
+        "reqlevel": 25,
+        "side": 2,
+        "xp": 2350,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Free at Last",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            10646
+          ]
+        ],
+        "3": [
+          [
+            10645
+          ]
+        ],
+        "8": [
+          "Escort Lakota Windsong from the Darkcloud Pinnacle, and then talk to Thalia Amberhide at Freewind Post."
+        ],
+        "9": [
+          "Escort Lakota Windsong from the Darkcloud Pinnacle.",
+          {
+            "400": [
+              [
+                30.93,
+                37.12
+              ]
+            ]
+          }
+        ],
+        "26": [
+          [
+            81,
+            100
+          ]
+        ],
+        "S": {
+          "1": "Free at Last",
+          "4": 25,
+          "5": 29,
+          "6": 8589934770,
+          "17": 400,
+          "23": 2,
+          "24": 2,
+          "p": 33554822
+        }
+      },
+      "english": {
+        "title": "Free at Last",
+        "objective": "Escort Lakota Windsong from the Darkcloud Pinnacle, and then talk to Thalia Amberhide at Freewind Post.",
+        "progress": null,
+        "complete": "Thank you, <name>. Deep in my bones I knew that she would find her way back to me. She told me of your bravery and how you helped her escape. These items belonged to her brother. I know she would want you to have them.",
+        "detail": "Arnak thinks we're going to be married... but after I declined his offer he came back that night and kidnapped me. My brother tried to stop him, but Arnak was too strong. He... he slew my brother and then brought me here.  My poor brother...\n\n<name>, could you escort me out of the Darkcloud Pinnacle?  Please... I need to get back to Thalia! She must be worried sick about me."
+      },
+      "reviewedFieldSlots": 5,
+      "priorMyanmar": {
+        "title": "နောက်ဆုံးတော့ လွတ်မြောက်ပြီ",
+        "detail": "ကျွန်မတို့ လက်ထပ်ကြမယ်လို့ Arnak (အာနက်ခ်) က ထင်နေတယ်... ဒါပေမဲ့ ကျွန်မ သူ့တောင်းဆိုမှုကို ငြင်းပြီးတဲ့နောက် အဲဒီညမှာပဲ သူ ပြန်လာပြီး ကျွန်မကို ပြန်ပေးဆွဲသွားတယ်။ ကျွန်မရဲ့ ညီအစ်ကိုဖြစ်သူက သူ့ကို တားဖို့ ကြိုးစားခဲ့ပေမဲ့ Arnak က အားကောင်းလွန်းတယ်။ သူ... သူက ကျွန်မရဲ့ ညီအစ်ကိုဖြစ်သူကို သတ်ပြီး ကျွန်မကို ဒီနေရာ ခေါ်လာခဲ့တာ။ သနားစရာကောင်းတဲ့ ကျွန်မရဲ့ ညီအစ်ကိုလေး...\n\n<name>၊ ကျွန်မကို Darkcloud Pinnacle (ဒါ့ခ်ကလောက်ဒ် ပင်နကယ်လ်) ကနေ အစောင့်အရှောက်နဲ့ ခေါ်ထုတ်ပေးနိုင်မလား။ ကူညီပေးပါ... ကျွန်မ Thalia (သာလီယာ) ဆီ ပြန်ရမှ ဖြစ်မယ်။ သူ ကျွန်မအတွက် အလွန်စိုးရိမ်နေမှာပါ။",
+        "objective": "Lakota Windsong (လကိုတာ ဝင်းဒ်ဆောင်း) ကို Darkcloud Pinnacle (ဒါ့ခ်ကလောက်ဒ် ပင်နကယ်လ်) ကနေ အစောင့်အရှောက်နဲ့ ခေါ်ထုတ်ပြီး Freewind Post (ဖရီးဝင်းဒ် ပိုးစ်တ်) ရှိ Thalia Amberhide (သာလီယာ အမ်ဘာဟိုက်ဒ်) နဲ့ စကားပြောပါ။",
+        "progress": null,
+        "complete": "ကျေးဇူးတင်ပါတယ်၊ <name>။ သူ ကျွန်မဆီ ပြန်လာနိုင်မယ်ဆိုတာ စိတ်ထဲက နက်နက်ရှိုင်းရှိုင်း ယုံကြည်နေခဲ့တယ်။ မင်းရဲ့ ရဲစွမ်းသတ္တိနဲ့ သူ့ကို ထွက်ပြေးလွတ်မြောက်အောင် ဘယ်လိုကူညီခဲ့တယ်ဆိုတာ သူ ပြောပြတယ်။ ဒီပစ္စည်းတွေက သူ့ညီအစ်ကိုဖြစ်သူရဲ့ ပစ္စည်းတွေပါ။ မင်းကို သူ ပေးချင်မှာ သေချာပါတယ်။"
+      },
+      "fieldEnglishSHA256": {
+        "title": "ba861d49e9ec37ce9898e480b00421661bda4eda76beef2f7130e536eee7538c",
+        "objective": "77a1fdfc11fdecbb521f545e2ade3844fb1d15d5f031160e2e7746a7d7967ba6",
+        "progress": null,
+        "complete": "c37352384f428743ce670da4be856247f99668345db1fa796e913e6d192b1f55",
+        "detail": "11d6b6ec3998d6bfdb120145bbef1931eda827113a8c074549305c2054993ed9"
+      }
+    },
+    "98298": {
+      "sourceHTMLSHA256": "a958c9f08c0cf9691feddbdac4091c6801f2ed7d1ba70ddf9630e95e8eef423f",
+      "ownQuest": {
+        "category": 130,
+        "category2": 0,
+        "id": 98298,
+        "itemrewards": [
+          [
+            281315,
+            1
+          ]
+        ],
+        "level": 16,
+        "money": 800,
+        "name": "Arugal's Folly",
+        "reprewards": [
+          [
+            68,
+            100
+          ]
+        ],
+        "reqlevel": 9,
+        "side": 2,
+        "xp": 1150,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Arugal's Folly",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            1938
+          ]
+        ],
+        "3": [
+          [
+            1938
+          ]
+        ],
+        "8": [
+          "Bring 6 Worgen Bits to Dalar Dawnweaver in The Sepulcher."
+        ],
+        "10": {
+          "3": [
+            [
+              280375,
+              null,
+              0
+            ]
+          ]
+        },
+        "13": [
+          99
+        ],
+        "26": [
+          [
+            67,
+            25
+          ],
+          [
+            68,
+            100
+          ],
+          [
+            76,
+            25
+          ],
+          [
+            81,
+            25
+          ],
+          [
+            530,
+            25
+          ]
+        ],
+        "S": {
+          "1": "Arugal's Folly",
+          "4": 9,
+          "5": 16,
+          "6": 8589934770,
+          "17": 130,
+          "p": 33559174
+        }
+      },
+      "english": {
+        "title": "Arugal's Folly",
+        "objective": "Bring 6 Worgen Bits to Dalar Dawnweaver in The Sepulcher.",
+        "progress": "Fangs, claws, gizzards. It makes no difference to me. The easiest way to study something is to see the guts yourself.",
+        "complete": "It appears I get the last laugh after all, haha! Arugal truly was a fool. And I, Dalar Dawnweaver, have exposed him as the fraud he is.\n\nThese pieces are all the proof I need that the curse has nothing to do with that blithering dolt.\n\nRegrettably, that means his remedy is also worth nothing. It seems the search for a solution to the worgen curse continues.",
+        "detail": "Ah, it's all become so embarrassingly clear! Arugal hardly had any magic at all, let alone enough to create the worgen. 'Arugal's Curse.' Pah! Barely potent enough to last a few seconds.\n\nThese shackles prove he can bind the beasts, not create them. The worgen clearly spread their curse a different way. I would know how.\n\nGo to the Greymane Wall to the south. The worgen seem to be spreading to the humans nearby. Tear the beasts apart and bring me whatever you find. This requires a more direct approach."
+      },
+      "reviewedFieldSlots": 5,
+      "priorMyanmar": {
+        "title": "Arugal (အာရူဂယ်လ်) ၏ မိုက်မဲမှု",
+        "detail": "အာ၊ အားလုံး ရှက်စရာကောင်းလောက်အောင် ရှင်းသွားပြီ! Arugal (အာရူဂယ်လ်) မှာ မှော်စွမ်းအား မရှိသလောက်ပဲ။ worgen (ဝေါဂန်) တွေကို ဖန်တီးနိုင်လောက်ဖို့ဆို ဝေလာဝေးပေါ့။ “Arugal's Curse (အာရူဂယ်လ်ဇ် ကာ့စ်)” ဟုတ်လား။ ဟွန်း! စက္ကန့်အနည်းငယ်လောက် ခံနိုင်ရုံပဲ အစွမ်းရှိတာ။\n\nဒီခြေချင်းတွေက သူ အဲဒီသားရဲတွေကို ဖန်တီးနိုင်တာမဟုတ်ဘဲ ချုပ်နှောင်နိုင်တယ်ဆိုတာကို ပြနေတာ။ worgen တွေက သူတို့ကျိန်စာကို တခြားနည်းလမ်းတစ်ခုနဲ့ ဖြန့်တာ ထင်ရှားတယ်။ ဘယ်လိုလဲဆိုတာ ငါ သိချင်တယ်။\n\nတောင်ဘက်က Greymane Wall (ဂရေးမိန်း ဝေါလ်) ဆီ သွားပါ။ worgen တွေက အနားမှာရှိတဲ့ လူတွေဆီ ကူးစက်ပျံ့နှံ့နေဟန်ရှိတယ်။ အဲဒီသားရဲတွေကို ဆုတ်ဖြဲပြီး မင်း တွေ့သမျှကို ငါ့ဆီ ယူလာပါ။ ဒီကိစ္စမှာ ပိုတိုက်ရိုက်ကျတဲ့ နည်းလမ်း လိုတယ်။",
+        "objective": "Worgen Bits (ဝေါဂန် ဘစ်တ်စ်) ၆ ခုကို Sepulcher (ဆက်ပါလ်ကာ) ရှိ Dalar Dawnweaver (ဒါလာ ဒေါန်ဝီးဗာ) ထံ ယူလာပါ။",
+        "progress": "အစွယ်တွေ၊ လက်သည်းခြေသည်းတွေ၊ အစာကြိတ်အိတ်တွေ။ ငါ့အတွက် ဘာမှ မကွာဘူး။ တစ်ခုခုကို လေ့လာဖို့ အလွယ်ဆုံးနည်းက အူကလီစာတွေကို ကိုယ်တိုင် ကြည့်တာပဲ။",
+        "complete": "နောက်ဆုံးတော့ ငါပဲ နိုင်ပြီး ရယ်ရတာပါလား၊ ဟားဟား! Arugal (အာရူဂယ်လ်) က တကယ့်လူမိုက်ပဲ။ ငါ Dalar Dawnweaver (ဒါလာ ဒေါန်ဝီးဗာ) ကလည်း သူဟာ လူလိမ်တစ်ယောက်ဆိုတာ ဖော်ထုတ်လိုက်ပြီ။\n\nဒီအပိုင်းအစတွေက ကျိန်စာဟာ အဲဒီ ပေါက်ကရတွေ ပြောနေတဲ့ လူတုံးလူအနဲ့ ဘာမှမဆိုင်ဘူးဆိုတာ ငါ့အတွက် လိုအပ်တဲ့ သက်သေအားလုံးပဲ။\n\nစိတ်မကောင်းစရာက ဒါဆို သူ့ကုသနည်းလည်း တန်ဖိုးမရှိဘူးဆိုတဲ့ သဘောပဲ။ worgen (ဝေါဂန်) ကျိန်စာ ဖြေရှင်းဖို့ နည်းလမ်းရှာရတာ ဆက်နေဦးမယ့်ပုံပဲ။"
+      },
+      "fieldEnglishSHA256": {
+        "title": "415d31278a0bd599615a8e5f273ceca3f9474f5c17f596d520abf829e15846da",
+        "objective": "1f9daba3cd763ec977c027b0772e1bc5777bfe470553261966866901b6bfd04b",
+        "progress": "267d9233340eda0a7d46837b2171e2e59ff5021316da184ea81803752a7f2617",
+        "complete": "acdea7beb5d392c66401890037c0567cb486adaa4b13ed428a0dfcada990bf36",
+        "detail": "e6b9de67941716a79769ef2288b1f7fc19fa03838a1abe92a7951d8a7d16f54b"
+      }
+    },
+    "94219": {
+      "sourceHTMLSHA256": "cfdbd735b5c2224eb05918e7ea83b9cfc9a172a3e7817a1520e5652e345dd23b",
+      "ownQuest": {
+        "category": 16941,
+        "category2": 0,
+        "daily": 1,
+        "id": 94219,
+        "itemrewards": [
+          [
+            284584,
+            1
+          ]
+        ],
+        "level": 60,
+        "name": "Craftsman's Writ: Draught of Water Breathing",
+        "reprewards": [
+          [
+            2586,
+            75
+          ],
+          [
+            2587,
+            75
+          ]
+        ],
+        "reqlevel": 1,
+        "side": 3,
+        "wflags": 2,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Craftsman's Writ: Draught of Water Breathing",
+        "daily": 1,
+        "icon": "quest-start-daily",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": {
+          "3": [
+            264019
+          ]
+        },
+        "3": [
+          [
+            8305
+          ]
+        ],
+        "8": [
+          "Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction."
+        ],
+        "10": {
+          "3": [
+            [
+              264019,
+              null,
+              0
+            ],
+            [
+              5996,
+              null,
+              0
+            ]
+          ]
+        },
+        "26": [
+          [
+            2586,
+            75
+          ],
+          [
+            2587,
+            75
+          ]
+        ],
+        "S": {
+          "1": "Craftsman's Writ: Draught of Water Breathing",
+          "4": 1,
+          "5": 60,
+          "17": 16941,
+          "23": 4096,
+          "24": 1,
+          "p": 33555078
+        }
+      },
+      "english": {
+        "title": "Craftsman's Writ: Draught of Water Breathing",
+        "objective": "Acquire the items requested by the customer and deliver them to the location marked on your map. This writ must be in your possession to complete the transaction.",
+        "progress": "If you're a customer, I got bad news for you. Some dwarf bought out the last of my stock! I'm waiting on supplies from afar now.\n\nIf you want empty vials though, you've come to the right place!",
+        "complete": "Water breathing draughts are a necessity if you plan to camp out here during the rainy nights. I tend to take my naps under that bridge over there, but sometimes the underside gets flooded.\n\nNow, I can sleep easy knowing my nightmares of drowning are only just nightmares.\n\nCome to think of it, I probably should have ordered some to resell...",
+        "detail": "<Penned in faded ink, the note is requesting 1 Draught of Water Breathing, along with information about delivery location and payment. At the bottom appears text denoting this writ is transferable.>"
+      },
+      "reviewedFieldSlots": 5,
+      "priorMyanmar": null,
+      "fieldEnglishSHA256": {
+        "title": "b5385e7b4f151e9d74e048484761bf51482fa1688f92867eb4df4e9763d8d2ca",
+        "objective": "1ee7ee14fac2c65194ad5ba14f5d3fcb313182949b051b4ec4835099440db87c",
+        "progress": "d6b5ecc28cb961b8eca2c985870bd437a7c4aeee4e7a47780c10f81fa36843b0",
+        "complete": "cc12d33636aa65c337e5819a6d72876ffbef04cd6abbc9a3bc660564a223f0cb",
+        "detail": "ace9882611db361f2c5727e87bf6a8d88637b2c1a422d905cc915e902c046819"
+      }
+    }
+  },
+  "newUARecordsDeferred": [
+    {
+      "id": 91903,
+      "uaEnglishTitles": [
+        "A Sealed Crate"
+      ],
+      "installedRequiredLevel": 1,
+      "installedQuestLevel": 60,
+      "installedRace": null,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title"
+        ]
+      },
+      "uaRecordSHA256": "297ddaf89172b91205af07223531eb84be0744275db68ac7a7574abc31c92e3b",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 93686,
+      "uaEnglishTitles": [
+        "Kum'isha's Endeavors"
+      ],
+      "installedRequiredLevel": 45,
+      "installedQuestLevel": 55,
+      "installedRace": null,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "672bab22ab5c7497e693741e737535e92299499ea55aec7ec5e2cf0851f8da9e",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 96075,
+      "uaEnglishTitles": [
+        "In Demand - Blackrock Legal Records"
+      ],
+      "installedRequiredLevel": 60,
+      "installedQuestLevel": 60,
+      "installedRace": null,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "56ec2435f29f34885b6628861fdd76d1be18f4762b10b5fc0b9a6b756b8facc7",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 96088,
+      "uaEnglishTitles": [
+        "In Demand - Titan Relics"
+      ],
+      "installedRequiredLevel": 60,
+      "installedQuestLevel": 60,
+      "installedRace": null,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "detail",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "15d207a7585270b71877f1c185fd2364800a43b4116c88b9c44bf123fe581403",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 96914,
+      "uaEnglishTitles": [
+        "Field of Honor: Week 3"
+      ],
+      "installedRequiredLevel": 60,
+      "installedQuestLevel": 60,
+      "installedRace": null,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "6f8fa7a4de7f1958ba65814132a0ac4c15e90957747209594c2dcce7be2da389",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 96915,
+      "uaEnglishTitles": [
+        "Field of Honor: Week 4"
+      ],
+      "installedRequiredLevel": 60,
+      "installedQuestLevel": 60,
+      "installedRace": null,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "63abb8b5322228ebf159b983cb34fbf1f5d69e833f2c143bbcd7daccbbb74bc5",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 97413,
+      "uaEnglishTitles": [
+        "Anthion's Parting Words"
+      ],
+      "installedRequiredLevel": 58,
+      "installedQuestLevel": 60,
+      "installedRace": 8589934770,
+      "installedClass": 2,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "7fef833cde1e9e1a992ed098227402d9d01bee44621ddd738d7a820f4f8e5d5c",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 97448,
+      "uaEnglishTitles": [
+        "Just Compensation"
+      ],
+      "installedRequiredLevel": 58,
+      "installedQuestLevel": 60,
+      "installedRace": 4294967373,
+      "installedClass": 64,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "ba040a78b7beba2972d83fd60bce6d86416ec65d4cf06d1a4e11acb5cb57a78a",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 97449,
+      "uaEnglishTitles": [
+        "Anthion's Parting Words"
+      ],
+      "installedRequiredLevel": 58,
+      "installedQuestLevel": 60,
+      "installedRace": 4294967373,
+      "installedClass": 64,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "fc0390177f728fbbc1d29d6868870cf6d9bd086b5d8b1b626ff6ba146f4553c6",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 98529,
+      "uaEnglishTitles": [
+        "Junkboxes Needed"
+      ],
+      "installedRequiredLevel": 50,
+      "installedQuestLevel": 60,
+      "installedRace": null,
+      "installedClass": 8,
+      "uaAvailableFields": {
+        "0": [
+          "title"
+        ]
+      },
+      "uaRecordSHA256": "35e2d5d765d6d1c39ad0b3b04d0a371513e604fd8111ecca164b8318c6f61618",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 98892,
+      "uaEnglishTitles": [
+        "Conflict at Darkspear Islands"
+      ],
+      "installedRequiredLevel": 50,
+      "installedQuestLevel": 59,
+      "installedRace": 8589934770,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title"
+        ]
+      },
+      "uaRecordSHA256": "b19d0230a698245371d5f1629b87b9d3fd447f4e316399f12f6dea5abc33cae2",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 98894,
+      "uaEnglishTitles": [
+        "Conflict at Darkspear Islands"
+      ],
+      "installedRequiredLevel": 60,
+      "installedQuestLevel": 60,
+      "installedRace": 8589934770,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title"
+        ]
+      },
+      "uaRecordSHA256": "b19d0230a698245371d5f1629b87b9d3fd447f4e316399f12f6dea5abc33cae2",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 98900,
+      "uaEnglishTitles": [
+        "Darkspear Islands Clash"
+      ],
+      "installedRequiredLevel": 50,
+      "installedQuestLevel": 59,
+      "installedRace": 4294967373,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title"
+        ]
+      },
+      "uaRecordSHA256": "bd5220f50db678385c40e1f23e7b69f7e223c0e755714337caa89b228f9e13a7",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 98902,
+      "uaEnglishTitles": [
+        "Darkspear Islands Clash"
+      ],
+      "installedRequiredLevel": 60,
+      "installedQuestLevel": 60,
+      "installedRace": 4294967373,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title"
+        ]
+      },
+      "uaRecordSHA256": "bd5220f50db678385c40e1f23e7b69f7e223c0e755714337caa89b228f9e13a7",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 98919,
+      "uaEnglishTitles": [
+        "Conquering the Island"
+      ],
+      "installedRequiredLevel": 50,
+      "installedQuestLevel": 60,
+      "installedRace": 8589934770,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "79deb5b15267c6ac8bb65d571e2d48bafedbbbe1f137834a1e5530dfe84cfab2",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    },
+    {
+      "id": 99213,
+      "uaEnglishTitles": [
+        "An Epic Ride"
+      ],
+      "installedRequiredLevel": 60,
+      "installedQuestLevel": 60,
+      "installedRace": 1,
+      "installedClass": null,
+      "uaAvailableFields": {
+        "0": [
+          "title",
+          "objective"
+        ]
+      },
+      "uaRecordSHA256": "525d90d08f27f81beb083f977c4ef8313d9be20964c48efcea5db9171ddf66e2",
+      "decision": "New upstream addition is higher-level/PvP/endgame or repeatable metadata, outside current connected early-mainland batch. Current English eligibility/translation review deferred; not counted or claimed covered."
+    }
+  ],
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "Agentdidnotplay; source/capturestatusesrecordedseparately"
+}

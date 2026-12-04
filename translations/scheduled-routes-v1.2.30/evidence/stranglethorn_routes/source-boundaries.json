@@ -1,0 +1,2990 @@
+{
+  "616": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 616,
+        "level": 37,
+        "name": "The Haunted Isle",
+        "reqlevel": 32,
+        "side": 1,
+        "xp": 285,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "The Haunted Isle",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      {
+        "name_enus": "The Haunted Isle",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "The Haunted Isle",
+      "4": 32,
+      "5": 37,
+      "6": 4294967373,
+      "17": 33,
+      "22": 578,
+      "23": 8,
+      "p": 134
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          773
+        ]
+      ],
+      "3": [
+        [
+          2496
+        ]
+      ],
+      "8": [
+        "Speak with Baron Revilgaz in Booty Bay."
+      ],
+      "S": {
+        "1": "The Haunted Isle",
+        "4": 32,
+        "5": 37,
+        "6": 4294967373,
+        "17": 33,
+        "22": 578,
+        "23": 8,
+        "p": 134
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Острів примар",
+        "detail": "Барон Ревілґаз наказав мені прислухатися до чуток про дивні речі та місця в Грабіжній Бухті та Тернистій долині. Зазвичай я не дуже вірю історіям про примар, але в таверні підслухав, як моряки розповідали про острів з примарами неподалік узбережжя. Кажуть, там живуть водяні елементалі та божевільний дух гобліна.\n\nЯкщо ти зустрінешся з Ревілґазом, можеш розказати йому цю історію?",
+        "objective": "Поговоріть з бароном Ревілґазом в Грабіжній Бухті.",
+        "progress": null,
+        "complete": "Цікаво. Колись, здається, я читав книгу, в якій йшлося про щось таке...\n\nА, точно, це була легенда тролів. Якщо Кронжек говорив правду, то незабаром я зможу додати камінь припливів до своєї колекції стародавніх артефактів і реліквій.",
+        "en": "The Haunted Isle",
+        "faction": "Alliance"
+      }
+    ],
+    "aliases": [
+      "The Haunted Isle"
+    ],
+    "objectiveTableLabels": [],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Baron Revilgaz",
+            "href": "/forever/npc=2496/baron-revilgaz"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": [
+          {
+            "label": "Baron Revilgaz",
+            "href": "/forever/npc=2496/baron-revilgaz"
+          }
+        ]
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "unavailable",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "fdc5396018b5dc81ffbbea709bb940c62a6c89b6420997b9ae070f1b8af946ae",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "d9be93ce21325288a07f10df9d4e5d9edaa12711982ce1e6827d2d92f91085b7",
+        "paragraphs": 2
+      },
+      "objective": {
+        "textSHA256": "396f7a37075df66b60543b7b3de30368e852ca722ceb5757ca06a4be12a647ad",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": null,
+        "paragraphs": 0
+      },
+      "complete": {
+        "textSHA256": "f3102a9e786d7e7bd0468941051b9032e5f6d3edbe0e3d704782d58301d86881",
+        "paragraphs": 2
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Alliance",
+      "level": 37,
+      "requiresLevel": 32,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": 578,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Alliance"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "578": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 578,
+        "level": 37,
+        "money": 4000,
+        "name": "The Stone of the Tides",
+        "reprewards": [
+          [
+            21,
+            100
+          ],
+          [
+            87,
+            -500
+          ]
+        ],
+        "reqlevel": 32,
+        "side": 1,
+        "xp": 2850,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "The Stone of the Tides",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      {
+        "name_enus": "The Stone of the Tides",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "The Stone of the Tides",
+      "4": 32,
+      "5": 37,
+      "6": 4294967373,
+      "11": 3898,
+      "17": 33,
+      "22": 601,
+      "23": 4,
+      "24": 2,
+      "p": 33558918
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2496
+        ]
+      ],
+      "3": [
+        [
+          2496
+        ]
+      ],
+      "8": [
+        "Find the haunted island for Baron Revilgaz in Booty Bay."
+      ],
+      "9": [
+        "Locate the haunted island",
+        {
+          "33": [
+            [
+              20.79,
+              23.15
+            ]
+          ]
+        }
+      ],
+      "13": [
+        616
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "The Stone of the Tides",
+        "4": 32,
+        "5": 37,
+        "6": 4294967373,
+        "11": 3898,
+        "17": 33,
+        "22": 601,
+        "23": 4,
+        "24": 2,
+        "p": 33558918
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Камінь припливів",
+        "detail": "Якщо на острові справді є гоблін-маг і водяні елементалі, це означає, що я можу заволодіти каменем припливів!\n\nЯ хочу, щоб ти {стать:знайшов:знайшла} цей острів з духами та {стать:з'ясував:з'ясувала}, що там відбувається. Якщо ти захочеш дізнатися більше про камінь припливів, віднеси цю записку до бібліотеки Штормовію, вони знайдуть тобі книгу, в якій я вперше натрапив на цю легенду.\n\nНевже Ґазбан насправді натрапив на камінь?",
+        "objective": "Знайдіть острів з духами для барона Ревілґаза з Грабіжної Бухти.",
+        "progress": "{ім'я}, тролі справді володіли дивовижними магічними предметами. І тепер, думаю, в мене є можливість додати один з них до своєї великої колекції. Ти {стать:дізнався:дізналася} звідки ширяться чутки?",
+        "complete": "Отже, історії виявились правдивими! Неймовірно!\n\nОднак, якщо ми хочемо отримати камінь припливів, нам потрібно знайти спосіб здолати прокляття, яке накладено на нього. Прокляття — справа магічна, тож нам знадобиться допомога одного з тих чарівників.",
+        "en": "The Stone of the Tides",
+        "faction": "Alliance"
+      }
+    ],
+    "aliases": [
+      "The Stone of the Tides"
+    ],
+    "objectiveTableLabels": [
+      "Explore Zone (1)\n Locate the haunted island (1)",
+      "Library Scrip (1)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Baron Revilgaz",
+            "href": "/forever/npc=2496/baron-revilgaz"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {
+      "progress": {
+        "reference": "sixty",
+        "url": "https://www.60.tools/quests/578-the-stone-of-the-tides",
+        "reason": "Primary state absent; independently supported by secondary English state, installed chain and current UA variant. No primary text displaced."
+      }
+    },
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "fd770a5b9dd1265fc04d52d30ca1eead61b1006e1e0aaf5bbf41c6cdccc5359d",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "13264faef8024aaaf4b9a10c78a49a2756de5c40e2a73fbab4e953826cb23884",
+        "paragraphs": 3
+      },
+      "objective": {
+        "textSHA256": "88c9a684ae46d9dc852f0266261147fc798d944610cbfe719dbef6b39886c757",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": null,
+        "paragraphs": 0
+      },
+      "complete": {
+        "textSHA256": "0a7dda933ca314d2206ed931f6caa05fa2d24b4429d3f328f74210389d42c34b",
+        "paragraphs": 2
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Alliance",
+      "level": 37,
+      "requiresLevel": 32,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        616
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": 601,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Alliance"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "601": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 601,
+        "level": 37,
+        "money": 4000,
+        "name": "Water Elementals",
+        "reprewards": [
+          [
+            21,
+            100
+          ],
+          [
+            87,
+            -500
+          ]
+        ],
+        "reqlevel": 32,
+        "side": 1,
+        "xp": 2850,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Water Elementals",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      {
+        "name_enus": "Water Elementals",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Water Elementals",
+      "4": 32,
+      "5": 37,
+      "6": 4294967373,
+      "17": 33,
+      "22": 602,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2496
+        ]
+      ],
+      "3": [
+        [
+          2496
+        ]
+      ],
+      "8": [
+        "Acquire 6 Water Elemental Bracers for Baron Revilgaz in Booty Bay."
+      ],
+      "10": {
+        "3": [
+          [
+            3923,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        578
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Water Elementals",
+        "4": 32,
+        "5": 37,
+        "6": 4294967373,
+        "17": 33,
+        "22": 602,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Водяні елементалі",
+        "detail": "Водяні елементалі, без сумніву, були викликані Ґазбаном, гоблінським чарівником, який, як кажуть, знайшов камінь припливів. На скільки нам відомо, камінь припливів проклинає свого власника, змушуючи його то зникати, то з'являтися, то знову зникати...\n\nМожливо, ми знайдемо спосіб зняти прокляття. Ми можемо попросити даларанського мага проаналізувати залишки магії на одному з браслетів водяних елементалів. Вирушай на острів і принеси мені кілька зразків цих браслетів.",
+        "objective": "Принесіть 6 браслетів водяних елементалів барону Ревілґазу в Грабіжну Бухту.",
+        "progress": "Є якісь успіхи, {ім'я}?",
+        "complete": "Хм, мого погляду не достатньо, щоб дізнатись щось про ці браслети, але я впевнений, що принаймні один з них має допомогти. Віднеси їх в Даларан, нехай на них подивиться маг.\n\nВсе ж таки, я не можу покинути Грабіжна Бухта лише заради того, щоб поспілкуватися з тими нудними старими магами.\n\nНе те щоб я боявся, що хтось спробує зайняти моє місце і стати новим бароном. Ще ніхто не посмів встати на шляху у Ревілґаза і залишитись в живих.",
+        "en": "Water Elementals",
+        "faction": "Alliance"
+      }
+    ],
+    "aliases": [
+      "Water Elementals"
+    ],
+    "objectiveTableLabels": [
+      "Water Elemental Bracers (6)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Water Elemental Bracers",
+            "href": "/forever/item=3923/water-elemental-bracers"
+          },
+          {
+            "label": "Baron Revilgaz",
+            "href": "/forever/npc=2496/baron-revilgaz"
+          },
+          {
+            "label": "Water Elemental Bracers",
+            "href": "/forever/item=3923/water-elemental-bracers"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "7f9a2c97f0fb6deada488995a9ddcda34a0604ec14cfd244e6ce2e6b791cdb66",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "3df0114969d81fea3214d554ecf4b4a10264848991e706e861b54d15d4aa7e18",
+        "paragraphs": 2
+      },
+      "objective": {
+        "textSHA256": "4824121ff86ae11dacd231ee673661705e931a469593feaf64d34d52f4fa0112",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "fab61de0b8e8505ba102fc80ca4374049030862a73af63d18d7c763eaf3dd66d",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "140e0270af54cb02636c70be10b799c7712315411c549ce5563850afca0d473e",
+        "paragraphs": 3
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Alliance",
+      "level": 37,
+      "requiresLevel": 32,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        578
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": 602,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Alliance"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "602": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 602,
+        "level": 37,
+        "name": "Magical Analysis",
+        "reprewards": [
+          [
+            72,
+            50
+          ]
+        ],
+        "reqlevel": 32,
+        "side": 1,
+        "xp": 1400,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Magical Analysis",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Magical Analysis",
+      "4": 32,
+      "5": 37,
+      "6": 4294967373,
+      "11": 3960,
+      "17": 33,
+      "22": 603,
+      "p": 33558662
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2496
+        ]
+      ],
+      "3": [
+        [
+          2543
+        ]
+      ],
+      "8": [
+        "Bring the water elemental bracers to Archmage Ansirem Runeweaver in Dalaran."
+      ],
+      "13": [
+        601
+      ],
+      "26": [
+        [
+          72,
+          50
+        ]
+      ],
+      "S": {
+        "1": "Magical Analysis",
+        "4": 32,
+        "5": 37,
+        "6": 4294967373,
+        "11": 3960,
+        "17": 33,
+        "22": 603,
+        "p": 33558662
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Магічний аналіз",
+        "detail": "Я чув, що маги Даларану зараз зайняті відбудовою свого зруйнованого міста, але я впевнений, що ти зможеш знайти хоча б когось, хто зможе приділити тобі трохи часу і подивитись на браслети. Якщо я щось і знаю про магів, то це те, що вони не можуть встояти перед магічними загадками.\n\nВізьми мішок з браслетами водяних елементалів і дізнайся, чи зможуть вони пролити світло на прокляття каменя. Краще звернись до архімага Ансірема Рунописа. Я мав справу з ним раніше і його знання величезні.",
+        "objective": "Принесіть браслети водяних елементалів архімагу Ансірему Рунопису в Даларан.",
+        "progress": "Вибач, я зараз дуже зайнятий.",
+        "complete": "Камінь припливів? Дуже цікаво. Ти будеш {стать:здивований:здивована}, дізнавшись, що кілька років тому я написав книгу, присвячену легендам імперії Ґурубаші. Я знаю досить багато про камінь.\n\nПринаймні на одному з цих браслетів, здається, є якісь залишки магії, які я можу проаналізувати.\n\nПодивимось, що я можу зробити...",
+        "en": "Magical Analysis",
+        "faction": "Both"
+      }
+    ],
+    "aliases": [
+      "Magical Analysis"
+    ],
+    "objectiveTableLabels": [
+      "Bag of Water Elemental Bracers (Provided) (1)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Archmage Ansirem Runeweaver",
+            "href": "/forever/npc=2543/archmage-ansirem-runeweaver"
+          },
+          {
+            "label": "Bag of Water Elemental Bracers",
+            "href": "/forever/item=3960/bag-of-water-elemental-bracers"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": [
+          {
+            "label": "bag of water elemental bracers",
+            "href": "/forever/item=3960/bag-of-water-elemental-bracers"
+          },
+          {
+            "label": "Archmage Ansirem Runeweaver",
+            "href": "/forever/npc=2543/archmage-ansirem-runeweaver"
+          }
+        ]
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "63e040ce9109a0166cf9db650908ec02a914b6e858de57c58b3752b6a007cc78",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "984c3f05ad8f67d76f8f1ea9da65ee0dd7a94f32162e6e75a37f8c3a273caa03",
+        "paragraphs": 2
+      },
+      "objective": {
+        "textSHA256": "729dee57b5d44c84b43c05c1640f2faacd69befb9189162d4e4fa3644f16227d",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "eeda11e71c6fcd23ca082a64d2d090e6aa7a10ef33fca7a4ecc4fc4e9beb68a8",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "4ee9150df935e1c8d89d30a8776012c2027a7191499be543a73171517df65df3",
+        "paragraphs": 3
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Alliance",
+      "level": 37,
+      "requiresLevel": 32,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        601
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": 603,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Both"
+      ]
+    },
+    "UAFactionDiscrepancy": "UA Both label conflicts with current source/installed race mask faction; current source faction governs selection, no runtime aliases invented.",
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "603": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 603,
+        "level": 37,
+        "name": "Ansirem's Key",
+        "reprewards": [
+          [
+            21,
+            50
+          ],
+          [
+            87,
+            -250
+          ]
+        ],
+        "reqlevel": 32,
+        "side": 1,
+        "xp": 1400,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Ansirem's Key",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Ansirem's Key",
+      "4": 32,
+      "5": 37,
+      "6": 4294967373,
+      "17": 33,
+      "22": 610,
+      "23": 8,
+      "p": 33558662
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2543
+        ]
+      ],
+      "3": [
+        [
+          2542
+        ]
+      ],
+      "8": [
+        "Talk to Catelyn in Booty Bay."
+      ],
+      "13": [
+        602
+      ],
+      "26": [
+        [
+          21,
+          50
+        ],
+        [
+          87,
+          -250
+        ]
+      ],
+      "S": {
+        "1": "Ansirem's Key",
+        "4": 32,
+        "5": 37,
+        "6": 4294967373,
+        "17": 33,
+        "22": 610,
+        "23": 8,
+        "p": 33558662
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Ключ Ансірема",
+        "detail": "Маг, що володіє каменем, може збільшити його силу через певну точку фокуса... на кшталт вівтаря. Тобі потрібен предмет такої ж сили, щоб не знищити його.\n\nНа твоє щастя, я знаю, що тобі допоможе в цьому: стародавній кинджал, ще одна реліквія тролів. Але є одна маленька проблема.\n\nРіч у тому, що я знайшов кинджал під час досліджень у Тернистій долині, але віддав його своїй норовливій доньці Кателіні, яка втекла до Грабіжної Бухти, щоб стати піраткою.",
+        "objective": "Поговоріть з Кателіною в Грабіжній Бухті.",
+        "progress": null,
+        "complete": "Мій кинджал? Ти що, жартуєш?\n\nЩо? Ти хочеш, щоб я повторила історію та перетворилася з найкращої майстрині ножового бою в Грабіжній Бухті на посміховисько серед піратів?\n\nЯ програла бій на ножах одному з піратів Кривавого Вітрила — а вони ще ті виродки! Він забрав мій клинок як трофей.\n\nНе думаю, що я зможу бути фехтувальницею завдяки одним лише образам та гострому язику...",
+        "en": "Ansirem's Key",
+        "faction": "Alliance"
+      }
+    ],
+    "aliases": [
+      "Ansirem's Key"
+    ],
+    "objectiveTableLabels": [],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "unavailable",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "4fae1bc1d5f7454dfa0b759e89f0886f0ef4a83610111ba067087b23a841fbe9",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "159f14f09e48690ef2c6149013aa29c0312abbe79860a166e15e8235acba63c3",
+        "paragraphs": 3
+      },
+      "objective": {
+        "textSHA256": "45efcaa2ae17536ac15bb1cba9861357f7d06faa508daaecb1b9d2da53bf2e8b",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": null,
+        "paragraphs": 0
+      },
+      "complete": {
+        "textSHA256": "a0967a28dbe29e8e736b8444f789f4d30465a91222644e0b6fedcc0ed4487fff",
+        "paragraphs": 4
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Alliance",
+      "level": 37,
+      "requiresLevel": 32,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        602
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": 610,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Alliance"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "610": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 610,
+        "level": 39,
+        "name": "\"Pretty Boy\" Duncan",
+        "reprewards": [
+          [
+            21,
+            100
+          ],
+          [
+            87,
+            -500
+          ]
+        ],
+        "reqlevel": 32,
+        "side": 1,
+        "xp": 2250,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "\"Pretty Boy\" Duncan",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "\"Pretty Boy\" Duncan",
+      "4": 32,
+      "5": 39,
+      "6": 4294967373,
+      "17": 33,
+      "22": 611,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2542
+        ]
+      ],
+      "3": [
+        [
+          2542
+        ]
+      ],
+      "8": [
+        "Get Catelyn's dagger from \"Pretty Boy\" Duncan."
+      ],
+      "10": {
+        "3": [
+          [
+            4027,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        603
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "\"Pretty Boy\" Duncan",
+        "4": 32,
+        "5": 39,
+        "6": 4294967373,
+        "17": 33,
+        "22": 611,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "\"Красунчик\" Дункан",
+        "detail": "Тебе прислав мій БАТЬКО? Я думала, що цей старий вже махнув на мене рукою.\n\nВін не винен, що я втекла, просто він не очікував, що я не захочу жити нудним життям, читаючи затхлі книжки й спілкуючись з сивими, горбатими та нудними магами!\n\nЯкщо тобі потрібен мій кинджал, тобі доведеться забрати його у \"Красунчика\" Дункана, одного з піратів Кривавого Вітрила. Пригрози йому чим-небудь, і я впевнена, він віддасть його.",
+        "objective": "Заберіть кинджал Кателіни у \"Красунчика\" Дункана.",
+        "progress": "Мене ніколи раніше не перемагали, розумієш, {ім'я}? Звичайно, бувало таке, що мене ранили, без цього не обходиться жодна різанина, але він просто вдарив мене по голові і я втратила свідомість. Коли я прийшла до тями, кинджала вже не було.\n\nПо моєму прізвиську легко можна зрозуміти, щоб битися, мені потрібен кинджал і це має бути саме той кинджал.",
+        "complete": "Ти {стать:переміг:перемогла} Дункана? Гадаю, ти не {стать:такий і простак:така і простачка}, як здавалося на перший погляд.\n\nНапевно, це означає, що мені не варто викликати тебе на бій найближчим часом!",
+        "en": "\"Pretty Boy\" Duncan",
+        "faction": "Alliance"
+      }
+    ],
+    "aliases": [
+      "\"Pretty Boy\" Duncan"
+    ],
+    "objectiveTableLabels": [
+      "Catelyn's Blade (1)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Catelyn's Blade",
+            "href": "/forever/item=4027/catelyns-blade"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "ee009b0ddfe0ce34b90c0f1f68f7b45f45731d5e8fb497eb13f21ca981a3a0e7",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "6c8de38492d86ec2d8625b747ddb630de2d9c3a05386ccb87ac17824fe575460",
+        "paragraphs": 3
+      },
+      "objective": {
+        "textSHA256": "001317072bc1973ecc3900b1d78411ad4b995bb038b8eeba4b61d36b4e2a4794",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "feff5fa0210919a1123d666c51e0271f87b82b261a7d89b8ddd54583c0d57bf1",
+        "paragraphs": 2
+      },
+      "complete": {
+        "textSHA256": "66336893f33b6f10893795234fa51d61251fa567946f3759c24466c1a649edd8",
+        "paragraphs": 2
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Alliance",
+      "level": 39,
+      "requiresLevel": 32,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        603
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": 611,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Alliance"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "611": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 611,
+        "itemchoices": [
+          [
+            4120,
+            1
+          ],
+          [
+            270076,
+            1
+          ],
+          [
+            270077,
+            1
+          ]
+        ],
+        "level": 40,
+        "name": "The Curse of the Tides",
+        "reprewards": [
+          [
+            21,
+            150
+          ],
+          [
+            87,
+            -750
+          ]
+        ],
+        "reqlevel": 32,
+        "side": 1,
+        "type": 1,
+        "xp": 3150,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Choice of Robe of Crystal Waters, Choice of Tidal Bracers, Choice of Undertow Legguards",
+            "Rewards: no longer Robe of Crystal Waters"
+          ],
+          "notShown": [
+            "Rewards: adds Choice of Robe of Crystal Waters, Choice of Tidal Bracers, Choice of Undertow Legguards",
+            "Rewards: no longer Robe of Crystal Waters"
+          ]
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "The Curse of the Tides",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "The Curse of the Tides",
+      "4": 32,
+      "5": 40,
+      "6": 4294967373,
+      "11": 4027,
+      "17": 33,
+      "p": 33559174
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2542
+        ]
+      ],
+      "3": [
+        [
+          2496
+        ]
+      ],
+      "8": [
+        "Destroy the Altar of the Tides with Catelyn's Blade, kill Gazban and bring the Stone of the Tides and Catelyn's Blade back to Baron Revilgaz."
+      ],
+      "10": {
+        "3": [
+          [
+            4034,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        610
+      ],
+      "26": [
+        [
+          21,
+          150
+        ],
+        [
+          87,
+          -750
+        ]
+      ],
+      "S": {
+        "1": "The Curse of the Tides",
+        "4": 32,
+        "5": 40,
+        "6": 4294967373,
+        "11": 4027,
+        "17": 33,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Прокляття припливів",
+        "detail": "То ти шукаєш якийсь вівтар? Ну, я не експерт по руїнах тролів, як мій батько, але я чула про затонуле місто тролів біля острова, який ти шукаєш. Спробуй пошукати там.\n\nТи {стать:повернув:повернула} мені мій кинджал, тож, гадаю, ти можеш його позичити, але не забудь принести його назад, коли закінчиш!",
+        "objective": "Знищте вівтар припливів за допомогою кинджала Кателіни, вбийте Ґазбана і принесіть камінь припливів та кинджал Кателіни барону Ревілґазу.",
+        "progress": "Ти {стать:роздобув:роздобула} для мене камінь припливів, {ім'я}? Я вже знайшов для нього місце і придбав гарну підставку.",
+        "complete": "Дивовижно! Камінь припливів! Він займе важливе місце в моїй колекції стародавніх артефактів тролів. Бачиш, виглядає так, ніби це і є застиглий приплив. Чарівно!",
+        "en": "The Curse of the Tides",
+        "faction": "Alliance"
+      }
+    ],
+    "aliases": [
+      "The Curse of the Tides"
+    ],
+    "objectiveTableLabels": [
+      "Stone of the Tides (1)\nCatelyn's Blade (Provided) (1)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Catelyn's Blade",
+            "href": "/forever/item=4027/catelyns-blade"
+          },
+          {
+            "label": "Stone of the Tides",
+            "href": "/forever/item=4034/stone-of-the-tides"
+          },
+          {
+            "label": "Catelyn's Blade",
+            "href": "/forever/item=4027/catelyns-blade"
+          },
+          {
+            "label": "Baron Revilgaz",
+            "href": "/forever/npc=2496/baron-revilgaz"
+          },
+          {
+            "label": "Stone of the Tides",
+            "href": "/forever/item=4034/stone-of-the-tides"
+          },
+          {
+            "label": "Catelyn's Blade",
+            "href": "/forever/item=4027/catelyns-blade"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "a13df9143e0b823e743967491831a4fcde8d14e4822cff2f81b25a314091e759",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "09e5bfe6046e67d89eae4e1968177bbe3a44d8c5fe4dd4f71f2f52953de61134",
+        "paragraphs": 2
+      },
+      "objective": {
+        "textSHA256": "6edbb93c856c39a4c8d6c8c24a9fb2be32c24c74864e27db633e0b818defee65",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "1942c5c1f43353c1b45408155d1bf16ed6e44244f77ff6093f6342ee2016e2bd",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "ca15954cb0e524227eb1dc8ef235230b9ce56817977732c483f697a80193a35a",
+        "paragraphs": 1
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Alliance",
+      "level": 40,
+      "requiresLevel": 32,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        610
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": null,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Alliance"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "581": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 581,
+        "level": 34,
+        "name": "Hunt for Yenniku",
+        "reprewards": [
+          [
+            530,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 2000,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Hunt for Yenniku",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      {
+        "name_enus": "Hunt for Yenniku",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Hunt for Yenniku",
+      "4": 30,
+      "5": 34,
+      "6": 8589934770,
+      "17": 33,
+      "22": 582,
+      "23": 8,
+      "p": 33555078
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2497
+        ]
+      ],
+      "3": [
+        [
+          2497
+        ]
+      ],
+      "8": [
+        "Bring 9 Bloodscalp Tusks to Nimboya at the Grom'gol Base Camp."
+      ],
+      "10": {
+        "3": [
+          [
+            3901,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Hunt for Yenniku",
+        "4": 30,
+        "5": 34,
+        "6": 8589934770,
+        "17": 33,
+        "22": 582,
+        "23": 8,
+        "p": 33555078
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Пошуки Єнніку",
+        "detail": "Приреченість прийшла до нас. І вона спіткала сина мого вождя, Єнніку. За звичаєм нашого народу, він був відданий тролям Ґурубаші з Зул'Ґуруба, але після того, як моє плем'я — плем'я Темного Списа, пішло за орком Траллом, ми втратили бідолашного Єнніку. Мене послали з далекого Орґріммару назад в Тернисту долину на пошуки сина мого вождя.\n\nІ я вважаю, що він в руках племені Кровоскальпих.\n\nЯкщо ти хочеш мені допомогти, то вбий Кровоскальпих. Їх можна знайти на півночі. Збери їхні ікла і повернись до мене.",
+        "objective": "Принесіть 9 ікл Кровоскальпих до Німбої в військовий табір Ґром'ґол.",
+        "progress": "{Клас:к}. Доведи мені, що воїни племені Кровоскальпих полягли від твоєї руки.\n\nПокажи мені трофеї.",
+        "complete": "Це гарні ікла, {ім'я}. Ти {стать:довів:довела}, що можеш полювати на Кровоскальпих.\n\nІ це добре, бо полювання ще не закінчено.",
+        "en": "Hunt for Yenniku",
+        "faction": "Horde"
+      }
+    ],
+    "aliases": [
+      "Hunt for Yenniku"
+    ],
+    "objectiveTableLabels": [
+      "Bloodscalp Tusk (9)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Bloodscalp Tusks",
+            "href": "/forever/item=3901/bloodscalp-tusk"
+          },
+          {
+            "label": "Nimboya",
+            "href": "/forever/npc=2497/nimboya"
+          },
+          {
+            "label": "Bloodscalp Tusk",
+            "href": "/forever/item=3901/bloodscalp-tusk"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "81863a72731440f8c36158205265958cc5c9cb457b0e8fc22e1e37910f40d47e",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "d3600bab1ac79ec40e950548683a081c77bf4632d8871b9a447d53639467dd42",
+        "paragraphs": 3
+      },
+      "objective": {
+        "textSHA256": "d010672fcbe297ecc33c82a9ddc49177f293217a5b8793ad7c086eb99ed47035",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "fd55f1b4314d3a84605bcc5e37a80e5f5fd9154ecf1682f16c668fc78d45448d",
+        "paragraphs": 2
+      },
+      "complete": {
+        "textSHA256": "65e43cf2457505b3fdc51fd9095f2b93b520687f120e3d7caf7bcd23f16db16f",
+        "paragraphs": 2
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Horde",
+      "level": 34,
+      "requiresLevel": 30,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": 582,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Horde"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "582": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 582,
+        "itemchoices": [
+          [
+            4133,
+            1
+          ],
+          [
+            4132,
+            1
+          ]
+        ],
+        "level": 37,
+        "name": "Headhunting",
+        "reprewards": [
+          [
+            530,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 2100,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Headhunting",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      {
+        "name_enus": "Headhunting",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Headhunting",
+      "4": 30,
+      "5": 37,
+      "6": 8589934770,
+      "17": 33,
+      "22": 584,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2497
+        ]
+      ],
+      "3": [
+        [
+          2497
+        ]
+      ],
+      "8": [
+        "Bring 20 Shrunken Heads to Nimboya at the Grom'gol Base Camp."
+      ],
+      "10": {
+        "3": [
+          [
+            1532,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        581
+      ],
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Headhunting",
+        "4": 30,
+        "5": 37,
+        "6": 8589934770,
+        "17": 33,
+        "22": 584,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Полювання за головами",
+        "detail": "Ми повинні з'ясувати, чи Єнніку мертвий.\n\nВбий мисливців за головами з племені Кровоскальпих та забери у них сушені голови. Тобі потрібно зібрати якомога більше голів, і я огляну їх, щоб переконатися, що серед них немає голови Єнніку.\n\nІ якщо Єнніку вбили Кровоскальпі, то нехай впаде 600-річне прокляття на дух їхнього вождя, Ґан'зули!\n\nІди, {ім'я}. Ти знайдеш багато мисливців за головами на руїнах Зуулдая та Зул'Кунда, вздовж узбережжя на півночі.",
+        "objective": "Принесіть 20 сушених голів Німбої в військовий табір Ґром'ґол.",
+        "progress": "{ім'я}. Я боюся за сина нашого вождя. Ти {стать:приніс:принесла} мені голови, щоб я міг їх оглянути?",
+        "complete": "Дякую тобі, {ім'я}. Я огляну ці голови, щоб переконатися, чи бідолашний Єнніку врятувався від сокири мисливця за головами.",
+        "en": "Headhunting",
+        "faction": "Horde"
+      }
+    ],
+    "aliases": [
+      "Headhunting"
+    ],
+    "objectiveTableLabels": [
+      "Shrunken Head (20)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Shrunken Heads",
+            "href": "/forever/item=1532/shrunken-head"
+          },
+          {
+            "label": "Nimboya",
+            "href": "/forever/npc=2497/nimboya"
+          },
+          {
+            "label": "Shrunken Head",
+            "href": "/forever/item=1532/shrunken-head"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": [
+          {
+            "label": "Shrunken Heads",
+            "href": "/forever/item=1532/shrunken-head"
+          }
+        ]
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "d548b4166b7e9e67d27e30979d1785d5bbc1cc25961d794733cde5617b6f15ed",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "c2ab16dd090316cbea0ce8d010da5888afb6ff1c9028e6115bd9b6b0680f2141",
+        "paragraphs": 4
+      },
+      "objective": {
+        "textSHA256": "d4da3e3c9dad6f2c5a4be7fb1f92100c060eba2617cc4159eafc7e5bf98aad67",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "f37ce44941c38ca4da9b432861982d5276ca4d6440b16b2e497bd9bd83084a2f",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "45fa56b04063a0a7139e19a05e6d7b150007b9ecd95db026348cefdaeef7ff51",
+        "paragraphs": 1
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Horde",
+      "level": 37,
+      "requiresLevel": 30,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        581
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": 584,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Horde"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "584": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 584,
+        "level": 41,
+        "name": "Bloodscalp Clan Heads",
+        "reprewards": [
+          [
+            530,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 3300,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Bloodscalp Clan Heads",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Bloodscalp Clan Heads",
+      "4": 30,
+      "5": 41,
+      "6": 8589934770,
+      "17": 33,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2497
+        ]
+      ],
+      "3": [
+        null,
+        [
+          2076
+        ]
+      ],
+      "8": [
+        "Bring Gan'zulah's Head and Nezzliok's Head to the bubbling cauldron at the Grom'gol Base Camp."
+      ],
+      "10": {
+        "3": [
+          [
+            3904,
+            null,
+            0
+          ],
+          [
+            3905,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        582
+      ],
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Bloodscalp Clan Heads",
+        "4": 30,
+        "5": 41,
+        "6": 8589934770,
+        "17": 33,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Голови племені Кровоскальпих",
+        "detail": "Єнніку не було серед голів і я дякую за це Великому Змієві. Але ми не сильно просунулися в його пошуках.\n\nМи мусимо з'ясувати правду, та боюся, що її знають лише вождь Кровоскальпих та його знахар. Вони вороги племені Темного Списа і не будуть говорити просто так, тому ми повинні вирвати правду з їхніх мертвих вуст!\n\nПринеси мені голови Ґан'зули та Неззліока Зловісного і поклади їх у цей казан.\n\nВони живуть в глибинах руїн Зул'Кунда. Принеси їхні голови, ми змусимо їх говорити.",
+        "objective": "Принесіть голову Ґан'зули та голову Неззліока і покладіть їх до киплячого казана в військовому таборі Ґром'ґол.",
+        "progress": "В казані кипить зелене вариво.",
+        "complete": "Ви кладете голови Ґан'зули та Неззліока в казан...",
+        "en": "Bloodscalp Clan Heads",
+        "faction": "Horde"
+      }
+    ],
+    "aliases": [
+      "Bloodscalp Clan Heads"
+    ],
+    "objectiveTableLabels": [
+      "Gan'zulah's Head (1)\nNezzliok's Head (1)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Gan'zulah's Head",
+            "href": "/forever/item=3904/ganzulahs-head"
+          },
+          {
+            "label": "Nezzliok's Head",
+            "href": "/forever/item=3905/nezzlioks-head"
+          },
+          {
+            "label": "bubbling cauldron",
+            "href": "/forever/object=2076/bubbling-cauldron"
+          },
+          {
+            "label": "Gan'zulah's Head",
+            "href": "/forever/item=3904/ganzulahs-head"
+          },
+          {
+            "label": "Nezzliok's Head",
+            "href": "/forever/item=3905/nezzlioks-head"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "6234571262d3a07d3720e3a7bf5a016c197535d135c990fa93096b9df7abe2a7",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "14682d376593bc88bddae1b03f3eda22a580ad62bea57ba53f365fc0058e3752",
+        "paragraphs": 4
+      },
+      "objective": {
+        "textSHA256": "978e443fd5c7720725f2e95d34b16db7a314869e1823f6c1d7717eb870a67928",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "0908e8186971e2c0945a6bdad20246b436e70be3cd2fbb5cd43105f45378ea2f",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "e96fdacb651e4bf9258fb103fb58f50025693ae75024a180986aea960e670e98",
+        "paragraphs": 1
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Horde",
+      "level": 41,
+      "requiresLevel": 30,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        582
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": null,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Horde"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name.",
+    "coverageCaveat": "Level41 connected prerequisite of585 level40; does not establish31-40 route completion."
+  },
+  "585": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 585,
+        "level": 40,
+        "name": "Speaking with Nezzliok",
+        "reprewards": [
+          [
+            530,
+            75
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 2350,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Speaking with Nezzliok",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Speaking with Nezzliok",
+      "4": 30,
+      "5": 40,
+      "6": 8589934770,
+      "17": 33,
+      "23": 8,
+      "p": 33575558
+    },
+    "installedFullRecord": {
+      "2": [
+        null,
+        [
+          2076
+        ]
+      ],
+      "3": [
+        null,
+        [
+          2076
+        ]
+      ],
+      "8": [
+        "Bring a Balia'mah Trophy, a Ziata'jai Trophy and a Zul'Mamwe Trophy to the Bubbling Cauldron at the Grom'gol Base Camp."
+      ],
+      "10": {
+        "3": [
+          [
+            3906,
+            null,
+            0
+          ],
+          [
+            3907,
+            null,
+            0
+          ],
+          [
+            3908,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        584
+      ],
+      "15": [
+        586
+      ],
+      "26": [
+        [
+          530,
+          75
+        ]
+      ],
+      "S": {
+        "1": "Speaking with Nezzliok",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "17": 33,
+        "23": 8,
+        "p": 33575558
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Розмова з Неззліоком",
+        "detail": "<Голова Неззліока починає говорити.>\n\nЦе правда. Я знаю, куди забрали дитя племені Темного Списа. Ти {стать:переміг:перемогла} мене і {стать:зв'язав:зв'язала} мій дух, але я все одно не буду говорити задарма!\n\nКровоскальпі воюють з Черепотрощителями. Щоб завоювати мою прихильність, викради у Черепотрощителів 3 трофейні черепи, принеси їх сюди та поклади їх до нас, щоб мій дух мав рабів у Підсвітті. Один череп має бути з їхньої трофейної купи в Баліа'мі, інший — з Зіата'джай, а останній — з Зул'Мамве.",
+        "objective": "Принесіть трофей з Баліа'ма, трофей з Зіата'джай і трофей з Зул'Мамве і покладіть їх до киплячого казана у військовому таборі Ґром'ґол.",
+        "progress": "Я чекаю на черепи...",
+        "complete": "Так. Вони добре служитимуть мені. Коли мій дух звільниться, я ввійду в Підсвіття з трьома прекрасними слугами!\n\nТи — гордість для свого клану, {раса:к}, і ти {стать:заслужив:заслужила} на мою прихильність.",
+        "en": "Speaking with Nezzliok",
+        "faction": "Horde"
+      }
+    ],
+    "aliases": [
+      "Speaking with Nezzliok"
+    ],
+    "objectiveTableLabels": [
+      "Balia'mah Trophy (1)\nZiata'jai Trophy (1)\nZul'Mamwe Trophy (1)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Balia'mah Trophy",
+            "href": "/forever/item=3906/baliamah-trophy"
+          },
+          {
+            "label": "Ziata'jai Trophy",
+            "href": "/forever/item=3907/ziatajai-trophy"
+          },
+          {
+            "label": "Zul'Mamwe Trophy",
+            "href": "/forever/item=3908/zulmamwe-trophy"
+          },
+          {
+            "label": "Bubbling Cauldron",
+            "href": "/forever/object=2076/bubbling-cauldron"
+          },
+          {
+            "label": "Balia'mah Trophy",
+            "href": "/forever/item=3906/baliamah-trophy"
+          },
+          {
+            "label": "Ziata'jai Trophy",
+            "href": "/forever/item=3907/ziatajai-trophy"
+          },
+          {
+            "label": "Zul'Mamwe Trophy",
+            "href": "/forever/item=3908/zulmamwe-trophy"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "3c95b8f7403942971afaf62458f03d1dd62230f6f97ef8b2744b035de2bc2856",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "70491bc4fce4eef0345c9fd153c0e817a1c55a90178c3dcbe108d7cab643328b",
+        "paragraphs": 3
+      },
+      "objective": {
+        "textSHA256": "c8ea1997f468e76a8a25a261fbc4a83801e7a143f619fd31d76d4b0f1ed75f56",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "4b6a06c1571839a6067b288e6bf3c0885fcce1c512a61e7e1a23bf2a4d16eb05",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "a2e52f159ff587b19052a73340b136c198a9499970f5b8f7401b290436bac1e9",
+        "paragraphs": 2
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Horde",
+      "level": 40,
+      "requiresLevel": 30,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        584
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": null,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Horde"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "596": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 596,
+        "itemrewards": [
+          [
+            4135,
+            1
+          ]
+        ],
+        "level": 37,
+        "name": "Bloody Bone Necklaces",
+        "reprewards": [
+          [
+            530,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 2100,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Bloody Bone Necklaces",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      {
+        "name_enus": "Bloody Bone Necklaces",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Bloody Bone Necklaces",
+      "4": 30,
+      "5": 37,
+      "6": 8589934770,
+      "17": 33,
+      "23": 8,
+      "p": 33555078
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2519
+        ]
+      ],
+      "3": [
+        [
+          2519
+        ]
+      ],
+      "8": [
+        "Bring 25 Bloody Bone Necklaces to Kin'weelay at the Grom'gol Base Camp."
+      ],
+      "10": {
+        "3": [
+          [
+            3915,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Bloody Bone Necklaces",
+        "4": 30,
+        "5": 37,
+        "6": 8589934770,
+        "17": 33,
+        "23": 8,
+        "p": 33555078
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Намиста з кривавих кісток",
+        "detail": "Мене відправили в Ґром'ґол, щоб допомогти Німбої в його пошуках, але... У мене є тут й свої справи.\n\nПлем'я Кровоскальпих — ворог нашого племені. Зібрані з ворогів трофеї дають нам владу над ними. Ти можеш допомогти нашому племені, полюючи на ворогів.\n\nВони живуть на півночі. Вбий якомога більше тролів з племені Кровоскальпих і забери у них намисто з кривавих кісток. Збери якнайбільше і я щедро віддячу тобі.",
+        "objective": "Принесіть 25 намист з кривавих кісток Кін'вілею у військовий табір Ґром'ґол.",
+        "progress": "Одного дня Темний Спис розчавить Кровоскальпих! Ти {стать:приніс:принесла} намисто наших приречених ворогів?",
+        "complete": "О, дуже добре. Я зварю їх, висмокчу з них силу і духи наших ворогів ослабнуть!\n\nОсь, {ім'я}. Цього має бути достатньо, щоб віддячити тобі.",
+        "en": "Bloody Bone Necklaces",
+        "faction": "Horde"
+      }
+    ],
+    "aliases": [
+      "Bloody Bone Necklaces"
+    ],
+    "objectiveTableLabels": [
+      "Bloody Bone Necklace (25)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Bloody Bone Necklaces",
+            "href": "/forever/item=3915/bloody-bone-necklace"
+          },
+          {
+            "label": "Kin'weelay",
+            "href": "/forever/npc=2519/kinweelay"
+          },
+          {
+            "label": "Bloody Bone Necklace",
+            "href": "/forever/item=3915/bloody-bone-necklace"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": [
+          {
+            "label": "bloody bone necklaces",
+            "href": "/forever/item=3915/bloody-bone-necklace"
+          }
+        ]
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "61f2cb552d3f7afe6720ac3c55d9ca0227acc523d265787ec7466f099e9a0645",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "59f97a05fade5307ee36fed45be76825e53715ca0285fe9273a45b95aafcad17",
+        "paragraphs": 3
+      },
+      "objective": {
+        "textSHA256": "b5a3f18e3d4442a43ac2cb69dec6851c9eb3d298bf7a84d408510f5a71821fe5",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "d7665398b2d69b3ff5438f620b49fc788d41c01a0611aa718b7dcee60ea331c1",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "cd97addb4abdb06077f2f46ee4fe8dd446747f9a2f1e3a2c051e86128a581c7d",
+        "paragraphs": 2
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Horde",
+      "level": 37,
+      "requiresLevel": 30,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": null,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Horde"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "629": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 629,
+        "level": 37,
+        "name": "The Vile Reef",
+        "reprewards": [
+          [
+            530,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "type": 1,
+        "xp": 2850,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "The Vile Reef",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "The Vile Reef",
+      "4": 30,
+      "5": 37,
+      "6": 8589934770,
+      "17": 33,
+      "23": 8,
+      "p": 33555078
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2519
+        ]
+      ],
+      "3": [
+        [
+          2519
+        ]
+      ],
+      "8": [
+        "Bring a Tablet Shard to Kin'weelay at the Grom'gol Base Camp."
+      ],
+      "10": {
+        "3": [
+          [
+            4094,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "S": {
+        "1": "The Vile Reef",
+        "4": 30,
+        "5": 37,
+        "6": 8589934770,
+        "17": 33,
+        "23": 8,
+        "p": 33555078
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Підступний риф",
+        "detail": "Давним-давно, через великий землетрус було затоплено старе місто тролів поруч з водами Дикого узбережжя на північному заході. Ми називаємо це місце Підступним рифом, бо на руїнах міста тепер мешкають мурлоки, які нападають на кожного, хто наближається до них.\n\nДесь в тих руїнах є стара скрижаль, яка несе давню історію про Ґрі'лека, героя легенд тролів. Ця історія священна для племені Темного Списа, хоч і скрижаль занадто велика і її неможливо перенести, я хочу, щоб хоча б один її уламок був у нашому новому домі в Орґріммарі.",
+        "objective": "Принесіть уламок скрижалі Кін'вілею в військовий табір Ґром'ґол.",
+        "progress": "Я чекаю на уламок скрижалі, {ім'я}.",
+        "complete": "Добре. Коли я повернусь в Орґріммар, я віднесу цей уламок у священне місце. Він буде нагадувати нам про могутність і честь Ґрі'лека.\n\nДякую тобі, {ім'я}. Твої вчинки знаменують зміцнення дружби з племенем Темного Списа.",
+        "en": "The Vile Reef",
+        "faction": "Horde"
+      }
+    ],
+    "aliases": [
+      "The Vile Reef"
+    ],
+    "objectiveTableLabels": [
+      "Tablet Shard (1)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "Tablet Shard",
+            "href": "/forever/item=4094/tablet-shard"
+          },
+          {
+            "label": "Kin'weelay",
+            "href": "/forever/npc=2519/kinweelay"
+          },
+          {
+            "label": "Tablet Shard",
+            "href": "/forever/item=4094/tablet-shard"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "0356c654fd1f1aa96db12c2e491d7a934b148587339c1a35d8e83d213fa5a778",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "24986a5f521846eb4a2ed0acc74c109d3226174778e2f914b9f1fe28ef93f238",
+        "paragraphs": 2
+      },
+      "objective": {
+        "textSHA256": "851a9488867155e3edcb9dbf6a3e02545ee4e3dae6894ed34df72d2f8acf62af",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "d4e821c7089bfdd7d65afcd0a648820b2eba14893dae97cd24ffcbad86db987d",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "e66ebdf3e38709449256e6f79a39017af3e8ae7e6b1c06552781de733391d49a",
+        "paragraphs": 2
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Horde",
+      "level": 37,
+      "requiresLevel": 30,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": null,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Horde"
+      ]
+    },
+    "UAFactionDiscrepancy": null,
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "95748": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 95748,
+        "level": 40,
+        "money": 5000,
+        "name": "The Gurubashi Legends of Old",
+        "reprewards": [
+          [
+            530,
+            100
+          ],
+          [
+            76,
+            75
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 3150,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "The Gurubashi Legends of Old",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "The Gurubashi Legends of Old",
+      "4": 30,
+      "5": 40,
+      "6": 8589934770,
+      "17": 33,
+      "p": 33559174
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2519
+        ]
+      ],
+      "3": [
+        [
+          2519
+        ]
+      ],
+      "8": [
+        "Use the hide and charcoal to create a rubbing of the Third Troll Legend tablet."
+      ],
+      "10": {
+        "3": [
+          [
+            2007,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        629
+      ],
+      "26": [
+        [
+          67,
+          43
+        ],
+        [
+          68,
+          43
+        ],
+        [
+          76,
+          100
+        ],
+        [
+          81,
+          43
+        ],
+        [
+          530,
+          118
+        ]
+      ],
+      "S": {
+        "1": "The Gurubashi Legends of Old",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "17": 33,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Давні легенди Ґурубаші",
+        "detail": "Дивно. У принесеному тобою уламку таблички загублене місто І'лалай описане як величезна розлога цивілізація. Але руїни за рифом замалі для такого міста.\n\n{ім'я:к}, на північ від Підступного рифу, на прибережних пагорбах, є стародавні тролячі руїни. Там зберігається табличка з легендами про загублене місто тролів. Я хочу докладніше вивчити цю легенду.\n\nВізьми шкуру та вугілля, зроби відбиток напису на табличці й повернися до мене.",
+        "objective": "Скористайтеся шкурою та вугіллям, щоб зробити відбиток напису на табличці «Третя легенда тролів».",
+        "progress": "Ти {стать:знайшов:знайшла} табличку?\n\nСподіваюся, Криваві Скальпи не завдали тобі надто багато клопоту. А якщо завдали, сподіваюся, ти {стать:вбив:вбила} їх за це.",
+        "complete": "Чудово, саме те, що мені потрібно. Цю табличку я вже знаю ще з юних тролячих літ. Відтоді минуло багато місяців, і пам’ять у мене вже не та.",
+        "en": "The Gurubashi Legends of Old",
+        "faction": "Both"
+      }
+    ],
+    "aliases": [
+      "The Gurubashi Legends of Old"
+    ],
+    "objectiveTableLabels": [
+      "The Third Troll Legend (1)"
+    ],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": [
+          {
+            "label": "the Third Troll Legend",
+            "href": "/forever/item=2007/the-third-troll-legend"
+          },
+          {
+            "label": "The Third Troll Legend",
+            "href": "/forever/item=2007/the-third-troll-legend"
+          }
+        ]
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "d788de5d8a82d944114ee95600234fd20279cd764c293e28790d8c6eea0f58c8",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "c8f86734f0b59b20db78177c9988dd5848ab58c0ad11c87837bc0f4444e1ac70",
+        "paragraphs": 3
+      },
+      "objective": {
+        "textSHA256": "52e83bd1b2ef38c9f729564abbb3c128237bc7c9e928e30e6a65d2b12bd974d8",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "44cb04355d6b44a48802827d88e4001428305f027f5b61543cf0325d963bdbc3",
+        "paragraphs": 2
+      },
+      "complete": {
+        "textSHA256": "3f468d2471b7c53c6ce659c434dede9390de667af5ba4afe23e1d67f71d1ea43",
+        "paragraphs": 1
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Horde",
+      "level": 40,
+      "requiresLevel": 30,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        629
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": null,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Both"
+      ]
+    },
+    "UAFactionDiscrepancy": "UA Both label conflicts with current source/installed race mask faction; current source faction governs selection, no runtime aliases invented.",
+    "sourceTableNotes": "Exact table labels recorded above; provided/reward tables are reference evidence, not invented narrative.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  },
+  "95770": {
+    "ownIDExtend": [
+      {
+        "category": 33,
+        "category2": 0,
+        "id": 95770,
+        "level": 40,
+        "money": 5000,
+        "name": "Locating the Lost City",
+        "reprewards": [
+          [
+            530,
+            100
+          ],
+          [
+            76,
+            75
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 3150,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      }
+    ],
+    "ownIDGatherer": [
+      {
+        "name_enus": "Locating the Lost City",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedSummary": {
+      "1": "Locating the Lost City",
+      "4": 30,
+      "5": 40,
+      "6": 8589934770,
+      "17": 33,
+      "p": 33558918
+    },
+    "installedFullRecord": {
+      "2": [
+        [
+          2519
+        ]
+      ],
+      "3": [
+        [
+          2519
+        ]
+      ],
+      "8": [
+        "Explore the Vile Reef and find the cavern entrance."
+      ],
+      "9": [
+        "Find the Drowned City Entrance",
+        {
+          "33": [
+            [
+              22.07,
+              27.47
+            ]
+          ]
+        }
+      ],
+      "13": [
+        95748
+      ],
+      "26": [
+        [
+          67,
+          43
+        ],
+        [
+          68,
+          43
+        ],
+        [
+          76,
+          100
+        ],
+        [
+          81,
+          43
+        ],
+        [
+          530,
+          118
+        ]
+      ],
+      "S": {
+        "1": "Locating the Lost City",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "17": 33,
+        "p": 33558918
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "У пошуках загубленого міста",
+        "detail": "Я перечитав легенду, і, здається, ми шукаємо загублене місто в правильному місці. Та, можливо, якусь подробицю все ж пропустили.\n\nЗамолоду я пірнав до руїн Підступного рифу, ще до того, як там оселилися мурлоки. Якщо пам'ять не зраджує, там була печера.\n\nЧув, що тепер у тих краях збираються наги, а це незвично. Хочу знати, що їх туди привабило.\n\nДосліди місцевість трохи на захід від Підступного рифу й повернися до мене з новинами.",
+        "objective": "Дослідіть Підступний риф і знайдіть вхід до печери.",
+        "progress": "Ти {стать:повернувся:повернулася}! Вдалося щось знайти? Що ти {стать:дізнався:дізналася} про присутність наг?",
+        "complete": "<Кін'вілей уважно слухає твою розповідь про побачене.>\n\nТи {стать:певен:певна}, що {стать:бачив:бачила}, як наги заходили до цих печерних руїн і виходили звідти? Що ж вони могли там шукати?\n\nМожливо, це все-таки пов'язано з І'лалай. Якщо так, це може стати відкриттям століття, {ім'я:к}! Загублене місто було оповите міфами й легендами стільки, скільки пам'ятає будь-який троль.\n\nА тепер міф може стати дійсністю. Не можна гаяти часу, мусимо все дослідити.",
+        "en": "Locating the Lost City",
+        "faction": "Both"
+      }
+    ],
+    "aliases": [
+      "Locating the Lost City"
+    ],
+    "objectiveTableLabels": [],
+    "linkedByBoundary": [
+      {
+        "boundary": "Objective",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Description",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Progress",
+        "linkedIdentities": []
+      },
+      {
+        "boundary": "Completion",
+        "linkedIdentities": []
+      }
+    ],
+    "fieldStates": {
+      "title": "available",
+      "detail": "available",
+      "objective": "available",
+      "progress": "available",
+      "complete": "available"
+    },
+    "secondaryOverrides": {},
+    "primaryFieldBoundaries": {
+      "title": {
+        "textSHA256": "cd936452daf2559cc96e9c00d18a6aeb1c2541861e1d445c97218cd5a7c25fe5",
+        "paragraphs": 1
+      },
+      "detail": {
+        "textSHA256": "b693c9b504a8bf8a461877f87746cdf32753cbbe4d66a8b083a4c31dcea4ccfe",
+        "paragraphs": 4
+      },
+      "objective": {
+        "textSHA256": "08111a280749f1bac9b8f0f67c64f737f6845cc682cfe2efcad256dbe4e26b3d",
+        "paragraphs": 1
+      },
+      "progress": {
+        "textSHA256": "3317ce7eeca895d71039b46dd34a055d85c89e0c0df475d4e094b22f67699fc7",
+        "paragraphs": 1
+      },
+      "complete": {
+        "textSHA256": "5f979fcb52c7261723bceb8d89c80b4af27a9215c6f001b6dda9aabc73c02dd8",
+        "paragraphs": 4
+      }
+    },
+    "notes": [
+      "English controls meaning; UA is structural comparison only.",
+      "Installed record 12=preQuestGroup, 13=preQuestSingle; S22=nextQuestInChain.",
+      "Current live eligibility not tested; source-side metadata only."
+    ],
+    "eligibilityDecision": {
+      "currentSourceSide": "Horde",
+      "level": 40,
+      "requiresLevel": 30,
+      "raceClassLimits": {
+        "reqrace": 0,
+        "reqclass": 0
+      },
+      "installedPreQuestSingle": [
+        95748
+      ],
+      "installedPreQuestGroup": [],
+      "installedNextQuestInChain": null,
+      "nativeLiveEligibility": "not tested",
+      "UAFactionLabels": [
+        "Both"
+      ]
+    },
+    "UAFactionDiscrepancy": "UA Both label conflicts with current source/installed race mask faction; current source faction governs selection, no runtime aliases invented.",
+    "sourceTableNotes": "No objective table rendered; explore cavern entrance text in current primary; installed auxiliary label Find the Drowned City Entrance is not a runtime title alias.",
+    "sameTitleDecision": "Exact quest ID and five field slots retained; no merging by display name."
+  }
+}

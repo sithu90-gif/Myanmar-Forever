@@ -1,0 +1,277 @@
+{
+  "partition": "dustwallow_routes",
+  "targetVersion": "1.2.30",
+  "authorStatus": "complete; awaiting fresh different independent review",
+  "questCount": 20,
+  "sourceAvailableFields": 89,
+  "enabledFields": 87,
+  "unavailableSlots": 11,
+  "formalHeldFields": [
+    [
+      1222,
+      "detail"
+    ],
+    [
+      1270,
+      "detail"
+    ]
+  ],
+  "additionalGenuineHeldVariantDrafts": 2,
+  "actualDeepLRequests": 4,
+  "actualDeepLInputTexts": 91,
+  "sourcePrimaryFields": 88,
+  "sourceSecondaryFields": 1,
+  "secondaryFallback": {
+    "id": 1222,
+    "field": "progress",
+    "source": "60.tools exact separate Progress heading",
+    "reason": "No primaryProgress heading; distinct waiting question, UA corroborates; exact reference/hash override saved."
+  },
+  "reviewGroups": [
+    [
+      1218,
+      1206,
+      1203,
+      1201,
+      1202,
+      1219,
+      1220
+    ],
+    [
+      1238,
+      1239,
+      1240,
+      1261,
+      1262,
+      7541
+    ],
+    [
+      1259,
+      1285,
+      1286,
+      1287,
+      1222,
+      1271,
+      1270
+    ]
+  ],
+  "routeCoverage": [
+    "Shared3: Jarl soothing spices/40eyes/moonsteel blade",
+    "Horde9: Theramore infiltrators/docks; lost report/severedhead/Kinweelay/Marg/Zor/reward; Stinky-to-MebokRatchet escort",
+    "Alliance8: Orc report/CaptainVimes; Reethe/Tesoran/Daelin/deserters after1252; Stinky-to-MorganTheramore/BlueReclusefeast"
+  ],
+  "sourceCaveats": [
+    "1219/1220/1287 UA factionBoth is broader than current ownQuest/Gatherer/installedAlliance evidence. No faction expansion.",
+    "1240 secondarySSL timeout; allprimarydialogue states available.",
+    "1222/1270 offers remainEnglishfallback due unsupported<buddy/lady> addresses; primaryandsecondaryrawproposals retained, no guessed branch.",
+    "ParallelDeserters1286/1287 andStinky1222/1270 retain distinct IDs/states/NPCdestinations."
+  ],
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-04T20:28:20.314029+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "metadataPin": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "maintainedPronunciations": 5594,
+  "partitionPronunciations": 71,
+  "cloudGlossary": "Free/pro_required unavailable; local maintained map editorially applied; no cloud edits",
+  "checks": {
+    "result": "PASS",
+    "checkedAtUTC": "2026-12-04T20:52:28.659958+00:00",
+    "questIDs": 20,
+    "sourcedFields": 89,
+    "enabledFields": 87,
+    "formalHolds": [
+      [
+        1222,
+        "detail"
+      ],
+      [
+        1270,
+        "detail"
+      ]
+    ],
+    "unavailableSlots": 11,
+    "identityContracts": 20,
+    "negativeControls": [
+      {
+        "label": "40 eyes changed to4",
+        "result": "rejected",
+        "id": 1206,
+        "field": "objective",
+        "mutationFrom": "40 လုံး",
+        "mutationTo": "4 လုံး"
+      },
+      {
+        "label": "9 infiltrators changed to8",
+        "result": "rejected",
+        "id": 1201,
+        "field": "objective",
+        "mutationFrom": "9 ယောက်",
+        "mutationTo": "8 ယောက်"
+      },
+      {
+        "label": "same3 count moved to wrong item",
+        "result": "rejected",
+        "id": 1218,
+        "field": "objective",
+        "mutationFrom": "Soothing Spices",
+        "mutationTo": "Frog Leg Stew"
+      },
+      {
+        "label": "west cave changed east",
+        "result": "rejected",
+        "id": 1206,
+        "field": "detail",
+        "mutationFrom": "အနောက်ဘက်",
+        "mutationTo": "အရှေ့ဘက်"
+      },
+      {
+        "label": "east village changed west",
+        "result": "rejected",
+        "id": 1201,
+        "field": "detail",
+        "mutationFrom": "အရှေ့ဘက်",
+        "mutationTo": "အနောက်ဘက်"
+      },
+      {
+        "label": "northeast isle changed northwest",
+        "result": "rejected",
+        "id": 1220,
+        "field": "detail",
+        "mutationFrom": "အရှေ့မြောက်ဘက်",
+        "mutationTo": "အနောက်မြောက်ဘက်"
+      },
+      {
+        "label": "southeast inn changed southwest",
+        "result": "rejected",
+        "id": 1286,
+        "field": "detail",
+        "mutationFrom": "အရှေ့တောင်ဘက်",
+        "mutationTo": "အနောက်တောင်ဘက်"
+      },
+      {
+        "label": "eat staring eyes first not last",
+        "result": "rejected",
+        "id": 1206,
+        "field": "complete",
+        "mutationFrom": "နောက်ဆုံးမှ စား",
+        "mutationTo": "အရင်ဆုံး စား"
+      },
+      {
+        "label": "feared death hardened certainty",
+        "result": "rejected",
+        "id": 1238,
+        "field": "complete",
+        "mutationFrom": "ဖြစ်သွားနိုင်တယ်",
+        "mutationTo": "ဖြစ်သွားပြီ"
+      },
+      {
+        "label": "Alliance culpability asserted not queried",
+        "result": "rejected",
+        "id": 1239,
+        "field": "complete",
+        "mutationFrom": "ဟုတ်မဟုတ်",
+        "mutationTo": "ဖြစ်တယ်ဆိုတာ"
+      },
+      {
+        "label": "spirit about player becomes possession",
+        "result": "rejected",
+        "id": 1240,
+        "field": "progress",
+        "mutationFrom": "မင်းအနားမှာ",
+        "mutationTo": "မင်းထဲမှာ"
+      },
+      {
+        "label": "killed after reaching camp not en route",
+        "result": "rejected",
+        "id": 1261,
+        "field": "detail",
+        "mutationFrom": "စခန်းကို အပြန်လမ်းမှာ",
+        "mutationTo": "စခန်းကို ပြန်ရောက်ပြီးမှ"
+      },
+      {
+        "label": "disguise possibility hardened certainty",
+        "result": "rejected",
+        "id": 1262,
+        "field": "detail",
+        "mutationFrom": "ရုပ်ဖျက်ထားတာ ဖြစ်နိုင်သလို",
+        "mutationTo": "ရုပ်ဖျက်ထားတာ သေချာသလို"
+      },
+      {
+        "label": "recruit age sixteen changed seventeen",
+        "result": "rejected",
+        "id": 1285,
+        "field": "detail",
+        "mutationFrom": "ဆယ့်ခြောက်နှစ်",
+        "mutationTo": "ဆယ့်ခုနစ်နှစ်"
+      },
+      {
+        "label": "too few to face ogres reversed",
+        "result": "rejected",
+        "id": 1287,
+        "field": "detail",
+        "mutationFrom": "လူအင်အား မရှိဘူး",
+        "mutationTo": "လူအင်အား ရှိတယ်"
+      },
+      {
+        "label": "uncle changed brother",
+        "result": "rejected",
+        "id": 1222,
+        "field": "complete",
+        "mutationFrom": "ဦးလေး",
+        "mutationTo": "အစ်ကို"
+      },
+      {
+        "label": "gift even if never meeting player",
+        "result": "rejected",
+        "id": 1270,
+        "field": "complete",
+        "mutationFrom": "မင်းကို တွေ့ဖြစ်ရင်",
+        "mutationTo": "မင်းကို မတွေ့ဖြစ်လည်း"
+      },
+      {
+        "label": "walk south toward marsh reversed north",
+        "result": "rejected",
+        "id": 1270,
+        "field": "complete",
+        "mutationFrom": "တောင်ဘက်",
+        "mutationTo": "မြောက်ဘက်"
+      },
+      {
+        "label": "same English names but escort/report roles swapped",
+        "result": "rejected",
+        "id": 1222,
+        "field": "objective"
+      }
+    ],
+    "realLinguisticLint": "PASS",
+    "realValidateFields": "PASS",
+    "primaryReparseAndOverrides": "PASS",
+    "paragraphsMarkersDigitsAndSourcePins": "PASS",
+    "nativeMyanmarProofreading": "pending",
+    "currentLiveVerification": "not tested",
+    "controllerHardwareVerification": "not tested"
+  },
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationReview": "pending native review; assisted proposals, not user approved",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "inheritedHolds": "Root owned96 unchanged incl511.progress/679.objective; these2 new holds additive only.",
+  "runtimeScope": "No runtime edits; existing1274-onlysir/madam scope preserved",
+  "writes": "Assigned partition only; no product/Git/sharedstate/release mutations"
+}

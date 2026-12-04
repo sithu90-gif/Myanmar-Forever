@@ -1,0 +1,1085 @@
+{
+  "result": "PASS",
+  "sourceAwareFieldFlags": 43,
+  "partitionCounts": {
+    "northern_routes": 17,
+    "dustwallow_routes": 14,
+    "stranglethorn_routes": 12
+  },
+  "dispositions": {
+    "northern_routes": [
+      {
+        "id": 500,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Well",
+          "Ogre Mound"
+        ],
+        "rootScreenRowIndex": 0,
+        "rootScreenRowSHA256": "01e75fb34197a0d9e37cadae4ccd628a73441b85ccd2ee2582d5268e919ee787",
+        "englishSHA256": "9cc730c95940cf9ab8d5007a8339164343e4deb068fe7c1d290289513cbe1434",
+        "reviewedMyanmarSHA256": "ea8aa1cce9d4c71d870f92865bad1418f4b69848377466f7bba91a50b8172ff7",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "As well means also, rendered လည်း, not a well identity.",
+            "sourceEnglish": "Crushridge ogres have dug an ogre mound up in the Alterac Mountains near the ruined city of Alterac.  And my scouts tell me they've taken over those ruins as well.\n\nWe can't let them get cozy up there; if they think they're safe where they are, then their next step will be to move down into the foothills, which will put them right at our front door!\n\nGo north to the Alterac Mountains and hunt ogres.  Bring me the Dirty Knucklebones they carry and you will earn a nice bounty.",
+            "englishSHA256": "9cc730c95940cf9ab8d5007a8339164343e4deb068fe7c1d290289513cbe1434",
+            "reviewedMyanmarSHA256": "ea8aa1cce9d4c71d870f92865bad1418f4b69848377466f7bba91a50b8172ff7"
+          },
+          {
+            "term": "Ogre Mound",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "An ogre mound is an indefinite excavated mound in source prose, not a linked named landmark. တောင်ပို့တစ်ခု preserves the described mound.",
+            "sourceEnglish": "Crushridge ogres have dug an ogre mound up in the Alterac Mountains near the ruined city of Alterac.  And my scouts tell me they've taken over those ruins as well.\n\nWe can't let them get cozy up there; if they think they're safe where they are, then their next step will be to move down into the foothills, which will put them right at our front door!\n\nGo north to the Alterac Mountains and hunt ogres.  Bring me the Dirty Knucklebones they carry and you will earn a nice bounty.",
+            "englishSHA256": "9cc730c95940cf9ab8d5007a8339164343e4deb068fe7c1d290289513cbe1434",
+            "reviewedMyanmarSHA256": "ea8aa1cce9d4c71d870f92865bad1418f4b69848377466f7bba91a50b8172ff7"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ea8aa1cce9d4c71d870f92865bad1418f4b69848377466f7bba91a50b8172ff7",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 500,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Keep"
+        ],
+        "rootScreenRowIndex": 1,
+        "rootScreenRowSHA256": "cbb3599910a464a72a195aa66abdceb827135435d554c87151f33655684f6b8b",
+        "englishSHA256": "b96bf3a7ae462e20fd974f1958e4fc54a88c9f014ff3af6c40ab2085c1405b65",
+        "reviewedMyanmarSHA256": "b33f1d39df2a2b240afbf906054298176010d872d9ba1876b34a6cbd2cad6d41",
+        "termDispositions": [
+          {
+            "term": "Keep",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Keep them out of our hair is a verb idiom rendered မနှောင့်ယှက်တော့ဘူး; no fortress is named.",
+            "sourceEnglish": "Very good, <name>.  You must have hacked through a whole mess of ogres to get all these knucklebones.\n\nThat should keep them out of our hair.  At least, for a while.",
+            "englishSHA256": "b96bf3a7ae462e20fd974f1958e4fc54a88c9f014ff3af6c40ab2085c1405b65",
+            "reviewedMyanmarSHA256": "b33f1d39df2a2b240afbf906054298176010d872d9ba1876b34a6cbd2cad6d41"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "b33f1d39df2a2b240afbf906054298176010d872d9ba1876b34a6cbd2cad6d41",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 504,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Brutes",
+          "Keep"
+        ],
+        "rootScreenRowIndex": 2,
+        "rootScreenRowSHA256": "f1f875b03b2c7e1534f264b42a62aca5fc8f3855973a8a84aac6e32fc9763665",
+        "englishSHA256": "ee54d0417c4a36bd1647c0ec709be585a2485b4d01c9a0960f2bfd2c862d08b3",
+        "reviewedMyanmarSHA256": "95db008be943b3c982334fced097ae7f76cd173081b966f6de682049d7402e87",
+        "termDispositions": [
+          {
+            "term": "Brutes",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Those brutes is a pejorative reference to already named Crushridge creatures, rendered ဒီကောင်ကြမ်းတွေ, not a distinct target label.",
+            "sourceEnglish": "Now that you've had a taste of the Crushridge ogres, I want you to really bloody their noses...\n\nGo into the Ruins of Alterac and seek out the Crushridge Warmongers.  I want you to cut down a good number of them - that's the only way those brutes will learn to keep their distance from Alliance territory.",
+            "englishSHA256": "ee54d0417c4a36bd1647c0ec709be585a2485b4d01c9a0960f2bfd2c862d08b3",
+            "reviewedMyanmarSHA256": "95db008be943b3c982334fced097ae7f76cd173081b966f6de682049d7402e87"
+          },
+          {
+            "term": "Keep",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Keep their distance is a verb phrase rendered ဝေးဝေးနေတတ်အောင်, not a named keep.",
+            "sourceEnglish": "Now that you've had a taste of the Crushridge ogres, I want you to really bloody their noses...\n\nGo into the Ruins of Alterac and seek out the Crushridge Warmongers.  I want you to cut down a good number of them - that's the only way those brutes will learn to keep their distance from Alliance territory.",
+            "englishSHA256": "ee54d0417c4a36bd1647c0ec709be585a2485b4d01c9a0960f2bfd2c862d08b3",
+            "reviewedMyanmarSHA256": "95db008be943b3c982334fced097ae7f76cd173081b966f6de682049d7402e87"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "95db008be943b3c982334fced097ae7f76cd173081b966f6de682049d7402e87",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 504,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Keep"
+        ],
+        "rootScreenRowIndex": 3,
+        "rootScreenRowSHA256": "e8489ce728c2b5b655c5d089955caee400a6d7ef35f1b9d074c29a3d63295260",
+        "englishSHA256": "05f4b8e8741a167fee31a0550f19ceaca9cb82854a3261a3561640be2240d651",
+        "reviewedMyanmarSHA256": "de292bab8873e2b6067c2a5addf1cba57d3a2cc19f1fc002d727a590263541d9",
+        "termDispositions": [
+          {
+            "term": "Keep",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Help keep them away is the future action ကူညီပေးလိမ့်မယ်, not a fortress identity.",
+            "sourceEnglish": "Very good.  Here is your reward.\n\nAnd when you were hunting those Warmongers, how did Alterac city look?  It's in bad shape I would guess.  Ogres are not known for their cleanliness.\n\nThankfully, your efforts will help keep them away from Southshore.",
+            "englishSHA256": "05f4b8e8741a167fee31a0550f19ceaca9cb82854a3261a3561640be2240d651",
+            "reviewedMyanmarSHA256": "de292bab8873e2b6067c2a5addf1cba57d3a2cc19f1fc002d727a590263541d9"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "de292bab8873e2b6067c2a5addf1cba57d3a2cc19f1fc002d727a590263541d9",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 512,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "rootScreenRowIndex": 4,
+        "rootScreenRowSHA256": "6ebd3ee8aad8cf76da92aa8696ae3cc0ed1d2a93dcf1e63beae15c6003eca90d",
+        "englishSHA256": "183a8d9dd7b0d5ea24cb9f00d4a3f4c11774bdf210b49299da14c75e8d07364d",
+        "reviewedMyanmarSHA256": "a4968e6e14011d1727dd94b53f8fd7db540678113c7ba382e8355cf36e9e6a58",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Serve your Alliance well is praise using the adverb well, rendered ကောင်းကောင်း; Alliance itself is independently retained and annotated.",
+            "sourceEnglish": "Stripping the Syndicate of its nobility will remove its ability to act decisively, and reduce it to nothing more than a gang of thugs.\n\nYou serve your Alliance well, <name>.",
+            "englishSHA256": "183a8d9dd7b0d5ea24cb9f00d4a3f4c11774bdf210b49299da14c75e8d07364d",
+            "reviewedMyanmarSHA256": "a4968e6e14011d1727dd94b53f8fd7db540678113c7ba382e8355cf36e9e6a58"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "a4968e6e14011d1727dd94b53f8fd7db540678113c7ba382e8355cf36e9e6a58",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 535,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "rootScreenRowIndex": 5,
+        "rootScreenRowSHA256": "afda73b591b4a21a7be2fa1088bbd7939ca707322e9f65273d9f6058ea5fa507",
+        "englishSHA256": "2c7964ec69c747a3a527339a373be9e774a0bd5844b9134eea39910aa2211de1",
+        "reviewedMyanmarSHA256": "462db80caa040a78b7ed2f219a6c0a3bce8a723b57b64ab13b8fe7ada1d9efd6",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Well, get on with it! is a discourse cue rendered ကဲ, not a named well.",
+            "sourceEnglish": "Given my impending death, I think I can safely say that this is the sweetest tasting thing ever... Here, take this, won't do me any good when I'm dead.\n\nWell, get on with it!",
+            "englishSHA256": "2c7964ec69c747a3a527339a373be9e774a0bd5844b9134eea39910aa2211de1",
+            "reviewedMyanmarSHA256": "462db80caa040a78b7ed2f219a6c0a3bce8a723b57b64ab13b8fe7ada1d9efd6"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "462db80caa040a78b7ed2f219a6c0a3bce8a723b57b64ab13b8fe7ada1d9efd6",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 537,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "Council"
+        ],
+        "rootScreenRowIndex": 6,
+        "rootScreenRowSHA256": "3537f455e4cbe8b077b20cc0457934b631cf3e7174a30cfe7dd2c637f15b0b3c",
+        "englishSHA256": "34917172865cbbd43ea765c6884fdde8b0b3d9cba4902319a263562dba0c5da2",
+        "reviewedMyanmarSHA256": "8efd1d6f3527e55dc8b9d942d89d2bb0d9f0bf8d1cefb194cfbd44c9e12ffeb2",
+        "termDispositions": [
+          {
+            "term": "Council",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Dark Council is ordinary title framing here, translated အမှောင်ကောင်စီ. The source identifies Argus Wake as the organization in dialogue; no additional named Council identity is supplied.",
+            "sourceEnglish": "Dark Council",
+            "englishSHA256": "34917172865cbbd43ea765c6884fdde8b0b3d9cba4902319a263562dba0c5da2",
+            "reviewedMyanmarSHA256": "8efd1d6f3527e55dc8b9d942d89d2bb0d9f0bf8d1cefb194cfbd44c9e12ffeb2"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "8efd1d6f3527e55dc8b9d942d89d2bb0d9f0bf8d1cefb194cfbd44c9e12ffeb2",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 537,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Alliance"
+        ],
+        "rootScreenRowIndex": 7,
+        "rootScreenRowSHA256": "f952be446354dfe650b3b2b735a50e3a4acabb1e490dc5e00c9510ff2d75e6de",
+        "englishSHA256": "94e13b0e0f86de3c879ea6933e457b08fe34bfb8105d638b12083b86e7e28aa4",
+        "reviewedMyanmarSHA256": "c517a11446c8a42968759c53da643acf91f31bf3bae96d5d7ced651474e634e5",
+        "termDispositions": [
+          {
+            "term": "Alliance",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "In alliance with the Syndicate is a conditional relationship, rendered မဟာမိတ်ဖွဲ့ထားရင်တော့; it is not the Alliance faction.",
+            "sourceEnglish": "The letter you brought me was written by a being who calls himself Nagaz, a member of the Argus Wake.  I don't know what this Argus Wake is, but if they're in alliance with the Syndicate then they must be a threat.\n\nI want you to find Nagaz and the Argus Shadow Mages mentioned in that letter.  I want you to find them, and kill them.\n\nSearch in the Uplands, where the Syndicate is strongest.  It is north of Strahnbrad.\n\nWith luck, you'll find these envoys of the Argus Wake there.",
+            "englishSHA256": "94e13b0e0f86de3c879ea6933e457b08fe34bfb8105d638b12083b86e7e28aa4",
+            "reviewedMyanmarSHA256": "c517a11446c8a42968759c53da643acf91f31bf3bae96d5d7ced651474e634e5"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "c517a11446c8a42968759c53da643acf91f31bf3bae96d5d7ced651474e634e5",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 537,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "rootScreenRowIndex": 8,
+        "rootScreenRowSHA256": "a5d56c818af009b63f69d7f407a8944cd9d2090027e3cf19b079c98d3833b3fe",
+        "englishSHA256": "c93a0fc1b3c467b7f6fa07de9667140a1ac524805c7246a73cedb0433486bd4a",
+        "reviewedMyanmarSHA256": "eb13bc54e180f77da483419b11d311e5b4eb48ef6f6e3ad20fd5b03f2620e75a",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Well done is praise rendered ကောင်းတယ်, not a named well.",
+            "sourceEnglish": "Well done, <name>.  The Argus Wake does not sound like a group we want running the Syndicate.\n\nAnd although you may have destroyed their leader here, Nagaz was merely the servant of another.  The Argus Wake might run deep through the continent of Azeroth.\n\nOr even the world.",
+            "englishSHA256": "c93a0fc1b3c467b7f6fa07de9667140a1ac524805c7246a73cedb0433486bd4a",
+            "reviewedMyanmarSHA256": "eb13bc54e180f77da483419b11d311e5b4eb48ef6f6e3ad20fd5b03f2620e75a"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "eb13bc54e180f77da483419b11d311e5b4eb48ef6f6e3ad20fd5b03f2620e75a",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 540,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Ancient",
+          "Tomes"
+        ],
+        "rootScreenRowIndex": 9,
+        "rootScreenRowSHA256": "ec90f49cdc8c56327183aadef4d0629fc33e60dc09bf403486245b6d439140d3",
+        "englishSHA256": "11c59a5d09c0a537f16da2e3856b57699e547bbe8f22fd34b4d37ba59bdc4e95",
+        "reviewedMyanmarSHA256": "84f69fc24265a1fee22f0148acbf3e3d4b97325fbd3ff58766cfd6f3a55831fa",
+        "termDispositions": [
+          {
+            "term": "Ancient",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Source ancient troll lore uses an age adjective, not the Ancient race/creature. Myanmar ရှေးဟောင်း and independently annotated troll preserve meaning.",
+            "sourceEnglish": "Those beastly ogres now reside within Alterac's ruins, and I shudder to think what they're doing with the precious books still there.  You must recover what you can!\n\nEnter the Ruins of Alterac and search for tomes looted by the ogres.  Get whatever you can find and bring them to me, but also seek out one book in particular: The Arm of Gri'lek.  It contains ancient troll lore that I must learn, and the Ruins of Alterac was the last known location of an intact copy of this book.",
+            "englishSHA256": "11c59a5d09c0a537f16da2e3856b57699e547bbe8f22fd34b4d37ba59bdc4e95",
+            "reviewedMyanmarSHA256": "84f69fc24265a1fee22f0148acbf3e3d4b97325fbd3ff58766cfd6f3a55831fa"
+          },
+          {
+            "term": "Tomes",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Source search for tomes looted by the ogres is an ordinary plural book description. Named recovered-item identity occurs in objective and is retained there; no extra item name is invented in detail.",
+            "sourceEnglish": "Those beastly ogres now reside within Alterac's ruins, and I shudder to think what they're doing with the precious books still there.  You must recover what you can!\n\nEnter the Ruins of Alterac and search for tomes looted by the ogres.  Get whatever you can find and bring them to me, but also seek out one book in particular: The Arm of Gri'lek.  It contains ancient troll lore that I must learn, and the Ruins of Alterac was the last known location of an intact copy of this book.",
+            "englishSHA256": "11c59a5d09c0a537f16da2e3856b57699e547bbe8f22fd34b4d37ba59bdc4e95",
+            "reviewedMyanmarSHA256": "84f69fc24265a1fee22f0148acbf3e3d4b97325fbd3ff58766cfd6f3a55831fa"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "84f69fc24265a1fee22f0148acbf3e3d4b97325fbd3ff58766cfd6f3a55831fa",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 542,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Human",
+          "human"
+        ],
+        "rootScreenRowIndex": 10,
+        "rootScreenRowSHA256": "b2a3ab978d038783f1972780c2f3cfc1c25579035fb03998acb9a998b7cad256",
+        "englishSHA256": "2969e1f448d777786a27dba060af7c6e9a2d056ee180e7e88e247bf424cd501a",
+        "reviewedMyanmarSHA256": "50e09272755fc98d2705a02daf79dce7a0a84eba22ae8560a9b631be68d5371b",
+        "termDispositions": [
+          {
+            "term": "Human",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Source human knowledge is ordinary collective human knowledge, translated လူသားတွေရဲ့ ဗဟုသုတ. It is not an individually displayed named player race label.",
+            "sourceEnglish": "My oh my!  Look at these!  I can't believe they survived the ruination of Alterac.  And all those ogres too!\n\nThank you, <name>.  Thank you so much!  You have helped preserve human knowledge, and you add to the grandeur of the Royal Library of Stormwind.",
+            "englishSHA256": "2969e1f448d777786a27dba060af7c6e9a2d056ee180e7e88e247bf424cd501a",
+            "reviewedMyanmarSHA256": "50e09272755fc98d2705a02daf79dce7a0a84eba22ae8560a9b631be68d5371b"
+          },
+          {
+            "term": "human",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Same case-insensitive ordinary collective reference as Human; no added race annotation needed.",
+            "sourceEnglish": "My oh my!  Look at these!  I can't believe they survived the ruination of Alterac.  And all those ogres too!\n\nThank you, <name>.  Thank you so much!  You have helped preserve human knowledge, and you add to the grandeur of the Royal Library of Stormwind.",
+            "englishSHA256": "2969e1f448d777786a27dba060af7c6e9a2d056ee180e7e88e247bf424cd501a",
+            "reviewedMyanmarSHA256": "50e09272755fc98d2705a02daf79dce7a0a84eba22ae8560a9b631be68d5371b"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "50e09272755fc98d2705a02daf79dce7a0a84eba22ae8560a9b631be68d5371b",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 554,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Master"
+        ],
+        "rootScreenRowIndex": 11,
+        "rootScreenRowSHA256": "cda94ec5acf2a543bf1f4febc84084761fb12a43b0180ec5876a6b0674564332",
+        "englishSHA256": "bcc2e429d7d4f2abe61c041517e9da0ecad7f8e8b7c88fa86d75379590f556e5",
+        "reviewedMyanmarSHA256": "8a2ff1bbce3b92563d5365dbe7a8eab30ff17a19014c57b2d379a9d8a794faef",
+        "termDispositions": [
+          {
+            "term": "Master",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "A master of decryption is ordinary expertise rendered ဆရာတစ်ဆူ. Whole rank/name Prospector Stormpike is separately retained; no extra Master rank is asserted.",
+            "sourceEnglish": "Prospector Stormpike is a master of decryption and deciphering.  If you take the parchment you found to him, then with luck he can make sense of it.  Stormpike is currently studying in the Prospector headquarters in Ironforge.\n\nAnd when you see him tell him you spoke with me - I've been sending him quite a lot of business lately.",
+            "englishSHA256": "bcc2e429d7d4f2abe61c041517e9da0ecad7f8e8b7c88fa86d75379590f556e5",
+            "reviewedMyanmarSHA256": "8a2ff1bbce3b92563d5365dbe7a8eab30ff17a19014c57b2d379a9d8a794faef"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "8a2ff1bbce3b92563d5365dbe7a8eab30ff17a19014c57b2d379a9d8a794faef",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 642,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "Princess"
+        ],
+        "rootScreenRowIndex": 12,
+        "rootScreenRowSHA256": "94add1e4e58dd75a65c429386c9a57ab9f1776ed4c3c39c4e862e097dd4f38cd",
+        "englishSHA256": "f49b651b403da2e3d48dd376d66b5bf990f3a143f7590657bcbdf9c5884700ae",
+        "reviewedMyanmarSHA256": "ab7551ee81914e648c04d4f59f5e1bf888dbf5537b03254f4f81d3a11a2b006f",
+        "termDispositions": [
+          {
+            "term": "Princess",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "The Princess Trapped is narrative title framing, translated မင်းသမီး. No named item/target/rite identity is supplied by this title.",
+            "sourceEnglish": "The Princess Trapped",
+            "englishSHA256": "f49b651b403da2e3d48dd376d66b5bf990f3a143f7590657bcbdf9c5884700ae",
+            "reviewedMyanmarSHA256": "ab7551ee81914e648c04d4f59f5e1bf888dbf5537b03254f4f81d3a11a2b006f"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ab7551ee81914e648c04d4f59f5e1bf888dbf5537b03254f4f81d3a11a2b006f",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 642,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Princess"
+        ],
+        "rootScreenRowIndex": 13,
+        "rootScreenRowSHA256": "1f78f79c32bb97f7949f15813f17aafafe0d465dd67ea3cdbd7f7605a839291b",
+        "englishSHA256": "624f816dc474f0c1d79117a334d36d7beeee57ce21ac2b2709d9fc51870ee62e",
+        "reviewedMyanmarSHA256": "3f3bffce92fa87af831157d13315546ee72997e2a782b9f00e6a1323966a8df8",
+        "termDispositions": [
+          {
+            "term": "Princess",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "A princess of the earth is the speaker's ordinary role description, rendered မြေဓာတ်မင်းသမီး. Named Myzrael is retained and annotated; the role is not a separate proper title.",
+            "sourceEnglish": "My name is Myzrael.  I am a princess of the earth, and my captors, the giants, have trapped me deep beneath the Arathi Highlands.  These crystal shards are the only way I can speak with the surface world.\n\nPlease help me.  Allies of the giants, the Drywhisker Kobolds, have a shard like this one in their Drywhisker Gorge, to the east.  To power the cluster, you must gather Motes of Myzrael from the kobolds and apply them to it.\n\nI beg you, <name>, aid me!",
+            "englishSHA256": "624f816dc474f0c1d79117a334d36d7beeee57ce21ac2b2709d9fc51870ee62e",
+            "reviewedMyanmarSHA256": "3f3bffce92fa87af831157d13315546ee72997e2a782b9f00e6a1323966a8df8"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "3f3bffce92fa87af831157d13315546ee72997e2a782b9f00e6a1323966a8df8",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 673,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Arcane",
+          "arcane"
+        ],
+        "rootScreenRowIndex": 14,
+        "rootScreenRowSHA256": "ec6168e292cd29991baed992257ea65b6709ad955d89de9b9cfd2f58fc6d93a9",
+        "englishSHA256": "65126a6fedc2cc97135cd3a0b0a1523f2eb5be3992b74013f991b852f0fbd8ee",
+        "reviewedMyanmarSHA256": "672ec2ee83f2319ce93ae398d2fc613cb391d7ea53f129d56c1d47d1f042afac",
+        "termDispositions": [
+          {
+            "term": "Arcane",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "An arcane magical relic uses an ordinary adjective for a mysterious relic, rendered လျှို့ဝှက်ဆန်းကြယ်တဲ့ မှော်ရှေးဟောင်းပစ္စည်း; no named Arcane spell/school/item is asserted by source wording.",
+            "sourceEnglish": "There is no doubt in my mind that a powerful warlock resides within the walls of Stromgarde. From time to time, using an arcane magical relic, this warlock has summoned forth terrible demons in large numbers. We must remove the source of his energy.\n\nFind the warlock and kill him. Bring me whatever magical object you find on his person, and I will take steps to destroy it and see that its power is not used to taint this land any longer.",
+            "englishSHA256": "65126a6fedc2cc97135cd3a0b0a1523f2eb5be3992b74013f991b852f0fbd8ee",
+            "reviewedMyanmarSHA256": "672ec2ee83f2319ce93ae398d2fc613cb391d7ea53f129d56c1d47d1f042afac"
+          },
+          {
+            "term": "arcane",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Same ordinary adjective as Arcane; source-backed semantic rendering retained, no forced duplicate English term.",
+            "sourceEnglish": "There is no doubt in my mind that a powerful warlock resides within the walls of Stromgarde. From time to time, using an arcane magical relic, this warlock has summoned forth terrible demons in large numbers. We must remove the source of his energy.\n\nFind the warlock and kill him. Bring me whatever magical object you find on his person, and I will take steps to destroy it and see that its power is not used to taint this land any longer.",
+            "englishSHA256": "65126a6fedc2cc97135cd3a0b0a1523f2eb5be3992b74013f991b852f0fbd8ee",
+            "reviewedMyanmarSHA256": "672ec2ee83f2319ce93ae398d2fc613cb391d7ea53f129d56c1d47d1f042afac"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "672ec2ee83f2319ce93ae398d2fc613cb391d7ea53f129d56c1d47d1f042afac",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 682,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Militia"
+        ],
+        "rootScreenRowIndex": 15,
+        "rootScreenRowSHA256": "79f16cbd98464b1256eca0ab26271ccf9e17974de45c0bbb64cdd0299ec3bb70",
+        "englishSHA256": "3177ef97b1d47c73d126c1157135040d9b48bba887bb146bb4d3b88d3cd92a00",
+        "reviewedMyanmarSHA256": "308e6592bebd1f9fcafb554c4c7c37e11a35845e5e68a1ec4e5e054e57a7d882",
+        "termDispositions": [
+          {
+            "term": "Militia",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Our contingent of militia and killed militiamen are ordinary troop descriptions, rendered ပြည်သူ့စစ်တပ်ဖွဲ့/ပြည်သူ့စစ်တပ်သား. Source does not name the Stromgarde Militia organization in this field; the whole organization name is retained where actually supplied in685.detail.",
+            "sourceEnglish": "The Syndicate in Stromgarde do battle with our contingent of militia there. In order to urge the rabble to fight our more disciplined troops, the Syndicate leaders have placed a bounty on our soldiers, awarding gold for each Stromgarde Badge gathered off killed militiamen.\n\nWe want those badges retrieved - we cannot allow the cutthroats to take trophies from our brave fallen!\n\nEnter the Syndicate-controlled area of Stromgarde and hunt them for our badges.",
+            "englishSHA256": "3177ef97b1d47c73d126c1157135040d9b48bba887bb146bb4d3b88d3cd92a00",
+            "reviewedMyanmarSHA256": "308e6592bebd1f9fcafb554c4c7c37e11a35845e5e68a1ec4e5e054e57a7d882"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "308e6592bebd1f9fcafb554c4c7c37e11a35845e5e68a1ec4e5e054e57a7d882",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      },
+      {
+        "id": 684,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "rootScreenRowIndex": 16,
+        "rootScreenRowSHA256": "51eacfd5e916262b955f17b8a54057266616e0a1c4e11d7ba107472531a11ede",
+        "englishSHA256": "7431de935a89a02aacec54735534a5798b905ba6dd02bd43fb5f10523b1a843f",
+        "reviewedMyanmarSHA256": "9abf237e3029fa8cc7c7519c9a1cf2fb5a038e6fae8d483ddafdcec7ee80fcb8",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "result": "NO_CHANGE_REQUIRED",
+            "disposition": "SOURCE_SUPPORTED_ORDINARY_OR_TITLE_FRAMING",
+            "reason": "Well done is praise rendered တော်တယ်, not a named well.",
+            "sourceEnglish": "You took down Marez Cowl?  Well done, <name>.  Well done indeed!\n\nMarez menaced our Stromgarde defenders, and it is rumored she was an emissary between the Syndicate and some other, darker power.  We are glad to see that she'll no longer ply her powers against us.",
+            "englishSHA256": "7431de935a89a02aacec54735534a5798b905ba6dd02bd43fb5f10523b1a843f",
+            "reviewedMyanmarSHA256": "9abf237e3029fa8cc7c7519c9a1cf2fb5a038e6fae8d483ddafdcec7ee80fcb8"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "9abf237e3029fa8cc7c7519c9a1cf2fb5a038e6fae8d483ddafdcec7ee80fcb8",
+        "finalIndependentReview": "independent-review/northern_routes-correction-review.json"
+      }
+    ],
+    "dustwallow_routes": [
+      {
+        "id": 1218,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Cooking",
+          "cooking"
+        ],
+        "englishSHA256": "15b41c68a453e82a317c0180c349ae907de915d65b7f3191cbe9fcafafbfdeb8",
+        "reviewedMyanmarSHA256": "70874acf2afa702c6ed3930cc64b029c2b01fc2527624bccd09713c70766296b",
+        "termDispositions": [
+          {
+            "term": "Cooking",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Ordinary repeated cooking activity, not profession-menu identity; ဟင်းချက် preserves the activity."
+          },
+          {
+            "term": "cooking",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Ordinary repeated cooking activity, not profession-menu identity; ဟင်းချက် preserves the activity."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "70874acf2afa702c6ed3930cc64b029c2b01fc2527624bccd09713c70766296b",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1206,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Keep",
+          "chicken"
+        ],
+        "englishSHA256": "e9197118225ddc78599ac2e2d6055604a4ece49e7a97487e341ad5c8e8ddb659",
+        "reviewedMyanmarSHA256": "1e774ffab4f969e498a6fdfb71e4061ee363a2b243e087590cb3c3ddf5c79a20",
+        "termDispositions": [
+          {
+            "term": "Keep",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "The verb in keep you company is companionship, retained as မင်းအဖော် ရတာပေါ့; no fortress identity."
+          },
+          {
+            "term": "chicken",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Ordinary food taste, ကြက်သား; neither a named creature target nor item link in this dialogue."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "1e774ffab4f969e498a6fdfb71e4061ee363a2b243e087590cb3c3ddf5c79a20",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1203,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Blacksmith",
+          "Keep"
+        ],
+        "englishSHA256": "2a1872e15421278dcc8ae9ea80be8b562588d62324f3008514622f601c14f8f4",
+        "reviewedMyanmarSHA256": "5f622cddbb97223ba5c01a9d54070a371326c0f2551761ad03e76896606b22c4",
+        "termDispositions": [
+          {
+            "term": "Blacksmith",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "An unspecified craftsperson who may make the sword, rendered ပန်းပဲဆရာ; no named profession-menu identity."
+          },
+          {
+            "term": "Keep",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "The verb in will not keep forever describes spoilage, retained as အထားမခံဘူး; no fortress identity."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "5f622cddbb97223ba5c01a9d54070a371326c0f2551761ad03e76896606b22c4",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1202,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Mission"
+        ],
+        "englishSHA256": "5156fadd4d026063d6610ab06efec534598ebc41d54b1cc5e8bbbe1fa46ac492",
+        "reviewedMyanmarSHA256": "84ab293c9e192c63a4e6c15419d7950483f89d49ca54a766dc2a59b131ef2e1c",
+        "termDispositions": [
+          {
+            "term": "Mission",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Ordinary mission/task of document recovery, ဒီတာဝန်; no named quest/item organization."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "84ab293c9e192c63a4e6c15419d7950483f89d49ca54a766dc2a59b131ef2e1c",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1219,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Hand"
+        ],
+        "englishSHA256": "6aa1e5adcc8cefc1a54cceddcb642e2503897ffed49de77efec657b80609cc0b",
+        "reviewedMyanmarSHA256": "625db084731c53087faeed3fc54eba77c9e75f0ac88251d68a1777f073ab1b21",
+        "termDispositions": [
+          {
+            "term": "Hand",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Severed Orc body part, ဖြတ်ထားတဲ့ လက်, not a named Hand item; linked loose dirt is separately retained."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "625db084731c53087faeed3fc54eba77c9e75f0ac88251d68a1777f073ab1b21",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1219,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "englishSHA256": "8067bdfb61afb08a61177e5c0cbeb281dffd2c8a31470c868826d1c2aab3e602",
+        "reviewedMyanmarSHA256": "558fd747301cffcf4a3d90c00c2237fd28c6fed7f76b5b098ea2b5d05b77e369",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Adverb modifying reading Orcish ability, သိပ်မဖတ်တတ်ပေမယ့်; not an identity."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "558fd747301cffcf4a3d90c00c2237fd28c6fed7f76b5b098ea2b5d05b77e369",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1220,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Barracks"
+        ],
+        "englishSHA256": "d831b9c2fb6d9a4e4da78c7e1d836b1319a645ffb74af055ba027e8e3698f9d7",
+        "reviewedMyanmarSHA256": "29a1626cb868de8f341b6678c677ebfcc41635e6928aa837d93d0c54090a6d27",
+        "termDispositions": [
+          {
+            "term": "Barracks",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Unnamed barracks as a functional structure, စစ်တန်းလျား; named Theramore Isle retained and annotated independently."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "29a1626cb868de8f341b6678c677ebfcc41635e6928aa837d93d0c54090a6d27",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1238,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Hand"
+        ],
+        "englishSHA256": "1d0fe7886e97cf666021826c7b7f57c3de7672f02eb79ca27049173f28583463",
+        "reviewedMyanmarSHA256": "23ecb01260dfff708ca68974d5c50c7d0e62360fb4762a90410b29cef3f4a7a6",
+        "termDispositions": [
+          {
+            "term": "Hand",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Severed Orc body part, ဖြတ်ထားတဲ့ လက်, not a named Hand item; linked loose dirt is separately retained."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "23ecb01260dfff708ca68974d5c50c7d0e62360fb4762a90410b29cef3f4a7a6",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1239,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "englishSHA256": "78aed7349f842e4f883a7ac059eaed40ad7d0d88c100de948ee6123344790d1a",
+        "reviewedMyanmarSHA256": "bf6af1bfa4024cd33f019d836a82ff28f73f8bd8389e9a32b0d5beb1ff0b61f3",
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Idiom at the hands of the Alliance denotes culpability, Alliance ရဲ့ လက်ချက် ဟုတ်မဟုတ်; no named item or faction."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "bf6af1bfa4024cd33f019d836a82ff28f73f8bd8389e9a32b0d5beb1ff0b61f3",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1240,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "englishSHA256": "b5b1b1f03c43f47d954018bf2cf78dc290232f3350f6990e112b85de9066ce5c",
+        "reviewedMyanmarSHA256": "134827b857a64fd12100742ba1dbb44cbda72a8a7a994cf7c14ca429c2ee748e",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Discourse opening Well rendered ကဲ; no named well/location."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "134827b857a64fd12100742ba1dbb44cbda72a8a7a994cf7c14ca429c2ee748e",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1261,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Mission"
+        ],
+        "englishSHA256": "79826305e65f8e185d64f7e9dbcaa166ddb922bad0742e76a22b4750566eb77a",
+        "reviewedMyanmarSHA256": "4854d4baf3ddc17de29d9bb35433bdf1ad12b50be289c8167e962f8ad17b5e4c",
+        "termDispositions": [
+          {
+            "term": "Mission",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Ordinary assigned espionage task, ငါ့တာဝန်; no named identity."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "4854d4baf3ddc17de29d9bb35433bdf1ad12b50be289c8167e962f8ad17b5e4c",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1262,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Hands",
+          "Well"
+        ],
+        "englishSHA256": "2fc7c3f1253c57ed9da64722aa8de346a60700f2bd432657a163713449649e10",
+        "reviewedMyanmarSHA256": "8976bc988c0b9f39478556e10e6c06fd9b8eaae6257e373e3696c9b20f3a41b0",
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Custody idiom in the hands of common soldiers, သာမန်စစ်သားတွေရဲ့ လက်ထဲမှာ; no named Hands identity."
+          },
+          {
+            "term": "Well",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Adverb in well schooled in Alliance politics, နှံ့စပ်တယ်; no named well."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "8976bc988c0b9f39478556e10e6c06fd9b8eaae6257e373e3696c9b20f3a41b0",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1287,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Brutes"
+        ],
+        "englishSHA256": "26a436b39f96c670b898a5f2073e8a5038b59e5b4b0d77c96153d6b45c4b49e5",
+        "reviewedMyanmarSHA256": "21ee27f7744dc9e7f185b1ac5ead912923b43c2e8730ca40acbe9daad530441a",
+        "termDispositions": [
+          {
+            "term": "Brutes",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Insult mindless brutes refers back to annotated ogres, ဉာဏ်မဲ့ လူကြမ်းကောင်တွေ; not an exact creature-name identity."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "21ee27f7744dc9e7f185b1ac5ead912923b43c2e8730ca40acbe9daad530441a",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      },
+      {
+        "id": 1271,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Hands",
+          "Well"
+        ],
+        "englishSHA256": "c4b2055934998508a604ee858a671bdf23c4c36550a8664c7095ca855f8d1e9a",
+        "reviewedMyanmarSHA256": "e3131bcb8453fec587492f4237e1fcbe77fceb08fdda33dde704723e43b4de09",
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Ordinary player body parts in wash your hands, လက်ဆေးလိုက်; no item identity."
+          },
+          {
+            "term": "Well",
+            "disposition": "ordinary source use; semantic Myanmar retained",
+            "reason": "Discourse marker introducing Stern family solidarity; no named well or object."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "e3131bcb8453fec587492f4237e1fcbe77fceb08fdda33dde704723e43b4de09",
+        "finalIndependentReview": "independent-review/dustwallow_routes-correction-review.json"
+      }
+    ],
+    "stranglethorn_routes": [
+      {
+        "id": 616,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Keep"
+        ],
+        "englishSHA256": "d9be93ce21325288a07f10df9d4e5d9edaa12711982ce1e6827d2d92f91085b7",
+        "reviewedMyanmarSHA256": "9fcbba35923bb09f89f893808196b385002fa469431a3f13a9172a423dfed212",
+        "termDispositions": [
+          {
+            "term": "Keep",
+            "disposition": "Verb in keep an ear out, meaning listen for rumors; နားစွင့်ထားဖို့ preserves it. No keep/fortress identity is named.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "9fcbba35923bb09f89f893808196b385002fa469431a3f13a9172a423dfed212",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 616,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Ancient"
+        ],
+        "englishSHA256": "f3102a9e786d7e7bd0468941051b9032e5f6d3edbe0e3d704782d58301d86881",
+        "reviewedMyanmarSHA256": "23c410d66833fec02dfa13b6d9a482b5fc350243498af4d1fa4e09a857feb59b",
+        "termDispositions": [
+          {
+            "term": "Ancient",
+            "disposition": "Ordinary adjective modifying artifacts and relics, translated ရှေးဟောင်း. No creature or entity named Ancient.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "23c410d66833fec02dfa13b6d9a482b5fc350243498af4d1fa4e09a857feb59b",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 601,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Well",
+          "mages",
+          "Mages"
+        ],
+        "englishSHA256": "140e0270af54cb02636c70be10b799c7712315411c549ce5563850afca0d473e",
+        "reviewedMyanmarSHA256": "c52b79fdf09caebfea5a3cd79f5253b9218ce05cc3f57127c36c930854656e68",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "disposition": "Adverb in cannot very well leave, conveyed by ပစ်ထားခဲ့လို့မှ မဖြစ်တာ. No well object/place.",
+            "decision": "No correction required for this screen match"
+          },
+          {
+            "term": "mages",
+            "disposition": "Later plural reference to the same class/occupation already introduced in this field as mage (မေ့ဂျ်); tiresome old mages is naturally rendered မှော်ဆရာအိုတွေ. No separate named group.",
+            "decision": "No correction required for this screen match"
+          },
+          {
+            "term": "Mages",
+            "disposition": "Case-insensitive duplicate of mages; same later shared plural reference after independently annotated mage (မေ့ဂျ်), not a named Mages organization.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "c52b79fdf09caebfea5a3cd79f5253b9218ce05cc3f57127c36c930854656e68",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 602,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Light"
+        ],
+        "englishSHA256": "984c3f05ad8f67d76f8f1ea9da65ee0dd7a94f32162e6e75a37f8c3a273caa03",
+        "reviewedMyanmarSHA256": "8fca2af1546d6d4af7b95ea5cd52f280f1cd05c042580daa8005d7d1343f0da9",
+        "termDispositions": [
+          {
+            "term": "Light",
+            "disposition": "The idiom shed any light on means explain or understand; နားလည်အောင် ဖော်ထုတ် preserves it. No named Light power/spell is asserted.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "8fca2af1546d6d4af7b95ea5cd52f280f1cd05c042580daa8005d7d1343f0da9",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 603,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Ancient"
+        ],
+        "englishSHA256": "159f14f09e48690ef2c6149013aa29c0312abbe79860a166e15e8235acba63c3",
+        "reviewedMyanmarSHA256": "18fd3bdfce3d8ebdfe61dae9082c6a2067a16d9c88d3f25f71434f4669035174",
+        "termDispositions": [
+          {
+            "term": "Ancient",
+            "disposition": "Ordinary age adjective modifying dagger; ရှေးဟောင်းဓားမြှောင် preserves it. No entity named Ancient.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "b2d9454cf2e7b04233d950489c5d5c33841bee1e26778339f90acf023a031459",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 610,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Ran"
+        ],
+        "englishSHA256": "6c8de38492d86ec2d8625b747ddb630de2d9c3a05386ccb87ac17824fe575460",
+        "reviewedMyanmarSHA256": "4e69ec34b70d31dbba09bb32b409e64a66e81182a14c732c38066f3d630a69c7",
+        "termDispositions": [
+          {
+            "term": "Ran",
+            "disposition": "Past-tense verb in ran off, translated ထွက်ပြေးသွားတာ. Not an NPC called Ran.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "4e69ec34b70d31dbba09bb32b409e64a66e81182a14c732c38066f3d630a69c7",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 611,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "englishSHA256": "09e5bfe6046e67d89eae4e1968177bbe3a44d8c5fe4dd4f71f2f52953de61134",
+        "reviewedMyanmarSHA256": "ce100d0561bbff7c4ef876e979f30bb3e4664500f96926ef86dc20afb15194ea",
+        "termDispositions": [
+          {
+            "term": "Well",
+            "disposition": "Discourse interjection before I am no expert, rendered အင်း. No well object/place.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ce100d0561bbff7c4ef876e979f30bb3e4664500f96926ef86dc20afb15194ea",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 611,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Ancient"
+        ],
+        "englishSHA256": "ca15954cb0e524227eb1dc8ef235230b9ce56817977732c483f697a80193a35a",
+        "reviewedMyanmarSHA256": "fc70ba07087308637027928c33c168ae2c2460a4123fb1c60f91e77c0498fc27",
+        "termDispositions": [
+          {
+            "term": "Ancient",
+            "disposition": "Ordinary age adjective describing troll artifacts, translated ရှေးဟောင်း. Not a named Ancient creature.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "fc70ba07087308637027928c33c168ae2c2460a4123fb1c60f91e77c0498fc27",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 584,
+        "field": "title",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "englishSHA256": "6234571262d3a07d3720e3a7bf5a016c197535d135c990fa93096b9df7abe2a7",
+        "reviewedMyanmarSHA256": "99031b316bbfd11583ab56100c5a5a753d7683840bc0b4d14426f413174fff64",
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "disposition": "Common collective in Bloodscalp Clan Heads, rendered မျိုးနွယ်ဝင်တို့; Bloodscalp proper identity receives full English and pronunciation. Heads means physical severed heads, not leaders. No independent proper identity Clan.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "99031b316bbfd11583ab56100c5a5a753d7683840bc0b4d14426f413174fff64",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 585,
+        "field": "complete",
+        "missingMaintainedEnglishMatches": [
+          "Clan",
+          "Well"
+        ],
+        "englishSHA256": "a2e52f159ff587b19052a73340b136c198a9499970f5b8f7401b290436bac1e9",
+        "reviewedMyanmarSHA256": "d802b1ff7e8f8260da35a30fefd07118af3538418a3331a3617a8d0af3811ff8",
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "disposition": "Generic player clan modified by dynamic <race>, rendered <race> မျိုးနွယ်. No named Clan organization; dynamic token remains exact.",
+            "decision": "No correction required for this screen match"
+          },
+          {
+            "term": "Well",
+            "disposition": "Adverb in serve me well, rendered ကောင်းကောင်း အလုပ်အကျွေးပြုလိမ့်မယ်. No well object/place.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "d802b1ff7e8f8260da35a30fefd07118af3538418a3331a3617a8d0af3811ff8",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 629,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Ancient"
+        ],
+        "englishSHA256": "24986a5f521846eb4a2ed0acc74c109d3226174778e2f914b9f1fe28ef93f238",
+        "reviewedMyanmarSHA256": "26c528260ff21597c8b85c44c9e5fb63f46b41b0a08b14ee18cdfe59b63c56e8",
+        "termDispositions": [
+          {
+            "term": "Ancient",
+            "disposition": "Ordinary age adjective in ancient tale, rendered ရှေးပုံပြင်. Gri'lek remains independently annotated; no entity Ancient.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "26c528260ff21597c8b85c44c9e5fb63f46b41b0a08b14ee18cdfe59b63c56e8",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      },
+      {
+        "id": 95748,
+        "field": "detail",
+        "missingMaintainedEnglishMatches": [
+          "Ancient"
+        ],
+        "englishSHA256": "c8f86734f0b59b20db78177c9988dd5848ab58c0ad11c87837bc0f4444e1ac70",
+        "reviewedMyanmarSHA256": "ecf9afd2806c77c207d37572be9e4b97d202f2ff052923120946c6e5c62d87b5",
+        "termDispositions": [
+          {
+            "term": "Ancient",
+            "disposition": "Ordinary age adjective in ancient troll ruin, rendered ရှေးဟောင်း troll မြို့ပျက်. No entity named Ancient.",
+            "decision": "No correction required for this screen match"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ecf9afd2806c77c207d37572be9e4b97d202f2ff052923120946c6e5c62d87b5",
+        "finalIndependentReview": "independent-review/stranglethorn_routes-correction-review.json"
+      }
+    ]
+  },
+  "requiredCandidateChanges": [
+    {
+      "id": 523,
+      "field": "title",
+      "englishSHA256": "b9d0ef0f481050e178a92df2dd6aa05ec5ce3961a350e11e02b82aef58c1b6d7",
+      "authorMyanmarSHA256": "9dd06b55366a9dc4f5b9a1593277f92f851f84814097cb00a04c55032f7ce715",
+      "finalMyanmarSHA256": "4eddfb84e350295f08d514e46818917fa3998f0357266fcc047a4c71cc525aed"
+    },
+    {
+      "id": 523,
+      "field": "detail",
+      "englishSHA256": "f7be2c197f28d395945409d375cd239127fc7b364e14528b203c35b336f27a98",
+      "authorMyanmarSHA256": "77f94f60f29bde5aca7e97b0b70ddca103ff8c486acc1b2db7b565c01d7ae37a",
+      "finalMyanmarSHA256": "8a9f3ae19436752d9788fad814798bc406bd15618dfbfb00f562cef19dc3b994"
+    },
+    {
+      "id": 523,
+      "field": "objective",
+      "englishSHA256": "022bbdf5b48d587d9a2c52051dd0069eb39c6cdd2c3ef576fa4ce17019218ec0",
+      "authorMyanmarSHA256": "1f00ddad8e534108828f28facbde2ddcb3b055b1a02805bd73ce988effc55df8",
+      "finalMyanmarSHA256": "e448a559f188cbbe5d8b278462ef07738b6e078f73409efddfe5c98d13e4428e"
+    },
+    {
+      "id": 523,
+      "field": "progress",
+      "englishSHA256": "54332e7a5e594a86923583f0990b3a7c732e0acdebecee4fda29b40e4abada88",
+      "authorMyanmarSHA256": "6310c7e3fd50b10aa373f8ce7c44fa2b1fecb13aec0be45726dd3ca8b6d6fddf",
+      "finalMyanmarSHA256": "87ae8496525a6f433ef5561f10725569b7539dad236d464988a8270053c0be51"
+    },
+    {
+      "id": 1240,
+      "field": "title",
+      "englishSHA256": "512052aaa7972e57aae33a41567c1d4ce9e851814bd00dadee49d036dce29e27",
+      "authorMyanmarSHA256": "e352208f40600b7dae393250403c30e042899ad7e45d08e48215bfa746bcc484",
+      "finalMyanmarSHA256": "fca6af1f25d0a7abd8cab40b13eb8c9140ab6897e806cac0eea9b4c715ef3846"
+    },
+    {
+      "id": 1240,
+      "field": "detail",
+      "englishSHA256": "ca5414ba8df8dbefb924769ba9ad57812d7b2e6d93982e1df5fb473954b7880a",
+      "authorMyanmarSHA256": "8d14d9fd8df8c998203a32b836dca31b13f2a8413f7a60089827b0db380d4311",
+      "finalMyanmarSHA256": "497042794f6ee7328f1df855d6efe3b7f886a07d51bf59841a4fe2ee0ee8b2d0"
+    },
+    {
+      "id": 578,
+      "field": "detail",
+      "englishSHA256": "13264faef8024aaaf4b9a10c78a49a2756de5c40e2a73fbab4e953826cb23884",
+      "authorMyanmarSHA256": "f90886a3eabb6c72ae6bcbbc25c7960e3e30ee55684dbef9ef14b9c06bc7ba10",
+      "finalMyanmarSHA256": "22cc20638c433643f6175e1a40c165e4500d0130bc7784e440310c71b4b2c4c7"
+    },
+    {
+      "id": 602,
+      "field": "objective",
+      "englishSHA256": "729dee57b5d44c84b43c05c1640f2faacd69befb9189162d4e4fa3644f16227d",
+      "authorMyanmarSHA256": "730259e35f7ae4b01e3c6a12f5acd68afdaf7b922bf76cb68483f85f7395e75f",
+      "finalMyanmarSHA256": "327e906164e310b9cde241293e8f6043a6cfdc09e1a9e4570dc0ae65cd83d8f4"
+    },
+    {
+      "id": 603,
+      "field": "detail",
+      "englishSHA256": "159f14f09e48690ef2c6149013aa29c0312abbe79860a166e15e8235acba63c3",
+      "authorMyanmarSHA256": "18fd3bdfce3d8ebdfe61dae9082c6a2067a16d9c88d3f25f71434f4669035174",
+      "finalMyanmarSHA256": "b2d9454cf2e7b04233d950489c5d5c33841bee1e26778339f90acf023a031459"
+    },
+    {
+      "id": 596,
+      "field": "objective",
+      "englishSHA256": "b5a3f18e3d4442a43ac2cb69dec6851c9eb3d298bf7a84d408510f5a71821fe5",
+      "authorMyanmarSHA256": "3ec097d9c60f99b2f4ab5c025d4e0664e067d68d922385b8901b5f7686bec8ff",
+      "finalMyanmarSHA256": "a267ac65e22cfbe36acad5a670952f1569cffeea173e877b57cee44632e3b66d"
+    },
+    {
+      "id": 629,
+      "field": "objective",
+      "englishSHA256": "851a9488867155e3edcb9dbf6a3e02545ee4e3dae6894ed34df72d2f8acf62af",
+      "authorMyanmarSHA256": "5f8b15838bd4f62e4be14bf5eab0eddb743ec1d5a1927769a0f1a328b924041d",
+      "finalMyanmarSHA256": "d6d9a6f337d0dcae34547bd3bea0177e40a3686c62ceb3193840cf34e2c50c94"
+    },
+    {
+      "id": 95770,
+      "field": "detail",
+      "englishSHA256": "b693c9b504a8bf8a461877f87746cdf32753cbbe4d66a8b083a4c31dcea4ccfe",
+      "authorMyanmarSHA256": "d164a7c1c089a6e862c8dbd38fd2bbab950b01e93b44d92fff7f0d7ff79199e6",
+      "finalMyanmarSHA256": "0944c2cd4feb6b5a36822c641eb404c29168631c607b6e5b3a5bb15b085d9a23"
+    },
+    {
+      "id": 95770,
+      "field": "complete",
+      "englishSHA256": "5f979fcb52c7261723bceb8d89c80b4af27a9215c6f001b6dda9aabc73c02dd8",
+      "authorMyanmarSHA256": "627debcbe15d6bc4dd817c5511f42895409bb7a4dc70bf6e999f7b5219539a52",
+      "finalMyanmarSHA256": "09886a5bfee14896286887374641dfb92df1a1b27497457a6604e43da39969c6"
+    }
+  ],
+  "claim": "Source-aware independent dispositions; sound generic, shortened and anaphoric wording retained."
+}
