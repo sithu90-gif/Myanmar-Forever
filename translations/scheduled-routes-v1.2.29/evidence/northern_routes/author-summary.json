@@ -1,0 +1,97 @@
+{
+  "partition": "northern_routes",
+  "questIDs": [
+    678,
+    679,
+    680,
+    690,
+    691,
+    693,
+    694,
+    695,
+    696,
+    697,
+    701,
+    702,
+    847,
+    92519,
+    97539
+  ],
+  "questCount": 15,
+  "slotCount": 75,
+  "availableEnglishFields": 72,
+  "enabledMyanmarFields": 72,
+  "unavailableFields": [
+    [
+      690,
+      "progress"
+    ],
+    [
+      695,
+      "progress"
+    ],
+    [
+      847,
+      "progress"
+    ]
+  ],
+  "formalHolds": 0,
+  "genuineDeepLFieldCount": 72,
+  "routes": [
+    "Alliance Malin/Trelane Arathi tower/enchantment outbound and return",
+    "Horde Arathi Call to Arms and RealThreat connectedparallelbranch",
+    "Horde Guile of theRaptor followup701/702/847 from675",
+    "Horde Hammerfall medicalward97539/92519"
+  ],
+  "preservedInheritedHolds": "All95 inherited holds and511progress conflict remain root-owned unchanged; no existingrecords modified.",
+  "corrections": [
+    "GenuineMT raptor=>bird corrected to sourcecreatureidentity",
+    "MT Wand title/progress and enchantment errors corrected",
+    "MT maulers/magi,bodily/spirit conditional and quantities corrected",
+    "MT husbandpreviouslydefeatedOrKalar relationship/divination retained",
+    "MT doctor guards=>glances,worms=>spiders,ward=>protection errors corrected",
+    "Separate reread847conviction agent clarified,97539generalmedicalsupplies notfood corrected",
+    "Wholeitem4533identity retained;phoneticcompoundcores reconciled includingSealedLetter/Azure/Pouch;newPhylactery phonetic proposal corrected"
+  ],
+  "sourceCaveats": [
+    "691primaryProgress lacks journalstage presentinsecondary/UA;notinvented",
+    "UA Both labels obsolete for695696697678;currentAlliance/Horde respected",
+    "sixty690693694 networktimeouts are not Englishabsence",
+    "Currentprimary supplies97539/92519 progresscompletion absentonsecondary"
+  ],
+  "independentAssistedReview": "pending different fresh reviewer",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationReview": "pending native review",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.1.4",
+    "commit": "bbc2f57fa04215a2c852b2e74c7428011e6cb6d5",
+    "checkedAt": "2026-12-04T07:17:40.036446+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.1.4",
+    "publishedAtUTC": "2026-11-29T03:12:33Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.1.4/UA_Forever-1.1.4.zip",
+    "assetSHA256": "dd6ebe3d655b1e10d942a3db32746cab19cc414192176799c20d35b140ee500f",
+    "catalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2"
+  },
+  "metadataPins": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "actualScopedVerification": "PASS: exactsharedverify_workers.py executedvia runpy withscope northern_routes; only unexpected sharedreportwrite guarded; ownreceipt emitted.",
+  "pronunciationTermCount": 79,
+  "newPronunciationProposalCount": 54,
+  "allFieldHashAliases": "Current canonical English/Myanmar/edited/finalEdited hashes in audit match finaleditedfile; rawDeepL outputs unchanged.",
+  "semanticChecks": {
+    "positiveContracts": 26,
+    "identityContracts": 15,
+    "meaningfulNegativeControls": 20,
+    "result": "PASS"
+  }
+}

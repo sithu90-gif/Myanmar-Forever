@@ -1,0 +1,158 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T07:36:28.026684+00:00",
+  "positiveContracts": 18,
+  "meaningfulNegativeControls": [
+    {
+      "name": "manufacture-negation",
+      "id": 1319,
+      "field": "complete",
+      "replacementFrom": "ငါ့လက်ရာလည်း လုံးဝ မဟုတ်ဘူး",
+      "replacementTo": "ငါ့လက်ရာလည်း သေချာတယ်",
+      "caught": [
+        [
+          1319,
+          "complete",
+          "actions"
+        ]
+      ]
+    },
+    {
+      "name": "track-direction",
+      "id": 1284,
+      "field": "detail",
+      "replacementFrom": "ကနေ ခွာရာတန်းတွေ ထွက်ခွာသွားတယ်",
+      "replacementTo": "ဆီကို ခွာရာတန်းတွေ ဝင်လာတယ်",
+      "caught": [
+        [
+          1284,
+          "detail",
+          "actions"
+        ]
+      ]
+    },
+    {
+      "name": "conditional-referral",
+      "id": 1282,
+      "field": "detail",
+      "replacementFrom": "တကယ် မေးမှဖြစ်မယ်ဆိုရင်",
+      "replacementTo": "မဖြစ်မနေ",
+      "caught": [
+        [
+          1282,
+          "detail",
+          "actions"
+        ]
+      ]
+    },
+    {
+      "name": "uncertainty",
+      "id": 1320,
+      "field": "detail",
+      "replacementFrom": "ခန့်မှန်းမိတယ်",
+      "replacementTo": "သေချာသိတယ်",
+      "caught": [
+        [
+          1320,
+          "detail",
+          "actions"
+        ]
+      ]
+    },
+    {
+      "name": "insignia-colors",
+      "id": 1252,
+      "field": "detail",
+      "replacementFrom": "အဖြူရောင်ကြွေရည်အောက်ခံ",
+      "replacementTo": "အနက်ရောင်ကြွေရည်အောက်ခံ",
+      "caught": [
+        [
+          1252,
+          "detail",
+          "actions"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-count",
+      "id": 1322,
+      "field": "objective",
+      "replacementFrom": "6 ခု",
+      "replacementTo": "5 ခု",
+      "caught": [
+        [
+          1322,
+          "objective",
+          "numeric"
+        ]
+      ]
+    },
+    {
+      "name": "wrong-target",
+      "id": 1322,
+      "field": "objective",
+      "replacementFrom": "Acidic Venom Sacs",
+      "replacementTo": "Reethe's Badge",
+      "caught": [
+        [
+          1322,
+          "objective",
+          "numeric"
+        ],
+        [
+          1322,
+          "objective",
+          "identity"
+        ]
+      ]
+    },
+    {
+      "name": "southeast-vs-southwest",
+      "id": 1269,
+      "field": "complete",
+      "replacementFrom": "အရှေ့တောင်ဘက်",
+      "replacementTo": "အနောက်တောင်ဘက်",
+      "caught": [
+        [
+          1269,
+          "complete",
+          "direction"
+        ]
+      ]
+    },
+    {
+      "name": "escort-order",
+      "id": 1273,
+      "field": "objective",
+      "replacementFrom": "Ogron (အော့ဂရွန်) နဲ့အတူ Reethe (ရီးသ်) ကို သွားတွေ့ပြီး စကားပြောပါ။ ပြီးမှ",
+      "replacementTo": "Krog (ခရော့ဂ်) ဆီ အရင်ပြန်ပါ။ ပြီးမှ",
+      "caught": [
+        [
+          1273,
+          "objective",
+          "order"
+        ],
+        [
+          1273,
+          "objective",
+          "identity"
+        ]
+      ]
+    },
+    {
+      "name": "spy-accusation-certainty",
+      "id": 1269,
+      "field": "complete",
+      "replacementFrom": "သံသယရှိနေကြတယ်",
+      "replacementTo": "သေချာသိနေကြတယ်",
+      "caught": [
+        [
+          1269,
+          "complete",
+          "actions"
+        ]
+      ]
+    }
+  ],
+  "scope": "Unicode before font encoding; supplementary to separate source-aware EN/MY reading, not native/live proof"
+}

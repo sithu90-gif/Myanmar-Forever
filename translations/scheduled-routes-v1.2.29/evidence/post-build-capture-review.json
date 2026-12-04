@@ -1,0 +1,35 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T08:02:26.877714+00:00",
+  "catalogVersion": "1.2.29",
+  "capturedStates": 452,
+  "capturedQuestIDs": 213,
+  "statusCounts": {
+    "translated": 450,
+    "quest_not_in_catalog": 1,
+    "state_absent_or_held": 1
+  },
+  "remainingSavedGaps": [
+    {
+      "id": 540,
+      "state": "detail",
+      "status": "quest_not_in_catalog",
+      "canonicalTitle": null
+    },
+    {
+      "id": 470,
+      "state": "complete",
+      "status": "state_absent_or_held",
+      "canonicalTitle": "Digging Through the Ooze"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sha256": "30152096d8367b5f045a1778cb551316804c2c5b0299fc9611961fd9b188cf33",
+      "savedAtUTC": "2026-12-04T07:32:54.917575+00:00"
+    }
+  ],
+  "method": "Private restricted Lua read and title/state classification against composed catalog. Only canonical static titles, IDs, state names, presence status and hashes exported; no raw account/character/substituted dialogue.",
+  "currentLivePlaytest": "not performed",
+  "nativeMyanmarProofreading": "pending"
+}

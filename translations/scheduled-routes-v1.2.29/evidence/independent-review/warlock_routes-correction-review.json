@@ -1,0 +1,1074 @@
+{
+  "result": "PASS",
+  "partition": "warlock_routes",
+  "checkedAtUTC": "2026-12-04T07:57:04.633072+00:00",
+  "questIDs": 20,
+  "fieldSlots": 100,
+  "enabledFields": 88,
+  "unavailableFields": 12,
+  "newFormalHolds": 0,
+  "resolvedTextIssues": 1,
+  "resolvedDocumentaryIssues": 9,
+  "unresolvedIssues": [],
+  "reviewedInitialReportSHA256": "6633cd7732aeadf4d3453ea0b87a25276710ad8b6e319935b381dcd4cfa7895c",
+  "candidateDirectory": "root-reviewed/warlock_routes",
+  "candidateHashesBefore": {
+    "accepted-corrections.json": "bf69a11f2d12b56a19624c018a56a40752a0d0e46ec2dc3584e7fcca3e889d8f",
+    "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "edited.json": "5f61ac6a73e86d69697f9b9890d8dfac5e93f61754672cb642cebbdeb5bb5416",
+    "pronunciations.json": "7eaeb123a8d48f0cf71cc56b51133d18f206e3739d281741b250f162548d5d9b",
+    "review-audit.json": "35b6a80ad51058656aac8950f84ccf19df33be62ebe22888a8ee42f3a0378cfd"
+  },
+  "candidateHashesAfter": {
+    "accepted-corrections.json": "bf69a11f2d12b56a19624c018a56a40752a0d0e46ec2dc3584e7fcca3e889d8f",
+    "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "edited.json": "5f61ac6a73e86d69697f9b9890d8dfac5e93f61754672cb642cebbdeb5bb5416",
+    "pronunciations.json": "7eaeb123a8d48f0cf71cc56b51133d18f206e3739d281741b250f162548d5d9b",
+    "review-audit.json": "35b6a80ad51058656aac8950f84ccf19df33be62ebe22888a8ee42f3a0378cfd"
+  },
+  "candidateFilesUnchangedDuringReview": true,
+  "authorOriginalFrozenBefore": {
+    "result": "PASS",
+    "files": 77,
+    "manifestSHA256": "67002f94bcc858e94683a131f0b6e234c133d05c9f90f64c2833d5c2794b8a4e"
+  },
+  "authorOriginalFrozenAfter": {
+    "result": "PASS",
+    "files": 77,
+    "manifestSHA256": "67002f94bcc858e94683a131f0b6e234c133d05c9f90f64c2833d5c2794b8a4e"
+  },
+  "authorFilesUnchanged": true,
+  "correctedFields": [
+    {
+      "id": 4783,
+      "field": "progress",
+      "priorMyanmarSHA256": "73c085400b9a929bd02f8d61a53e003b8f9d8889b35206db92d38f4845df2619",
+      "correctedMyanmarSHA256": "11bdd5337cbce9136dad8dcd536437a40ef7acdb0d4e543ad4ebe29a4bbaaaab",
+      "englishSHA256": "0904b68dc94503c71e49f78e47bcaf67540f1d83ba291bd62e69599d75e217de"
+    }
+  ],
+  "fieldChecks": [
+    {
+      "id": 1796,
+      "field": "title",
+      "englishSHA256": "2b7bd200b846882b739eae3e4ad63f216b869e364eb14f4af3412cff41a33330",
+      "priorMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "candidateMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1796,
+      "field": "detail",
+      "englishSHA256": "0d4fa2fd816ff0361b206bb5a77379a9d4e3dcdef2a64eced76a4c099f272dfd",
+      "priorMyanmarSHA256": "487a83022559030a0a5a49aca3e02a231fe4fd0193ba6c73a79426c54a607ec4",
+      "candidateMyanmarSHA256": "487a83022559030a0a5a49aca3e02a231fe4fd0193ba6c73a79426c54a607ec4",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1796,
+      "field": "objective",
+      "englishSHA256": "e4d9a12dca962dd45aa85c63f7ca1c1432233e7a8aab44b07364d65c5ac996f2",
+      "priorMyanmarSHA256": "cac32a1b003097f764a6f81d8f4e797cb635324710c0e2cc1c2c6ed20ccbac8f",
+      "candidateMyanmarSHA256": "cac32a1b003097f764a6f81d8f4e797cb635324710c0e2cc1c2c6ed20ccbac8f",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1796,
+      "field": "progress",
+      "englishSHA256": "4f6f0257f91b26442a88ad8f3ffca2a363e5182d282a64a8584b931e90bd096f",
+      "priorMyanmarSHA256": "58cfc7590c7d1b2d1b544cdd2fac84e9443b7fb6a2e8901c9c7ad8d51ca5207e",
+      "candidateMyanmarSHA256": "58cfc7590c7d1b2d1b544cdd2fac84e9443b7fb6a2e8901c9c7ad8d51ca5207e",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1796,
+      "field": "complete",
+      "englishSHA256": "816f2c6fb6f6c847e4c2b21659ee4d252933126c613fae1d479f7626da619d5e",
+      "priorMyanmarSHA256": "2185fe1c7780a3a39826bc034eca36a45633e445f554a012fb19dae9e333790f",
+      "candidateMyanmarSHA256": "2185fe1c7780a3a39826bc034eca36a45633e445f554a012fb19dae9e333790f",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4736,
+      "field": "title",
+      "englishSHA256": "52ed7cd09d2c7d2aef8a37e662c304d802c547ee525582ef7e0516df49c41561",
+      "priorMyanmarSHA256": "f25f5e4f2a9872855ab8c44ec51bd669eafc22177945689e86cad57d3ccce576",
+      "candidateMyanmarSHA256": "f25f5e4f2a9872855ab8c44ec51bd669eafc22177945689e86cad57d3ccce576",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4736,
+      "field": "detail",
+      "englishSHA256": "dd3168999ade64d8ab74590c175460c175d592bcbb9c7af37d48637d883f67f4",
+      "priorMyanmarSHA256": "f4ef9c2f7599719c1ed167a01d34c3d06a18ecff7727fe7cb3cfaed12368822d",
+      "candidateMyanmarSHA256": "f4ef9c2f7599719c1ed167a01d34c3d06a18ecff7727fe7cb3cfaed12368822d",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4736,
+      "field": "objective",
+      "englishSHA256": "fff14227202ee20e49d731e1d7faf6b8c4114c6ee7dd3950f5ab401fc09c8fa2",
+      "priorMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "candidateMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4736,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4736,
+      "field": "complete",
+      "englishSHA256": "ab0c986b8496bfab42d504d9e4bf7da0e7af4faa38b69f6b9decc8891ddb8484",
+      "priorMyanmarSHA256": "0a2b3406edcdd35912bbd98c6c078f03c2466e85e5cafc25ba3816e89e4082c7",
+      "candidateMyanmarSHA256": "0a2b3406edcdd35912bbd98c6c078f03c2466e85e5cafc25ba3816e89e4082c7",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4737,
+      "field": "title",
+      "englishSHA256": "52ed7cd09d2c7d2aef8a37e662c304d802c547ee525582ef7e0516df49c41561",
+      "priorMyanmarSHA256": "f25f5e4f2a9872855ab8c44ec51bd669eafc22177945689e86cad57d3ccce576",
+      "candidateMyanmarSHA256": "f25f5e4f2a9872855ab8c44ec51bd669eafc22177945689e86cad57d3ccce576",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4737,
+      "field": "detail",
+      "englishSHA256": "29c26c91f1147c9dbe2f49761f0bfb157d72d86e4e63933b0fb9c4730c8392b2",
+      "priorMyanmarSHA256": "4de87825c2e5f8f9231e72dfaf3230cebb34397c2b6b4b1bde94bedea96a7bde",
+      "candidateMyanmarSHA256": "4de87825c2e5f8f9231e72dfaf3230cebb34397c2b6b4b1bde94bedea96a7bde",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4737,
+      "field": "objective",
+      "englishSHA256": "fff14227202ee20e49d731e1d7faf6b8c4114c6ee7dd3950f5ab401fc09c8fa2",
+      "priorMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "candidateMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4737,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4737,
+      "field": "complete",
+      "englishSHA256": "f36bffe63052c8f087cdff40571f156fbc6cfb6e1b7526b77c0e250d6cc67025",
+      "priorMyanmarSHA256": "7eb808e2ab22215baf5c9b2149ccf536a2ab4860f87e48ea95729376b42acfb2",
+      "candidateMyanmarSHA256": "7eb808e2ab22215baf5c9b2149ccf536a2ab4860f87e48ea95729376b42acfb2",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4738,
+      "field": "title",
+      "englishSHA256": "52ed7cd09d2c7d2aef8a37e662c304d802c547ee525582ef7e0516df49c41561",
+      "priorMyanmarSHA256": "f25f5e4f2a9872855ab8c44ec51bd669eafc22177945689e86cad57d3ccce576",
+      "candidateMyanmarSHA256": "f25f5e4f2a9872855ab8c44ec51bd669eafc22177945689e86cad57d3ccce576",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4738,
+      "field": "detail",
+      "englishSHA256": "7a7bdfe719d6797ea50f92cf9797aaf17b1b66f50de87f71bf74e38d95e1da77",
+      "priorMyanmarSHA256": "fbe1c0a5205e370286bf275cb76ce9c31c2f68fca7ae58820af462c2839e9b91",
+      "candidateMyanmarSHA256": "fbe1c0a5205e370286bf275cb76ce9c31c2f68fca7ae58820af462c2839e9b91",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4738,
+      "field": "objective",
+      "englishSHA256": "2e5aad4478918c1205a0dc059776e45861cd810f9be71b119b48e17a707f6765",
+      "priorMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "candidateMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4738,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4738,
+      "field": "complete",
+      "englishSHA256": "c2ce81fbfc0de5a2be4d665f721489c809660ba7a67685299cbbec27773be830",
+      "priorMyanmarSHA256": "5d2c1f06d8cdeb359cc702e9494d77e6e25bbc6dffdc69ab674ceab779de48d0",
+      "candidateMyanmarSHA256": "5d2c1f06d8cdeb359cc702e9494d77e6e25bbc6dffdc69ab674ceab779de48d0",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4739,
+      "field": "title",
+      "englishSHA256": "52ed7cd09d2c7d2aef8a37e662c304d802c547ee525582ef7e0516df49c41561",
+      "priorMyanmarSHA256": "f25f5e4f2a9872855ab8c44ec51bd669eafc22177945689e86cad57d3ccce576",
+      "candidateMyanmarSHA256": "f25f5e4f2a9872855ab8c44ec51bd669eafc22177945689e86cad57d3ccce576",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4739,
+      "field": "detail",
+      "englishSHA256": "e73896c15526a8da891dd2c99ad6cffb9f6780a430fecba0f6f960a624268677",
+      "priorMyanmarSHA256": "46c8046a29f38ee41941e25e636a3d6beb62a79c6db3ea3f82d369a19a7f0e44",
+      "candidateMyanmarSHA256": "46c8046a29f38ee41941e25e636a3d6beb62a79c6db3ea3f82d369a19a7f0e44",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4739,
+      "field": "objective",
+      "englishSHA256": "fff14227202ee20e49d731e1d7faf6b8c4114c6ee7dd3950f5ab401fc09c8fa2",
+      "priorMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "candidateMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4739,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4739,
+      "field": "complete",
+      "englishSHA256": "c82fd3424405a1d6fe7780e506e739d7e6b3d75f9dbf2299e749339e1a1ebc3f",
+      "priorMyanmarSHA256": "a9fc38057fd04338c18b6b25a12f053330b02e911a20bb5846ef143cdf22ebba",
+      "candidateMyanmarSHA256": "a9fc38057fd04338c18b6b25a12f053330b02e911a20bb5846ef143cdf22ebba",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4781,
+      "field": "title",
+      "englishSHA256": "2b7bd200b846882b739eae3e4ad63f216b869e364eb14f4af3412cff41a33330",
+      "priorMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "candidateMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4781,
+      "field": "detail",
+      "englishSHA256": "5aba28d5599dca374d6173b3563fd7145225bfc42473ca2c7ffb85d9c66f1f7c",
+      "priorMyanmarSHA256": "e272c70229ecb389ce5d16273dc1628593906de66cf3c5d4d87621b38707c1f8",
+      "candidateMyanmarSHA256": "e272c70229ecb389ce5d16273dc1628593906de66cf3c5d4d87621b38707c1f8",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4781,
+      "field": "objective",
+      "englishSHA256": "312d3aad3a2404d76ad570280752ad8645a3f18c59cd402c7190421b4ec81200",
+      "priorMyanmarSHA256": "5f334bb724c17a1481fb6dc3432c3f9f9df1dc54f64b424997c051ba04613a32",
+      "candidateMyanmarSHA256": "5f334bb724c17a1481fb6dc3432c3f9f9df1dc54f64b424997c051ba04613a32",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4781,
+      "field": "progress",
+      "englishSHA256": "f1540193854f338f88a46d288e1e8fff81ad3f7b4e88eff90909ca836278b0ae",
+      "priorMyanmarSHA256": "43ba9784046112d34a89a9df04c1e8984ce2afcb2985e1659a3e8632dbada0f5",
+      "candidateMyanmarSHA256": "43ba9784046112d34a89a9df04c1e8984ce2afcb2985e1659a3e8632dbada0f5",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4781,
+      "field": "complete",
+      "englishSHA256": "47cf820efa2dc68f57f20c066f412f38197c0a8871dfe1d5efe221a4222522c9",
+      "priorMyanmarSHA256": "c430e282999801828d06f124d48cf143d9e36ff9ad951d47d11068d2870f7cb6",
+      "candidateMyanmarSHA256": "c430e282999801828d06f124d48cf143d9e36ff9ad951d47d11068d2870f7cb6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4782,
+      "field": "title",
+      "englishSHA256": "2b7bd200b846882b739eae3e4ad63f216b869e364eb14f4af3412cff41a33330",
+      "priorMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "candidateMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4782,
+      "field": "detail",
+      "englishSHA256": "6df3302db38563050e2b4e3a02bbc95bd3afe06f36fcd8bd54bba4865cf2e755",
+      "priorMyanmarSHA256": "b57dc21974e93b313a4edeb323ae24616630784b7dc8886c714be67dc31e3bf6",
+      "candidateMyanmarSHA256": "b57dc21974e93b313a4edeb323ae24616630784b7dc8886c714be67dc31e3bf6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4782,
+      "field": "objective",
+      "englishSHA256": "5ea8ca889523e41f8366cd8088f76ee79f2f5379cb9c250bef6f552a1ba307fd",
+      "priorMyanmarSHA256": "4de3bd0d861c3df7ae9a10624611d9a9ea8b571340be077c2636e4d53e02a709",
+      "candidateMyanmarSHA256": "4de3bd0d861c3df7ae9a10624611d9a9ea8b571340be077c2636e4d53e02a709",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4782,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4782,
+      "field": "complete",
+      "englishSHA256": "0e48176a1ef8f71c3c878f300bc44012b98055f8c7d9eeb174fa58b5178962d1",
+      "priorMyanmarSHA256": "ed46d73b299ba1dc9a4bc2005582359f67e6647312f9fe12c48a03412713b351",
+      "candidateMyanmarSHA256": "ed46d73b299ba1dc9a4bc2005582359f67e6647312f9fe12c48a03412713b351",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4783,
+      "field": "title",
+      "englishSHA256": "2b7bd200b846882b739eae3e4ad63f216b869e364eb14f4af3412cff41a33330",
+      "priorMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "candidateMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4783,
+      "field": "detail",
+      "englishSHA256": "f37a6fadffeef00ecfc23dbf9784164e5e73c38a78694a954a05e23d038a6947",
+      "priorMyanmarSHA256": "b4c72dfb0cdf721f2feac31cf5086e2bb711ca34549be8e7b46dbadca62fb318",
+      "candidateMyanmarSHA256": "b4c72dfb0cdf721f2feac31cf5086e2bb711ca34549be8e7b46dbadca62fb318",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4783,
+      "field": "objective",
+      "englishSHA256": "da26498280d6834719855b7a118d40f1e0aaffcde00543b8690c12a51cf12e92",
+      "priorMyanmarSHA256": "4f726c8840c1f73c4a723df0129743897aa54b455a09181d47a17416b48607b7",
+      "candidateMyanmarSHA256": "4f726c8840c1f73c4a723df0129743897aa54b455a09181d47a17416b48607b7",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4783,
+      "field": "progress",
+      "englishSHA256": "0904b68dc94503c71e49f78e47bcaf67540f1d83ba291bd62e69599d75e217de",
+      "priorMyanmarSHA256": "73c085400b9a929bd02f8d61a53e003b8f9d8889b35206db92d38f4845df2619",
+      "candidateMyanmarSHA256": "11bdd5337cbce9136dad8dcd536437a40ef7acdb0d4e543ad4ebe29a4bbaaaab",
+      "state": "corrected-as-proposed"
+    },
+    {
+      "id": 4783,
+      "field": "complete",
+      "englishSHA256": "2b924af1e908e325bdda6c500034e16cbcfe1c796ee808fd05997146d66631cd",
+      "priorMyanmarSHA256": "558f26101ea50ab46d2877deaa56c83068ae3466618c3f3821cbc97e3e9ba899",
+      "candidateMyanmarSHA256": "558f26101ea50ab46d2877deaa56c83068ae3466618c3f3821cbc97e3e9ba899",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4784,
+      "field": "title",
+      "englishSHA256": "2b7bd200b846882b739eae3e4ad63f216b869e364eb14f4af3412cff41a33330",
+      "priorMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "candidateMyanmarSHA256": "0314ea0856ac547ace5d948b1212ca0dc8f57e5e1f2af4d5ef258a1c76dad84d",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4784,
+      "field": "detail",
+      "englishSHA256": "108189f8927c370e8950b683f530aa4e03eaa57a7348d6f16e7b8f0b9ed05b63",
+      "priorMyanmarSHA256": "bc8de7647aef5a07a7cf006d1ed92934e978b01ff0ee764e4021f7174d669325",
+      "candidateMyanmarSHA256": "bc8de7647aef5a07a7cf006d1ed92934e978b01ff0ee764e4021f7174d669325",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4784,
+      "field": "objective",
+      "englishSHA256": "ab620b7e3b3ce7e6787d702731d46d0733b743f9c7aac55ecf2129a81cc63ac6",
+      "priorMyanmarSHA256": "4686e047f9858df142f2fe770df521706b9981448c932abfc116e98685705116",
+      "candidateMyanmarSHA256": "4686e047f9858df142f2fe770df521706b9981448c932abfc116e98685705116",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4784,
+      "field": "progress",
+      "englishSHA256": "5ca53e645bb652e790029d24039baa373f59cdb5b6f5ebf4944e8af502c2ffc2",
+      "priorMyanmarSHA256": "a8b665ef85750a5d429bdb7b35b8d457b96911284f5ffccd51e16eebce9e74c2",
+      "candidateMyanmarSHA256": "a8b665ef85750a5d429bdb7b35b8d457b96911284f5ffccd51e16eebce9e74c2",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4784,
+      "field": "complete",
+      "englishSHA256": "50116e14c06c277dc5938e4fe78f46b6145876bd3ad48b2a6a3d8b714cbb84f6",
+      "priorMyanmarSHA256": "2d909b925ccd6da9c914ce4f15d53a04be813c7d30fa39adc440f1b3c502cf07",
+      "candidateMyanmarSHA256": "2d909b925ccd6da9c914ce4f15d53a04be813c7d30fa39adc440f1b3c502cf07",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4785,
+      "field": "title",
+      "englishSHA256": "8e709a65f7f5f67ae925a92dea9ddd66a1c4101560cf3024b712bbb0b7b40c7b",
+      "priorMyanmarSHA256": "76af1fce6caabf33ec111b39b4abfc3fbc09b5b98935a2791a5b83ab4018a665",
+      "candidateMyanmarSHA256": "76af1fce6caabf33ec111b39b4abfc3fbc09b5b98935a2791a5b83ab4018a665",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4785,
+      "field": "detail",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4785,
+      "field": "objective",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4785,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4785,
+      "field": "complete",
+      "englishSHA256": "f94bf23b640208d1bfc053306ecc8b7c65d4954a938c1027a5c7f227b52a2ac9",
+      "priorMyanmarSHA256": "c8d21c4f01311f2ac1bf721c8a100878583a3211d68962138c7ac2f0365cdc5f",
+      "candidateMyanmarSHA256": "c8d21c4f01311f2ac1bf721c8a100878583a3211d68962138c7ac2f0365cdc5f",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4786,
+      "field": "title",
+      "englishSHA256": "c82c9eb1cf891d2b6a5d90c98bcfcc37d04e1e4ea4710cb111d5b7bcbe5de9bc",
+      "priorMyanmarSHA256": "146cb134122a2cd3897ba0bef22dc07978ce8b80cb5419fe4c3f2904fb05f857",
+      "candidateMyanmarSHA256": "146cb134122a2cd3897ba0bef22dc07978ce8b80cb5419fe4c3f2904fb05f857",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4786,
+      "field": "detail",
+      "englishSHA256": "3dfe8a3753a6d2d3cf0f25d0ef81f2db439cd79d1794836ee5bbc06ecad1af97",
+      "priorMyanmarSHA256": "d5b6f978cbfaf5e4cafa292828a5d3dea69a2950d12e046dbbc800a0681453e4",
+      "candidateMyanmarSHA256": "d5b6f978cbfaf5e4cafa292828a5d3dea69a2950d12e046dbbc800a0681453e4",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4786,
+      "field": "objective",
+      "englishSHA256": "02647c4d5257ab601a1197d631d8ddd35d33101a0cb40dc56757eb1f46abd16e",
+      "priorMyanmarSHA256": "7646e10eb298b0ea58f90aa5484b313a88abbdc841334158bf2472ea098caec2",
+      "candidateMyanmarSHA256": "7646e10eb298b0ea58f90aa5484b313a88abbdc841334158bf2472ea098caec2",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4786,
+      "field": "progress",
+      "englishSHA256": "4c57a5f0f0e174fd5f919e9752311cbc693e89f070a62887063805f639f2e501",
+      "priorMyanmarSHA256": "d4d3d5c0563f4aba960980a32bc8a3802f2bbe097c95fb716418bb2b8823ffe9",
+      "candidateMyanmarSHA256": "d4d3d5c0563f4aba960980a32bc8a3802f2bbe097c95fb716418bb2b8823ffe9",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4786,
+      "field": "complete",
+      "englishSHA256": "bbc9cd3ea27b42a38f4e0cfa1865f7acec0adb0c185704a174ad02670503bf30",
+      "priorMyanmarSHA256": "5d39dbc2f1c42c6b4da03217ebea3f9e2ea4088961331fee35f2647bf9791bb8",
+      "candidateMyanmarSHA256": "5d39dbc2f1c42c6b4da03217ebea3f9e2ea4088961331fee35f2647bf9791bb8",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1799,
+      "field": "title",
+      "englishSHA256": "d1b310fe20139d0dd69cc96dc48d4f5858d8e104111c746c125df754ac4b628a",
+      "priorMyanmarSHA256": "71fb170c55c125815a52e29aa3653c326192ce9fef979a7376170ef05bf20a72",
+      "candidateMyanmarSHA256": "71fb170c55c125815a52e29aa3653c326192ce9fef979a7376170ef05bf20a72",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1799,
+      "field": "detail",
+      "englishSHA256": "1e36bdde9aa45eee858db7def8e701c5bfc2cd09d7ee981f409153059cf01087",
+      "priorMyanmarSHA256": "78b42a3349d84448b05fef2f119e02ad8314014f464fe9a5585f6ba8d51fe29f",
+      "candidateMyanmarSHA256": "78b42a3349d84448b05fef2f119e02ad8314014f464fe9a5585f6ba8d51fe29f",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1799,
+      "field": "objective",
+      "englishSHA256": "5c45c5a22b98197952e70297205600bd5557e23d7582bee4fa1a39d9199f9cde",
+      "priorMyanmarSHA256": "59a76122ffe2fb67158cacdd73db138edf025871215fc7995cfb91b0d18f6b2a",
+      "candidateMyanmarSHA256": "59a76122ffe2fb67158cacdd73db138edf025871215fc7995cfb91b0d18f6b2a",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1799,
+      "field": "progress",
+      "englishSHA256": "15a649ec6f845ebfbfe8d72ae2f794d4c651ce24853b511ecefbfc9c194b6fa0",
+      "priorMyanmarSHA256": "ab0dc3aba611c3b1d05954ae0513ee90401bf8c431547cf2e89727a60e958c7a",
+      "candidateMyanmarSHA256": "ab0dc3aba611c3b1d05954ae0513ee90401bf8c431547cf2e89727a60e958c7a",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 1799,
+      "field": "complete",
+      "englishSHA256": "2f0283074903a2c52bdfa5f6ec8a53b1d1683c07578b83ae64612bf65005e35a",
+      "priorMyanmarSHA256": "e52e3ed88ea75395ac811309449bccbdf12227b5613d284517eb1a4c8e42b256",
+      "candidateMyanmarSHA256": "e52e3ed88ea75395ac811309449bccbdf12227b5613d284517eb1a4c8e42b256",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4961,
+      "field": "title",
+      "englishSHA256": "9abaee083d848fe722d74c36a308cc3e391f3b5dcd387989ae9c8f3ff190d161",
+      "priorMyanmarSHA256": "2b1c5099c1da41353f51e70dff97493863d9c08ef11d878febb228474d7b81a8",
+      "candidateMyanmarSHA256": "2b1c5099c1da41353f51e70dff97493863d9c08ef11d878febb228474d7b81a8",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4961,
+      "field": "detail",
+      "englishSHA256": "346ef751fc7e648003a337e45841ef602c7834667559aefd90ec3bd41965097e",
+      "priorMyanmarSHA256": "371d786aca9a34245723274eac7c740e2526e2159502a9fbb29a713298f1664a",
+      "candidateMyanmarSHA256": "371d786aca9a34245723274eac7c740e2526e2159502a9fbb29a713298f1664a",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4961,
+      "field": "objective",
+      "englishSHA256": "fd98fafa6e55e21c95d88b3fae80d44179eacfb296900ac282cf9b8f4789237b",
+      "priorMyanmarSHA256": "ba157de1ec193a0af08d712711be6df1d70e3239a49f7059bb9167a134a88b30",
+      "candidateMyanmarSHA256": "ba157de1ec193a0af08d712711be6df1d70e3239a49f7059bb9167a134a88b30",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4961,
+      "field": "progress",
+      "englishSHA256": "b307fc9f9e32a5c90ef38ca027f1097f9340d35bfca58395f55ddf522a171b65",
+      "priorMyanmarSHA256": "bee3ad755defa21e72e4042e4b62c64b4c09955b9c5c931ade4a0ed7dadd6102",
+      "candidateMyanmarSHA256": "bee3ad755defa21e72e4042e4b62c64b4c09955b9c5c931ade4a0ed7dadd6102",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4961,
+      "field": "complete",
+      "englishSHA256": "7287921221ae98f845b0a46b94ae3d3c7fa459e33924871248de68567d9faa32",
+      "priorMyanmarSHA256": "522570b6f477cf5015828dbea5aa5ce85ac82f54d8992579189cce9649e547ed",
+      "candidateMyanmarSHA256": "522570b6f477cf5015828dbea5aa5ce85ac82f54d8992579189cce9649e547ed",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4962,
+      "field": "title",
+      "englishSHA256": "47528b05285705311281cc00b0cdffd28b716b76e4fb301472dbea26444541ad",
+      "priorMyanmarSHA256": "355931f3978957e1c40ab798cf2dad84e3f4fb0981866bf6a528f265df1b46a0",
+      "candidateMyanmarSHA256": "355931f3978957e1c40ab798cf2dad84e3f4fb0981866bf6a528f265df1b46a0",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4962,
+      "field": "detail",
+      "englishSHA256": "bc047a3343bd1826bbe67765bd235e3c7106bb8a881570bdd1c62a37b8c084c8",
+      "priorMyanmarSHA256": "c4a0fc4241ec53a55a2116d7ce165034a10403c2dbbbff972368d82ab670f62c",
+      "candidateMyanmarSHA256": "c4a0fc4241ec53a55a2116d7ce165034a10403c2dbbbff972368d82ab670f62c",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4962,
+      "field": "objective",
+      "englishSHA256": "6a884cc3399423d9737dcb390e003b8c2302dd909b5d191a0d30690b4a9cc38a",
+      "priorMyanmarSHA256": "633d77994d9e285adfa1fff9dc96186535fe8356b447d38217f80ab21c65b1a4",
+      "candidateMyanmarSHA256": "633d77994d9e285adfa1fff9dc96186535fe8356b447d38217f80ab21c65b1a4",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4962,
+      "field": "progress",
+      "englishSHA256": "798894017f626346213a34728fa0e2cb1571ef819c245bcee270ebc52916f257",
+      "priorMyanmarSHA256": "3f5c27f62a6add76963d8f4663f6d768456a2f8644886542356d1b2c6613074d",
+      "candidateMyanmarSHA256": "3f5c27f62a6add76963d8f4663f6d768456a2f8644886542356d1b2c6613074d",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4962,
+      "field": "complete",
+      "englishSHA256": "63de9069b0e4d91bf79f38215e893f74e5d9bb06cc23e2db53bcbaaf4fdebfc2",
+      "priorMyanmarSHA256": "f22e747d9df8f7420e35e8b8a16a827a6078b343236da34c5487860b48115b16",
+      "candidateMyanmarSHA256": "f22e747d9df8f7420e35e8b8a16a827a6078b343236da34c5487860b48115b16",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4963,
+      "field": "title",
+      "englishSHA256": "731eefad9d61196692eff080599f42feea7863a6bbb6342178d1882c2bf9829d",
+      "priorMyanmarSHA256": "0a6a211ee7fe79ff70cf06713d5a8e4640cb1ddb56838a1d5083a0db0a56fb59",
+      "candidateMyanmarSHA256": "0a6a211ee7fe79ff70cf06713d5a8e4640cb1ddb56838a1d5083a0db0a56fb59",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4963,
+      "field": "detail",
+      "englishSHA256": "f068f56370bf26249f055394b898f23b3355db7f78cb9a22d708c486cb1d1940",
+      "priorMyanmarSHA256": "1ac35a11872d69f8dc29d9d8782e5d940b4e3454880ba717e98a15e6edc7c44a",
+      "candidateMyanmarSHA256": "1ac35a11872d69f8dc29d9d8782e5d940b4e3454880ba717e98a15e6edc7c44a",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4963,
+      "field": "objective",
+      "englishSHA256": "db38984cdee207c98be4f57fc33d50bee91d5ac6d4c707e06efe374f7106b07d",
+      "priorMyanmarSHA256": "d67c67bb7728c9a2b503f2801f86c484fa6d22ac1310b7e6f67f2412110b2889",
+      "candidateMyanmarSHA256": "d67c67bb7728c9a2b503f2801f86c484fa6d22ac1310b7e6f67f2412110b2889",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4963,
+      "field": "progress",
+      "englishSHA256": "798894017f626346213a34728fa0e2cb1571ef819c245bcee270ebc52916f257",
+      "priorMyanmarSHA256": "3f5c27f62a6add76963d8f4663f6d768456a2f8644886542356d1b2c6613074d",
+      "candidateMyanmarSHA256": "3f5c27f62a6add76963d8f4663f6d768456a2f8644886542356d1b2c6613074d",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4963,
+      "field": "complete",
+      "englishSHA256": "d2a09d9837a41a50eb2749bdf70fe253d89ee575b6717cca64eb880944826854",
+      "priorMyanmarSHA256": "5b8b993668b2f4438ff155b3a1fb57632f44da416d76e6457c9596daf5ed3c31",
+      "candidateMyanmarSHA256": "5b8b993668b2f4438ff155b3a1fb57632f44da416d76e6457c9596daf5ed3c31",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4965,
+      "field": "title",
+      "englishSHA256": "0e39926685aeb5ac078a419fbad5bc0b54d1bd54abc3912b11b9afe2f0d7b262",
+      "priorMyanmarSHA256": "2ce4ce9ec341f7e96162f8ae4de3c2f96e5acdc147644bf92ca36a4d71844eee",
+      "candidateMyanmarSHA256": "2ce4ce9ec341f7e96162f8ae4de3c2f96e5acdc147644bf92ca36a4d71844eee",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4965,
+      "field": "detail",
+      "englishSHA256": "a083ea713c3eb0b9ac3f35158d25fb76bc49ca2770d058eed431e47ef6f2c9d2",
+      "priorMyanmarSHA256": "5af0cff537193c76bf00aef79f7c0be33bf9c7882634e6d8008fe6a8cd42f552",
+      "candidateMyanmarSHA256": "5af0cff537193c76bf00aef79f7c0be33bf9c7882634e6d8008fe6a8cd42f552",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4965,
+      "field": "objective",
+      "englishSHA256": "fff14227202ee20e49d731e1d7faf6b8c4114c6ee7dd3950f5ab401fc09c8fa2",
+      "priorMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "candidateMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4965,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4965,
+      "field": "complete",
+      "englishSHA256": "3cb42265d23681df518fcd2fe338cde69effeba4a8e45a533347b48a8cd883d2",
+      "priorMyanmarSHA256": "118f475cbcb3558df89a2e648a68496bd21a4fa4ea3e12037907f2901ce3bba2",
+      "candidateMyanmarSHA256": "118f475cbcb3558df89a2e648a68496bd21a4fa4ea3e12037907f2901ce3bba2",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4967,
+      "field": "title",
+      "englishSHA256": "0e39926685aeb5ac078a419fbad5bc0b54d1bd54abc3912b11b9afe2f0d7b262",
+      "priorMyanmarSHA256": "2ce4ce9ec341f7e96162f8ae4de3c2f96e5acdc147644bf92ca36a4d71844eee",
+      "candidateMyanmarSHA256": "2ce4ce9ec341f7e96162f8ae4de3c2f96e5acdc147644bf92ca36a4d71844eee",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4967,
+      "field": "detail",
+      "englishSHA256": "221d6dc0d879036571b33ff94d862375155ad05b86eb8f210d52987faf7a2ceb",
+      "priorMyanmarSHA256": "f70503b969ab6b0945a2eb13e528f6cc238e2f26124490e4b619f1f665e02ab0",
+      "candidateMyanmarSHA256": "f70503b969ab6b0945a2eb13e528f6cc238e2f26124490e4b619f1f665e02ab0",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4967,
+      "field": "objective",
+      "englishSHA256": "fff14227202ee20e49d731e1d7faf6b8c4114c6ee7dd3950f5ab401fc09c8fa2",
+      "priorMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "candidateMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4967,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4967,
+      "field": "complete",
+      "englishSHA256": "3cb42265d23681df518fcd2fe338cde69effeba4a8e45a533347b48a8cd883d2",
+      "priorMyanmarSHA256": "118f475cbcb3558df89a2e648a68496bd21a4fa4ea3e12037907f2901ce3bba2",
+      "candidateMyanmarSHA256": "118f475cbcb3558df89a2e648a68496bd21a4fa4ea3e12037907f2901ce3bba2",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4968,
+      "field": "title",
+      "englishSHA256": "0e39926685aeb5ac078a419fbad5bc0b54d1bd54abc3912b11b9afe2f0d7b262",
+      "priorMyanmarSHA256": "2ce4ce9ec341f7e96162f8ae4de3c2f96e5acdc147644bf92ca36a4d71844eee",
+      "candidateMyanmarSHA256": "2ce4ce9ec341f7e96162f8ae4de3c2f96e5acdc147644bf92ca36a4d71844eee",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4968,
+      "field": "detail",
+      "englishSHA256": "8ee2974875c11e370486724cf7a4dd2366cd5cd4012c0d56ee8bd80e29614863",
+      "priorMyanmarSHA256": "0fb9f9a927c6950e34976046e8a8f3f3404eb25bdbd9b1d13279f7f92957b5e3",
+      "candidateMyanmarSHA256": "0fb9f9a927c6950e34976046e8a8f3f3404eb25bdbd9b1d13279f7f92957b5e3",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4968,
+      "field": "objective",
+      "englishSHA256": "fff14227202ee20e49d731e1d7faf6b8c4114c6ee7dd3950f5ab401fc09c8fa2",
+      "priorMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "candidateMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4968,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4968,
+      "field": "complete",
+      "englishSHA256": "3cb42265d23681df518fcd2fe338cde69effeba4a8e45a533347b48a8cd883d2",
+      "priorMyanmarSHA256": "118f475cbcb3558df89a2e648a68496bd21a4fa4ea3e12037907f2901ce3bba2",
+      "candidateMyanmarSHA256": "118f475cbcb3558df89a2e648a68496bd21a4fa4ea3e12037907f2901ce3bba2",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4969,
+      "field": "title",
+      "englishSHA256": "0e39926685aeb5ac078a419fbad5bc0b54d1bd54abc3912b11b9afe2f0d7b262",
+      "priorMyanmarSHA256": "2ce4ce9ec341f7e96162f8ae4de3c2f96e5acdc147644bf92ca36a4d71844eee",
+      "candidateMyanmarSHA256": "2ce4ce9ec341f7e96162f8ae4de3c2f96e5acdc147644bf92ca36a4d71844eee",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4969,
+      "field": "detail",
+      "englishSHA256": "f5a33e03d396fced8b88f045dba81203b29a4bcf8af529da1281cf6e3005f68f",
+      "priorMyanmarSHA256": "a06fc43d118ff428d8f16b52c29a74105afb297f7a6518b45796336a52f45656",
+      "candidateMyanmarSHA256": "a06fc43d118ff428d8f16b52c29a74105afb297f7a6518b45796336a52f45656",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4969,
+      "field": "objective",
+      "englishSHA256": "fff14227202ee20e49d731e1d7faf6b8c4114c6ee7dd3950f5ab401fc09c8fa2",
+      "priorMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "candidateMyanmarSHA256": "5e3975a319f7d8f47a6edc15a095f53502049de61a0f134e23bd3a2402fe35a6",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4969,
+      "field": "progress",
+      "englishSHA256": null,
+      "priorMyanmarSHA256": null,
+      "candidateMyanmarSHA256": null,
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4969,
+      "field": "complete",
+      "englishSHA256": "5fc013a163f2c3db6ff67586efbe5a61fba35e789840690c2500046c7e7be67a",
+      "priorMyanmarSHA256": "118f475cbcb3558df89a2e648a68496bd21a4fa4ea3e12037907f2901ce3bba2",
+      "candidateMyanmarSHA256": "118f475cbcb3558df89a2e648a68496bd21a4fa4ea3e12037907f2901ce3bba2",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4976,
+      "field": "title",
+      "englishSHA256": "8f5416a31854e9daefbff52d4c8b499705b267fdd57199665301d4455b2ef934",
+      "priorMyanmarSHA256": "3f8203aa6fe7af001aa1f8d3f741163980c7d03e0066d4f4fc70523213fba341",
+      "candidateMyanmarSHA256": "3f8203aa6fe7af001aa1f8d3f741163980c7d03e0066d4f4fc70523213fba341",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4976,
+      "field": "detail",
+      "englishSHA256": "c7f087dc18f5fc8f5b71f2d16c7585f85f7f53642686087eaf5ec44e5207b8c9",
+      "priorMyanmarSHA256": "e09bd6a6bcd53f74fdbe2418c6d20d37ff52be8312acf6e0d3ad04d6e228b858",
+      "candidateMyanmarSHA256": "e09bd6a6bcd53f74fdbe2418c6d20d37ff52be8312acf6e0d3ad04d6e228b858",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4976,
+      "field": "objective",
+      "englishSHA256": "f26a3f64cd8f640869a055dd62e1ed3c07356e21f83a275044ca286701fa3ba9",
+      "priorMyanmarSHA256": "415b8d714a7b2b4a9a999e36c94428f2ef6baa3428812a59dbe6f01791a40509",
+      "candidateMyanmarSHA256": "415b8d714a7b2b4a9a999e36c94428f2ef6baa3428812a59dbe6f01791a40509",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4976,
+      "field": "progress",
+      "englishSHA256": "851311397c8f2e134cc055cbb9d478f7df88c1ae357b16bcf6afc18da664e3a6",
+      "priorMyanmarSHA256": "6df094ac2756abbfbf1c722f72d40dd154f8fdee20592a8290481165cc3ab601",
+      "candidateMyanmarSHA256": "6df094ac2756abbfbf1c722f72d40dd154f8fdee20592a8290481165cc3ab601",
+      "state": "byte-identical-to-reviewed-author"
+    },
+    {
+      "id": 4976,
+      "field": "complete",
+      "englishSHA256": "3230a9470151aa2ed6b272b67611f982a51bcc58434f5d5e2f16d589f3d63e53",
+      "priorMyanmarSHA256": "77e112e1ae66b08620daf4d4cd64ba47014e85addb2a90e785fa03efeed801e2",
+      "candidateMyanmarSHA256": "77e112e1ae66b08620daf4d4cd64ba47014e85addb2a90e785fa03efeed801e2",
+      "state": "byte-identical-to-reviewed-author"
+    }
+  ],
+  "conservation": {
+    "expectedNewTextFields": 1,
+    "otherSlotsByteIdentical": 99,
+    "all12UnavailableNullsPreserved": true,
+    "all20IDsetsAnd100FieldKeysPreserved": true,
+    "annotationExceptionsUnchanged": true,
+    "pronunciationDeltaOnlyApprovedGiants": true,
+    "allCanonicalAuditAliasesMatchCandidate": true,
+    "historicalAuthorHashesExplicitAndPreserved": true
+  },
+  "documentaryEvidence": {
+    "originalFile": "warlock_routes/maintained-identity-screen.json",
+    "originalSHA256": "f3ec4df87d6a8df0c0adf4f5bc57df69ce458b18207f06a8ee4b2c2fa1243f9f",
+    "derivedFile": "reviewed-evidence/warlock_routes/maintained-identity-screen.json",
+    "derivedSHA256Before": "083ae3a9cbb30bc2e068070eb720915dd0fc8139b66f59070aa566e354d5f56f",
+    "derivedSHA256After": "083ae3a9cbb30bc2e068070eb720915dd0fc8139b66f59070aa566e354d5f56f",
+    "exactNineLeavesChanged": true,
+    "changes": [
+      {
+        "jsonPath": [
+          "fields",
+          26,
+          "candidates",
+          4,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "f67603ee31a67c63be940c249a636ca38320f5c0bf785377d37618dab4b1d70a",
+        "result": "RESOLVED"
+      },
+      {
+        "jsonPath": [
+          "fields",
+          64,
+          "candidates",
+          2,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "30dfee4db906e5d5ee2121a62b65811961c66dc75ed9d1d4640553851172e694",
+        "result": "RESOLVED"
+      },
+      {
+        "jsonPath": [
+          "fields",
+          66,
+          "candidates",
+          5,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "2c8c816474c89cfe0cbd622de2b07cc873b0161db1d2901dc77a3b2b55090c20",
+        "result": "RESOLVED"
+      },
+      {
+        "jsonPath": [
+          "fields",
+          69,
+          "candidates",
+          3,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "30dfee4db906e5d5ee2121a62b65811961c66dc75ed9d1d4640553851172e694",
+        "result": "RESOLVED"
+      },
+      {
+        "jsonPath": [
+          "fields",
+          71,
+          "candidates",
+          5,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "89920c5b98bd97baca55857b85ee9fbdc18797bf662e1331bf30bb4d97872668",
+        "result": "RESOLVED"
+      },
+      {
+        "jsonPath": [
+          "fields",
+          71,
+          "candidates",
+          6,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "f99ce72723d3a7b4222152ea9c35b574c195c7458088e1dfec893de123802678",
+        "result": "RESOLVED"
+      },
+      {
+        "jsonPath": [
+          "fields",
+          74,
+          "candidates",
+          3,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "30dfee4db906e5d5ee2121a62b65811961c66dc75ed9d1d4640553851172e694",
+        "result": "RESOLVED"
+      },
+      {
+        "jsonPath": [
+          "fields",
+          96,
+          "candidates",
+          2,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "30dfee4db906e5d5ee2121a62b65811961c66dc75ed9d1d4640553851172e694",
+        "result": "RESOLVED"
+      },
+      {
+        "jsonPath": [
+          "fields",
+          99,
+          "candidates",
+          2,
+          "disposition"
+        ],
+        "oldValueSHA256": "1cb4a48bd617e611e7c0bd02f93d2686a40a248cfeae59ca4f5dc52d2c1d811c",
+        "newValueSHA256": "30dfee4db906e5d5ee2121a62b65811961c66dc75ed9d1d4640553851172e694",
+        "result": "RESOLVED"
+      }
+    ]
+  },
+  "source": {
+    "englishSourcesSHA256": "18b0565c2c29ce10e871f164a8d7e3fc51936f2bdfd06b232555e5fd83a1b1d6",
+    "4783PrimaryHTMLSHA256": "80ed709a02a440520f1a0c21f01f0f269ba6a5759828bcb879db47a8e36f37d2",
+    "4783ProgressEnglishSHA256": "0904b68dc94503c71e49f78e47bcaf67540f1d83ba291bd62e69599d75e217de",
+    "4783ProgressPriorMyanmarSHA256": "73c085400b9a929bd02f8d61a53e003b8f9d8889b35206db92d38f4845df2619",
+    "4783ProgressCandidateMyanmarSHA256": "11bdd5337cbce9136dad8dcd536437a40ef7acdb0d4e543ad4ebe29a4bbaaaab",
+    "allPrimaryReparsed": 20,
+    "originalRawSourceProvenanceReverified": true
+  },
+  "sourceAndMyanmarReread": "Entire affected English/Myanmar4783.progress actually reread: five creature/lore groups, hazardous land conditional, speaker admonition, strength/cunning/patience, two paragraphs and name marker intact. Only explicit giants identity restored. Original remaining99slots conserved exactly against the completed100slot review.",
+  "phoneticReview": {
+    "term": "giants",
+    "wholePhonetic": "ဂျိုင်ယန့်စ်",
+    "maintainedSourceTerm": "sea giants",
+    "maintainedSourcePhonetic": "စီး ဂျိုင်ယန့်စ်",
+    "derivation": "Only sea modifier စီး removed; whole maintained giants plural core retained. No extra adjective, species or sound added.",
+    "newPronunciationApproval": "pending native review"
+  },
+  "actualChecks": {
+    "linguisticLint": "PASS",
+    "buildReleaseValidateFields": "PASS all20quests/100slots",
+    "canonicalSourceAndMyanmarHashes": "PASS all100slots",
+    "paragraphsAndMarkers": "PASS",
+    "originalSemanticPositiveContracts": 58,
+    "originalMeaningfulNegativeControlsReplayed": 71,
+    "supplementalCreatureListIdentityPositive": "PASS English/source-bound whole identities and meaning conditions",
+    "supplementalMeaningfulNegativeControls": [
+      {
+        "name": "giants identity reduced to generic huge creatures",
+        "result": "REJECTED",
+        "oldFragment": "giants (ဂျိုင်ယန့်စ်) တွေ",
+        "badFragment": "ဧရာမအကောင်ကြီးတွေ"
+      },
+      {
+        "name": "wrong creature kind replaces giants",
+        "result": "REJECTED",
+        "oldFragment": "giants (ဂျိုင်ယန့်စ်)",
+        "badFragment": "ogres (အိုးဂါစ်)"
+      },
+      {
+        "name": "sea modifier incorrectly included in standalone phonetic",
+        "result": "REJECTED",
+        "oldFragment": "giants (ဂျိုင်ယန့်စ်)",
+        "badFragment": "giants (စီး ဂျိုင်ယန့်စ်)"
+      },
+      {
+        "name": "another creature identity lost",
+        "result": "REJECTED",
+        "oldFragment": "centaur (ဆန်တော)",
+        "badFragment": "ဧရာမအကောင်ကြီး"
+      },
+      {
+        "name": "warning conditional reversed",
+        "result": "REJECTED",
+        "oldFragment": "သတိမထားရင်",
+        "badFragment": "သတိထားရင်"
+      },
+      {
+        "name": "patience test omitted",
+        "result": "REJECTED",
+        "oldFragment": "ခွန်အားနဲ့ ပရိယာယ်ကိုတင်မကဘဲ စိတ်ရှည်မှုကိုလည်း",
+        "badFragment": "ခွန်အားနဲ့ ပရိယာယ်ကိုပဲ"
+      }
+    ],
+    "rootRawVerifierScriptSHA256": "3cb16de3025249682136fdaff46a71a99d40478684cdd973870444692874edc5",
+    "rootRawVerifierSoleChange": "Only final write redirected; all validation logic retained. Original88genuineDeepL mappings checked, correction separately bound through accepted-corrections exact old/new/source hashes.",
+    "rootRawVerifierReceipt": "warlock_routes-review-correction-raw.json",
+    "rootRawVerifierReceiptSHA256": "3948cae7f344adfda410b35f80453c54c622a294c09785eea3031aa719ff5728"
+  },
+  "rootBroadScreenSHA256": "1a48e575c47c0a5511811fa1fb56bbc947d330e405abe71a560923e4a4a4e620",
+  "rootBroadScreenDispositions": "All33rows/40terms remain valid with unchanged bound fields; affected4783.progress was a manual supplemental identity finding outside those root rows.",
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.1.4",
+    "commit": "bbc2f57fa04215a2c852b2e74c7428011e6cb6d5",
+    "checkedAt": "2026-12-04T07:17:40.036446+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.1.4",
+    "publishedAtUTC": "2026-11-29T03:12:33Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.1.4/UA_Forever-1.1.4.zip",
+    "assetSHA256": "dd6ebe3d655b1e10d942a3db32746cab19cc414192176799c20d35b140ee500f",
+    "catalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2"
+  },
+  "scopePreserved": {
+    "inheritedHolds": 95,
+    "511ProgressHold": "unchanged",
+    "honorificCapability": "1274 only",
+    "98517Fill": "outside partition"
+  },
+  "pending": {
+    "nativeMyanmarProofreading": "pending",
+    "newPronunciationApproval": "pending",
+    "currentLiveForeverVerification": "not tested",
+    "controllerHardwareVerification": "not tested"
+  }
+}

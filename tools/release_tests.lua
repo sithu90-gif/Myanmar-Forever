@@ -2090,3 +2090,56 @@ if A.quests[538] and A.quests[92489] and A.quests[1361] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:4December source targets,distinct faction/chain steps,unavailable states and preserved Diplomat scope.')
 end
+
+-- 4December afternoon: exact new-ID state and source-identity regressions.
+if A.quests[690] and A.quests[1253] and A.quests[1796] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({678,679,680,690,691,693,694,695,696,697,701,702,847,92519,97539,1251,1252,1253,1268,1269,1273,1276,1282,1284,1302,1319,1320,1321,1322,1323,1796,4736,4737,4738,4739,4781,4782,4783,4784,4785,4786,1799,4961,4962,4963,4965,4967,4968,4969,4976}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'4December quest identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'4December exactID/state routing:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'4December exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','4December null state fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown(),'4December wrongtitle accepted:'..id)
+    assert(MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','4December wrongtitle fallback:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:4DecemberAfternoon50 records,150 exact dialogue states and50 wrong-title controls.')
+end
+if A.quests[690] and A.quests[1253] and A.quests[1796] then
+  for _,c in ipairs({{690,"objective",{"Skuerto","Refuge Pointe","Arathi Highlands"}},{691,"objective",{"Witherbark Tusks","Witherbark Medicine Pouches","Shadow Hunter Knife","Apprentice Kryten","Refuge Pointe"}},{693,"objective",{"Trelane's Wand of Invocation","Skuerto","Refuge Pointe"}},{694,"objective",{"Azure Agate","Apprentice Kryten","Refuge Pointe"}},{695,"objective",{"Skuerto"}},{696,"objective",{"Trelane's Phylactery","Trelane's Orb","Trelane's Ember Agate","Skuerto","Refuge Pointe"}},{697,"objective",{"Sealed Letter to Archmage Malin","Archmage Malin","Mage Quarter","Stormwind"}},{678,"objective",{"Boulderfist Brutes","Boulderfist Magi","Drum Fel","Hammerfall"}},{679,"detail",{"Stromgarde","Boulderfist lords"}},{680,"objective",{"Or'Kalar","Or'Kalar's Head","Korin Fel","Hammerfall"}},{701,"objective",{"Raptor Hearts","Highland Fleshstalkers","Tor'gan"}},{702,"objective",{"Tor'gan's Orb","Gor'mul"}},{847,"objective",{"Tor'gan"}},{97539,"objective",{"Surgical Spidersilk","Doctor Gregory Victor","Hammerfall","Arathi Highlands"}},{92519,"objective",{"Packaged Tonics","Jorell","Go'shek Farm","Doctor Gregory Victor","Hammerfall"}},{1251,"objective",{"Blackened Iron Shield","Brackenwall Village","Krog"}},{1252,"objective",{"Reethe's Badge","Theramore","Captain Garran Vimes"}},{1253,"objective",{"Blackened Iron Shield","Theramore","Captain Garran Vimes"}},{1268,"objective",{"Shady Rest Inn","Brackenwall Village","Krog"}},{1269,"objective",{"Reethe's Badge","Brackenwall Village","Krog"}},{1273,"objective",{"Ogron","Reethe","Brackenwall Village","Krog"}},{1276,"objective",{"Blackened Iron Shield","Thunder Bluff","Mosarn"}},{1282,"objective",{"Theramore","Captain Garran Vimes"}},{1284,"objective",{"Shady Rest Inn","Theramore","Captain Garran Vimes"}},{1302,"objective",{"Theramore","Clerk Lendry"}},{1319,"objective",{"Blackened Iron Shield","Theramore","Caz Twosprocket"}},{1320,"objective",{"Theramore","Captain Garran Vimes"}},{1321,"objective",{"Blackened Iron Shield","Brackenwall Village","Do'gol"}},{1322,"objective",{"Brackenwall Village","Do'gol","Acidic Venom Sacs"}},{1323,"objective",{"Brackenwall Village","Krog"}},{1796,"objective",{"Barrens","Menara Voidrender","Robes of the Arcana"}},{4736,"objective",{"Barrens","Menara Voidrender"}},{4737,"objective",{"Barrens","Menara Voidrender"}},{4738,"objective",{"Barrens","Menara Voidrender"}},{4739,"objective",{"Barrens","Menara Voidrender"}},{4781,"objective",{"Stranglethorn Vale","Xizk Goodstitch","Gold Bar"}},{4782,"objective",{"Barrens","Menara Voidrender"}},{4783,"objective",{"Barrens","Menara Voidrender","Vials of Hatefury Blood","Lesser Infernal Stone"}},{4784,"objective",{"Barrens","Menara Voidrender","Fine Gold Thread","Smoldering Coals","Soul Shard"}},{4785,"title",{"Fine Gold Thread"}},{4786,"objective",{"Menara Voidrender"}},{1799,"objective",{"Ratchet","Menara","Dustwallow Marsh","Tabetha","Infernal Orb"}},{4961,"objective",{"Demon of the Orb","Tabetha"}},{4962,"objective",{"Felhas Ruby","Desolace","Felhounds","Imprisoned Felhound Spirit","Barrens","Menara Voidrender"}},{4963,"objective",{"Infus Emerald","Desolace","Infernals","Imprisoned Infernal Spirit","Barrens","Menara Voidrender"}},{4965,"objective",{"Barrens","Menara Voidrender"}},{4967,"objective",{"Barrens","Menara Voidrender"}},{4968,"objective",{"Barrens","Menara Voidrender"}},{4969,"objective",{"Barrens","Menara Voidrender"}},{4976,"objective",{"Cleansed Infernal Orb","Barrens","Menara Voidrender"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'4December source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'4December source target lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{690,"progress"},{695,"progress"},{847,"progress"},{1302,"progress"},{1282,"progress"},{1284,"progress"},{1320,"progress"},{1323,"progress"},{1268,"progress"},{4736,"progress"},{4737,"progress"},{4738,"progress"},{4739,"progress"},{4782,"progress"},{4785,"detail"},{4785,"objective"},{4785,"progress"},{4965,"progress"},{4967,"progress"},{4968,"progress"},{4969,"progress"}}) do assert(not A.quests[r[1]][r[2]],'4December invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({{679,"objective"}}) do assert(not A.quests[r[1]][r[2]],'4December held source field enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[690].en==A.quests[697].en and A.quests[690].objective~=A.quests[697].objective,'Malin opening and return IDs collapsed')
+  assert(A.quests[678].en==A.quests[679].en and A.quests[678].objective~=A.quests[679].objective,'Call to Arms task steps collapsed')
+  assert(A.quests[701].en==A.quests[702].en and A.quests[702].en==A.quests[847].en,'Guile of the Raptor title/IDs changed')
+  assert(A.quests[1252].en==A.quests[1269].en and A.quests[1252].objective~=A.quests[1269].objective,'Alliance/Horde Reethe steps collapsed')
+  for _,id in ipairs({1251,1253,1319,1320,1321,1322,1323,1276}) do assert(A.quests[id].en=='The Black Shield','Black Shield distinct ID lost') end
+  assert(A.quests[4736].en==A.quests[4737].en and A.quests[4737].en==A.quests[4738].en and A.quests[4738].en==A.quests[4739].en,'Warlock trainer introductions changed')
+  assert(A.quests[4962].objective~=A.quests[4963].objective,'Opposed demon shard tasks collapsed')
+  assert(A.quests[1274].detail and not A.quests[1267].detail,'Existing Diplomat scope changed')
+  local q=assert(A.quests[98517]);assert(q.complete and not q.progress,'Shaman completion fill or progress absence changed')
+  local originalName=UnitName;UnitName=function() return 'Test%Hero' end
+  local prefix=assert(q.complete:match('^(.-)<name>'));assert(#prefix>0,'Shaman source prefix missing')
+  questID=98517;fire('QUEST_COMPLETE');flush()
+  assert(A.window:IsShown() and shown.text:find(prefix,1,true) and shown.text:find('Test%Hero',1,true),'Shaman completion did not render with literal player name')
+  assert(not shown.text:find('<name>',1,true) and MMNorthshireCaptures[98517].states.complete.titleMatch,'Shaman marker/capture mismatch')
+  questID=97243;fire('QUEST_COMPLETE');flush()
+  assert(A.window:IsShown() and not shown.text:find(prefix,1,true),'Same-title later Shaman step reused wrong completion')
+  questID=98517;fire('QUEST_PROGRESS');flush();assert(not A.window:IsShown(),'Unavailable Shaman progress invented')
+  UnitName=originalName
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:4December afternoon source targets,distinct class/faction steps,source absences and guarded Shaman completion.')
+end

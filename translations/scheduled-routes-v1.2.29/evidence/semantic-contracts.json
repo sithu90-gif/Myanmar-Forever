@@ -1,0 +1,932 @@
+{
+  "numeric": [
+    {
+      "id": 691,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Witherbark Tusks",
+          "quantity": 10
+        },
+        {
+          "term": "Witherbark Medicine Pouches",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 678,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Boulderfist Brutes",
+          "quantity": 10
+        },
+        {
+          "term": "Boulderfist Magi",
+          "quantity": 4
+        }
+      ]
+    },
+    {
+      "id": 701,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Raptor Hearts",
+          "quantity": 12
+        }
+      ]
+    },
+    {
+      "id": 97539,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Surgical Spidersilk",
+          "quantity": 12
+        }
+      ]
+    },
+    {
+      "id": 1322,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Acidic Venom Sacs",
+          "quantity": 6,
+          "span": "Acidic Venom Sacs (အက်စစ်ဒစ် ဗဲနမ် ဆက်ခ်စ်) 6 ခု"
+        }
+      ],
+      "meaning": "Six sacs, not six spiders, for Do'gol."
+    },
+    {
+      "id": 4783,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Vials of Hatefury Blood",
+          "quantity": 10
+        },
+        {
+          "term": "Lesser Infernal Stone",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 4784,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Smoldering Coals",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "written": [
+    {
+      "id": 693,
+      "field": "complete",
+      "needles": [
+        "ပစ္စည်းတစ်ခု ရပြီ",
+        "နောက်သုံးခု",
+        "ကျန်သုံးခုလုံး"
+      ],
+      "meaning": "One item acquired, three remain; all remaining three are in Stromgarde."
+    },
+    {
+      "id": 694,
+      "field": "detail",
+      "needles": [
+        "ကျောက်မျက်တစ်လုံး",
+        "သော့အဖြစ်"
+      ],
+      "meaning": "Collect one gem and Kryten enchants it as key."
+    },
+    {
+      "id": 696,
+      "field": "detail",
+      "needles": [
+        "သုံးခုလုံး",
+        "သေတ္တာ"
+      ],
+      "meaning": "All three items should be in chests."
+    }
+  ],
+  "ordered": [
+    {
+      "id": 697,
+      "field": "complete",
+      "terms": [
+        "စာကိုဖွင့်လိုက်ပြီး",
+        "သင် လုပ်နိုင်ခဲ့ပြီ",
+        "ကျေးဇူးတင်ပါတယ်"
+      ],
+      "meaning": "Stage action opens letter first, success reaction next, thanks/reward last."
+    },
+    {
+      "id": 1273,
+      "field": "objective",
+      "terms": [
+        "Ogron",
+        "Reethe",
+        "ပြီးမှ",
+        "Krog",
+        "ပြန်သွားပါ"
+      ],
+      "meaning": "Accompany Ogron, speak Reethe, only then return Krog."
+    },
+    {
+      "id": 4784,
+      "field": "detail",
+      "terms": [
+        "Fine Gold Thread",
+        "Smoldering Coals",
+        "Soul Shard"
+      ],
+      "meaning": "First thread, second two coals, finally own Soul Shard."
+    },
+    {
+      "id": 4786,
+      "field": "objective",
+      "terms": [
+        "စောင့်ပြီးမှ",
+        "ထပ်စကားပြော"
+      ],
+      "meaning": "Wait before speaking again."
+    },
+    {
+      "id": 1799,
+      "field": "detail",
+      "terms": [
+        "ပထမဆုံး",
+        "တစ်ခုကို ရွေးလိုက်ပါ",
+        "ဒုတိယက Desolace"
+      ],
+      "meaning": "Speak to acolytes and choose first; Desolace orb second."
+    },
+    {
+      "id": 4962,
+      "field": "objective",
+      "terms": [
+        "Felhas Ruby",
+        "Felhounds",
+        "အောင်မြင်ပြီဆိုရင်",
+        "Imprisoned Felhound Spirit"
+      ],
+      "meaning": "Ruby used on Felhounds, then successful capture and return spirit with ruby."
+    },
+    {
+      "id": 4963,
+      "field": "objective",
+      "terms": [
+        "Infus Emerald",
+        "Infernals",
+        "အောင်မြင်ပြီဆိုရင်",
+        "Imprisoned Infernal Spirit"
+      ],
+      "meaning": "Emerald used on Infernals, then return matching spirit and emerald."
+    },
+    {
+      "id": 4961,
+      "field": "objective",
+      "terms": [
+        "Demon of the Orb",
+        "သတ်ပြီးမှ",
+        "Tabetha"
+      ],
+      "meaning": "Kill demon before speaking to Tabetha."
+    }
+  ],
+  "actions": [
+    {
+      "id": 695,
+      "field": "detail",
+      "needles": [
+        "စင်ခံတစ်ခုပေါ်",
+        "ဖိတင်လိုက်ရုံနဲ့",
+        "အသင့်ဖြစ်တဲ့အခါ",
+        "မသွားခင် Skuerto"
+      ],
+      "meaning": "Press gem on one pedestal at towerbase; use when ready; speak to Skuerto before leaving."
+    },
+    {
+      "id": 696,
+      "field": "detail",
+      "needles": [
+        "ကာကွယ်ရေးစနစ်တွေချည်းနဲ့ သူတို့ကို မရှင်းနိုင်ဘူး",
+        "လက်နက်တွေကို အသင့်ပြင်ထား",
+        "သိသွားရင်"
+      ],
+      "forbidden": [
+        "ကာကွယ်ရေးစနစ်တွေချည်းနဲ့ သူတို့ကို ရှင်းနိုင်တယ်"
+      ],
+      "meaning": "Defenses alone insufficient; keep weapons ready; ogres hurt player if discovered stealing."
+    },
+    {
+      "id": 697,
+      "field": "objective",
+      "needles": [
+        "Sealed Letter to Archmage Malin",
+        "Mage Quarter",
+        "ရှိ Archmage Malin"
+      ],
+      "meaning": "Whole linked item4533 label, actual recipientNPC2708 and MageQuarter/Stormwind retained."
+    },
+    {
+      "id": 678,
+      "field": "detail",
+      "needles": [
+        "သတ်ပစ်ပြီး အောင်မြင်ရင် ကိုယ်ခန္ဓာနဲ့",
+        "မအောင်မြင်ရင်တော့ ဝိညာဉ်အဖြစ်",
+        "ဘယ်လိုပဲဖြစ်ဖြစ်"
+      ],
+      "meaning": "Success bodily return versus failure spirit return, praise either way.",
+      "forbidden": [
+        "မအောင်မြင်ရင် ကိုယ်ခန္ဓာနဲ့"
+      ]
+    },
+    {
+      "id": 679,
+      "field": "progress",
+      "needles": [
+        "ခေါင်းကို ဖြတ်ပြီးမှ",
+        "နောက်ဘယ်တော့မှ ပြန်မလာနဲ့"
+      ],
+      "meaning": "Sever head before returning or never return; harsh metaphor/ultimatum."
+    },
+    {
+      "id": 680,
+      "field": "detail",
+      "needles": [
+        "ကျွန်မခင်ပွန်းရဲ့ အနိုင်ယူခြင်းကို ခံခဲ့ရလို့",
+        "ထောင်ချောက်ဆင်ထားတယ်",
+        "ဖုံးကွယ်ထားတယ်",
+        "သိသွားရင်"
+      ],
+      "meaning": "Husband previously defeated OrKalar, augurytrap hidden to prevent husband's rash action."
+    },
+    {
+      "id": 702,
+      "field": "objective",
+      "needles": [
+        "Tor'gan's Orb",
+        "Gor'mul",
+        "ထံ ပေးပါ"
+      ],
+      "meaning": "Give actual orb4528 to Gormul, not reverse delivery."
+    },
+    {
+      "id": 847,
+      "field": "detail",
+      "needles": [
+        "လောလောဆယ်တော့",
+        "ငါ လက်ခံယုံကြည်လာအောင်",
+        "နားထောင်မယ်"
+      ],
+      "meaning": "Only temporary conviction and willingness to listen, no lasting conversion invented."
+    },
+    {
+      "id": 847,
+      "field": "complete",
+      "needles": [
+        "မှော်အာနိသင် ပြယ်သွားတဲ့အခါ",
+        "Gor'mul",
+        "အသက်ရှင်သူတွေရဲ့ လောက"
+      ],
+      "meaning": "Speak with GorMul after enchantment wears off; landofliving metaphor."
+    },
+    {
+      "id": 97539,
+      "field": "detail",
+      "needles": [
+        "ထောက်ပံ့ပစ္စည်းတွေ ကုန်လုနီး",
+        "အလုပ်သမားတွေနဲ့ အစောင့်တွေ",
+        "ကျစ်ထားတဲ့ ပင့်ကူမျှင်",
+        "အနာချုပ်ကြိုး"
+      ],
+      "meaning": "General medicalsupplies, workers/guards, twisted spider silk for field sutures; not food or worms."
+    },
+    {
+      "id": 97539,
+      "field": "complete",
+      "needles": [
+        "ပိုးနည်းနည်းဝင်တာက",
+        "စိုးရိမ်စရာတွေထဲ အငယ်ဆုံး",
+        "ဆရာဝန်ဟာသ"
+      ],
+      "meaning": "Dark doctor humor retains infection leastconcern and apology."
+    },
+    {
+      "id": 92519,
+      "field": "objective",
+      "needles": [
+        "Jorell",
+        "Packaged Tonics",
+        "တစ်သေတ္တာ",
+        "Doctor Gregory Victor"
+      ],
+      "meaning": "Fetch one case of packagedtonics fromJorell'slab and returntoDoctor."
+    },
+    {
+      "id": 92519,
+      "field": "progress",
+      "needles": [
+        "သာ ယူလာပေးနိုင်ရင်",
+        "လူနာတချို့",
+        "ဝင်လာသလောက် မြန်မြန်"
+      ],
+      "meaning": "Conditional painrelief permits some patients to discharge quickly."
+    },
+    {
+      "id": 1284,
+      "field": "detail",
+      "needles": [
+        "ကနေ ခွာရာတန်းတွေ ထွက်ခွာသွားတယ်",
+        "အနည်းဆုံး",
+        "မမြင်ရသလောက်"
+      ],
+      "meaning": "Tracks lead away; a few visible, others nearly invisible."
+    },
+    {
+      "id": 1282,
+      "field": "detail",
+      "needles": [
+        "တကယ် မေးမှဖြစ်မယ်ဆိုရင်",
+        "မပြောချင်ဘူး"
+      ],
+      "meaning": "Reluctance with conditional referral, not compulsory."
+    },
+    {
+      "id": 1319,
+      "field": "complete",
+      "needles": [
+        "ဘယ်သူ့လက်ရာမှ မဟုတ်တာ",
+        "ငါ့လက်ရာလည်း လုံးဝ မဟုတ်ဘူး"
+      ],
+      "meaning": "Neither known smiths nor speaker made shield."
+    },
+    {
+      "id": 1320,
+      "field": "detail",
+      "needles": [
+        "ဖြစ်မယ်",
+        "လုပ်ထားပုံရတယ်",
+        "ခန့်မှန်းမိတယ်"
+      ],
+      "meaning": "Burned strap and Tauren fit are inference, not proof."
+    },
+    {
+      "id": 1252,
+      "field": "detail",
+      "needles": [
+        "အဖြူရောင်ကြွေရည်အောက်ခံ",
+        "ရွှေရောင်ကျောက်ဆူးပုံ",
+        "ဖောင်းကြွစာလုံး"
+      ],
+      "meaning": "Gold anchor on white enamel; embossed Lieutenant name."
+    },
+    {
+      "id": 1251,
+      "field": "complete",
+      "needles": [
+        "ဖြစ်နိုင်တယ်",
+        "သတိပေးချက်လား",
+        "ခြိမ်းခြောက်ချက်လား"
+      ],
+      "meaning": "Krog's proposed shield warning/threat remains speculation/questions."
+    },
+    {
+      "id": 1321,
+      "field": "complete",
+      "needles": [
+        "Do'gol (ဒိုဂေါလ်) က ဒါကို မလိုဘူး",
+        "ငါက ဒိုင်းတွေ လုပ်တာ၊ ဝယ်တာ မဟုတ်ဘူး"
+      ],
+      "meaning": "Do'gol does not need shield; makes rather than buys."
+    },
+    {
+      "id": 1322,
+      "field": "detail",
+      "needles": [
+        "ဒိုင်းအနားကွပ်",
+        "ရွှံ့နွံတောထဲက Darkfang spiders",
+        "အဆိပ်အိတ်တွေ"
+      ],
+      "meaning": "Rim writing, marsh spiders' venom sacs to clean it."
+    },
+    {
+      "id": 1322,
+      "field": "complete",
+      "needles": [
+        "တက်ထိုင်ပြီး ဖိချေလို့ မရလောက်အောင်",
+        "အိတ်တွေကို ဆွဲဖြဲပြီး ဒိုင်းပေါ်ကို လောင်းချမယ်"
+      ],
+      "meaning": "Spider size joke; rip sacs and pour contents, not capture spiders."
+    },
+    {
+      "id": 1323,
+      "field": "detail",
+      "needles": [
+        "များသွားသလားပဲ",
+        "နာမည်လိုပဲ",
+        "သိချင်သိမယ်"
+      ],
+      "meaning": "Acid excess, Mosarn reading and Krog's knowledge uncertain."
+    },
+    {
+      "id": 1268,
+      "field": "complete",
+      "needles": [
+        "ဖြစ်နိုင်တယ်လို့ ငါ ထင်တယ်",
+        "ပိုင်ရှင်ရဲ့ မိန်းမနဲ့ ကလေးပါ အသတ်ခံခဲ့ရတယ်",
+        "Kagoro"
+      ],
+      "forbidden": [
+        "ခွေးကလေး"
+      ],
+      "meaning": "Quilboar/centaur uncertain; owner's woman/pup means wife/child in speaker's terms, not pet dog."
+    },
+    {
+      "id": 1269,
+      "field": "complete",
+      "needles": [
+        "သံသယရှိနေကြတယ်",
+        "မြင်မိလိုက်တယ် ထင်တယ်"
+      ],
+      "meaning": "Suspected supply theft and tentative Ogron sighting, not proven facts."
+    },
+    {
+      "id": 1273,
+      "field": "detail",
+      "needles": [
+        "သူ ရူးသွားမလားဆိုပြီး",
+        "မင်း ငါနဲ့ လိုက်ခဲ့"
+      ],
+      "meaning": "Ogron worries Reethe may be mad and asks player to accompany."
+    },
+    {
+      "id": 1273,
+      "field": "complete",
+      "needles": [
+        "ဆက်ပုန်းကွယ်မနေတော့တာ",
+        "မြှားဒဏ်ရာလေးတစ်ခုကိုတောင် မပျောက်နိုင်လောက်အောင်",
+        "တခြားနေရာမှာ ဆက်ရှာရ"
+      ],
+      "meaning": "No longer lurking, frailty/arrow slight, clue dead end."
+    },
+    {
+      "id": 1276,
+      "field": "detail",
+      "needles": [
+        "Earthen Ring",
+        "Mosarn လုပ်ပေးထားတဲ့ ချပ်ဝတ်တန်ဆာတစ်စုံ",
+        "Reethe (ရီးသ်) ဆီက အသုံးဝင်တာ ဘာမှ မရခဲ့တဲ့အတွက်"
+      ],
+      "meaning": "Armor award by Earthen Ring crafted by Mosarn; Reethe clue failed."
+    },
+    {
+      "id": 4736,
+      "field": "complete",
+      "needles": [
+        "Briarthorn",
+        "မင်းကို လွှတ်လိုက်တာ"
+      ],
+      "meaning": "Briarthorn is the sender; not one of the other three trainers."
+    },
+    {
+      "id": 4737,
+      "field": "complete",
+      "needles": [
+        "Zevrost",
+        "မင်းကို လွှတ်လိုက်တာ"
+      ],
+      "meaning": "Zevrost is the sender."
+    },
+    {
+      "id": 4738,
+      "field": "complete",
+      "needles": [
+        "Demisette",
+        "မင်းကို လွှတ်လိုက်တာ"
+      ],
+      "meaning": "Demisette is the sender."
+    },
+    {
+      "id": 4739,
+      "field": "complete",
+      "needles": [
+        "Kaal",
+        "မင်းကို လွှတ်လိုက်တာ"
+      ],
+      "meaning": "Kaal is the sender."
+    },
+    {
+      "id": 4737,
+      "field": "detail",
+      "needles": [
+        "မင်းက လူမိုက်ပဲ",
+        "အချိန်က သက်သေပြလိမ့်မယ်"
+      ],
+      "forbidden": [
+        "မင်းက ဉာဏ်ကောင်းပဲ"
+      ],
+      "meaning": "Fool is an insult and time will prove Zevrost right."
+    },
+    {
+      "id": 1796,
+      "field": "complete",
+      "needles": [
+        "ဒီဝတ်ရုံကို နောက်ကျရင်",
+        "ဝတ်ရုံအဖြစ် ပြောင်းလုပ်ခိုင်းမိတာကို မင်းနောင်တရမှာ မဟုတ်ဘူး"
+      ],
+      "meaning": "Current robes become later reward; no reverse transformation."
+    },
+    {
+      "id": 4781,
+      "field": "progress",
+      "needles": [
+        "တစ်တုံး ယူလာခဲ့",
+        "အခက်ခဲဆုံး စမ်းသပ်ချက်တွေက ရှေ့မှာ"
+      ],
+      "meaning": "One Gold Bar, hardest trials remain ahead."
+    },
+    {
+      "id": 4781,
+      "field": "complete",
+      "needles": [
+        "မျှော်စင်တစ်ခုထဲမှာ ပိတ်လှောင်ထားတဲ့ မင်းသမီး",
+        "တကယ်တော့ မဟုတ်ပါဘူး"
+      ],
+      "meaning": "Gold-spinning princess joke finally retracted."
+    },
+    {
+      "id": 4782,
+      "field": "detail",
+      "needles": [
+        "ကျန်တဲ့ အစိတ်အပိုင်းတွေကို မင်း စုလို့ပြီးအောင်",
+        "ချည်လုပ်လို့ ပြီးလောက်ပြီ"
+      ],
+      "meaning": "Return to Menara without thread, finish other components while Xizk makes thread."
+    },
+    {
+      "id": 4783,
+      "field": "complete",
+      "needles": [
+        "နောက်ဆုံး အစိတ်အပိုင်းနှစ်မျိုး"
+      ],
+      "meaning": "Own-ID English says last two; next quest's three is not substituted."
+    },
+    {
+      "id": 4784,
+      "field": "detail",
+      "needles": [
+        "ပစ္စည်းသုံးမျိုးပဲ",
+        "Smoldering Coals (စမိုးလ်ဒါရင်း ကိုးလ်စ်) နှစ်ခဲ",
+        "မင်းကိုယ်တိုင် ဖန်တီးထားတဲ့ Soul Shard",
+        "အစိတ်အပိုင်းအားလုံး ရပြီဆိုမှ",
+        "ငါမှတ်မိတာ မှန်ရင်"
+      ],
+      "meaning": "Three components, two coals, personally made shard, all components required and memory uncertainty retained."
+    },
+    {
+      "id": 4785,
+      "field": "complete",
+      "needles": [
+        "Legion",
+        "ဖြစ်နိုင်တာပဲ"
+      ],
+      "meaning": "Future praise is possible, not current completed Legion defeat."
+    },
+    {
+      "id": 4786,
+      "field": "complete",
+      "needles": [
+        "မင်းရဲ့ စိတ်ဆန္ဒကို မင်းကိုယ်တိုင် ပိုင်ဆိုင်နေသရွေ့"
+      ],
+      "meaning": "Success conditional on retaining own will."
+    },
+    {
+      "id": 4965,
+      "field": "detail",
+      "needles": [
+        "မင်း သူနဲ့ မပြောဖူးသေးရင်",
+        "နတ်ဆိုးတစ်ကောင်ကိုတောင် ဖမ်းချုပ်ပြီး"
+      ],
+      "meaning": "Conditional first introduction; demon imprisoned to serve will."
+    },
+    {
+      "id": 4967,
+      "field": "detail",
+      "needles": [
+        "လူမိုက်ဖြစ်နေတုန်းပဲ",
+        "မောက်မာစွာ",
+        "ငါ့အမြင်အရ မသင့်တော်ပေမဲ့"
+      ],
+      "meaning": "Arrogant contempt and disagreement retained, not pride/praise."
+    },
+    {
+      "id": 4968,
+      "field": "detail",
+      "needles": [
+        "စိမ့်ဝင်ပြီး",
+        "ငါထင်ထားတာ"
+      ],
+      "meaning": "Speaker thought corruption would already have driven player mad; not asserting actual madness."
+    },
+    {
+      "id": 4969,
+      "field": "detail",
+      "needles": [
+        "အချိန်တန်ရင် infernals",
+        "သေမျိုးလူမျိုးအသီးသီး",
+        "မင်းဆန္ဒရှိရင်"
+      ],
+      "meaning": "Future demon submission; mortal races not just human; optional referral."
+    },
+    {
+      "id": 1799,
+      "field": "detail",
+      "needles": [
+        "သူတို့ရဲ့ လမ်းကြောင်းတွေထဲက တစ်ခုကို ရွေးလိုက်ပါ",
+        "ကိစ္စနှစ်ခုလုံး မပြီးမချင်း ပြန်မလာနဲ့"
+      ],
+      "meaning": "Choose one opposed route, complete both requested tasks before returning."
+    },
+    {
+      "id": 1799,
+      "field": "progress",
+      "needles": [
+        "mage (မေ့ဂျ်) မဟုတ်တာ",
+        "ရှောင်လွတ်နေပုံရတယ်"
+      ],
+      "meaning": "Player clearly is not a mage; seems to have eluded corruption, uncertainty remains."
+    },
+    {
+      "id": 4962,
+      "field": "detail",
+      "needles": [
+        "ဒီပတ္တမြားကို ယူပါ",
+        "အကောင် သေခါနီးအချိန်မှာ ရတနာကို သုံးလိုက်ပါ",
+        "ဝိညာဉ်နဲ့ မင်းပတ္တမြား နှစ်ခုလုံး"
+      ],
+      "meaning": "Ruby used near death; both ruby and captured spirit returned."
+    },
+    {
+      "id": 4963,
+      "field": "detail",
+      "needles": [
+        "ဒီမြကို ယူပါ",
+        "အကောင် သေခါနီးအချိန်မှာ ရတနာကို သုံးလိုက်ပါ",
+        "ဝိညာဉ်နဲ့ မင်းမြ နှစ်ခုလုံး"
+      ],
+      "meaning": "Emerald not ruby, used near death; both returned."
+    },
+    {
+      "id": 4962,
+      "field": "complete",
+      "needles": [
+        "ဝိညာဉ်နဲ့ သန့်စင်ပြီးတဲ့ မှော်လုံး နှစ်ခုလုံး ငါ့ဆီ ရလာမှ",
+        "အဲဒီမတိုင်ခင်တော့ မလုပ်ပေးဘူး"
+      ],
+      "meaning": "Both spirit and cleansed orb before merging."
+    },
+    {
+      "id": 4963,
+      "field": "complete",
+      "needles": [
+        "ဝိညာဉ်နဲ့ သန့်စင်ပြီးတဲ့ မှော်လုံး နှစ်ခုလုံး ငါ့ဆီ ရလာမှ",
+        "အဲဒီမတိုင်ခင်တော့ မလုပ်ပေးဘူး"
+      ],
+      "meaning": "Both spirit and cleansed orb before merging."
+    },
+    {
+      "id": 4961,
+      "field": "detail",
+      "needles": [
+        "ငါ လွှတ်ထုတ်လိုက်တာနဲ့ နတ်ဆိုးကို မင်းသတ်ရမယ်",
+        "မင်း အချိန်ကြာသွားရင်",
+        "သူ မှော်လုံးထဲ ပြန်ဝင်သွားပြီး",
+        "အစကနေ ပြန်စရလိမ့်မယ်",
+        "မိတ်ဆွေရှိရင်လည်း"
+      ],
+      "meaning": "Tabetha releases, player kills; delay returns demon and restarts; friend conditional."
+    },
+    {
+      "id": 4961,
+      "field": "progress",
+      "needles": [
+        "အပြီးအပိုင် ဖယ်ရှားဖို့",
+        "မင်းသတ်ရလိမ့်မယ်"
+      ],
+      "meaning": "Kill required for permanent removal."
+    },
+    {
+      "id": 4976,
+      "field": "detail",
+      "needles": [
+        "သေချာပေါက် ကြုံရမယ့်",
+        "အန်တုနိုင်ဖို့ ငါတကယ် မျှော်လင့်တယ်"
+      ],
+      "meaning": "Temptation certain, resistance hoped for."
+    },
+    {
+      "id": 4976,
+      "field": "complete",
+      "needles": [
+        "ဘယ်နတ်ဆိုးကို ငါ့ကို ဖမ်းချုပ်စေချင်လဲဆိုတာ ရွေးဖို့ပဲ",
+        "အဲဒါကို ရွေးလိုက်ရင်"
+      ],
+      "meaning": "Demon choice remains before receiving item; player chooses and Menara imprisons."
+    }
+  ],
+  "directions": [
+    {
+      "id": 691,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Arathi",
+          "direction": "အရှေ့တောင်ဘက်",
+          "span": "Witherbark (ဝစ်သာဘာ့ခ်)တွေက Arathi (အာရာသီ)ရဲ့ အရှေ့တောင်ဘက်မှာ နေကြပါတယ်။"
+        }
+      ],
+      "meaning": "Witherbark live southeast of Arathi."
+    },
+    {
+      "id": 693,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Boulderfist Hall",
+          "direction": "တောင်ဘက်",
+          "span": "Boulderfist Hall က ဒီနေရာရဲ့ တောင်ဘက်မှာ၊"
+        },
+        {
+          "place": "Thandol Span",
+          "direction": "အရှေ့ဘက်",
+          "span": "Thandol Span (သန်ဒေါလ် စပန်)ရဲ့ အရှေ့ဘက်မှာ ရှိတယ်။"
+        }
+      ],
+      "meaning": "Hall south of here, east of ThandolSpan."
+    },
+    {
+      "id": 678,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Boulderfists",
+          "direction": "အနောက်တောင်ဘက်",
+          "span": "Boulderfists (ဘိုးလ်ဒါဖစ်စ်တ်စ်)တွေက ဒီနေရာရဲ့ အနောက်တောင်ဘက်၊ dwarven (ဒွာ့ဗန်)တံတားဆီသွားရာမှာ စခန်းတစ်ခု ရှိတယ်။"
+        }
+      ],
+      "meaning": "Boulderfist lair southwest towarddwarvenbridge."
+    },
+    {
+      "id": 92519,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Go'shek farm",
+          "direction": "တောင်ဘက်နဲ့ အနောက်ဘက်နည်းနည်း",
+          "span": "ဒီနေရာရဲ့ တောင်ဘက်နဲ့ အနောက်ဘက်နည်းနည်းမှာ ရှိတဲ့ Go'shek farm (ဂိုးရှက်ခ် ဖားမ်)ဆီသွားတဲ့ လမ်းအတိုင်း လိုက်သွားပါ။"
+        }
+      ],
+      "meaning": "GoShek farm south and a bit west, follow road."
+    },
+    {
+      "id": 1269,
+      "field": "complete",
+      "bindings": [
+        {
+          "place": "Ogron",
+          "direction": "အရှေ့တောင်ဘက်",
+          "span": "Ogron အရှေ့တောင်ဘက်ကို ထွက်သွားတာ ငါ မြင်မိလိုက်တယ် ထင်တယ်"
+        }
+      ],
+      "meaning": "Tentative Ogron departure southeast."
+    },
+    {
+      "id": 4783,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Hatefury satyr",
+          "direction": "အရှေ့မြောက်ဘက်",
+          "span": "အရှေ့မြောက်ဘက်က Hatefury satyr (ဟိတ်ဖျူရီ စေးတာ) တွေဆီက သူတို့ရဲ့ သွေးကို ငါ့ဆီ ယူလာပါ။"
+        }
+      ],
+      "meaning": "Hatefury satyr northeast, blood from them."
+    },
+    {
+      "id": 4784,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Thoradin's Wall",
+          "direction": "အနောက်ဘက်",
+          "span": "အဲဒီအကောင်တွေက အနောက်ဘက် Thoradin's Wall (သော်ရာဒင်ဇ် ဝေါလ်) အနီးမှာ ရှိတယ်။"
+        }
+      ],
+      "meaning": "Fire elementals west near Thoradin Wall, conditional memory in preceding clause."
+    },
+    {
+      "id": 1799,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Dustwallow Marsh",
+          "direction": "တောင်ဘက်ပိုင်း",
+          "span": "Dustwallow Marsh (ဒတ်စ်တ်ဝါလို မားရှ်) ရဲ့ တောင်ဘက်ပိုင်း အတွင်းနက်နက်မှာ နေတဲ့ Tabetha (တဘက်သာ)"
+        }
+      ],
+      "meaning": "Current English southern Dustwallow controls over UA southwest."
+    }
+  ],
+  "formalHolds": [
+    [
+      679,
+      "objective"
+    ]
+  ],
+  "englishSHA256": {
+    "691.objective": "db5e0157c2679d46b958e183e62d79b06bf60088a1020883da846bfe2d40f780",
+    "678.objective": "04c921e4fefefecc63c6c61fabcc198270d4ad959de4643aab2cd6a1f5be4ba2",
+    "679.objective": "b87ebfe0f7d66b9d0d8a8dbe595b71ba8ba2c5592f39ff9896d161ac801b0ceb",
+    "701.objective": "adb5651a1a71b26a2607612f2b2046589d9422d451265c126288feb29575916f",
+    "97539.objective": "84263f1f304337fb0c3cf801632aa5bf680f65cf5c514382efb23e939b594aaa",
+    "693.complete": "690cdcb706f3e91d47df0619211cab1631194effe224d78a1a81c18e048f1e38",
+    "694.detail": "3f3d692b423cd68a003abf9417216b7883e43ac9bcbb775828c7774cf09ad064",
+    "696.detail": "aae1e7c5e735c1e5a2ceeb9e000cc722dfc74569cb724a95274d274c97326142",
+    "695.detail": "9cd59811befb5de4c9fd8d6f8af9706e16ddb55cadf82b54e9237fd002d46f2e",
+    "697.objective": "3e4651d34d8421e86b4ee2423d67bca598f3d63f7cb4f8d25f5a3305e6f4ea99",
+    "678.detail": "88c90a7e2f7eb166384b08087f8e75faa630ed3d1bd338948d05c424187649a5",
+    "679.progress": "c76b4754c8113a41ef874acd2ebe1d81d1ab64e0c58a0222cac5251b435c8979",
+    "680.detail": "cec014e6d1a68c4d90a27f9a535c72b1ea35a2fd34c836721f8afebe120dcd6a",
+    "702.objective": "5578e1e2802af918906740dcb50a50c6a3693045bf6695e7a814b3e959136fe4",
+    "847.detail": "ef738161d27de97c6919ea772039326be2d4abeb536cb1989d3b088483f39420",
+    "847.complete": "2e1e069759719384815c3b1b7d06a4b939468f174a780acf39d53f983261ea73",
+    "97539.detail": "262c92da1559f1c39494e6756acc519e739fcf0421cf49c6c48c64db405e68c5",
+    "97539.complete": "70c7100c2e27199a27abd015c7622ff0405bb5a46b8153de86111d07a6fed9c4",
+    "92519.objective": "768f065a7bf31375f76f67c52fd2fab9ebc600a5684636e4979afee07a0e416a",
+    "92519.progress": "ea1861be845a06417516fd341f0423020e9ced323e386ad73834533e37cebaa9",
+    "697.complete": "dede486b4c3d6c77dda5d8db88885e4ec7d7b29ace56b7be0a91e3c33c249965",
+    "691.detail": "80b5463b1b4397f1b5ca8e05a8f47a93b9319115ad2ed97aa5cd0326218fd774",
+    "693.detail": "40073ced6e0222ab0b7a7ec766242f8a14885b5e6ca06c3f9333f7c22492c9d0",
+    "92519.detail": "4122091af7302f914887dc17256b0d8292aba20b6ed2eef16820da1050c8d7fc",
+    "1322.objective": "b96c1f1f03f1008a01e612248415a761214c0331634afd5a0edbe3430d236a99",
+    "1284.detail": "fdbecdb27193924f51a4d0ecc605eb802222c8d106f2705575c65284e800d01c",
+    "1282.detail": "6d377444832405b865f9cfbcbfdfd3a9dc6cebc06cd6d6cca5be42f48c772a5c",
+    "1319.complete": "6c7dbce100f9c49ee03f1125a8cbda208f1397db410638c1e91fee70d7aef359",
+    "1320.detail": "bd0e0539cd33e8193e20c54c391606f8d5f0f994411336cc6aaadc1106347fd5",
+    "1252.detail": "2efd58b4836e0272783c69d2a144237524e838f2f9f45a2b6c9c09d39c4f6a3e",
+    "1251.complete": "37ddf9e35fc06612053b918359efac5fad2dc7099c7aa94a771b90fc6c266a0c",
+    "1321.complete": "3e4fe487023cd91910fea7507b67be66e55e6ae1f49268492c14fdbbee631dc3",
+    "1322.detail": "b0fbae1bf71cdec112415819c8ee10f3698a37fd7ff5ce83d8fcce278be572c6",
+    "1322.complete": "c273230b5bd4577d4cd1c4bb65ee1ed8d459b49fd093c4ae1e359b8a84280057",
+    "1323.detail": "189d6044e98f89fcce713c723e1b3bf5db18692fb3ac882e698bf99b479963f3",
+    "1268.complete": "b43f33ad8b7ecc14efae4c9b897ae04feafce61efd3b56d41a68e18d235093fd",
+    "1269.complete": "a08c25d111c32985d2fbdaec66432ceded2a34e59a887a38c953d8e0bce32987",
+    "1273.detail": "9ee900bda627106e9cf36b21ea4314a1e4fea380b512a4012e98b7b323bd8825",
+    "1273.complete": "8d097c59d1d1792e772dd1266b4b1cc9afa7c9416fe0c262264d02072be92bdc",
+    "1276.detail": "d87424a94f142ffedc84f1d464527438c66304ac44fd7231f5808fbe2e1e66a9",
+    "1273.objective": "63a23c3542a1e85101d196f059ff3e0efa8bcdf0850550a7fb4da65e504b58b2",
+    "4783.objective": "da26498280d6834719855b7a118d40f1e0aaffcde00543b8690c12a51cf12e92",
+    "4784.objective": "ab620b7e3b3ce7e6787d702731d46d0733b743f9c7aac55ecf2129a81cc63ac6",
+    "4736.complete": "ab0c986b8496bfab42d504d9e4bf7da0e7af4faa38b69f6b9decc8891ddb8484",
+    "4737.complete": "f36bffe63052c8f087cdff40571f156fbc6cfb6e1b7526b77c0e250d6cc67025",
+    "4738.complete": "c2ce81fbfc0de5a2be4d665f721489c809660ba7a67685299cbbec27773be830",
+    "4739.complete": "c82fd3424405a1d6fe7780e506e739d7e6b3d75f9dbf2299e749339e1a1ebc3f",
+    "4737.detail": "29c26c91f1147c9dbe2f49761f0bfb157d72d86e4e63933b0fb9c4730c8392b2",
+    "1796.complete": "816f2c6fb6f6c847e4c2b21659ee4d252933126c613fae1d479f7626da619d5e",
+    "4781.progress": "f1540193854f338f88a46d288e1e8fff81ad3f7b4e88eff90909ca836278b0ae",
+    "4781.complete": "47cf820efa2dc68f57f20c066f412f38197c0a8871dfe1d5efe221a4222522c9",
+    "4782.detail": "6df3302db38563050e2b4e3a02bbc95bd3afe06f36fcd8bd54bba4865cf2e755",
+    "4783.complete": "2b924af1e908e325bdda6c500034e16cbcfe1c796ee808fd05997146d66631cd",
+    "4784.detail": "108189f8927c370e8950b683f530aa4e03eaa57a7348d6f16e7b8f0b9ed05b63",
+    "4785.complete": "f94bf23b640208d1bfc053306ecc8b7c65d4954a938c1027a5c7f227b52a2ac9",
+    "4786.complete": "bbc9cd3ea27b42a38f4e0cfa1865f7acec0adb0c185704a174ad02670503bf30",
+    "4965.detail": "a083ea713c3eb0b9ac3f35158d25fb76bc49ca2770d058eed431e47ef6f2c9d2",
+    "4967.detail": "221d6dc0d879036571b33ff94d862375155ad05b86eb8f210d52987faf7a2ceb",
+    "4968.detail": "8ee2974875c11e370486724cf7a4dd2366cd5cd4012c0d56ee8bd80e29614863",
+    "4969.detail": "f5a33e03d396fced8b88f045dba81203b29a4bcf8af529da1281cf6e3005f68f",
+    "1799.detail": "1e36bdde9aa45eee858db7def8e701c5bfc2cd09d7ee981f409153059cf01087",
+    "1799.progress": "15a649ec6f845ebfbfe8d72ae2f794d4c651ce24853b511ecefbfc9c194b6fa0",
+    "4962.detail": "bc047a3343bd1826bbe67765bd235e3c7106bb8a881570bdd1c62a37b8c084c8",
+    "4963.detail": "f068f56370bf26249f055394b898f23b3355db7f78cb9a22d708c486cb1d1940",
+    "4962.complete": "63de9069b0e4d91bf79f38215e893f74e5d9bb06cc23e2db53bcbaaf4fdebfc2",
+    "4963.complete": "d2a09d9837a41a50eb2749bdf70fe253d89ee575b6717cca64eb880944826854",
+    "4961.detail": "346ef751fc7e648003a337e45841ef602c7834667559aefd90ec3bd41965097e",
+    "4961.progress": "b307fc9f9e32a5c90ef38ca027f1097f9340d35bfca58395f55ddf522a171b65",
+    "4976.detail": "c7f087dc18f5fc8f5b71f2d16c7585f85f7f53642686087eaf5ec44e5207b8c9",
+    "4976.complete": "3230a9470151aa2ed6b272b67611f982a51bcc58434f5d5e2f16d589f3d63e53",
+    "4786.objective": "02647c4d5257ab601a1197d631d8ddd35d33101a0cb40dc56757eb1f46abd16e",
+    "4962.objective": "6a884cc3399423d9737dcb390e003b8c2302dd909b5d191a0d30690b4a9cc38a",
+    "4963.objective": "db38984cdee207c98be4f57fc33d50bee91d5ac6d4c707e06efe374f7106b07d",
+    "4961.objective": "fd98fafa6e55e21c95d88b3fae80d44179eacfb296900ac282cf9b8f4789237b",
+    "4783.detail": "f37a6fadffeef00ecfc23dbf9784164e5e73c38a78694a954a05e23d038a6947"
+  },
+  "basis": "Combined author source-aware contracts, independently reviewed with current English; root checks identity and meaningful bad controls against reviewed candidates and final pack."
+}

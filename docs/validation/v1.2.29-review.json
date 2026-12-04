@@ -1,0 +1,156 @@
+{
+  "version": "1.2.29",
+  "result": "PASS",
+  "kind": "conditional_afternoon",
+  "localDate": "2026-12-04",
+  "newQuestIDs": 50,
+  "newQuestFields": 228,
+  "filledExistingFields": 1,
+  "filledExistingField": "98517.complete",
+  "newEnabledFieldsTotal": 229,
+  "availableNewRecordSourceFields": 229,
+  "unavailableNewSourceSlots": 21,
+  "newHeldFields": [
+    {
+      "id": 679,
+      "field": "objective",
+      "reason": "Fresh installed QuestieDB 1.1.10 record679.8 says7 Boulderfist Shaman/3 Boulderfist Lords, but current own-ID Forever primary narrative and objective table, secondary English and pinned UA1.1.4 say15/10. No current live objective capture resolves the server counts. Hold only679.objective; do not rewrite to either count on inference. Other679 fields are count-free and remain eligible.",
+      "englishSHA256": "b87ebfe0f7d66b9d0d8a8dbe595b71ba8ba2c5592f39ff9896d161ac801b0ceb",
+      "reviewedMyanmarSHA256": "b82ebbdf429bf24b04373640b640b9caec18708ae8754ef5401e64d30b4ce19e",
+      "priorMyanmarSHA256": "b82ebbdf429bf24b04373640b640b9caec18708ae8754ef5401e64d30b4ce19e",
+      "old": "Boulderfist Shaman (ဘိုးလ်ဒါဖစ်စ်တ် ရှာမန်) 15 ကောင်နဲ့ Boulderfist Lords (ဘိုးလ်ဒါဖစ်စ်တ် လော့ဒ်ဇ်) 10 ကောင်ကို သတ်ပြီး Hammerfall (ဟဲမ်မာဖောလ်)စခန်းရှိ Drum Fel (ဒရမ် ဖဲလ်)ထံ ပြန်လာပါ။",
+      "sourceEnglish": "Kill 15 Boulderfist Shaman and 10 Boulderfist Lords and return to Drum Fel in the Hammerfall outpost.",
+      "rawDeepLProposal": "ဘော်လ်ဒာဖစ်ရှမန် ၁၅ ယောက်နှင့် ဘော်လ်ဒာဖစ်လော့ဒ် ၁၀ ယောက်ကို သတ်ပြီး Hammerfall အခြေစိုက်စခန်းရှိ Drum Fel ဆီ ပြန်သွားပါ။",
+      "rawDeepLSHA256": "e8a31674a1bc35a91ad8c7e6cc89d41c829720c7e73c4a506b7dcf1bb94620fc",
+      "rawProvenance": {
+        "englishSHA256": "b87ebfe0f7d66b9d0d8a8dbe595b71ba8ba2c5592f39ff9896d161ac801b0ceb",
+        "editedSHA256": "b82ebbdf429bf24b04373640b640b9caec18708ae8754ef5401e64d30b4ce19e",
+        "rawDeepLSHA256": "e8a31674a1bc35a91ad8c7e6cc89d41c829720c7e73c4a506b7dcf1bb94620fc",
+        "rawDeepLRequestFile": "deepl-3-request.json",
+        "rawDeepLResponseFile": "deepl-3-response.json",
+        "rawDeepLIndexFile": "deepl-3-index.json",
+        "requestIndex": 7,
+        "responseIndex": 7,
+        "responseTargetIndex": 0,
+        "rawDeepLRequestSHA256": "4d3014d07f4eafa96b43b8f435c0f884ed6bc1d89d12e29e7a967719f0bb5d50",
+        "rawDeepLResponseSHA256": "5b5c328e129c912fe6ab868f9a04c6446312e1f85dd9e877688b9f77da744e48",
+        "rawDeepLIndexSHA256": "21167fc163158a3ca84174ed4bdd81d46b2cd799ed8b2e6b5349ee5097b9bde8",
+        "detectedSourceLanguage": "EN",
+        "editorialChanged": true
+      },
+      "sourceEvidence": {
+        "primaryFile": "679-wowhead.html",
+        "primaryHTMLSHA256": "9d1ea94b71319acdc26022fe115428e43022332c95d142c426e33fa2f3f28c64",
+        "primaryCounts": {
+          "Boulderfist Shaman": 15,
+          "Boulderfist Lords": 10
+        },
+        "secondaryFile": "679-sixty.html",
+        "secondaryHTMLSHA256": "c6f4ce691c2bc02308c7a29138dea9018e617776e4444d8208a25f8faac1f450",
+        "metadataFile": "../metadata.json",
+        "metadataSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+        "metadataJSONPath": [
+          "679",
+          "8",
+          0
+        ],
+        "metadataText": "Kill 7 Boulderfist Shaman and 3 Boulderfist Lords and return to Drum Fel in the Hammerfall outpost.",
+        "installedCounts": {
+          "Boulderfist Shaman": 7,
+          "Boulderfist Lords": 3
+        },
+        "UACatalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2",
+        "currentLiveVerification": "not tested"
+      },
+      "partition": "northern_routes",
+      "independentAssistedReview": "completed; held source/runtime disposition confirmed",
+      "independentReviewEvidence": "evidence/independent-review/northern_routes.json"
+    }
+  ],
+  "questIDs": 2286,
+  "translatedFields": 10438,
+  "dialogueStates": 5980,
+  "activeHeldUniqueFields": 96,
+  "pythonTests": 41,
+  "luaRegressionGroups": 75,
+  "newDialogueRoutingCases": 150,
+  "newWrongTitleControls": 50,
+  "sourceBoundNegativeControls": 137,
+  "reviewedGroups": 7,
+  "priorRecords": 2236,
+  "priorFieldSlots": 11180,
+  "unchangedPriorFieldSlots": 11179,
+  "priorRowsAliasesPreserved": true,
+  "sourceAndIndependentTranslationReview": "PASS; required guarded corrections and affected review repeated",
+  "postBuildSavedCaptureAudit": {
+    "result": "PASS",
+    "checkedAtUTC": "2026-12-04T08:02:26.877714+00:00",
+    "catalogVersion": "1.2.29",
+    "capturedStates": 452,
+    "capturedQuestIDs": 213,
+    "statusCounts": {
+      "translated": 450,
+      "quest_not_in_catalog": 1,
+      "state_absent_or_held": 1
+    },
+    "remainingSavedGaps": [
+      {
+        "id": 540,
+        "state": "detail",
+        "status": "quest_not_in_catalog",
+        "canonicalTitle": null
+      },
+      {
+        "id": 470,
+        "state": "complete",
+        "status": "state_absent_or_held",
+        "canonicalTitle": "Digging Through the Ooze"
+      }
+    ],
+    "sourceFiles": [
+      {
+        "sha256": "30152096d8367b5f045a1778cb551316804c2c5b0299fc9611961fd9b188cf33",
+        "savedAtUTC": "2026-12-04T07:32:54.917575+00:00"
+      }
+    ],
+    "method": "Private restricted Lua read and title/state classification against composed catalog. Only canonical static titles, IDs, state names, presence status and hashes exported; no raw account/character/substituted dialogue.",
+    "currentLivePlaytest": "not performed",
+    "nativeMyanmarProofreading": "pending"
+  },
+  "upstreamReference": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.1.4",
+    "commit": "bbc2f57fa04215a2c852b2e74c7428011e6cb6d5",
+    "checkedAt": "2026-12-04T07:17:40.036446+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.1.4",
+    "publishedAtUTC": "2026-11-29T03:12:33Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.1.4/UA_Forever-1.1.4.zip",
+    "assetSHA256": "dd6ebe3d655b1e10d942a3db32746cab19cc414192176799c20d35b140ee500f",
+    "catalogSHA256": "53f0813239261aca1a4aefbd7fcdb82d724a5e74a03036363694905f19fbdcf2"
+  },
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationApproval": "pending",
+  "currentLiveClient": "not tested",
+  "controllerHardware": "not tested",
+  "MissingDiplomatBroaderReaderIssue": "Requires current live evidence; opening repair retained unchanged.",
+  "zip": {
+    "name": "MyanmarForever_v1.2.29.zip",
+    "bytes": 1387729,
+    "sha256": "4476079d4ac45e7c2ee25d2885495d28845792922a3824f576d2663da11edc2b"
+  },
+  "newlyObservedOutOfBatchGaps": [
+    {
+      "id": 540,
+      "state": "detail",
+      "status": "quest_not_in_catalog",
+      "canonicalTitle": null
+    },
+    {
+      "id": 470,
+      "state": "complete",
+      "status": "state_absent_or_held",
+      "canonicalTitle": "Digging Through the Ooze"
+    }
+  ],
+  "gapDisposition": "SavedVariables changed after selection. New540 detail and existing470 completion are outside the reviewed50 and queued for next source-aware batch; no unchecked fields added to today100-record ceiling."
+}

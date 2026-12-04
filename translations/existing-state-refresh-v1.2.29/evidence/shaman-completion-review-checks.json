@@ -1,0 +1,607 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-04T07:43:36.118144+00:00",
+  "frozenManifestSHA256": "519848706e9b2ca49851c8e68c4a382558b11012ab39ac15af5d4a1227184412",
+  "frozenFilesBefore": {
+    "author-checks.json": "a827d53d78a9dbd3111a353eb1ce5bf5e3f96e41c45129376dd687615e2336a7",
+    "comparison-provenance.json": "f0ce71ae663e6ae69f6346c1d330787a636ac9b99f0d687afdc1185162609b48",
+    "context-review.json": "d7f4313d09313cb6d6a4901f3be6bc48deb345c8a13afbbaf6fbd55116c4218a",
+    "deepl-index.json": "485bd083fe4e1ef737335bc52c41866be7807e0b49761305551a97a60f9cd881",
+    "deepl-request.json": "617a80ca43ade7c2d643ec68b0d2b56dc3a659a15d1b16fe56b0e70bd2e19660",
+    "deepl-response.json": "571d8f4cc7cf259456a0ef25ea8a67f9a878d8bfa1c22a54f10a7061dffbd295",
+    "edited.json": "12633bc38738bd6d0ad68972969a6165526d419808595fff149a61e9e06e878e",
+    "english-sources.json": "0fdef1505c22aa7a7379f8315832f7f4ddd183c8123269a0c95af1536a9b871f",
+    "pack.json": "32cf07d5e701750b86eaf04050897d4426825be9269d1d07d580e60efc6957e0",
+    "review-audit.json": "50b2b7a080c2a60ad50ed3790b7eb13b1e1a273d1be8108a4484479365beb559",
+    "sources/97243-sixty.html": "98cf6990ecfaed5c7f4b03737d61f213fb3466a5d31f1ab5ad31c5d5ff99384f",
+    "sources/97243-wowhead.html": "2326bdbe334e88a3f6e3086e37d98bdd374cbe50ee9e1aa1a75845c9a080da0d",
+    "sources/97244-sixty.html": "da85aa20b6bac2f7d264770109a5b6a6741c246b59dd155e376b361c4e2daa40",
+    "sources/97244-wowhead.html": "2084138531056973b5b2e8b9e7da80964ca49a0e0a7be0f7d93b29e2a73eebff",
+    "sources/97245-sixty.html": "d9ec224d44d50aeb54e7a6c5de3e018d2045312d3c62cee2a81361573fca342d",
+    "sources/97245-wowhead.html": "2e1c73bf64bffeaa75995b965e7590ef9e69d3befa5c31c7fbca451f24111e99",
+    "sources/97257-sixty.html": "45020f7f610f34144625006ba98f95c3db041ec60349c52539595b1331721a19",
+    "sources/97257-wowhead.html": "7db3da0e8016321352abc610eba7c5a9e608be416526828cc93b8cb11c6b29ae",
+    "sources/98517-wowhead.html": "d323fc6814072dc9f694ad161bce8246a79ac00fcd945c933568849961e60a55",
+    "sources/fetched.json": "707abebac29a304debcd665bc7d9d13bffe871dd745f5eae4930dcbe7e095b72"
+  },
+  "frozenFilesAfter": {
+    "author-checks.json": "a827d53d78a9dbd3111a353eb1ce5bf5e3f96e41c45129376dd687615e2336a7",
+    "comparison-provenance.json": "f0ce71ae663e6ae69f6346c1d330787a636ac9b99f0d687afdc1185162609b48",
+    "context-review.json": "d7f4313d09313cb6d6a4901f3be6bc48deb345c8a13afbbaf6fbd55116c4218a",
+    "deepl-index.json": "485bd083fe4e1ef737335bc52c41866be7807e0b49761305551a97a60f9cd881",
+    "deepl-request.json": "617a80ca43ade7c2d643ec68b0d2b56dc3a659a15d1b16fe56b0e70bd2e19660",
+    "deepl-response.json": "571d8f4cc7cf259456a0ef25ea8a67f9a878d8bfa1c22a54f10a7061dffbd295",
+    "edited.json": "12633bc38738bd6d0ad68972969a6165526d419808595fff149a61e9e06e878e",
+    "english-sources.json": "0fdef1505c22aa7a7379f8315832f7f4ddd183c8123269a0c95af1536a9b871f",
+    "pack.json": "32cf07d5e701750b86eaf04050897d4426825be9269d1d07d580e60efc6957e0",
+    "review-audit.json": "50b2b7a080c2a60ad50ed3790b7eb13b1e1a273d1be8108a4484479365beb559",
+    "sources/97243-sixty.html": "98cf6990ecfaed5c7f4b03737d61f213fb3466a5d31f1ab5ad31c5d5ff99384f",
+    "sources/97243-wowhead.html": "2326bdbe334e88a3f6e3086e37d98bdd374cbe50ee9e1aa1a75845c9a080da0d",
+    "sources/97244-sixty.html": "da85aa20b6bac2f7d264770109a5b6a6741c246b59dd155e376b361c4e2daa40",
+    "sources/97244-wowhead.html": "2084138531056973b5b2e8b9e7da80964ca49a0e0a7be0f7d93b29e2a73eebff",
+    "sources/97245-sixty.html": "d9ec224d44d50aeb54e7a6c5de3e018d2045312d3c62cee2a81361573fca342d",
+    "sources/97245-wowhead.html": "2e1c73bf64bffeaa75995b965e7590ef9e69d3befa5c31c7fbca451f24111e99",
+    "sources/97257-sixty.html": "45020f7f610f34144625006ba98f95c3db041ec60349c52539595b1331721a19",
+    "sources/97257-wowhead.html": "7db3da0e8016321352abc610eba7c5a9e608be416526828cc93b8cb11c6b29ae",
+    "sources/98517-wowhead.html": "d323fc6814072dc9f694ad161bce8246a79ac00fcd945c933568849961e60a55",
+    "sources/fetched.json": "707abebac29a304debcd665bc7d9d13bffe871dd745f5eae4930dcbe7e095b72"
+  },
+  "scriptSHA256": "56457accbd8acc6b42fa90a5833ac9f4cb6f6ab225da5cf331ccb77d9c3abcbc",
+  "executionHistory": [
+    {
+      "result": "initial harness run failed before any report output",
+      "reason": "Review script searched version subfolder for upstream ZIP; actual pinned ZIP is in work/upstream. Owned script path corrected; candidate inputs unchanged."
+    }
+  ],
+  "commands": [
+    {
+      "command": "work/venv/Scripts/python.exe -B -X utf8 work/afternoon-2026-12-04/independent-review/shaman-completion-review-checks.py",
+      "result": "PASS",
+      "tests": [
+        "real validate_fields partial override",
+        "linguistic_lint only override",
+        "literal marker Counter",
+        "actual JSON request/content/structured/index provenance and file/text SHA",
+        "real 1.2.28 composer with frozen override as virtual read-only pack",
+        "all 2236 records/11180 slot conservation",
+        "independently parsed primary/source boundaries and exact own-ID metadata",
+        "installed metadata and upstream catalog/package hash checks"
+      ]
+    }
+  ],
+  "positiveChecks": {
+    "newRecords": 0,
+    "existingFieldsFilled": 1,
+    "priorQuestCount": 2236,
+    "priorFieldSlots": 11180,
+    "otherPriorSlotsPreserved": 11179,
+    "rowAliasesPreserved": true,
+    "onlyChangedField": [
+      [
+        "98517",
+        "complete"
+      ]
+    ],
+    "linguisticLintIssues": [],
+    "inputTexts": 1,
+    "outputTargets": 1,
+    "outputTexts": 1,
+    "rawIndexRecords": 1,
+    "literalMarkers": {
+      "<name>": 1
+    }
+  },
+  "negativeControls": [
+    {
+      "name": "removed literal name marker with refreshed translation hash",
+      "result": "REJECTED",
+      "actualError": "('98517', 'complete', 'Changed placeholder')"
+    },
+    {
+      "name": "changed English text with stale English hash",
+      "result": "REJECTED",
+      "actualError": "('98517', 'complete', 'English review stale')"
+    },
+    {
+      "name": "altered final translation audit hash",
+      "result": "REJECTED",
+      "actualError": "('98517', 'complete', 'Myanmar review stale')"
+    },
+    {
+      "name": "wrong quest ID despite same title",
+      "result": "REJECTED",
+      "actualError": "Wrong quest ID"
+    },
+    {
+      "name": "wrong dialogue state",
+      "result": "REJECTED",
+      "actualError": "Wrong field"
+    },
+    {
+      "name": "declared prior hash for null field through real composer",
+      "result": "REJECTED",
+      "actualError": "('98517', 'complete', 'Expected prior translation is missing')"
+    },
+    {
+      "name": "unavailable source with refreshed absent-source hash",
+      "result": "REJECTED",
+      "actualError": "('98517', 'complete', 'Invented source state')"
+    },
+    {
+      "name": "raw response output cardinality mismatch",
+      "result": "REJECTED",
+      "actualError": "Output cardinality mismatch"
+    },
+    {
+      "name": "conservation rejects changed older timer instruction",
+      "result": "REJECTED",
+      "actualError": "('Unexpected old-field mutation', [('97257', 'objective'), ('98517', 'complete')])"
+    },
+    {
+      "name": "conservation rejects changed prior row or alias",
+      "result": "REJECTED",
+      "actualError": "Prior rows/aliases changed"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "id": 98517,
+      "HTMLSHA256": "d323fc6814072dc9f694ad161bce8246a79ac00fcd945c933568849961e60a55",
+      "reparsedEqualsFrozenEnglish": true,
+      "ownIDConfirmed": true,
+      "availableFields": [
+        "title",
+        "detail",
+        "objective",
+        "complete"
+      ]
+    },
+    {
+      "id": 97243,
+      "HTMLSHA256": "2326bdbe334e88a3f6e3086e37d98bdd374cbe50ee9e1aa1a75845c9a080da0d",
+      "reparsedEqualsFrozenEnglish": true,
+      "ownIDConfirmed": true,
+      "availableFields": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ]
+    },
+    {
+      "id": 97244,
+      "HTMLSHA256": "2084138531056973b5b2e8b9e7da80964ca49a0e0a7be0f7d93b29e2a73eebff",
+      "reparsedEqualsFrozenEnglish": true,
+      "ownIDConfirmed": true,
+      "availableFields": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ]
+    },
+    {
+      "id": 97245,
+      "HTMLSHA256": "2e1c73bf64bffeaa75995b965e7590ef9e69d3befa5c31c7fbca451f24111e99",
+      "reparsedEqualsFrozenEnglish": true,
+      "ownIDConfirmed": true,
+      "availableFields": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ]
+    },
+    {
+      "id": 97257,
+      "HTMLSHA256": "7db3da0e8016321352abc610eba7c5a9e608be416526828cc93b8cb11c6b29ae",
+      "reparsedEqualsFrozenEnglish": true,
+      "ownIDConfirmed": true,
+      "availableFields": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ]
+    }
+  ],
+  "ownIDMetadata": [
+    {
+      "id": 98517,
+      "ownQuest": {
+        "category": -82,
+        "category2": 4,
+        "classs": 64,
+        "id": 98517,
+        "level": 10,
+        "name": "Call of Fire",
+        "race": 8589934592,
+        "reqclass": 64,
+        "reqlevel": 10,
+        "reqrace": 8589934592,
+        "side": 2,
+        "xp": 420,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Call of Fire",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 64,
+        "reqrace": 8589934592
+      },
+      "installedRecord": {
+        "2": [
+          [
+            3173,
+            3344
+          ]
+        ],
+        "3": [
+          [
+            252382
+          ]
+        ],
+        "8": [
+          "Report to Sessaria Skystride or Aarnor Galestrike on Zephras Isle to continue your training as a Shaman.",
+          "",
+          "You can return to Zephras via the skycutter transport that docks in Mulgore at Skywatcher Plateau, northwest of Thunder Bluff."
+        ],
+        "S": {
+          "1": "Call of Fire",
+          "4": 10,
+          "5": 10,
+          "6": 8589934592,
+          "7": 64,
+          "17": -82,
+          "22": 97243,
+          "27": 97243,
+          "p": 134
+        }
+      }
+    },
+    {
+      "id": 97243,
+      "ownQuest": {
+        "category": -82,
+        "category2": 4,
+        "id": 97243,
+        "level": 10,
+        "name": "Call of Fire",
+        "reprewards": [
+          [
+            2778,
+            25
+          ]
+        ],
+        "reqlevel": 10,
+        "side": 2,
+        "xp": 420,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Call of Fire",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 64,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            252382,
+            254082
+          ]
+        ],
+        "3": [
+          [
+            268592
+          ]
+        ],
+        "8": [
+          "Bring the Torch of Dormant Flame to Olariaan Swiftburn at the Shrine of Flames in the Gustberry Lowlands."
+        ],
+        "16": [
+          1524
+        ],
+        "26": [
+          [
+            2778,
+            25
+          ]
+        ],
+        "28": [
+          98517
+        ],
+        "S": {
+          "1": "Call of Fire",
+          "4": 10,
+          "5": 10,
+          "6": 8589934592,
+          "7": 64,
+          "11": 6653,
+          "17": -82,
+          "22": 97244,
+          "p": 167805062
+        }
+      }
+    },
+    {
+      "id": 97244,
+      "ownQuest": {
+        "category": -82,
+        "category2": 4,
+        "id": 97244,
+        "level": 10,
+        "money": 350,
+        "name": "Call of Fire",
+        "reprewards": [
+          [
+            2778,
+            25
+          ]
+        ],
+        "reqlevel": 10,
+        "side": 2,
+        "xp": 840,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Call of Fire",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 64,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            268592
+          ]
+        ],
+        "3": [
+          [
+            268592
+          ]
+        ],
+        "8": [
+          "Slay Skypriest Faladiel in the Gustberry Lowlands and collect Faladiel's Heart."
+        ],
+        "10": {
+          "3": [
+            [
+              277267,
+              null,
+              0
+            ]
+          ]
+        },
+        "13": [
+          97243
+        ],
+        "26": [
+          [
+            2778,
+            25
+          ]
+        ],
+        "S": {
+          "1": "Call of Fire",
+          "4": 10,
+          "5": 10,
+          "6": 8589934592,
+          "7": 64,
+          "17": -82,
+          "22": 97245,
+          "p": 33559174
+        }
+      }
+    },
+    {
+      "id": 97245,
+      "ownQuest": {
+        "category": -82,
+        "category2": 4,
+        "id": 97245,
+        "level": 10,
+        "name": "Call of Fire",
+        "reprewards": [
+          [
+            2778,
+            25
+          ]
+        ],
+        "reqlevel": 10,
+        "side": 2,
+        "xp": 840,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Call of Fire",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 64,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            268592
+          ]
+        ],
+        "3": [
+          [
+            268592
+          ]
+        ],
+        "8": [
+          "Find the home of Kuramaa in the Shen'dar Highlands, and defeat the spirit in combat. Bring Kuramaa's Mask to Olariaan Swiftburn in the Gustberry Lowlands when you are victorious."
+        ],
+        "10": {
+          "3": [
+            [
+              277269,
+              null,
+              0
+            ]
+          ]
+        },
+        "13": [
+          97244
+        ],
+        "26": [
+          [
+            2778,
+            25
+          ]
+        ],
+        "29": [
+          [
+            null,
+            4,
+            "Knock on Kuramaa's Stump",
+            0,
+            [
+              [
+                "object",
+                660848
+              ]
+            ]
+          ]
+        ],
+        "S": {
+          "1": "Call of Fire",
+          "4": 10,
+          "5": 10,
+          "6": 8589934770,
+          "7": 64,
+          "17": -82,
+          "22": 97257,
+          "p": 301994630
+        }
+      }
+    },
+    {
+      "id": 97257,
+      "ownQuest": {
+        "category": -82,
+        "category2": 4,
+        "id": 97257,
+        "itemrewards": [
+          [
+            5176,
+            1
+          ],
+          [
+            263412,
+            1
+          ]
+        ],
+        "level": 10,
+        "money": 350,
+        "name": "Call of Fire",
+        "reprewards": [
+          [
+            2778,
+            25
+          ]
+        ],
+        "reqlevel": 10,
+        "side": 2,
+        "xp": 1050,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Call of Fire",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 64,
+        "reqrace": 0
+      },
+      "installedRecord": {
+        "2": [
+          [
+            268592
+          ]
+        ],
+        "3": [
+          [
+            252382
+          ]
+        ],
+        "8": [
+          "Wait for Olariaan to begin the ritual at the Brazier of Offering and follow his instructions.",
+          "",
+          "You must deliver the Eternal Flame to Valanaar before the timer runs out."
+        ],
+        "10": [
+          [
+            [
+              268762,
+              null,
+              3
+            ],
+            [
+              268679,
+              null,
+              3
+            ]
+          ]
+        ],
+        "13": [
+          97245
+        ],
+        "26": [
+          [
+            2778,
+            25
+          ]
+        ],
+        "S": {
+          "1": "Call of Fire",
+          "4": 10,
+          "5": 10,
+          "6": 8589934770,
+          "7": 64,
+          "11": 277329,
+          "17": -82,
+          "p": 33559174
+        }
+      }
+    }
+  ],
+  "primaryDialogueBoundarySections": {
+    "98517": "<h2 class=\"heading-size-3\">Description</h2>Greetings, young Skyborne. The spirits have spoken of you, and tell me that you are ready to heed the call of fire. However, I shall not be the one to start you on that Path. Return to your home in the elemental plane, seek your mentors there. They will tell you what must be done.<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2><div id=\"lknlksndgg-completion\" style=\"display: none\">It pleases me that you have returned to us for this important rite, &lt;name&gt;. Shall we begin?</div>\n\n",
+    "97243": "<h2 class=\"heading-size-3\">Description</h2>Even though we are in the realm of Skywall, this is still the elemental plane. The spirits of all four elements speak to us, if we deign to listen. One among us Windshapers is in particular attunement with the element of fire. A shen'dorei by the name of <a href=\"/forever/npc=268592/olariaan-swiftburn\">Olariaan Swiftburn</a>.\n\nBring this to him at the Shrine of Flames in the Gustberry Lowlands. You'll find it tucked away along the edge of the island, west of Valanaar.<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2><div id=\"lknlksndgg-progress\" style=\"display: none\">Yes, &lt;name&gt;? What do you have there?</div>\n\n<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2><div id=\"lknlksndgg-completion\" style=\"display: none\">So you've brought the torch. Yes, young &lt;class&gt;, I can teach you to heed the call of fire. It will not be easy, but nothing that we do in this realm is ever easy.</div>\n\n",
+    "97244": "<h2 class=\"heading-size-3\">Description</h2>There is an Al'Aketh Skypriest called Faladiel. He was once a caller of the flame and a stalwart Windshaper. Like so many Al'Aketh, he mortgaged his loyalty for power and his hands are now stained with the blood of his former brothers and sisters.\n\nYou will find Skypriest Faladiel at the farm to the northeast past Valanaar, just to the south of the Shrine of Akir. Kill the betrayer. Bring me his heart. It is a gruesome task, but it is needed for the ritual we are to perform.<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2><div id=\"lknlksndgg-progress\" style=\"display: none\">The heart of a betrayer is a powerful reagent. The flames will eagerly accept such an offering and burn more intensely as it is consumed.</div>\n\n<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2><div id=\"lknlksndgg-completion\" style=\"display: none\">The Windshapers do not forget, and blood is always paid with blood. It pleases me that you were able to deliver this final, painful reminder of our creed to this traitor.<br /><br />This heart will not be all that feeds the flames today, however. There is one other task that needs to be done.</div>\n\n",
+    "97245": "<h2 class=\"heading-size-3\">Description</h2>The residents of the Shen'dar Highlands speak of an ancient forest sprite called Kuramaa. They say it lives inside of a twisted stump at the summit of a hill near the highlands Anchor Pylon.\n\nGo to the highlands and find this stump. Rap your fist upon the bark and Kuramaa will appear. Best the spirit in combat, and bring me its wooden mask.\n\nBe warned however, this entity will be exceptionally resistant to much of your magic. Only the touch of flame will lay low the spirit.<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2><div id=\"lknlksndgg-progress\" style=\"display: none\">The spirit of Kuramaa is eternal, and it will manifest again when it is needed. Its mask is a source of great power, and will prove invaluable to the ritual we must complete.</div>\n\n<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2><div id=\"lknlksndgg-completion\" style=\"display: none\">We now have what we need. We will light the eternal flame and commune with the spirits of fire.</div>\n\n",
+    "97257": "<h2 class=\"heading-size-3\">Description</h2>Now we will perform the ritual. \n\nI will place the materials onto the altar and call forth the spirits of flame. If the offering is accepted, they will appear and light the Eternal Flame. You will then hold your torch forth and capture the flame.\n\nCarry the lit torch to Valanaar and place it in the <a href=\"/forever/npc=268679/brazier-of-eternal-flame\">Brazier of Eternal Flames</a>. You must do so quickly, for the flames of the Firelands are quick to dissipate here in Skywall.<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2><div id=\"lknlksndgg-progress\" style=\"display: none\">You have done well to come this far. You do the Windshapers honor, &lt;name&gt;.</div>\n\n<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2><div id=\"lknlksndgg-completion\" style=\"display: none\">It is done. The Eternal Flame burns once again.<br /><br />Your trial is now complete. I am pleased to present you with your <a href=\"/forever/item=5176/fire-totem\">Fire Totem</a>. Use this icon of power well in your travels, &lt;name&gt;. <br /><br />Just remember, the power of the elemental plane serves those that respect it, and consumes those who do not. This is our way.</div>\n\n"
+  },
+  "upstreamPackagePathsVerified": [
+    "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\upstream\\UA_Forever-1.1.4.zip"
+  ]
+}

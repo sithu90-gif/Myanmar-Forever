@@ -1,0 +1,55 @@
+{
+  "result": "PASS",
+  "group": 1,
+  "questIDs": [
+    690,
+    691,
+    693,
+    694,
+    695,
+    696,
+    697
+  ],
+  "positiveContracts": 10,
+  "meaningfulSemanticNegativeControls": [
+    {
+      "name": "691-wrong-tusk-count",
+      "result": "REJECTED"
+    },
+    {
+      "name": "691-same-total-unequal-target-swapped-counts",
+      "result": "REJECTED"
+    },
+    {
+      "name": "691-wrong-direction",
+      "result": "REJECTED"
+    },
+    {
+      "name": "693-reversed-span-direction",
+      "result": "REJECTED"
+    },
+    {
+      "name": "693-written-three-lost",
+      "result": "REJECTED"
+    },
+    {
+      "name": "695-condition-inverted",
+      "result": "REJECTED"
+    },
+    {
+      "name": "696-defense-negative-inverted",
+      "result": "REJECTED"
+    },
+    {
+      "name": "697-item-identity-truncated",
+      "result": "REJECTED"
+    },
+    {
+      "name": "697-stage-reaction-order",
+      "result": "REJECTED"
+    }
+  ],
+  "checkedAtUTC": "2026-12-04T07:39:03.702598+00:00",
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}
