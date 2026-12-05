@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "sourceFile": "../verify_workers.py",
+  "sourceSHA256": "68e7c03b5b4d4c7c0209434e6b8b54a1f68602d0b1392aaa620b277288620da1",
+  "executedCodeSHA256": "705e3eccc687b351d178119f77a73fd96c7b423dd92e93e20a1f929512f1adc4",
+  "scope": "badlands_routes only",
+  "onlyCodeChange": {
+    "from": "(W/filename if len(groups)==3 else W/groups[0]/filename).write_text(",
+    "to": "(W/groups[0]/'author-scoped-root-validator.json').write_text("
+  },
+  "validationLogic": "Unchanged; actual parser, hashes, raw MT, request accounting, lint, validate_fields and source checks executed.",
+  "terminalWriteFile": "author-scoped-root-validator.json",
+  "checkedAtUTC": "2026-12-05T21:09:15.836253+00:00"
+}

@@ -1,0 +1,85 @@
+{
+  "partition": "valley_routes",
+  "result": "AUTHOR_REVIEW_PASS_PENDING_INDEPENDENT_REVIEW",
+  "questIDs": [
+    93034,
+    93035,
+    93037,
+    93041,
+    93044,
+    93045,
+    93058,
+    93062,
+    93122,
+    96222
+  ],
+  "quests": 10,
+  "fieldSlots": 50,
+  "sourcedFields": 48,
+  "enabledFields": 48,
+  "absentFields": [
+    {
+      "id": 93058,
+      "field": "progress"
+    },
+    {
+      "id": 93062,
+      "field": "progress"
+    }
+  ],
+  "formalHolds": [],
+  "reviewGroups": [
+    [
+      93034,
+      93035,
+      93037,
+      93041,
+      93044
+    ],
+    [
+      93045,
+      93058,
+      93062,
+      93122,
+      96222
+    ]
+  ],
+  "routes": "Gelkis Valley of Bones connected route from reviewed1373 through parallel93035/93037,93041/93044/93045,parallel93058/93062,93122 to reviewed93128. Separate current96222 Umarak/Hratha negotiation route related to reviewed1375, not a single linear Gelkis chain.",
+  "currentSourceCaveats": [
+    "93034 required level35 current vs30 installed.",
+    "UA Both vs current0/2/1/3 side flags and installed race flags recorded separately.",
+    "60.tools unavailable HTTP403; all48 fields from primary.",
+    "Current93035 progress absent in UA; primary valid.",
+    "Current93122 no objective icon table; both current English and UA completion explicitly two camps."
+  ],
+  "sourcePins": {
+    "upstream-reference.json": "9fa1fe8a6fbe298060f8879ddc94e335c7a119e50abe8248e22221244f989564",
+    "metadata-reference.json": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a",
+    "maintained-pronunciations.json": "79fc4305782e29bb0489933746bbbeebf6c057f05ec7c3d8a432fc9c95b48676",
+    "current-primary-own-id-metadata.json": "86f979ace0417f6c09a529a6f3624051824df5e50ac1713adfae410e965f99de"
+  },
+  "actualDeepLCalls": 4,
+  "rawDeepLTexts": 48,
+  "cloudGlossary": "Free plan Pro_required checked by root; maintained local5888 terms applied editorially. Tool reported context ignored.",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationReview": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "independentReview": "pending",
+  "productWrites": false,
+  "gitWrites": false,
+  "actualChecks": {
+    "rootValidator": "verify_workers.py valley_routes; exact script executed with only terminal report destination redirected.",
+    "rootValidatorSHA256": "68e7c03b5b4d4c7c0209434e6b8b54a1f68602d0b1392aaa620b277288620da1",
+    "rootReceipt": "author-scoped-raw-validation.json",
+    "finalIntegrityReceipt": "author-final-checks.json",
+    "semanticReceipt": "semantic-check-receipt.json",
+    "semanticPositiveChecks": 29,
+    "meaningfulNegativeControlsRejected": 25,
+    "paragraphSegmentsMatched": 92,
+    "stageDirectionsMatched": 5,
+    "linguisticLintIssues": 0
+  },
+  "fetchedJSONNormalization": "Fetcher original fetched.json CRLF normalized to LF; original primary HTML bytes preserved.",
+  "toolItemReferenceDecisions": "Exact93045 provided/assembled256057/256058/256061 and93062 provided258661 retained in source evidence; generic staff wording preserves Nerlokh uncertain gemstone recognition."
+}

@@ -1,0 +1,142 @@
+{
+  "result": "PASS",
+  "partition": "valley_routes",
+  "scope": "Affected documentary English-binding correction; no translated text changed.",
+  "checkedAtUTC": "2026-12-05T21:22:53.044375+00:00",
+  "correctedDocFile": "reviewed-evidence/valley_routes/identity-contracts.json",
+  "correctedDocFileSHA256": "c5ea843e737896217616aeab3970a80ebd15a6b3bef726ce3fd8cd0974952d75",
+  "oldOriginalDocSHA": "f0a1826749fb373f07349ba3ac6478ff5852db7f665972be8beae2ac1e2c0d32",
+  "supplementReportSHA": "51e662fe583962d7b1c99dac5bfb1f85bb4462b1c49536a1deb06cd88bfec969",
+  "sourceProof": {
+    "questID": 93062,
+    "field": "objective",
+    "canonicalEnglish": "Maintain your reputation with the Gelkis Clan, and dispel the curses from 8 failed summons throughout the Valley of Bones.",
+    "englishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c",
+    "reviewedMyanmarSHA256": "e00166c9a4fec91e4bd51b999d21bd603c32a2806ac35b7187746447e9332640",
+    "primaryHTMLSHA256": "0564c2bf3119749c9fd116e247c6b80973befb7a4abeb49d0c99adb66167297b",
+    "targetNPCID": 253446,
+    "targetLabel": "Haggard Bones laid to rest",
+    "quantity": 8,
+    "exactSourceTableRow": "<tr data-icon-list-quantity=\"8\"><th><ul><li><var>&nbsp;</var></li></ul></th><td><a href=\"/forever/npc=253446/haggard-bones-laid-to-rest\">Haggard Bones laid to rest</a><span class=\"icon-list-quantity-wrapper\" data-icon-list-quantity=\"8\">&nbsp;(<span class=\"icon-list-quantity\">8</span>)</span></td></tr>",
+    "installedMetadataSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "installedObjective": "Maintain your reputation with the Gelkis Clan, and dispel the curses from 8 failed summons throughout the Valley of Bones.",
+    "installedTargetRecord": [
+      253446,
+      null,
+      17
+    ],
+    "bodyMeaning": "Current English detail identifies skeleton bodies stuck under rocky soil. Myanmar binds8 to these Haggard Bones bodies and their curses, not ritual attempts. Auxiliary installed17 is not a count."
+  },
+  "checks": {
+    "wholeContractOldAndNewGuards": "PASS; derived JSON equals original with exactly supplemental whole contract7 replacement",
+    "onlyAddedEnglishTerms": [
+      "Gelkis Clan",
+      "Valley of Bones",
+      "failed summons"
+    ],
+    "allExistingTermsAndOtherNineContractsUnchanged": true,
+    "canonicalEnglishAndMyanmarReread": "PASS; complete affected English/Myanmar objective and body evidence reread",
+    "allTenCanonicalEnglishBindings": [
+      {
+        "contractIndex": 0,
+        "id": 93034,
+        "field": "objective",
+        "englishSHA256": "5ea389b3827b1a229c9f4c78062b8d0a295297e1667bab6bdd1a9c45236801b4",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 1,
+        "id": 93035,
+        "field": "objective",
+        "englishSHA256": "c9c85ff842a7c07eedcb9afe5e40f4959f3de95fd2f141b0e7c219da64e79310",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 2,
+        "id": 93037,
+        "field": "objective",
+        "englishSHA256": "6709f583a3743bf6dbceeb24817a5b3921648bc63903986665d87003572e495f",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 3,
+        "id": 93041,
+        "field": "objective",
+        "englishSHA256": "5ab266d47acc357574746e85a0e0ade1b75a0833bd480a71acbf2779725d1a23",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 4,
+        "id": 93044,
+        "field": "objective",
+        "englishSHA256": "d60cbd544fe8595b5a6cab11e20d2355b8134437041cd56aa74188b9f3a57103",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 5,
+        "id": 93045,
+        "field": "objective",
+        "englishSHA256": "3f61b9424d2ed4fe22b10464383839a86e8a3d5c4f5206c8144d032157751508",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 6,
+        "id": 93058,
+        "field": "objective",
+        "englishSHA256": "a8ed705a24affb3208c9f8a2a1dc7d1f8e16c57a5d43f3dad2e40e4383ce3fb8",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 7,
+        "id": 93062,
+        "field": "objective",
+        "englishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 8,
+        "id": 93122,
+        "field": "objective",
+        "englishSHA256": "0e1d2d94933462f6ff759713a66036fb014b5ab459eaacdfe9b9798534686941",
+        "result": "PASS"
+      },
+      {
+        "contractIndex": 9,
+        "id": 96222,
+        "field": "objective",
+        "englishSHA256": "af42dd5564a919318aa0c693e019aaaebe463acc660aca786c11b97bdb7d2de3",
+        "result": "PASS"
+      }
+    ],
+    "positiveTargetAndQuantityGuard": "PASS",
+    "meaningfulWrongTargetNegative": "PASS; replacing Haggard Bones with Undead Ravagers while retaining8 was rejected",
+    "wrongQuantityNegative": "PASS; same target with9 was rejected",
+    "wrongEnglishBodyBindingNegative": "PASS; ritual attempts replacing failed summons was rejected",
+    "all46FrozenAuthorFilesUnchangedBeforeAfter": true,
+    "originalReportsUnchangedBeforeAfter": {
+      "valley_routes.json": "2ed917b3ad1c23c70d6cf40fa5d9e3cfb55ec8dc5b898c5f022ad71c18a71f01",
+      "valley_routes-correction-review.json": "44b6bd85a9b5bf6126655f9c4a90028794f829566c0fe722cf0081cc24338dfd",
+      "valley_routes-review-contract-binding.json": "51e662fe583962d7b1c99dac5bfb1f85bb4462b1c49536a1deb06cd88bfec969"
+    },
+    "originalReviewerReceiptsUnchangedBeforeAfter": true,
+    "fiveCandidateHashesUnchangedBeforeAfter": {
+      "edited.json": "b2801237e32daaf96da0015cf981cba164994975f21ea66a90719b55e5eaac2a",
+      "pronunciations.json": "ae1252b7c7e6be3229d6dd16e1e7c360c74955d3c6e22ce0ff709da41a8bbb5b",
+      "review-audit.json": "d3b1adfc927eaf97bd1f71cb52433d26d3c24a68141d9a72566b251e99577f74",
+      "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+    },
+    "derivedDocumentUnchangedBeforeAfter": true
+  },
+  "pending": {
+    "nativeMyanmarProofreading": "pending",
+    "newPronunciationReview": "pending",
+    "currentLiveForeverVerification": "not tested",
+    "controllerHardwareVerification": "not tested"
+  },
+  "authorFilesWritten": false,
+  "candidateFilesWritten": false,
+  "originalReportsWritten": false,
+  "derivedDocumentWritten": false,
+  "productFilesWritten": false
+}

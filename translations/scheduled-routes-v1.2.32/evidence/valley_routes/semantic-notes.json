@@ -1,0 +1,116 @@
+{
+  "93034": {
+    "review": "Nervous scout warning, far east, southern entrance, tentative extra reputation proof, hoof idiom and no combat equipment retained. Uthek explicitly expanded to source-supported full Uthek the Wise per NPC5397.",
+    "route": "preQuestSingle1373; nextQuestInChain93035 is breadcrumb; 93035 and93037 both have preQuestSingle93034.",
+    "corrections": [
+      "Raw machine rendering changed dared-to-enter to permission; editorial restored daring and fewer returns.",
+      "Named Valley of Bones per-field retained; ordinary clan not a Clan identity."
+    ]
+  },
+  "93035": {
+    "review": "Two legs not four, not fallen kin, bodies predating centaur Desolace, mother title, mercy and renewed threat retained.",
+    "route": "Parallel with93037 after93034. Both required by93041 preQuestGroup.",
+    "corrections": [
+      "Restored shambling, kin not family household, not-broken voice and six ravagers.",
+      "Current primary Progress genuine; UA null does not mean primary unavailable.",
+      "Generic undead identified as actual table target Undead Ravagers without inventing extra targets."
+    ]
+  },
+  "93037": {
+    "review": "Hesitation until suspicion proven, weaker-looking necromancers, careful removal, fear of mistaken sight, cold expression, tentative defection motive and losing war retained.",
+    "route": "Parallel with93035 after93034, not sequential.",
+    "corrections": [
+      "Source ritual garb matches actual linked item255875 Necromantic Garb.",
+      "One garb bound to item, not number of necromancers.",
+      "Raw MT used household/family and cold temperature; edited to clan and hardened expression."
+    ]
+  },
+  "93041": {
+    "review": "Need-to-know secrecy, tentative skull location in giant skeleton jaw, doubt until physical evidence, anger, necromancy and player/frontline vs speaker/Khan roles retained.",
+    "route": "preQuestGroup[93035,93037] then93044.",
+    "corrections": [
+      "Raw stage implied belief until evidence; corrected doubt until evidence.",
+      "Provided Gelkis Necromantic Garb255941 distinct from gathered Necromantic Garb255875.",
+      "Accursed Skull255945 exact identity; no extra numeric digit imported from table.",
+      "Original extra blank paragraph spacing retained."
+    ]
+  },
+  "93044": {
+    "review": "Return not empty-handed, village heart cave, Mulara request on behalf of Uthek, low supply, counter-magic weapon, no long unguarded interval and concern about spare crystals retained.",
+    "route": "preQuestSingle93041 then93045.",
+    "corrections": [
+      "Cry rendered as weeping/tears context, not a cleaning service call.",
+      "Raw spells mistranslated as city name; corrected actual disruptive magic.",
+      "HTML Speak with Mulara1 and Tear of Theradras3 recorded without adding digits absent from narrative objective."
+    ]
+  },
+  "93045": {
+    "review": "Skull spreads sickly light to old bones; little knowledge and perhaps dispel, east-side pond, successful dispel before return; Nerlokh unfamiliar with gemstone, expressive <race> stage and conditional staff trust retained.",
+    "route": "preQuestSingle93044; after success parallel93058/93062.",
+    "corrections": [
+      "Raw staff mistranslated as wire; corrected magical staff.",
+      "Actual skull and crystal identity inferred from explicit linked required/provided table, source lowercase draenethyst alias documented.",
+      "No named final staff injected into first spoken sentence where NPC does not recognize gemstone."
+    ],
+    "sourceReferentDispositions": [
+      {
+        "field": "detail",
+        "sourcePhrase": "the skull you provided / this crystal? It is draenethyst.",
+        "referentEvidence": "Required/dispel Accursed Skull; provided Draenethyst Crystal256057 and Uthek's Staff256058. Current required assembled Uthek's Draenethyst Staff256061.",
+        "decision": "Named skull/crystal retained using exact source and current provided-item identities. This does not identify any new gemstone from reward table."
+      },
+      {
+        "field": "complete",
+        "sourcePhrase": "That staff looks like one of Uthek's, but I do not recognize its gemstone. You say it is called draenethyst?",
+        "referentEvidence": "Current assembled staff256061 is in task table; speaker only tentatively recognizes Uthek's staff and asks about gemstone.",
+        "decision": "Generic staff remains semantic; full Uthek the Wise and source-question draenethyst retained. No final staff name put into the uncertain speaker's statement."
+      }
+    ]
+  },
+  "93058": {
+    "review": "Uses brief necromancer conflict as opportunity, not all losses defectors, charging brute loses interest quickly, rescue then return, hoofbeats, safe escape and no expectation of reinforcements retained.",
+    "route": "preQuestSingle93045; parallel93062; both required93122.",
+    "corrections": [
+      "Five Gelkis Captives bound to rescue, not five attempts.",
+      "Raw stamping of feet corrected to hooves.",
+      "No progress heading/state in current primary or UA; progress null, not formal hold."
+    ]
+  },
+  "93062": {
+    "review": "Questions staff origins and power; skeletons stuck below rocky soil, failed summons rather than ritual attempts, perhaps forever smothered, relief and literal death staring back preserved.",
+    "route": "preQuestSingle93045; parallel93058; both required93122.",
+    "corrections": [
+      "Eight failed summoned bodies, not eight summon attempts as raw MT implied.",
+      "Haggard Bones current NPC253446/8 objective table supplies exact target identity.",
+      "Theradras' Tears is source alias of Tears of Theradras, whole phonetic with maintained core.",
+      "No progress heading/state in current primary or UA; progress null, not formal hold."
+    ],
+    "sourceReferentDispositions": [
+      {
+        "field": "detail",
+        "sourcePhrase": "About this staff of yours. I recognize it as one of Uthek's",
+        "referentEvidence": "Current provided Uthek's Draenethyst Staff258661; separate item ID from93045 assembled256061, shared display name.",
+        "decision": "Anaphoric staff remains semantic; source explicitly names Uthek, Theradras' Tears, Draenethyst Crystal and Outcast Necromancers, all separately retained with full pronunciation. Does not claim itemIDs256061/258661 are identical physical objects."
+      }
+    ]
+  },
+  "93122": {
+    "review": "Underestimated Magram force, possible advantage, other-clan exiles refused, questions about village/Khan defence, conditional vulnerability, two camps with differing certainty and possible opportunity retained.",
+    "route": "preQuestGroup[93058,93062]; nextQuestInChain93128 and93128 preQuestSingle93122.",
+    "corrections": [
+      "Actual primary objective has no icon table; installed Outcast Hideaway point is not evidence to erase explicit TWO camps from current completion. Both primary and UA state two camps.",
+      "Shen'dralas current linked zone16651 retained; Valley of Bones used separately.",
+      "No fabricated direction or count added to investigation objective."
+    ]
+  },
+  "96222": {
+    "review": "Separate Umarak/Maraudine negotiation route: conditional unrest if clans ignore presence, mouthpiece from local centaur, highest peak challenge, key fragment, no diverted urgent-war attention, short delay and carved reward totems retained.",
+    "route": "Related to reviewed1375 Khan Shaka thematic chapter; own record96222 has no preQuestSingle1375. Does not fabricate a Gelkis linear chain or override current1375 next1381.",
+    "corrections": [
+      "Current own ID96222 title/English allUA agree Khan Hratha.",
+      "War Horn Mouthpiece6074 is item, not complete war horn; key item6077 distinct.",
+      "Carved Centaur Totem254432 actual reward identity retained per field. Reward10 not imported into prose some.",
+      "Khan core exact maintainedခါန်; source lowercase khan short reference repeats established full Khan Hratha without second annotation."
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "numeric": [
+    {
+      "id": 93035,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Undead Ravagers",
+          "quantity": 6
+        }
+      ]
+    },
+    {
+      "id": 93037,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Necromantic Garb",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": 93058,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Gelkis Captives",
+          "quantity": 5
+        }
+      ]
+    },
+    {
+      "id": 93062,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Haggard Bones",
+          "quantity": 8
+        }
+      ]
+    }
+  ],
+  "written": [
+    {
+      "id": 93035,
+      "field": "detail",
+      "needles": [
+        "ခြေလေးချောင်းနဲ့ မဟုတ်ဘဲ နှစ်ချောင်းနဲ့",
+        "ကျဆုံးသွားတဲ့ ဆွေမျိုးတွေတောင် မဟုတ်ဘူး"
+      ],
+      "meaning": "Walk on two legs, not four; not fallen centaur kin."
+    },
+    {
+      "id": 93041,
+      "field": "complete",
+      "needles": [
+        "ထုတ်မပြသေးသရွေ့",
+        "မယုံသင်္ကာ",
+        "Khan",
+        "ရှေ့တန်း ပြန်သွားဖို့"
+      ],
+      "meaning": "Doubt lasts until evidence; speaker consults Khan while player prepares for front."
+    },
+    {
+      "id": 93044,
+      "field": "progress",
+      "needles": [
+        "အကြာကြီး အစောင့်အရှောက်မဲ့ ထားလို့မရဘူး"
+      ],
+      "meaning": "Nerlokh must not be unguarded for long."
+    },
+    {
+      "id": 93045,
+      "field": "objective",
+      "needles": [
+        "အောင်မြင်ပြီးမှ",
+        "ကျိန်စာကို ပယ်ဖျက်ပါ"
+      ],
+      "meaning": "Dispel first; report back only after successful dispel."
+    },
+    {
+      "id": 93058,
+      "field": "detail",
+      "needles": [
+        "ဆုံးရှုံးခဲ့သူ အားလုံး ဘက်ပြောင်းသွားသူတွေ မဟုတ်ဘူး"
+      ],
+      "meaning": "Not all recent losses defected; some are captive."
+    },
+    {
+      "id": 93062,
+      "field": "detail",
+      "needles": [
+        "မအောင်မြင်တဲ့ အသက်သွင်းမှုက ဖြစ်လာတဲ့ အရာတွေ",
+        "ထာဝရ ကျိန်စာသင့်နေကြတာလည်း ဖြစ်နိုင်တယ်"
+      ],
+      "meaning": "Failed summons are bodies, not eight ritual attempts; perhaps doomed forever."
+    },
+    {
+      "id": 93122,
+      "field": "complete",
+      "needles": [
+        "စခန်း တစ်ခုမကဘူး၊ နှစ်ခုတောင်လား?",
+        "ပိုင်တာ သေချာပေမဲ့",
+        "ပိုင်ပုံရကြောင်း"
+      ],
+      "meaning": "TWO camps, one certainly Magram, other apparently outcast; unequal certainty preserved."
+    },
+    {
+      "id": 96222,
+      "field": "detail",
+      "needles": [
+        "ဆက်လျစ်လျူရှုနေရင်",
+        "အမြင့်ဆုံး တောင်ထိပ်ပေါ်မှာ",
+        "War Horn Mouthpiece"
+      ],
+      "meaning": "Conditional future unrest; mouthpiece used to challenge on highest peak."
+    }
+  ],
+  "actions": [
+    {
+      "id": 93045,
+      "field": "detail",
+      "needles": [
+        "ရွာရဲ့ အရှေ့ဘက် ကပ်လျက်က ရေကန်ဘေး"
+      ],
+      "meaning": "Ritual at pond just east of village, kept as natural Myanmar generic place phrase."
+    },
+    {
+      "id": 96222,
+      "field": "complete",
+      "needles": [
+        "အာရုံမလွဲစေဘဲ",
+        "ခဏတော့ နှောင့်နှေးစေလိမ့်မယ်"
+      ],
+      "meaning": "Without diverting attention from urgent war; temporary delay to clan aggression."
+    }
+  ],
+  "ordered": [
+    {
+      "id": 93035,
+      "field": "objective",
+      "terms": [
+        "Undead Ravagers",
+        "သတ်ပါ",
+        "ပြီးရင်",
+        "Nerlokh",
+        "ပြန်သွားပါ"
+      ],
+      "meaning": "Kill six ravagers, then return.",
+      "negativeSwapTerms": [
+        "သတ်ပါ",
+        "ပြန်သွားပါ"
+      ]
+    },
+    {
+      "id": 93045,
+      "field": "objective",
+      "terms": [
+        "Accursed Skull",
+        "ပယ်ဖျက်ပါ",
+        "အောင်မြင်ပြီးမှ",
+        "Nerlokh",
+        "ပြန်သတင်းပို့ပါ"
+      ],
+      "meaning": "Dispel skull successfully before return report.",
+      "negativeSwapTerms": [
+        "ပယ်ဖျက်ပါ",
+        "ပြန်သတင်းပို့ပါ"
+      ]
+    },
+    {
+      "id": 93058,
+      "field": "objective",
+      "terms": [
+        "Gelkis Captives",
+        "ကယ်တင်ပါ",
+        "ပြီးသွားရင်",
+        "Nerlokh",
+        "ပြန်သွားပါ"
+      ],
+      "meaning": "Rescue captives then return.",
+      "negativeSwapTerms": [
+        "ကယ်တင်ပါ",
+        "ပြန်သွားပါ"
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "id": 93034,
+      "field": "objective",
+      "bindings": [
+        {
+          "place": "Gelkis Village",
+          "direction": "အရှေ့ဘက်",
+          "span": "Gelkis Village (ဂဲလ်ကစ်စ် ဗီလစ်ဂျ်) ရဲ့ အရှေ့ဘက်"
+        }
+      ],
+      "meaning": "Valley of Bones far east of Gelkis Village."
+    },
+    {
+      "id": 93035,
+      "field": "objective",
+      "bindings": [
+        {
+          "place": "Valley of Bones",
+          "direction": "တောင်ဘက်",
+          "span": "Valley of Bones (ဗယ်လီ အော့ဗ် ဘုန်းစ်) ရဲ့ တောင်ဘက် ဝင်ပေါက်က Nerlokh"
+        }
+      ],
+      "meaning": "Nerlokh at southern entrance."
+    }
+  ],
+  "formalHolds": [],
+  "englishSHA256": {
+    "93034.title": "9db9b5e15b9e7e40860c4e7e7dc123e1e5ce84e077afe64a4b3ef3e3cc9880d2",
+    "93034.detail": "5a7eed8506145c3b5701fb12412857ed8324bb62b3e40f7fe50e2a5dd974cb35",
+    "93034.objective": "5ea389b3827b1a229c9f4c78062b8d0a295297e1667bab6bdd1a9c45236801b4",
+    "93034.progress": "d6583c5b50a9174b8ce39a759201940505e77cb900b0e20836c0116d1f6e74f3",
+    "93034.complete": "05738b9ba4a89088adcbfaee1e4bd37f963661ab68593d8983a48d5116bdb107",
+    "93035.title": "5d254652da7ea09d21f3daa00881b703c4a4ba9259ee079ffe97e488b9391007",
+    "93035.detail": "719f0f9789085d34cbb3646ab874d1b87ba6db2f2557883734f93a69fa10adeb",
+    "93035.objective": "c9c85ff842a7c07eedcb9afe5e40f4959f3de95fd2f141b0e7c219da64e79310",
+    "93035.progress": "dea2c18862e0a6544ae890eb9b0487d14a8c50b1c0fed85157f9a0dfc9eb2fe4",
+    "93035.complete": "d79728dce958182395d50de6b4e999e64210b3bbceff485696d2343eddd086ce",
+    "93037.title": "15c6f37cf68a09b18f30463aa9ae2877ef2009f8c202dc70df87ed92e4f3e4e0",
+    "93037.detail": "25ab3f5a5354474da15575e3c7648528c527b806d08a6b98efd2ca78dbb0288d",
+    "93037.objective": "6709f583a3743bf6dbceeb24817a5b3921648bc63903986665d87003572e495f",
+    "93037.progress": "417747806ddabd141654d5fdbaa104e774df6a4ae57b0e422ac132c18cbaea38",
+    "93037.complete": "e778b2ed8e09ef4a41a03b9b84b53803f6d84b8bf890679afb3809e73a09ddbd",
+    "93041.title": "45b5797070f84ed0f65839cccf252f51244a2af996229e37b59eceb304e31f96",
+    "93041.detail": "895300184d994e4311e6ebfd9a91b9ec020d8f9c155ca7dd81b49cd863c82960",
+    "93041.objective": "5ab266d47acc357574746e85a0e0ade1b75a0833bd480a71acbf2779725d1a23",
+    "93041.progress": "9110be48eb769be8d98dd0a6dc0790465978b9cec03724c894497bc71419ef38",
+    "93041.complete": "3938b9cee8d743e8ddfbf1e6659105ccd2464eb3c05a5313b9aa34899edf8299",
+    "93044.title": "bd0e3cc408dbe5367f54a190c84222e85932948811e36d43782165537dd10361",
+    "93044.detail": "0c175599b4ead5bdb9db322d4dca1cb1628649a62617ad02c18ad0a553d56e4e",
+    "93044.objective": "d60cbd544fe8595b5a6cab11e20d2355b8134437041cd56aa74188b9f3a57103",
+    "93044.progress": "4ba335a68cc66595d04a3404c1c604cd0f0b17359f29abac209695ee09637a21",
+    "93044.complete": "77fd8af1ea11a41f61a62d978c9da5affbd70c1bb835808984baa41d118cc63d",
+    "93045.title": "3545cf2385c0dc41fbccdfba960dfbc90c60c366145ec0d3f1598cbc3e5be8da",
+    "93045.detail": "179283ba92136bc7edfc08db099076543a0d846e85e8f80b35efbc7945baebfe",
+    "93045.objective": "3f61b9424d2ed4fe22b10464383839a86e8a3d5c4f5206c8144d032157751508",
+    "93045.progress": "3b287ae542b06ab4159899bf2426a7e85630e38ecf61a494bd1d64d32ee09cba",
+    "93045.complete": "1ac219b9f0b3dc2c94a6bad6a2cf3552adc5ffcebe6df9e3bb2e912c4cded4a0",
+    "93058.title": "1119a4cc61a3a6738af54dcbc83740343bf2faf2e556ebc777fa61b71f3a4157",
+    "93058.detail": "e71aac46e0dc07d73f426120ff4792c6f6e425d4d07cd758c7f6a5916ebea5b5",
+    "93058.objective": "a8ed705a24affb3208c9f8a2a1dc7d1f8e16c57a5d43f3dad2e40e4383ce3fb8",
+    "93058.complete": "e7b8aecee670f7f38263271baca9aba248c0b65992c353ae0f306bfbc3b2d251",
+    "93062.title": "f425383be77f599c2981a8b0ef5faad192ecd8676b78945969b7df7d6929a041",
+    "93062.detail": "59c55f216de262237b0e8792709775672caf696595b382bb5997e97c5ea36ef3",
+    "93062.objective": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c",
+    "93062.complete": "c6336c181a65699e36522cd855cdb2e4b90e2f49587b15526269e239a6334843",
+    "93122.title": "dc760e2b05978b58a9e7c2f62044eba4d680fa58ce35adc7fcac57e1ef72ee41",
+    "93122.detail": "9eb5982da927ed49cee56748d61a40cf4410455f952e14687e60151a21e9f282",
+    "93122.objective": "0e1d2d94933462f6ff759713a66036fb014b5ab459eaacdfe9b9798534686941",
+    "93122.progress": "691e056900495fd84539fba9e91ae7a610f1b3dd4bb4d22c6c58277e7f7ee301",
+    "93122.complete": "558ea469c09c6b444c12b6488bd99a6d4cf7d768b6d34f4fd4a97f80d1f13be3",
+    "96222.title": "d958a3303e5daa81f1c027a39ce7b26b635241b3188e11e1d449d1aee9d983dd",
+    "96222.detail": "6fe1484f0bc5d1b65a86decaffb1149f05900faacba79d3c1c08feeb7cf09063",
+    "96222.objective": "af42dd5564a919318aa0c693e019aaaebe463acc660aca786c11b97bdb7d2de3",
+    "96222.progress": "bcb735042e6da4e73b6899ca4da8b41ca6d782641ad4631717972c2f751894a6",
+    "96222.complete": "942641e72242b615ef5e06856b8221c72512d1aa93a9cccb5bf0d267f0346096"
+  }
+}

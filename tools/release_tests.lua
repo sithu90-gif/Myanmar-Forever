@@ -2235,3 +2235,46 @@ if A.quests[638] and A.quests[1100] and A.quests[93128] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:5December afternoon source identities,distinct chain/faction steps and guarded source absences.')
 end
+
+-- 6December morning: new exact-ID/state and distinct class/faction steps.
+if A.quests[304] and A.quests[95771] and A.quests[93034] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({304,687,692,705,709,727,735,719,720,721,728,736,737,710,711,712,713,714,715,95771,1661,4485,4486,94971,97022,79939,79940,79945,79946,79963,96438,96449,79970,4964,4975,3631,4487,4488,4489,4490,93034,93035,93037,93041,93044,93045,93058,93062,93122,96222}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'6December new identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'6December exactID/state:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'6December exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','6December null fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown() and MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','6December wrongtitle accepted:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:6DecemberMorning50 records,150 dialogue states and50 wrong-title controls.')
+end
+if A.quests[304] and A.quests[95771] and A.quests[93034] then
+  for _,c in ipairs({{304,"objective",{"Balgaras the Foul","Longbraid the Grim","Dun Modr"}},{705,"objective",{"Blue Pearls","Rigglefuzz","Badlands"}},{687,"objective",{"Theldurin the Lost"}},{692,"objective",{"Torn Scroll Fragment","Crumpled Scroll Fragment","Singed Scroll Fragment","Theldurin the Lost"}},{709,"objective",{"Tablet of Ryun'eh","Theldurin the Lost"}},{727,"objective",{"Sigil of the Hammer","Gerrig Bonegrip","Forlorn Cavern","Ironforge"}},{735,"objective",{"Bonegrip's Note","Gerrig Bonegrip","Ironforge"}},{728,"objective",{"Sigil of the Hammer","Keeper Bel'dugur","Undercity"}},{736,"objective",{"Bel'dugur's Note","Keeper Bel'dugur","Undercity"}},{737,"objective",{"Yagyin's Digest","Theldurin"}},{719,"objective",{"Ryedol's Lucky Pick","Prospector Ryedol","Hammertoe's Dig Site"}},{720,"objective",{"Prospector Ryedol","Hammertoe Grez"}},{721,"objective",{"Hammertoe Grez","Uldaman"}},{710,"objective",{"Small Stone Shards","Lotwil Veriatus","Badlands"}},{711,"objective",{"Large Stone Slabs","Lotwil Veriatus","Badlands"}},{712,"objective",{"Bracers of Rock Binding","Lotwil Veriatus","Badlands"}},{713,"objective",{"Frost Oil","Lotwil Veriatus","Badlands"}},{714,"objective",{"Gyrochronatom","Lotwil Veriatus","Badlands"}},{715,"objective",{"Healing Potion","Lesser Invisibility Potion","Lucien Tosselwrench","Badlands"}},{95771,"complete",{"Light"}},{1661,"objective",{"Duthorian Rall","Stormwind"}},{4485,"detail",{"Duthorian Rall","Stormwind","Cathedral of Light"}},{4486,"objective",{"Duthorian Rall","Stormwind"}},{94971,"objective",{"Danitha Morr","Warhorse"}},{97022,"objective",{"Danitha Morr","Bandarion Keep"}},{79939,"objective",{"Mannoroc Coven","Broken Warhammer","Katherine the Pure","Stormwind"}},{79940,"objective",{"Katherine the Pure","Broken Hammer"}},{79945,"objective",{"Orders from the Grand Crusader","Katherine the Pure"}},{79946,"objective",{"Aeonas","Katherine the Pure","Scarlet Monastery"}},{79963,"objective",{"Aeonas"}},{96438,"objective",{"Mannoroc Coven","Desolace"}},{96449,"objective",{"Old Dingy","Menethil Harbor","Aeonas"}},{79970,"objective",{"Aeonas","Cathedral of Light","Stormwind"}},{4964,"objective",{"Menara Voidrender","Orb of Dar'Orahil"}},{4975,"objective",{"Menara Voidrender","Orb of Noh'Orahil"}},{3631,"objective",{"Strahad Farsan","Barrens"}},{4487,"objective",{"Strahad Farsan","Ratchet"}},{4488,"objective",{"Strahad Farsan","Ratchet"}},{4489,"objective",{"Strahad Farsan","Ratchet"}},{4490,"objective",{"Strahad Farsan","Ratchet","Felsteed"}},{93034,"objective",{"Gelkis Village","Valley of Bones","Nerlokh"}},{93035,"objective",{"Gelkis Clan","Valley of Bones","Nerlokh","Undead Ravagers"}},{93037,"objective",{"Gelkis Clan","Valley of Bones","Nerlokh","Necromantic Garb"}},{93041,"objective",{"Gelkis Clan","Gelkis Village","Necromantic Garb","Accursed Skull","Gelkis Necromantic Garb","Uthek the Wise"}},{93044,"objective",{"Gelkis Village","Uthek the Wise","Tears of Theradras"}},{93045,"objective",{"Gelkis","Accursed Skull","Valley of Bones","Nerlokh"}},{93058,"objective",{"Gelkis Clan","Valley of Bones","Gelkis Captives","Nerlokh"}},{93062,"objective",{"Gelkis Clan","Valley of Bones","Haggard Bones"}},{93122,"objective",{"Gelkis","Shen'dralas","Centaur","Valley of Bones","Nerlokh"}},{96222,"objective",{"Maraudine Key Fragment","Desolace","Umarak"}},{79945,"detail",{"Orders from the Grand Crusader"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'6December source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'6December source identity lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{687,"progress"},{720,"progress"},{721,"progress"},{95771,"detail"},{95771,"objective"},{95771,"progress"},{1661,"progress"},{4485,"progress"},{4486,"progress"},{94971,"progress"},{97022,"progress"},{79940,"progress"},{79946,"progress"},{79963,"progress"},{96438,"progress"},{96449,"progress"},{79970,"progress"},{4964,"progress"},{4975,"progress"},{3631,"progress"},{4487,"progress"},{4488,"progress"},{4489,"progress"},{4490,"progress"},{93058,"progress"},{93062,"progress"}}) do assert(not A.quests[r[1]][r[2]],'6December invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({{736,"detail"},{1661,"detail"},{4486,"detail"},{4487,"detail"}}) do assert(not A.quests[r[1]][r[2]],'6December unsupported field enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[735].en==A.quests[736].en and A.quests[735].objective~=A.quests[736].objective,'Yagyin faction steps collapsed')
+  assert(A.quests[720].en==A.quests[721].en and A.quests[720].detail~=A.quests[721].detail,'Sign of Hope steps collapsed')
+  assert(A.quests[710].en==A.quests[711].en and A.quests[711].en==A.quests[712].en and A.quests[710].objective~=A.quests[711].objective and A.quests[711].objective~=A.quests[712].objective,'Elements stage targets collapsed')
+  assert(A.quests[1661].en==A.quests[4485].en and A.quests[4485].en==A.quests[4486].en and A.quests[1661]~=A.quests[4485] and A.quests[4485]~=A.quests[4486],'Tome trainer identities collapsed')
+  assert(A.quests[3631].en==A.quests[4487].en and A.quests[4487].en==A.quests[4490].en and A.quests[3631]~=A.quests[4487] and A.quests[4487]~=A.quests[4490],'Felsteed trainer and final identities collapsed')
+  assert(A.quests[95771].complete and not A.quests[95771].detail and not A.quests[95771].objective and not A.quests[95771].progress,'Taste of Darkness current state boundaries changed')
+  assert(not A.quests[1661].detail and not A.quests[4486].detail and not A.quests[4487].detail and not A.quests[736].detail,'Unsupported source selector was enabled')
+  assert(A.quests[93035].progress,'Current English Ravager progress lost to absent UA state')
+  assert(A.quests[93128].detail and A.quests[470].complete and A.quests[1274].detail and not A.quests[679].objective and not A.quests[511].progress,'Previously reviewed data or source holds changed')
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:6December morning source identities,distinct class/faction stages,source absences and unsupported selector holds.')
+end

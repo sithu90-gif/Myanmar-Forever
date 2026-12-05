@@ -1,0 +1,917 @@
+{
+  "result": "PASS",
+  "sourceIdentityContracts": 50,
+  "additionalIdentityContracts": 1,
+  "numericTargetBindings": 9,
+  "writtenTargetBindings": 15,
+  "orderedTaskContracts": 10,
+  "actionContracts": 42,
+  "directionBindings": 7,
+  "negativeCases": [
+    {
+      "case": "Wrong objective identity 304",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 705",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 687",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 692",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 709",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 727",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 735",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 728",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 736",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 737",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 719",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 720",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 721",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 710",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 711",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 712",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 713",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 714",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 715",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 95771",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 1661",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 4485",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 4486",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 94971",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 97022",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 79939",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 79940",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 79945",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 79946",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 79963",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 96438",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 96449",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 79970",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 4964",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 4975",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 3631",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 4487",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 4488",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 4489",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 4490",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93034",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93035",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93037",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93041",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93044",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93045",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93058",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93062",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93122",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 96222",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 79945",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 705",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 710",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 711",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 712",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 712",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 93035",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 93037",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 93058",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 93062",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 735.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 711.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 713.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 714.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 715.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 4964.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 4975.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93035.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93041.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93044.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93045.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93058.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93062.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93122.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 96222.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 304.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 304.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 687.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 692.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 692.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 709.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 727.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 728.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 735.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 736.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 737.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 737.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 719.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 720.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 720.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 721.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 711.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 711.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 712.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 713.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 714.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 714.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 715.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 95771.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 4485.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 4486.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 94971.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 97022.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 79939.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 79940.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 79945.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 79946.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 79963.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 96438.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 96449.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 79970.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 3631.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 4488.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 4489.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 4490.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93045.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 96222.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 304",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 705",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 714",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 79946",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 96449",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 4964",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 4975",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 93035",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 93045",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 93058",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 304.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 719.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 710.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 712.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 96449.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 93034.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 93035.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable unsupported field 736.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable unsupported field 1661.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable unsupported field 4486.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable unsupported field 4487.detail",
+      "result": "rejected"
+    }
+  ],
+  "guardedFieldHashes": {
+    "304": {
+      "title": "edfb5b34f9d4065ff59db5c0149f4bec8e6aaa853b940a574933f3bdcea082b8",
+      "detail": "7512953fc4bd642f1e40a28f95cd05fa2b3de857b4062fe73bcccf8d1f330544",
+      "objective": "f68d0aaac694237c5ace0b594f31804b80a64e44579108b1e4ea275af7054397",
+      "progress": "43db28e93f6611f1ead0b9f15523b62308b849a07015c047f5445158156c8804",
+      "complete": "d68d486a31f08d421b311f758f95f50cac6d617f283a7214033382dcb4d9f22c"
+    },
+    "687": {
+      "title": "0e415b82924fd124a41e929c8b8abb4282ddda9b2c8a74f954ab7ba5ca57f09e",
+      "detail": "6da4fe817e8a3946476b49c953880d9d152ef3785d0d42a41fe82886c3043138",
+      "objective": "97b3c29b3aeb0da16fd844b3b57f9f45e22edf69f60ca3637e13ca1be5e2ee12",
+      "progress": null,
+      "complete": "a092e3a6e7f605ef98077274d5afcf471e0820d3aa20b91884b5d1606ca18ce7"
+    },
+    "692": {
+      "title": "a5568b067144ed43d1a5efc50cf173d56fb7a40a2457238f6d5ca3c548043322",
+      "detail": "f5cc4c212a3646e6b8340b4b864df34d06833b8a456644701051ca85cc0ffad2",
+      "objective": "5c242a1d05e47af9350ffa6d1e8ff576ef983009aa6e282dcab04fe9b7312b08",
+      "progress": "168fe6cb09d5c888afef2497f8cf91a1a30aadce690e8b871ceef1c91b236519",
+      "complete": "b85ce1fe589d81f70cd5b6ec0a20e82fb14633cce3d5397d15bf72aaf26139e4"
+    },
+    "705": {
+      "title": "7b6b7fa75f23626679e19997c58fc0af095543e717d714951d6df880fcef00a8",
+      "detail": "1404f1bae759ca4a5217ba1d71b10bb734914121fc273b57cd4d2bb76e67900d",
+      "objective": "172a3be657a69cdc5326a3a8e768af3b3d3378c507ccf9c97c162680285900da",
+      "progress": "d3532f771d9a0c456f389d2a2cea1d6c3471cd37fa8e92479df70bdb93686263",
+      "complete": "6999f2b72f65caf6f6d9739d03b9268337340fce0bd3fd25d371861b19deaca8"
+    },
+    "709": {
+      "title": "1aab8df754a97f22a7ba1b7d91f9da0c1c32f470a23995701c0b64885c67bfa0",
+      "detail": "46be780c44821dc415028e8b4cd6a7fd97b1a031b4c8e7bc317066dc469e1f8f",
+      "objective": "a0e1af7e96bc9db060364ea77bfa5ef88910015a00ea325b8b3d40087b6258c1",
+      "progress": "615a94a22790fa2947b211914632ab72704909ff07a39f509a29d2c8d06cb9c6",
+      "complete": "bf0d42ab0c4ef6c0297191c6d1dde52508fa38bc024f288c89a621b0231d2940"
+    },
+    "727": {
+      "title": "ad3ae34ddfe3eb4124666a04c5bd73caf990b3b4c2dd6861bb43b8cc78c0393a",
+      "detail": "2ae45e8f046210fba889865b812a5834c11a0901522ff7365bc524af45ff1720",
+      "objective": "a4e12b92162023c1e43cb417a2ac7e44e07e96329eadf079778bca9f3314517e",
+      "progress": "2c095b99b78616a8665271586991f8f9a9a8bfd7f8e3f34a4cd81bbbc18dfeac",
+      "complete": "013ba23ffb24019e5a9412a1537a76bd48b1a1b11a4c1c5a8cd797199f27e214"
+    },
+    "735": {
+      "title": "e88705b8f99461f5531baf58bdc897489c720d311daac8fed5a5922c4ef3294c",
+      "detail": "a0b781347f51c6e502dbaee6acf8fe451c43c9bdf4f0da6960b705c26af1eea8",
+      "objective": "bcf293c2d3902575b719bb9503455243fb20ec5e68e93e3838d7c9edc56e3a03",
+      "progress": "c912d674d64e57d19900bb812d435b9dffc71be3f88c7765c0db1f52fae18fb1",
+      "complete": "b37edccbaa414bad589997ce02d45f80ea331854060404f61f672776352c2500"
+    },
+    "719": {
+      "title": "1abec6f300d51b2d2f6389e948208cb787ba03c69a51ace4e06c222daf8b0b12",
+      "detail": "a378019de12274547178ff852021d6f05ec874d1351f582b5b34ca8515b2ffbe",
+      "objective": "1668e14a78127fbde98a2be81d6a3576ccd244a6708fdcc6293cde730af41c60",
+      "progress": "052f4c00f5868bbb3c01c7f808fbe77369360cb98a16f214125d1586e8ef1804",
+      "complete": "c765adfb418c05eb53d0554d4caa1d549364e6c4b15f6c18db4ab8ac87b35b2a"
+    },
+    "720": {
+      "title": "8c6d513637bfafe041a0a2b922d1034b483c9b19e412f8a24925d4c0527a900b",
+      "detail": "716e8208a2781bf19eb253c05f7bad3996d01f5960c845d23cc1342d6948877e",
+      "objective": "91ac1f8e8911dabfabb0e3f3da9acbc654f2e435cb2206894528f98b60a972a4",
+      "progress": null,
+      "complete": "5d90fbdda0cf2506f0f2d16ede989d8678b2946789e50a0473509a496f61f418"
+    },
+    "721": {
+      "title": "8c6d513637bfafe041a0a2b922d1034b483c9b19e412f8a24925d4c0527a900b",
+      "detail": "0ef60a1433b2a97116b79ebffed05cb7399405bbfbed3fe46856f248f0f42233",
+      "objective": "7992a7b9c48687805b36b610d5867efef554f9aeb854a96501a90bcbacd24cb7",
+      "progress": null,
+      "complete": "82fd50c6b99a181bbe60bad23cabd423553c33f01c711157cdc004c80347fef7"
+    },
+    "728": {
+      "title": "8ce21422fb86836e80fd671d1d301d8fb1af60e5b8f383b81e29eaa711043df1",
+      "detail": "4e0a7c5c68b64514849a0a71653c4b4f6010b00b110591c44d52202d0b5d315f",
+      "objective": "c2c631b162a543d3d271394f443895a18448fcb8cb3b0cefc49e77c14686956c",
+      "progress": "e087c0b895b1da7b9113ea04366aa7ec0c23db1029627c167e1e8d3533ebf24d",
+      "complete": "653b8ecb0b81a43b2d878269775479248e3fd8da621f7f49be64d90550a5c776"
+    },
+    "736": {
+      "title": "e88705b8f99461f5531baf58bdc897489c720d311daac8fed5a5922c4ef3294c",
+      "detail": null,
+      "objective": "d655e6fd69cdcff2eb1f97a2886b8c0c40cbf7c68a382136bfeeea91d6e5b77f",
+      "progress": "d4815a795a1f27e4185611c4955bc43050f9e0ecb8141aa32dc06b06d16752bc",
+      "complete": "2bbb0e77c411b7541900c00d20ef3985b3dcb3ec2af8fe8b9f56d706cbdf3be4"
+    },
+    "737": {
+      "title": "8d253c286be2aa375ad42fdb242fd9eeeb99316cbeb4e776a32f5f235a770afe",
+      "detail": "29fd52903d8e570229a93f5b9ea5fed5cd6766be99749193d3166129dcaee344",
+      "objective": "0d0cff6ec0392950bf9c49c540e8021ad27806501de8680cc09b7c897fa5b191",
+      "progress": "f3020f815f269d6a7a369c03194f8d9d77de044fb0efccab64044cd5dab3b498",
+      "complete": "99f6a4a4ee73ef86b9bbd8e33cdb822e5461091bd0514c805bba9d88b42e8120"
+    },
+    "710": {
+      "title": "54cd6cc2e70bc18a88114eb2d34ce99378fd3373236d59b2a405a06d7023846e",
+      "detail": "16c8914704aa5c622cc9bd4ffcf3899bf036c4b466b6ab0ed988b1665f55c3c3",
+      "objective": "f38d5d81688f6e016314358ede7baf5e61f2bc69cb81cbbe79b8aacb3ea61aae",
+      "progress": "531b84f1c536a6178c1d2a86ee7dde66aa56837155762f4508a32577770d6b36",
+      "complete": "45dd5ae067f61b773953de9ff15fb27292170b3023827cbbc0db48523d8289b0"
+    },
+    "711": {
+      "title": "54cd6cc2e70bc18a88114eb2d34ce99378fd3373236d59b2a405a06d7023846e",
+      "detail": "15a77137913ffd084b6cf243fad986f69f87e42a71b3d6f5f997b36f810c4db9",
+      "objective": "05cb04091005e4c003ffe251821ab797660601d0718aa8bc1293307c3e50f816",
+      "progress": "06625e29e9d7f0c540c2183933818af0b65b341eb99972f418b45f607e411c72",
+      "complete": "ec2fbf8a535e8fff012dd4bd39d542989788d8f694b22f1f080db261d4af8b67"
+    },
+    "712": {
+      "title": "54cd6cc2e70bc18a88114eb2d34ce99378fd3373236d59b2a405a06d7023846e",
+      "detail": "62aea85cf5ae9b76655e2d3984a813eca53c7e6a44785346c331805296e0ae7e",
+      "objective": "a602b94885a940f48796d527588c4d5732e8d38ba94965d7ad3d24396b9cbac7",
+      "progress": "ce8e6b54ede99367d3035923b7b8bcf9cdc984d90f17afdfc2d46b7fea131202",
+      "complete": "0dda3091ad663d4a25db661ee20ebc842f0657a5a887f2e467795098677a0f67"
+    },
+    "713": {
+      "title": "249da79f44498e4f8df3adaa3a73349f457a00ed6747889778201e7b15f849ab",
+      "detail": "bc02c437a59ffa1921f8ea5b1a1daeee4d2a83ca5e8ea428ee9bd4a334200aeb",
+      "objective": "77ef960eae05b3c766b0b705e53f39d98352382680019b39a59fb8f4a9fee3f6",
+      "progress": "d9701aad05ac8bf6b4bf510136d9602ea1b6537b8a94a9dc2a59e724df717ff6",
+      "complete": "a788e0c69d39fb6e5a88780a401a866937a617d9ec193e0af2eb76f5862ed821"
+    },
+    "714": {
+      "title": "0a8ddb6a24a0184c0b7f5bfe3e29d38e33e42776e238af966ec62a0a7eaa998c",
+      "detail": "673ea556b0b6a2e6f2afeb385bb223c07599b755a5d82f87f2430c754f10bc9f",
+      "objective": "dc0703216847aa9a5f51de3ba470fd09cb53065f5629242c906830dcdc19aa3d",
+      "progress": "0920b197ef412bcebf2f5b132dfc9d171ac4b1e17683af7254b76a00f0a16cbf",
+      "complete": "8ec5504989753ef5d7b0d5afb8ea3f0f9a9fe48e1bd55c79a73fca9340c6afc3"
+    },
+    "715": {
+      "title": "1af0d219da094f66b4b98d53cf3a076c61c50fd5552cdc069f671015b85a4769",
+      "detail": "7c464351e1616edf36f20cabe8fd49b4d4552bd1d82d45e4763bdd391a908aa7",
+      "objective": "9312e729714369443ed4b3f0979a0a52b074d396b78b45fcd54568d7c9619e93",
+      "progress": "e06f961cddd19b4f3e7ccd2fea5ed487c11c4b2f78e6c71f0747447e0f365fdf",
+      "complete": "6d412cd56802d48a4c148bda8caf14dbd518c93db9618f4dd0600e508a611447"
+    },
+    "95771": {
+      "title": "137073a81dbc6aee80d6b91d3fbe04fcd1f7e761c77971eb7897af2aad4bb2b0",
+      "detail": null,
+      "objective": null,
+      "progress": null,
+      "complete": "601159184586f1e85a7e8173a188e5335f734f9847ad807afbc5376c947d7b42"
+    },
+    "1661": {
+      "title": "de187929416390fefacf8d90ac989515cbf735245b779b34e657e65a93b68c52",
+      "detail": null,
+      "objective": "66d6c2d171a6801cb6ae5788d60606b5bb7bb6621602d57089b1fff2177aa844",
+      "progress": null,
+      "complete": "f367dadcee9cb7c591936b2a737e46c0efab94649d751d193c98534968b951cd"
+    },
+    "4485": {
+      "title": "de187929416390fefacf8d90ac989515cbf735245b779b34e657e65a93b68c52",
+      "detail": "660d19ef6e8a292fdca4aeff1ece117a7d0dd6f61bc6706eb2be7c0e74238b2f",
+      "objective": "66d6c2d171a6801cb6ae5788d60606b5bb7bb6621602d57089b1fff2177aa844",
+      "progress": null,
+      "complete": "0f5a50a2ced0f46c0442eb635e904cf496ae8330f0a9cd14259d2a5927001d71"
+    },
+    "4486": {
+      "title": "de187929416390fefacf8d90ac989515cbf735245b779b34e657e65a93b68c52",
+      "detail": null,
+      "objective": "66d6c2d171a6801cb6ae5788d60606b5bb7bb6621602d57089b1fff2177aa844",
+      "progress": null,
+      "complete": "0f5a50a2ced0f46c0442eb635e904cf496ae8330f0a9cd14259d2a5927001d71"
+    },
+    "94971": {
+      "title": "c9f71308e293dc8861be5dd5e18870356957c88964984e702d43e02b152a13d4",
+      "detail": "b7a79ee78ceaf1fe0e49d5e272ef9684fc01cb4e62f1aaa76bfbed42f21e371c",
+      "objective": "445d41179f8b7c4eab0292029fe26679832ae5bf44f8479b2f551c2c9bca1f7c",
+      "progress": null,
+      "complete": "12c7812d27a2ced2144f3e5ea3b076a968db3faaf0af47d6f68ded146e815db0"
+    },
+    "97022": {
+      "title": "5404b646244557598e0f5caae7ba328b85333f7e1b611385b3a3ae41b56883c5",
+      "detail": "7d1d068aa28b57ef6fa3b1956ae59ba5f816b068692dfdbe502ef497c94ac828",
+      "objective": "2b1190ff926753613b25b11bc17e9b7dd32f33f2bc48651fc55395834fb66d37",
+      "progress": null,
+      "complete": "81506a2b3ae147040007931ab339ab86cc8d58c9ad10fed3b9bb07fd2c3e7a26"
+    },
+    "79939": {
+      "title": "8adbad91c0eab596b379852f684a5212e7bd064faa09dd7a1a25062d66066d8b",
+      "detail": "ba8962a9755b49b5629a994c32d46bca07c9e4a272d22d6c0706380a549aa04b",
+      "objective": "e60ba111a09cf059a4e44e1465c1f0aa2478cc56e91f44e5e7be1cdf360eff05",
+      "progress": "518da2b2058013b32bdf8adbd0d0d2e53fac8f80160746d777e5179630184f58",
+      "complete": "d208954182ee200ba2b4582d5108cd882a597114bf7d3858ba7a4e5309f3a522"
+    },
+    "79940": {
+      "title": "2619ff64d5ca40c141aa5e7a2d960432a520515451d362ae8cb25edbddac91a7",
+      "detail": "5cf72da1e7ce24969771137b0b26b0df7fd7f17808f302a5b99f25ecbe7318a3",
+      "objective": "745d9f31c25b57366e9b6d01b31ca6776d3d976544ea0767968f2a61d25589de",
+      "progress": null,
+      "complete": "040f384df19874b9fc9a4db36e4b2dfa09f6f4b62c62b533bdb24ada64e5dfa7"
+    },
+    "79945": {
+      "title": "1d101d1e2dc9d6655af8089906a8841304df13075583ad17e7ddaf24f622efa7",
+      "detail": "f40dfa0bf2ed88f061ab66530801005ba9418a9f35249c22eb09a8039aab3381",
+      "objective": "92fafb86221c5d8ccf528dd967ecb424bea3979bd255f20fa29976e7da3830a4",
+      "progress": "a83eddd12b57ef39e011a7968b976a206c15a7bb2e7915374cdd1a3c7942a520",
+      "complete": "6f9a3c33cf913d54cab7812ae5ac158022b1668ecc4e1353d1c97cf1b9c382f3"
+    },
+    "79946": {
+      "title": "9adacee1c87db65d2679d103c67129557e06d134517cbfa6b4285056d0d86ed8",
+      "detail": "24d1d404a150ac9855195c0c976e3c3a14dc23031b7f53d643ec7dd0d2c21bcb",
+      "objective": "35ab7752d9b96ec935db2967c5c9a6db37b7ddedc084e354b5fd010761b56dbe",
+      "progress": null,
+      "complete": "05732f099effda0fb2f19e241757bb587aa4c2d4d448cdbd05ab60a74edfde1d"
+    },
+    "79963": {
+      "title": "7ae72383c7e0250c1da5d6097f25f01dc141d287572de0f004ec14269598e1cb",
+      "detail": "9fbab40902c8a188474b08b11eac39b3d5b4b3965531d95ebe8d98f3173fb141",
+      "objective": "114a27e755998f95b2a2f8f75222b0d3930ee61aa85bd77a4a35a4239420c69d",
+      "progress": null,
+      "complete": "c15f489bd8b1a445fbcca83343d40073cb163671d52abc4b4342588c011cab62"
+    },
+    "96438": {
+      "title": "3a51a58b2e6a1decfb8beaea9b65cfe4ee6f149a67409d73f0c58fd78d857201",
+      "detail": "dc3762ef570415b3c9c6fd2584814348ef494b29a1f64949df576a1efb006dcc",
+      "objective": "928dd72222f028de5202a267c60946f74c19a65227af8c2bee6bbe1150781651",
+      "progress": null,
+      "complete": "9d786c5986860f0b040f2ae8c5a6c0c2cb8afb08727c31f232469b7eaae1b21b"
+    },
+    "96449": {
+      "title": "a11d804281690672d498b7026422ded3819fd04a8591547a2f5d4cf2593a4bad",
+      "detail": "ca2d6be677a484eed883324ff95aaf4dc0fd8c4ced54c6f17d5fa36028f4de82",
+      "objective": "4f7a01d18de1b4cb81b8bcb63e2f6eef49294ac18e1750e25c616b03b594e5ca",
+      "progress": null,
+      "complete": "17bf95618cd65f7d5d4d9e06da98ea072ce7f39b2f08e498eb0bde794dd472d0"
+    },
+    "79970": {
+      "title": "52609a112135fb3b514748373e2b0bbf25bfc5ff85efcec5f99e774e299d91bf",
+      "detail": "02dcb69b6a2228f93357031478a191b893358eee5df0227f78ce5f8537e6b61f",
+      "objective": "5cb19e8aad52cb431b8a98087b7d450cb29880f4bf74b028ae2792332c0bf69c",
+      "progress": null,
+      "complete": "e8b60ee7d8824613aeb5193bba5636c7a787d4394190fa5b6e16c524752acb27"
+    },
+    "4964": {
+      "title": "e759a36c8df0ee946c0f45cade7d937371883af798dab55436e8a0f712a2dc87",
+      "detail": "a75171c9b72a24abcbc2b5986870101f170ec22d3ed25d25bff0c8895de27dcf",
+      "objective": "9b9ce439bbe465f763acfc88a4665c02b70eda12ec1cc9447e5f9fd18ffc7a54",
+      "progress": null,
+      "complete": "59691db0919a39f0af3a48def7a78e8c16c3691e8044803c22e1bea20a4d7ab3"
+    },
+    "4975": {
+      "title": "729463d8ece0b665983b8a715262bfb3bd3237e7e409d89e0e59b2ff141cabab",
+      "detail": "585317e1e6e7e8571d640e93c7b538e3ad983614df73b33f2379d34df9a9cb92",
+      "objective": "e8179988c29658f85a061370fed452c827a52d83071cd043b25695a922bf7b86",
+      "progress": null,
+      "complete": "f882f908c5842991c3ab563fc166a55c359a8bd20edadb0a67fdccc28553ec29"
+    },
+    "3631": {
+      "title": "3f5069fb0e44736c6dccff0f433569e3f7ee62e377a11ab6afeb52e0f914f566",
+      "detail": "e4d1a944dffb3309605ef47585c64e0c0e7050dfad587550e05234161c1ca868",
+      "objective": "131011a04aeae24b56016c77047156106907b0375b7c8aa0f4456f7873222439",
+      "progress": null,
+      "complete": "bac1784c7e9b105f2418f267c4c074f4b875cb4886ea10d78a659128b99d38b0"
+    },
+    "4487": {
+      "title": "3f5069fb0e44736c6dccff0f433569e3f7ee62e377a11ab6afeb52e0f914f566",
+      "detail": null,
+      "objective": "cb8053fbbde261161a8f398bfb8bb7101085fd3ce65c94ddede1112058e960ef",
+      "progress": null,
+      "complete": "bac1784c7e9b105f2418f267c4c074f4b875cb4886ea10d78a659128b99d38b0"
+    },
+    "4488": {
+      "title": "3f5069fb0e44736c6dccff0f433569e3f7ee62e377a11ab6afeb52e0f914f566",
+      "detail": "34aec2fa55d63c4240c984b843c1f9c56228f25d23d098fd954e14f969b481ea",
+      "objective": "cb8053fbbde261161a8f398bfb8bb7101085fd3ce65c94ddede1112058e960ef",
+      "progress": null,
+      "complete": "bac1784c7e9b105f2418f267c4c074f4b875cb4886ea10d78a659128b99d38b0"
+    },
+    "4489": {
+      "title": "3f5069fb0e44736c6dccff0f433569e3f7ee62e377a11ab6afeb52e0f914f566",
+      "detail": "c5ee6f7260736757c49c584ed5f9adbbb2f45cf4f8d4f6f22d84e26474e9fd9e",
+      "objective": "cb8053fbbde261161a8f398bfb8bb7101085fd3ce65c94ddede1112058e960ef",
+      "progress": null,
+      "complete": "bac1784c7e9b105f2418f267c4c074f4b875cb4886ea10d78a659128b99d38b0"
+    },
+    "4490": {
+      "title": "3f5069fb0e44736c6dccff0f433569e3f7ee62e377a11ab6afeb52e0f914f566",
+      "detail": "7cd056b315dc0ec66f14ec7967eb5ba93abde963235adef8f3b1738e10f88167",
+      "objective": "17edf1d348e4fb3ca1d30388ebf7d2e46f594af978fb0df3c81c547ba6de8a59",
+      "progress": null,
+      "complete": "098533c8d18681b4561155d42faeda48268e1a059ffbfd04cf7c3c567296ff6a"
+    },
+    "93034": {
+      "title": "953ccda61f0b240db008aeeb68a22d4a5be6ed8a791fa1341bf6fa30145855c0",
+      "detail": "7c330d6b28c7a3d54a992a030e16903c27be2b6e83720d23d78965cdab772da5",
+      "objective": "0f38c0220783d9653d64ef730e93108cb054f02bc2024f1464bd0c25a609d78e",
+      "progress": "f99a4cdc4f23ff4e1c4107270c9c9443a02b555f66a6a86b90e33b9683fefc22",
+      "complete": "efd56f58d7dbbeb7a0177653d91ef2f48f88de0e605c621362cda4193e90dd0c"
+    },
+    "93035": {
+      "title": "071ebae53d3119778e3b5d77f96db3f576ea159889faad56cf6840d58270025d",
+      "detail": "984bd676c853b33c4217f3eaf0853944e1bc80092f2321e7a080fc18f08d28d2",
+      "objective": "c5933fa1c5d72d17c0d1b5a046fa76f850e7647f2f616c302bfa14c6103045ca",
+      "progress": "02bb47ce71b038f4253544f252542fa03edccce94baef97d3ce6aea5033348ea",
+      "complete": "8894e17231a0ca38ac53a4ddf7b8d65b30cf91d288e685779436d61060e43322"
+    },
+    "93037": {
+      "title": "18687b2f4b20b4ada260c4885d181368e30e973f4c2572f7549da96c9418a09c",
+      "detail": "edff2aa04006dca914b56b7ddb13661d62ad361f02a472ada318b8ef96844b17",
+      "objective": "8e0fd407b066c461c21c8c82a8005e9245d59ef3863d5b08407ad3e91a652f9c",
+      "progress": "8c91ab0a33c6668a6529252e1711bd09dbb065cc9038a4f4990607d35773a21c",
+      "complete": "64acac068313f3f175167ac80f1055af341ebecf9b49bcd060c50177add16456"
+    },
+    "93041": {
+      "title": "8da95b90952421a7378cc0c96ceac1064d89e8b0bdb75fac8f3ac31445b1df34",
+      "detail": "98207ff15d478d1733dd74dcf6a6cc65550584328c3aa88341f3b11c1c7174f6",
+      "objective": "42ab6cab51265ead9fe8965cadd9bb39f3cc63b210e50646221a0306c026bbdd",
+      "progress": "91193bb07f145099a19eb86cd161241d9e2c50fd8aaf898714b096ede88a0699",
+      "complete": "57b07a87c59fea0d3317a720c23273636ee407890336943f22568bc9c077c2a8"
+    },
+    "93044": {
+      "title": "f311e71d48fc4622fe2857f95fd0d8021ea8088404468b0fe2f587b9993fb92c",
+      "detail": "5409997407a8d87477977fc9e04a22e2e91c91d425c344fcd615572831046a9d",
+      "objective": "8a69b22ac59da12047decb118b0bd0acd959b99514acc01d73ab0295a7f62789",
+      "progress": "f6526d8a643a94a564ad6c5e8be9e369d765a2972d3717fa9aba0e7876351621",
+      "complete": "eab4fcaf6ae2cee4d6eabc091589b0bfe6e0e88122fe54c135e48bab6699d438"
+    },
+    "93045": {
+      "title": "d3d5bc1cff7362398262ac25beec499d9089f9dda5e956ff4fdd1571f01bb1a2",
+      "detail": "987904299d4d62d340db441b6b07f0a6b464bb92fec1ab8a144456c1e2a2fc1a",
+      "objective": "5eb3a1a7276cc9822faae3fd5219cba845b3de45c9eea2f95a7bfd81afa80df9",
+      "progress": "e023f0484fc8b455b6a8c8a6711fd73a30d6ff4e227bb0d14e5f1c6c86074cbb",
+      "complete": "2c26a57c31e9e1e162fd77d0afe92c3fbd98074f677087be08a41577b3eda239"
+    },
+    "93058": {
+      "title": "404422b526b761a06019ce3d793d308c72b7586fed0add550ef08ad06153d5d3",
+      "detail": "627e0c3af1b777ff42c1f9176c2de7defb3671890cb23bdfe2bd1b9ca4d67568",
+      "objective": "f76208af54eb092747c4922579f2615f5050ebb4b67896bd4f3f9511813560b7",
+      "progress": null,
+      "complete": "803880eb9dafd11b745475e13923f970cd384166d035de94bf8e5a6e9e503e6f"
+    },
+    "93062": {
+      "title": "a841fa45b948af96540748874006aea77ff910e24023bf8ac95199a594d6399f",
+      "detail": "0c22574c89ba22a082bc856c8cfb98126a524acb1303bbf67c330b842f32b28b",
+      "objective": "e00166c9a4fec91e4bd51b999d21bd603c32a2806ac35b7187746447e9332640",
+      "progress": null,
+      "complete": "ec93c7cde01d4a8c0cfa63628dba76a766f7165fff53123fc5f28774fa31b757"
+    },
+    "93122": {
+      "title": "c14a1a6cc3897beb422617b75ad1e80b4b287d57a3f289e21e523c612afa1740",
+      "detail": "6d1e6809aa0994f2b62b6891ae2902a4582e87bc1177041464e952630f371b91",
+      "objective": "d6b017cc7b9256b27586352ff250550686442e6ac2e25ed62c3f64f30101c3de",
+      "progress": "d9f262e34aee07fa4fe88229f33380224961f43648dfb0e0c4212e80e5480928",
+      "complete": "207fe0295eb2b3bbf6fd730a3d1dc25a1e416ae1fd5ddacaf16046c2914cd0f3"
+    },
+    "96222": {
+      "title": "bcd25af3bee4f4006f5ee9d24ad5cf69fdd17f7416330a47e7e9050ac03e65f9",
+      "detail": "9db4dc265422111bf0f13947ce1a0d90e409a0c4dfe98bc947ddae3edf67ab6b",
+      "objective": "0c93d7766f578f710e1e19c31f92e5d74f6c98cc914de30b8eb806192c355da3",
+      "progress": "c863cae4d6318d4f01f5991b153ef372db860a085f6d9ab64c6c904da3733828",
+      "complete": "d42b5291463516542cc358a30babaf76b15d4e6d8ac86b2e112a3fccf2959d8f"
+    }
+  },
+  "claim": "Source-grounded regressions supplement separate assisted bilingual review; not native proofreading or current live verification."
+}

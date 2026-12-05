@@ -1,0 +1,183 @@
+{
+  "result": "CHANGES_REQUIRED",
+  "partition": "valley_routes",
+  "scope": "Documentary identity-contract English binding only; no translation or candidate changes.",
+  "checkedAtUTC": "2026-12-05T21:20:18.500220+00:00",
+  "issues": [],
+  "evidenceIssues": [
+    {
+      "file": "identity-contracts.json",
+      "authorFileSHA256": "f0a1826749fb373f07349ba3ac6478ff5852db7f665972be8beae2ac1e2c0d32",
+      "jsonPath": [
+        "contracts",
+        7
+      ],
+      "oldValue": {
+        "id": 93062,
+        "field": "objective",
+        "terms": [
+          "Gelkis Clan",
+          "Valley of Bones",
+          "Haggard Bones"
+        ],
+        "englishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c"
+      },
+      "newValue": {
+        "id": 93062,
+        "field": "objective",
+        "terms": [
+          "Gelkis Clan",
+          "Valley of Bones",
+          "Haggard Bones"
+        ],
+        "englishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c",
+        "englishTerms": [
+          "Gelkis Clan",
+          "Valley of Bones",
+          "failed summons"
+        ]
+      },
+      "sourceEvidence": {
+        "canonicalEnglishObjective": "Maintain your reputation with the Gelkis Clan, and dispel the curses from 8 failed summons throughout the Valley of Bones.",
+        "canonicalEnglishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c",
+        "sourceDetailBodyEvidence": "I noticed that there are skeletons stuck just underneath the rocky soil further into the valley. I believe these are failed summons from the Outcast Necromancers, doomed perhaps forever to an existence smothered in dirt.",
+        "primaryHTMLFile": "valley_routes/93062-wowhead.html",
+        "primaryHTMLSHA256": "0564c2bf3119749c9fd116e247c6b80973befb7a4abeb49d0c99adb66167297b",
+        "exactPrimaryTargetTableRow": "<tr data-icon-list-quantity=\"8\"><th><ul><li><var>&nbsp;</var></li></ul></th><td><a href=\"/forever/npc=253446/haggard-bones-laid-to-rest\">Haggard Bones laid to rest</a><span class=\"icon-list-quantity-wrapper\" data-icon-list-quantity=\"8\">&nbsp;(<span class=\"icon-list-quantity\">8</span>)</span></td></tr>",
+        "targetNPCID": 253446,
+        "targetDisplayLabel": "Haggard Bones laid to rest",
+        "primaryTargetQuantity": 8,
+        "installedMetadataFile": "metadata.json",
+        "installedMetadataSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+        "installedObjectiveJSONPath": [
+          "93062",
+          "8",
+          0
+        ],
+        "installedTargetJSONPath": [
+          "93062",
+          "10",
+          0,
+          0
+        ],
+        "installedTargetRecord": [
+          253446,
+          null,
+          17
+        ],
+        "installedAuxiliaryFlagDecision": "17 is retained as an auxiliary record flag, not a quantity; source narrative and current table agree on8 bodies.",
+        "reviewedMyanmarSHA256": "e00166c9a4fec91e4bd51b999d21bd603c32a2806ac35b7187746447e9332640",
+        "reviewedMyanmarIdentityDecision": "Haggard Bones is supported by exact current own-quest target table and independently corroborating installed target ID. Myanmar identifies eight summoned skeleton bodies, not eight summoning attempts; no text correction."
+      },
+      "reason": "The contract terms test retained Myanmar/UI identities. Haggard Bones is a genuine source-table alias but does not occur in canonical English prose. Add explicit englishTerms for the English hash-bound source phrase while retaining all existing terms and the valid Myanmar identity."
+    }
+  ],
+  "allTenCanonicalEnglishContractBindings": [
+    {
+      "contractIndex": 0,
+      "id": 93034,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "5ea389b3827b1a229c9f4c78062b8d0a295297e1667bab6bdd1a9c45236801b4"
+    },
+    {
+      "contractIndex": 1,
+      "id": 93035,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "c9c85ff842a7c07eedcb9afe5e40f4959f3de95fd2f141b0e7c219da64e79310"
+    },
+    {
+      "contractIndex": 2,
+      "id": 93037,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "6709f583a3743bf6dbceeb24817a5b3921648bc63903986665d87003572e495f"
+    },
+    {
+      "contractIndex": 3,
+      "id": 93041,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "5ab266d47acc357574746e85a0e0ade1b75a0833bd480a71acbf2779725d1a23"
+    },
+    {
+      "contractIndex": 4,
+      "id": 93044,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "d60cbd544fe8595b5a6cab11e20d2355b8134437041cd56aa74188b9f3a57103"
+    },
+    {
+      "contractIndex": 5,
+      "id": 93045,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "3f61b9424d2ed4fe22b10464383839a86e8a3d5c4f5206c8144d032157751508"
+    },
+    {
+      "contractIndex": 6,
+      "id": 93058,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "a8ed705a24affb3208c9f8a2a1dc7d1f8e16c57a5d43f3dad2e40e4383ce3fb8"
+    },
+    {
+      "contractIndex": 7,
+      "id": 93062,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [
+        "Haggard Bones"
+      ],
+      "englishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c"
+    },
+    {
+      "contractIndex": 8,
+      "id": 93122,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "0e1d2d94933462f6ff759713a66036fb014b5ab459eaacdfe9b9798534686941"
+    },
+    {
+      "contractIndex": 9,
+      "id": 96222,
+      "field": "objective",
+      "missingCanonicalEnglishTerms": [],
+      "englishSHA256": "af42dd5564a919318aa0c693e019aaaebe463acc660aca786c11b97bdb7d2de3"
+    }
+  ],
+  "proposedBindingChecks": {
+    "allProposedEnglishTermsPresent": true,
+    "allRetainedMyanmarTermsPresent": true,
+    "exactTargetID253446AndQuantity8Verified": true,
+    "bodyVersusAttemptMeaningRead": true,
+    "meaningfulBadControlsRejected": [
+      "Replacing failed summons with ritual attempts loses the required English binding.",
+      "Changing table count8 to9 loses the exact target-count proof."
+    ]
+  },
+  "frozenIntegrity": {
+    "manifestSHA256": "82ebb591e9056019b1cdd13205b10af6f36a1700aade69a544b57226576996ba",
+    "all46FilesUnchangedBeforeAfter": true,
+    "originalIndependentReviewSHA256": "2ed917b3ad1c23c70d6cf40fa5d9e3cfb55ec8dc5b898c5f022ad71c18a71f01",
+    "originalReviewUnchanged": true,
+    "candidateHashesUnchanged": {
+      "edited.json": "b2801237e32daaf96da0015cf981cba164994975f21ea66a90719b55e5eaac2a",
+      "pronunciations.json": "ae1252b7c7e6be3229d6dd16e1e7c360c74955d3c6e22ce0ff709da41a8bbb5b",
+      "review-audit.json": "d3b1adfc927eaf97bd1f71cb52433d26d3c24a68141d9a72566b251e99577f74",
+      "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+    }
+  },
+  "pending": {
+    "rootDerivedContractRecheck": "pending root derived corrected identity-contracts copy",
+    "nativeMyanmarProofreading": "pending",
+    "newPronunciationReview": "pending",
+    "currentLiveForeverVerification": "not tested",
+    "controllerHardwareVerification": "not tested"
+  },
+  "authorFilesWritten": false,
+  "candidateFilesWritten": false,
+  "originalReviewWritten": false,
+  "productFilesWritten": false
+}

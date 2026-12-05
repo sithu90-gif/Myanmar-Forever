@@ -1,0 +1,128 @@
+{
+  "result": "PASS",
+  "positiveContracts": 45,
+  "negativeControls": [
+    {
+      "case": "worthy condition changed to unconditional",
+      "result": "rejected",
+      "id": 4486,
+      "field": "complete",
+      "original": "ပြနိုင်ရင်",
+      "mutant": "ပြနိုင်သည်ဖြစ်စေ မပြနိုင်သည်ဖြစ်စေ"
+    },
+    {
+      "case": "uncertainty changed to certainty",
+      "result": "rejected",
+      "id": 95771,
+      "field": "complete",
+      "original": "နားလည်လာကောင်း လာလိမ့်မယ်",
+      "mutant": "သေချာပေါက် နားလည်လာမယ်"
+    },
+    {
+      "case": "antiarrogance command polarity reversed",
+      "result": "rejected",
+      "id": 4485,
+      "field": "detail",
+      "original": "မာနကြီးလာပြီး ငါတို့ကို စိတ်မပျက်စေနဲ့",
+      "mutant": "မာနကြီးလာပြီး ငါတို့ကို စိတ်ပျက်စေပါ"
+    },
+    {
+      "case": "unchanged mount need reversed",
+      "result": "rejected",
+      "id": 94971,
+      "field": "detail",
+      "original": "လိုအပ်နေဆဲပဲ",
+      "mutant": "မလိုအပ်တော့ဘူး"
+    },
+    {
+      "case": "report NPC changed to other trainer",
+      "result": "rejected",
+      "id": 97022,
+      "field": "objective",
+      "original": "Danitha Morr",
+      "mutant": "Duthorian Rall"
+    },
+    {
+      "case": "staff requires two hands, not one",
+      "result": "rejected",
+      "id": 4964,
+      "field": "complete",
+      "original": "လက်နှစ်ဖက်လုံး သုံးရမယ့် Staff of Dar'Orahil",
+      "mutant": "လက်တစ်ဖက်သာ သုံးရမယ့် Staff of Dar'Orahil"
+    },
+    {
+      "case": "Dar branch creature swapped with Noh",
+      "result": "rejected",
+      "id": 4964,
+      "field": "complete",
+      "original": "Felhound",
+      "mutant": "Infernal"
+    },
+    {
+      "case": "Noh branch creature swapped with Dar",
+      "result": "rejected",
+      "id": 4975,
+      "field": "complete",
+      "original": "Infernal",
+      "mutant": "Felhound"
+    },
+    {
+      "case": "future difficulty negated",
+      "result": "rejected",
+      "id": 4490,
+      "field": "detail",
+      "original": "ပိုခက်ခဲလိမ့်မယ်",
+      "mutant": "ပိုလွယ်ကူလိမ့်မယ်"
+    },
+    {
+      "case": "conditional corruption warning removed",
+      "result": "rejected",
+      "id": 4488,
+      "field": "detail",
+      "original": "သတိမထားရင်",
+      "mutant": "သတိထားသည်ဖြစ်စေ မထားသည်ဖြစ်စေ"
+    },
+    {
+      "case": "wrong direction for named place",
+      "result": "rejected",
+      "id": 96449,
+      "field": "detail",
+      "original": "စဉ်းစားကြည့်တော့ ဒီကနေ တောင်ဘက် အဝေးကြီးမှာ သီးသန့်ဆိတ်ငြိမ်တဲ့ နေရာတစ်ခုကို ငါသိသားပဲ။ အဲဒီနေရာကို Newman's Landing (နျူးမန်ဇ် လန်းဒင်း)",
+      "mutant": "စဉ်းစားကြည့်တော့ ဒီကနေ ဆန့်ကျင်ဘက်အရပ် အဝေးကြီးမှာ သီးသန့်ဆိတ်ငြိမ်တဲ့ နေရာတစ်ခုကို ငါသိသားပဲ။ အဲဒီနေရာကို Newman's Landing (နျူးမန်ဇ် လန်းဒင်း)"
+    },
+    {
+      "case": "stage order reversed",
+      "result": "rejected",
+      "id": 79946,
+      "field": "objective",
+      "original": "Katherine the Pure",
+      "mutant": "ထို့နောက်"
+    },
+    {
+      "case": "stage order reversed",
+      "result": "rejected",
+      "id": 96449,
+      "field": "complete",
+      "original": "အလောင်းက သင့်ရှေ့တွင်",
+      "mutant": "သင်ကုန်းလိုက်စဉ်"
+    },
+    {
+      "case": "stage order reversed",
+      "result": "rejected",
+      "id": 4964,
+      "field": "objective",
+      "original": "အပြီးသတ်ပေးသည်အထိ စောင့်ပါ",
+      "mutant": "ထို့နောက်"
+    },
+    {
+      "case": "stage order reversed",
+      "result": "rejected",
+      "id": 4975,
+      "field": "objective",
+      "original": "အပြီးသတ်ပေးသည်အထိ စောင့်ပါ",
+      "mutant": "ထို့နောက်"
+    }
+  ],
+  "nativeMyanmarProofreading": "pending",
+  "liveVerification": "not tested"
+}

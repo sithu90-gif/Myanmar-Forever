@@ -1,0 +1,2903 @@
+{
+  "result": "PASS",
+  "reviewer": "Fresh independent assisted reviewer, different from author",
+  "checkedAtUTC": "2026-12-05T21:16:36.852437+00:00",
+  "frozenManifestSHA256": "e1fe01ea8acc2cf90c691fc55b0d3785ac6e249473d397305b55582bcb66d513",
+  "frozenBefore": {
+    "304-wowhead.html": "b7defc7fb1c5c5583cc26f2be05ca1f2f56558436197288025f1d85575aa14aa",
+    "687-wowhead.html": "2726037f24808451903e49a408d19083c0b62f1c845ae8fbde1c79c42fb93993",
+    "692-wowhead.html": "19bd7e077c081940d6d54c3ed5236cd4fd8006ba31e30ec97b0e964be1afbe2b",
+    "705-wowhead.html": "73569b1b86db25668e3d09be4d053507d4e6f0da5608e76ce415bcb96c859594",
+    "709-wowhead.html": "0b11f4806bd1c1ee96f56715c458da38910dd4403e703c5a5366a743bf3b5b22",
+    "710-wowhead.html": "3f1060ef48e893ac22e58e8d43115e7692b7797d054faf89baa50a2f7f12ddf5",
+    "711-wowhead.html": "19bb05ab9c6fe461ca38d7f14652f1a92562166ca87dc3cc71c26d8d069ba0ff",
+    "712-wowhead.html": "13bcc9ac6f8e25ddfdededa9ce3959a2349beadc17332b656434322d2e95d267",
+    "713-wowhead.html": "1cbc076d2211bd502f8f1631fa562bddf736a3caeefc2743c72de73103ce6c8a",
+    "714-wowhead.html": "e7e07c43b1b7c94b914945fb273e62e7dc21de51b84ce93f401db035cc4e41a3",
+    "715-wowhead.html": "85bde0857a7a1c1c603569da98e058a1d8b4f84dfa19807645724e35bdd0f2c9",
+    "719-wowhead.html": "f9ac7a09f37e3266d4e31c37e2c6f71b9995d6597dad0b90e69cb9a344e0723a",
+    "720-wowhead.html": "915a3624df20e43e4d10ccbe270631fc0a5e4291f807fe5d8cf1e8a62dd16e70",
+    "721-wowhead.html": "8c835a36f0e7da48d03a69972e669036b3be2e15168accae04a1d34a5cf8a9aa",
+    "727-wowhead.html": "b79538cabbf0c0b374c60b32b5474fa0232c8664d966c382504901529d1f7ca9",
+    "728-wowhead.html": "2f866c09ba8167e1d79cc6d4d874105ebce0c3951400b44d0f3437349c2d972b",
+    "735-wowhead.html": "7169545d2328a8b3a931560f16639bc7d9a57787a0021f706f9a3d5de6d1a35b",
+    "736-wowhead.html": "eacde6c7066abe7f05339e51f80be8802cdab7f52437bab61cbdf2f9610698ec",
+    "737-wowhead.html": "d27a89a80521ef4e65a827f6e0a8d894dcd4554ad80d2fa051a4ef7d71ba1ed4",
+    "annotation-exceptions.json": "0c233b4de68ddbb9ba16f4c6015db43856c7230be73d15525613af88a2083dbc",
+    "author-scoped-root-validator.json": "4951809fcd3f0baa0cebbcb1bb7fccbe8ccb5cc8aadfc789c1064b0085bf3407",
+    "author-summary.json": "e07602d4b36c54d3b844f64749785bb49b11e6a059d00496d403cb909a6a8284",
+    "author_workflow.py": "9f9e5714ec435e65f3d19af80f96ab423710dfcb638ae106d1d6da862b369edc",
+    "check_semantics.py": "eb87bab589a022e8d00e23373f64c3e7e521ff6f95d9cf0ca397c4e3304a46f6",
+    "comparison-provenance.json": "03391f7b18accec8f5c0bce9427375f2f53030b4bc6da51fc9a18fc37420af3a",
+    "deepl-g1-b1-index.json": "eab993c6e6625140dea92cced1fedde3336f897c4b569e6ceb7c564d708755ca",
+    "deepl-g1-b1-request.json": "914302f93451a6f0bbb72e4ab85346521022e26137351aaaf382122fe00c131e",
+    "deepl-g1-b1-response.json": "14092be377a4ca136ba6ed4496584de2ca70097c442ab8a9db3dc777e25c5589",
+    "deepl-g1-b2-index.json": "9d7ab9eba716b182f23f9d15a8420a17f0e432e2008a20e017863084411e3a86",
+    "deepl-g1-b2-request.json": "f66426e70c597824c8a8d9b3862874e649c1e52115d1e77f3f73e0768df9d847",
+    "deepl-g1-b2-response.json": "1d8c75b040418eef77b38d3120ed7ed77a89569991a0d2ab0740434687e19a53",
+    "deepl-g1-b3-index.json": "c9e38f5c8adc302a7dc0ca2b4daf5f95dcf07800852f3afbfc4b61d598f0113c",
+    "deepl-g1-b3-request.json": "e2f3eb90221622f2c7149c4bf7512adf89b585c7fb2b44ca94893de353a66c1e",
+    "deepl-g1-b3-response.json": "79677d8e1e3f257343abd2ed877a68134f9c121cc09984e9904fd532fdf1d429",
+    "deepl-g2-b1-index.json": "71c53c193eab1ffdf000698c03f396436b4ba4e08172d4002e172cc6071c3982",
+    "deepl-g2-b1-request.json": "790a59e1cda2e21842042b3ce10a34f673f1c3692ef18fbd3b693bfb79397c59",
+    "deepl-g2-b1-response.json": "d559652774d029cd56045e3d762826d9a803c8429773521142d1b80c59551adc",
+    "deepl-g3-b1-index.json": "ebe8795d6be2784f7351b4c52695b07ecc8111ebf0c7100616792da855dba102",
+    "deepl-g3-b1-request.json": "f890c95d731367bae7424533c4678a893a8ac6bc8afc0f27ba72df97a4289086",
+    "deepl-g3-b1-response.json": "c89abdf8d86379345aea19295bc578fe95ddc0c889d15ad2df7f758471fe4e1a",
+    "deepl-g3-b2-index.json": "27cd7932f463f43e075ec7459f0e06f9728978d563736a6e49385bffeae44173",
+    "deepl-g3-b2-request.json": "ed31969bb76e8d8da3014c124a4e922bc6c5324af60c90f49bcf24f9b9268086",
+    "deepl-g3-b2-response.json": "46648063460000367d9029c71ad70a700ec955a903d09d5c3ed073f510fa5ce1",
+    "edited-g1.json": "9e52c2a5df987fe99345c227ecf5f4cc70a1d7da80d63f9558fec120f545697c",
+    "edited-g2.json": "c65142357eee79105d15c3ab1b64a7c80bed9d3aa1a00792a2cc9f282eea96d5",
+    "edited-g3.json": "d551319178c4269111292532e63b68201141be89470c96cca8a7fa0ccdef7c10",
+    "edited.json": "4706d7fa55b2c2adcb2b150decb3bfd376118f8d45865599fe87a73aaedc7a47",
+    "english-sources.json": "a61eab7cae16a0e211e489e2d9ac9edc6b0ff9cc7a73f64358fd158e228a0ad0",
+    "excluded-636-fetch.json": "cc50fa725d31c0263d9c498945c1a0a3a4f48ac4c351692baa99b838726e62ec",
+    "fetched.json": "999a3ac103c39407ec541a0026542391e0bced310cb33c698809a1d7f4d98a31",
+    "finish_author.py": "8b82a77dab564d8ce5d2497353461b1c44f21d2e31b632bcb9b8a8bdffc5b1ff",
+    "g1-semantic-receipt.json": "f304aa47f9ffef67209af7e6d32f9fd767da2b48cb9861923bd8e32dba8e4774",
+    "g2-semantic-receipt.json": "76d1fdb7a55379bbb26afe83fa963a451e4a72a9ce35a52e0081ead7b4e20679",
+    "g3-semantic-receipt.json": "44b74d75b436cc73ae5af29ed0a8b80157281302340fb15aac6543c02e3177d9",
+    "held-fields.json": "78c434e6cc2f9c3c396a9003b5f2f229140bdbb90c791e6a6eed881f83c96c1e",
+    "identity-contracts.json": "43b5141f99b9b8eb89ba6ee41c86a4728d6c394ec032f596d2247ea7239a5e56",
+    "maintained-identity-screen.json": "cd60f67604f0df303363311b107b7cdec5017c2a12de008ebc208ddfb0d2d4ba",
+    "own-primary.json": "d059e30bdb70e0874b0bf069262606d6e289deee8ea43d5be23a4a484d937002",
+    "pronunciations.json": "f4e1a33c5450ed08ef1d05640f83d214d7e88de4b618a1cce3f52fb5b6f302de",
+    "replacement705/705-wowhead.html": "73569b1b86db25668e3d09be4d053507d4e6f0da5608e76ce415bcb96c859594",
+    "replacement705/fetched.json": "9ea9152857e81bbe624618716324c3d93a8ba74e08e3d82ef23253218473edbc",
+    "retry636/fetched.json": "788f30263d9a7df8d17c251c0190829fcca152b8d32949aca2a50f196b5e698d",
+    "review-audit.json": "a91b510f388a941081e38baea22c04a315a49536fd057ce09e51c8262a36d905",
+    "review-groups.json": "f3ea6d4f88f83b76a784ee0a54e0cf60b3ad9204b1834ef4aab38951221746de",
+    "root-validator-execution.json": "a81c83336af007d844871f303530c4fc94bd24f788f4bdfbd93a02e523972645",
+    "run_scoped_validator.py": "71a7220fb5823de0c8bf9e559c04d9b0ed5665d3116a36e6778621102cb53910",
+    "semantic-check-receipt.json": "1d6f39a995e6360586ae6194a2e35e442acfe5bd71b9f7e65528b5e36f0f0266",
+    "semantic-contracts.json": "ed7a0d978f173f7c85ab53fc2255136b1cc2268a5e37928515553b557f3892ba",
+    "semantic-notes.json": "5338cfc2c6814562502c388ff66dc007b8b684611b4128a8685ff1e9a2c23525",
+    "source-boundaries.json": "f525e4fc8bf6de3f4ca73c75a2f01bc7f5538f8681ce300fea76b04ff3e42b96",
+    "source-sanity.json": "6962837f40957f0ccbc6e5963dea2a5f40ac89dd0b93ddb62de05318acc7ab42",
+    "stage-boundaries.json": "9e06e01b3a914b26239799d8db4cc7e833d15e0d7772dcf97552a3a454ef14b3"
+  },
+  "frozenAfter": {
+    "304-wowhead.html": "b7defc7fb1c5c5583cc26f2be05ca1f2f56558436197288025f1d85575aa14aa",
+    "687-wowhead.html": "2726037f24808451903e49a408d19083c0b62f1c845ae8fbde1c79c42fb93993",
+    "692-wowhead.html": "19bd7e077c081940d6d54c3ed5236cd4fd8006ba31e30ec97b0e964be1afbe2b",
+    "705-wowhead.html": "73569b1b86db25668e3d09be4d053507d4e6f0da5608e76ce415bcb96c859594",
+    "709-wowhead.html": "0b11f4806bd1c1ee96f56715c458da38910dd4403e703c5a5366a743bf3b5b22",
+    "710-wowhead.html": "3f1060ef48e893ac22e58e8d43115e7692b7797d054faf89baa50a2f7f12ddf5",
+    "711-wowhead.html": "19bb05ab9c6fe461ca38d7f14652f1a92562166ca87dc3cc71c26d8d069ba0ff",
+    "712-wowhead.html": "13bcc9ac6f8e25ddfdededa9ce3959a2349beadc17332b656434322d2e95d267",
+    "713-wowhead.html": "1cbc076d2211bd502f8f1631fa562bddf736a3caeefc2743c72de73103ce6c8a",
+    "714-wowhead.html": "e7e07c43b1b7c94b914945fb273e62e7dc21de51b84ce93f401db035cc4e41a3",
+    "715-wowhead.html": "85bde0857a7a1c1c603569da98e058a1d8b4f84dfa19807645724e35bdd0f2c9",
+    "719-wowhead.html": "f9ac7a09f37e3266d4e31c37e2c6f71b9995d6597dad0b90e69cb9a344e0723a",
+    "720-wowhead.html": "915a3624df20e43e4d10ccbe270631fc0a5e4291f807fe5d8cf1e8a62dd16e70",
+    "721-wowhead.html": "8c835a36f0e7da48d03a69972e669036b3be2e15168accae04a1d34a5cf8a9aa",
+    "727-wowhead.html": "b79538cabbf0c0b374c60b32b5474fa0232c8664d966c382504901529d1f7ca9",
+    "728-wowhead.html": "2f866c09ba8167e1d79cc6d4d874105ebce0c3951400b44d0f3437349c2d972b",
+    "735-wowhead.html": "7169545d2328a8b3a931560f16639bc7d9a57787a0021f706f9a3d5de6d1a35b",
+    "736-wowhead.html": "eacde6c7066abe7f05339e51f80be8802cdab7f52437bab61cbdf2f9610698ec",
+    "737-wowhead.html": "d27a89a80521ef4e65a827f6e0a8d894dcd4554ad80d2fa051a4ef7d71ba1ed4",
+    "annotation-exceptions.json": "0c233b4de68ddbb9ba16f4c6015db43856c7230be73d15525613af88a2083dbc",
+    "author-scoped-root-validator.json": "4951809fcd3f0baa0cebbcb1bb7fccbe8ccb5cc8aadfc789c1064b0085bf3407",
+    "author-summary.json": "e07602d4b36c54d3b844f64749785bb49b11e6a059d00496d403cb909a6a8284",
+    "author_workflow.py": "9f9e5714ec435e65f3d19af80f96ab423710dfcb638ae106d1d6da862b369edc",
+    "check_semantics.py": "eb87bab589a022e8d00e23373f64c3e7e521ff6f95d9cf0ca397c4e3304a46f6",
+    "comparison-provenance.json": "03391f7b18accec8f5c0bce9427375f2f53030b4bc6da51fc9a18fc37420af3a",
+    "deepl-g1-b1-index.json": "eab993c6e6625140dea92cced1fedde3336f897c4b569e6ceb7c564d708755ca",
+    "deepl-g1-b1-request.json": "914302f93451a6f0bbb72e4ab85346521022e26137351aaaf382122fe00c131e",
+    "deepl-g1-b1-response.json": "14092be377a4ca136ba6ed4496584de2ca70097c442ab8a9db3dc777e25c5589",
+    "deepl-g1-b2-index.json": "9d7ab9eba716b182f23f9d15a8420a17f0e432e2008a20e017863084411e3a86",
+    "deepl-g1-b2-request.json": "f66426e70c597824c8a8d9b3862874e649c1e52115d1e77f3f73e0768df9d847",
+    "deepl-g1-b2-response.json": "1d8c75b040418eef77b38d3120ed7ed77a89569991a0d2ab0740434687e19a53",
+    "deepl-g1-b3-index.json": "c9e38f5c8adc302a7dc0ca2b4daf5f95dcf07800852f3afbfc4b61d598f0113c",
+    "deepl-g1-b3-request.json": "e2f3eb90221622f2c7149c4bf7512adf89b585c7fb2b44ca94893de353a66c1e",
+    "deepl-g1-b3-response.json": "79677d8e1e3f257343abd2ed877a68134f9c121cc09984e9904fd532fdf1d429",
+    "deepl-g2-b1-index.json": "71c53c193eab1ffdf000698c03f396436b4ba4e08172d4002e172cc6071c3982",
+    "deepl-g2-b1-request.json": "790a59e1cda2e21842042b3ce10a34f673f1c3692ef18fbd3b693bfb79397c59",
+    "deepl-g2-b1-response.json": "d559652774d029cd56045e3d762826d9a803c8429773521142d1b80c59551adc",
+    "deepl-g3-b1-index.json": "ebe8795d6be2784f7351b4c52695b07ecc8111ebf0c7100616792da855dba102",
+    "deepl-g3-b1-request.json": "f890c95d731367bae7424533c4678a893a8ac6bc8afc0f27ba72df97a4289086",
+    "deepl-g3-b1-response.json": "c89abdf8d86379345aea19295bc578fe95ddc0c889d15ad2df7f758471fe4e1a",
+    "deepl-g3-b2-index.json": "27cd7932f463f43e075ec7459f0e06f9728978d563736a6e49385bffeae44173",
+    "deepl-g3-b2-request.json": "ed31969bb76e8d8da3014c124a4e922bc6c5324af60c90f49bcf24f9b9268086",
+    "deepl-g3-b2-response.json": "46648063460000367d9029c71ad70a700ec955a903d09d5c3ed073f510fa5ce1",
+    "edited-g1.json": "9e52c2a5df987fe99345c227ecf5f4cc70a1d7da80d63f9558fec120f545697c",
+    "edited-g2.json": "c65142357eee79105d15c3ab1b64a7c80bed9d3aa1a00792a2cc9f282eea96d5",
+    "edited-g3.json": "d551319178c4269111292532e63b68201141be89470c96cca8a7fa0ccdef7c10",
+    "edited.json": "4706d7fa55b2c2adcb2b150decb3bfd376118f8d45865599fe87a73aaedc7a47",
+    "english-sources.json": "a61eab7cae16a0e211e489e2d9ac9edc6b0ff9cc7a73f64358fd158e228a0ad0",
+    "excluded-636-fetch.json": "cc50fa725d31c0263d9c498945c1a0a3a4f48ac4c351692baa99b838726e62ec",
+    "fetched.json": "999a3ac103c39407ec541a0026542391e0bced310cb33c698809a1d7f4d98a31",
+    "finish_author.py": "8b82a77dab564d8ce5d2497353461b1c44f21d2e31b632bcb9b8a8bdffc5b1ff",
+    "g1-semantic-receipt.json": "f304aa47f9ffef67209af7e6d32f9fd767da2b48cb9861923bd8e32dba8e4774",
+    "g2-semantic-receipt.json": "76d1fdb7a55379bbb26afe83fa963a451e4a72a9ce35a52e0081ead7b4e20679",
+    "g3-semantic-receipt.json": "44b74d75b436cc73ae5af29ed0a8b80157281302340fb15aac6543c02e3177d9",
+    "held-fields.json": "78c434e6cc2f9c3c396a9003b5f2f229140bdbb90c791e6a6eed881f83c96c1e",
+    "identity-contracts.json": "43b5141f99b9b8eb89ba6ee41c86a4728d6c394ec032f596d2247ea7239a5e56",
+    "maintained-identity-screen.json": "cd60f67604f0df303363311b107b7cdec5017c2a12de008ebc208ddfb0d2d4ba",
+    "own-primary.json": "d059e30bdb70e0874b0bf069262606d6e289deee8ea43d5be23a4a484d937002",
+    "pronunciations.json": "f4e1a33c5450ed08ef1d05640f83d214d7e88de4b618a1cce3f52fb5b6f302de",
+    "replacement705/705-wowhead.html": "73569b1b86db25668e3d09be4d053507d4e6f0da5608e76ce415bcb96c859594",
+    "replacement705/fetched.json": "9ea9152857e81bbe624618716324c3d93a8ba74e08e3d82ef23253218473edbc",
+    "retry636/fetched.json": "788f30263d9a7df8d17c251c0190829fcca152b8d32949aca2a50f196b5e698d",
+    "review-audit.json": "a91b510f388a941081e38baea22c04a315a49536fd057ce09e51c8262a36d905",
+    "review-groups.json": "f3ea6d4f88f83b76a784ee0a54e0cf60b3ad9204b1834ef4aab38951221746de",
+    "root-validator-execution.json": "a81c83336af007d844871f303530c4fc94bd24f788f4bdfbd93a02e523972645",
+    "run_scoped_validator.py": "71a7220fb5823de0c8bf9e559c04d9b0ed5665d3116a36e6778621102cb53910",
+    "semantic-check-receipt.json": "1d6f39a995e6360586ae6194a2e35e442acfe5bd71b9f7e65528b5e36f0f0266",
+    "semantic-contracts.json": "ed7a0d978f173f7c85ab53fc2255136b1cc2268a5e37928515553b557f3892ba",
+    "semantic-notes.json": "5338cfc2c6814562502c388ff66dc007b8b684611b4128a8685ff1e9a2c23525",
+    "source-boundaries.json": "f525e4fc8bf6de3f4ca73c75a2f01bc7f5538f8681ce300fea76b04ff3e42b96",
+    "source-sanity.json": "6962837f40957f0ccbc6e5963dea2a5f40ac89dd0b93ddb62de05318acc7ab42",
+    "stage-boundaries.json": "9e06e01b3a914b26239799d8db4cc7e833d15e0d7772dcf97552a3a454ef14b3"
+  },
+  "actualScopedRootValidator": {
+    "sourceSHA256": "68e7c03b5b4d4c7c0209434e6b8b54a1f68602d0b1392aaa620b277288620da1",
+    "executedCodeSHA256": "e9af35e89a3f89a7de5def3f3bd5f7ef81b56ca809aa49e07535c9a4b984b90b",
+    "onlyChange": {
+      "old": "(W/filename if len(groups)==3 else W/groups[0]/filename).write_text(",
+      "new": "(W/'independent-review'/'badlands_routes-review-raw.json').write_text("
+    },
+    "stdout": "{\"result\": \"PASS\", \"checkedAtUTC\": \"2026-12-05T21:16:35.875250+00:00\", \"sourcedFields\": 92, \"enabledFields\": 91}\n",
+    "receiptSHA256": "d1eaa3017698016b341ac0e5ace80312235c9e0fcf0eb00feb162ad46df621e7"
+  },
+  "authorContractExecution": {
+    "sourceSHA256": "eb87bab589a022e8d00e23373f64c3e7e521ff6f95d9cf0ca397c4e3304a46f6",
+    "executedCodeSHA256": "920a7cacbd1614b6f1cbb5ea7190641907965d3ab91bde43aebb791ca5c0f892",
+    "onlyChange": {
+      "old": "(P/'semantic-check-receipt.json').write_text(",
+      "new": "(P.parent/'independent-review'/'badlands_routes-review-author-contracts.json').write_text("
+    },
+    "stdout": "{\"result\": \"PASS\", \"positiveChecks\": 60, \"objectiveTableBindings\": 24, \"nativeMyanmarProofreading\": \"pending\", \"currentLiveVerification\": \"not tested\"}\nNegative controls rejected: 90\n"
+  },
+  "actualSourceOwnRecords": [
+    {
+      "id": 304,
+      "ownQuest": {
+        "category": 11,
+        "category2": 0,
+        "id": 304,
+        "itemchoices": [
+          [
+            2916,
+            1
+          ],
+          [
+            2917,
+            1
+          ],
+          [
+            270050,
+            1
+          ]
+        ],
+        "level": 34,
+        "name": "A Grim Task",
+        "reprewards": [
+          [
+            47,
+            150
+          ]
+        ],
+        "reqlevel": 26,
+        "side": 1,
+        "type": 1,
+        "xp": 3350,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Choice of Fury Ring"
+          ],
+          "notShown": [
+            "Rewards: adds Choice of Fury Ring"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "A Grim Task",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "A Grim Task",
+        "4": 26,
+        "5": 34,
+        "6": 4294967373,
+        "17": 11,
+        "23": 8,
+        "p": 33555078
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": null,
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 3639,
+          "label": "Ear of Balgaras",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "itemchoices": [
+          [
+            2916,
+            1
+          ],
+          [
+            2917,
+            1
+          ],
+          [
+            270050,
+            1
+          ]
+        ],
+        "reprewards": [
+          [
+            47,
+            150
+          ]
+        ],
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Choice of Fury Ring"
+          ],
+          "notShown": [
+            "Rewards: adds Choice of Fury Ring"
+          ]
+        }
+      },
+      "sourceHTMLSHA256": "b7defc7fb1c5c5583cc26f2be05ca1f2f56558436197288025f1d85575aa14aa",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 705,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 705,
+        "itemchoices": [
+          [
+            4086,
+            1
+          ],
+          [
+            5248,
+            1
+          ]
+        ],
+        "itemrewards": [
+          [
+            4852,
+            1
+          ]
+        ],
+        "level": 37,
+        "name": "Pearl Diving",
+        "reprewards": [
+          [
+            21,
+            150
+          ],
+          [
+            87,
+            -750
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 3,
+        "type": 1,
+        "xp": 3550,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Pearl Diving",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Pearl Diving",
+        "4": 30,
+        "5": 37,
+        "17": 3,
+        "22": 1559,
+        "23": 8,
+        "p": 33555078
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": null,
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4611,
+          "label": "Blue Pearl",
+          "quantity": 9,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "itemchoices": [
+          [
+            4086,
+            1
+          ],
+          [
+            5248,
+            1
+          ]
+        ],
+        "itemrewards": [
+          [
+            4852,
+            1
+          ]
+        ],
+        "reprewards": [
+          [
+            21,
+            150
+          ],
+          [
+            87,
+            -750
+          ]
+        ],
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "73569b1b86db25668e3d09be4d053507d4e6f0da5608e76ce415bcb96c859594",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 687,
+      "ownQuest": {
+        "category": 45,
+        "category2": 0,
+        "id": 687,
+        "level": 40,
+        "name": "Theldurin the Lost",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 1550,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Theldurin the Lost",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Theldurin the Lost",
+        "4": 30,
+        "5": 40,
+        "17": 45,
+        "22": 692,
+        "23": 8,
+        "p": 4230
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        653,
+        688
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [
+        653,
+        688
+      ],
+      "objectiveProvidedTables": [],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "2726037f24808451903e49a408d19083c0b62f1c845ae8fbde1c79c42fb93993",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 692,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 692,
+        "level": 41,
+        "money": 5500,
+        "name": "The Lost Fragments",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 3300,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Money 55s instead of none"
+          ],
+          "notShown": [
+            "Money 55s instead of none"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "The Lost Fragments",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "The Lost Fragments",
+        "4": 30,
+        "5": 41,
+        "17": 3,
+        "22": 656,
+        "p": 4742
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        687
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4518,
+          "label": "Torn Scroll Fragment",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 4519,
+          "label": "Crumpled Scroll Fragment",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 4520,
+          "label": "Singed Scroll Fragment",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "money": 5500,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Money 55s instead of none"
+          ],
+          "notShown": [
+            "Money 55s instead of none"
+          ]
+        }
+      },
+      "sourceHTMLSHA256": "19bd7e077c081940d6d54c3ed5236cd4fd8006ba31e30ec97b0e964be1afbe2b",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 709,
+      "ownQuest": {
+        "category": 1337,
+        "category2": 2,
+        "id": 709,
+        "itemchoices": [
+          [
+            4746,
+            1
+          ],
+          [
+            270074,
+            1
+          ],
+          [
+            270075,
+            1
+          ]
+        ],
+        "level": 40,
+        "name": "Solution to Doom",
+        "reqlevel": 30,
+        "side": 3,
+        "type": 81,
+        "xp": 3150,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Choice of Doomcaller's Pants, Choice of Doomsayer's Robe, Choice of Fists of Impending Doom",
+            "Rewards: no longer Doomsayer's Robe"
+          ],
+          "notShown": [
+            "Rewards: adds Choice of Doomcaller's Pants, Choice of Doomsayer's Robe, Choice of Fists of Impending Doom",
+            "Rewards: no longer Doomsayer's Robe"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Solution to Doom",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Solution to Doom",
+        "4": 30,
+        "5": 40,
+        "17": 1517,
+        "23": 8,
+        "p": 646
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": null,
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4631,
+          "label": "Tablet of Ryun'eh",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "itemchoices": [
+          [
+            4746,
+            1
+          ],
+          [
+            270074,
+            1
+          ],
+          [
+            270075,
+            1
+          ]
+        ],
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Rewards: adds Choice of Doomcaller's Pants, Choice of Doomsayer's Robe, Choice of Fists of Impending Doom",
+            "Rewards: no longer Doomsayer's Robe"
+          ],
+          "notShown": [
+            "Rewards: adds Choice of Doomcaller's Pants, Choice of Doomsayer's Robe, Choice of Fists of Impending Doom",
+            "Rewards: no longer Doomsayer's Robe"
+          ]
+        }
+      },
+      "sourceHTMLSHA256": "0b11f4806bd1c1ee96f56715c458da38910dd4403e703c5a5366a743bf3b5b22",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 727,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 727,
+        "level": 40,
+        "name": "To Ironforge for Yagyin's Digest",
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 780,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "To Ironforge for Yagyin's Digest",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "To Ironforge for Yagyin's Digest",
+        "4": 30,
+        "5": 40,
+        "6": 4294967373,
+        "11": 4648,
+        "17": 3,
+        "22": 735,
+        "p": 4230
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        709
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [
+        709
+      ],
+      "objectiveProvidedTables": [
+        {
+          "id": 4648,
+          "label": "Sigil of the Hammer",
+          "quantity": 1,
+          "provided": true
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "b79538cabbf0c0b374c60b32b5474fa0232c8664d966c382504901529d1f7ca9",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 735,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 735,
+        "level": 44,
+        "name": "The Star, the Hand and the Heart",
+        "reqlevel": 30,
+        "side": 1,
+        "type": 1,
+        "xp": 5600,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "The Star, the Hand and the Heart",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "The Star, the Hand and the Heart",
+        "4": 30,
+        "5": 44,
+        "6": 4294967373,
+        "11": 4649,
+        "17": 3,
+        "22": 737,
+        "p": 269488774
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        727
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4646,
+          "label": "Star of Xil'yeh",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 4641,
+          "label": "Hand of Dagun",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 4644,
+          "label": "The Legacy Heart",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 4649,
+          "label": "Bonegrip's Note",
+          "quantity": 1,
+          "provided": true
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "7169545d2328a8b3a931560f16639bc7d9a57787a0021f706f9a3d5de6d1a35b",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 728,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 728,
+        "level": 40,
+        "name": "To the Undercity for Yagyin's Digest",
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 780,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "To the Undercity for Yagyin's Digest",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "To the Undercity for Yagyin's Digest",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "11": 4648,
+        "17": 3,
+        "22": 736,
+        "p": 4230
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        709
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [
+        709
+      ],
+      "objectiveProvidedTables": [
+        {
+          "id": 4648,
+          "label": "Sigil of the Hammer",
+          "quantity": 1,
+          "provided": true
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "2f866c09ba8167e1d79cc6d4d874105ebce0c3951400b44d0f3437349c2d972b",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 736,
+      "ownQuest": {
+        "category": 1497,
+        "category2": 0,
+        "id": 736,
+        "level": 44,
+        "name": "The Star, the Hand and the Heart",
+        "reqlevel": 30,
+        "side": 2,
+        "type": 1,
+        "xp": 5600,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "The Star, the Hand and the Heart",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "The Star, the Hand and the Heart",
+        "4": 30,
+        "5": 44,
+        "6": 8589934770,
+        "11": 4650,
+        "17": 1497,
+        "22": 737,
+        "p": 269488774
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        728
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4646,
+          "label": "Star of Xil'yeh",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 4641,
+          "label": "Hand of Dagun",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 4644,
+          "label": "The Legacy Heart",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 4650,
+          "label": "Bel'dugur's Note",
+          "quantity": 1,
+          "provided": true
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "eacde6c7066abe7f05339e51f80be8802cdab7f52437bab61cbdf2f9610698ec",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 737,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 737,
+        "itemrewards": [
+          [
+            4984,
+            1
+          ]
+        ],
+        "level": 40,
+        "name": "Forbidden Knowledge",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2350,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Forbidden Knowledge",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Forbidden Knowledge",
+        "4": 30,
+        "5": 40,
+        "11": 4647,
+        "17": 3,
+        "p": 4230
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        735,
+        736
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [
+        735,
+        736
+      ],
+      "objectiveProvidedTables": [
+        {
+          "id": 4647,
+          "label": "Yagyin's Digest",
+          "quantity": 1,
+          "provided": true
+        }
+      ],
+      "rewards": {
+        "itemrewards": [
+          [
+            4984,
+            1
+          ]
+        ],
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "d27a89a80521ef4e65a827f6e0a8d894dcd4554ad80d2fa051a4ef7d71ba1ed4",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 719,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 719,
+        "itemrewards": [
+          [
+            4978,
+            1
+          ]
+        ],
+        "level": 35,
+        "name": "A Dwarf and His Tools",
+        "reprewards": [
+          [
+            47,
+            100
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 1,
+        "xp": 2750,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "A Dwarf and His Tools",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "A Dwarf and His Tools",
+        "4": 35,
+        "5": 35,
+        "6": 4294967373,
+        "17": 3,
+        "23": 8,
+        "p": 33555078
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": null,
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4616,
+          "label": "Ryedol's Lucky Pick",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "itemrewards": [
+          [
+            4978,
+            1
+          ]
+        ],
+        "reprewards": [
+          [
+            47,
+            100
+          ]
+        ],
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "f9ac7a09f37e3266d4e31c37e2c6f71b9995d6597dad0b90e69cb9a344e0723a",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 720,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 720,
+        "level": 35,
+        "name": "A Sign of Hope",
+        "reprewards": [
+          [
+            47,
+            50
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 1,
+        "xp": 1350,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "A Sign of Hope",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "A Sign of Hope",
+        "4": 35,
+        "5": 35,
+        "6": 4294967373,
+        "17": 3,
+        "22": 721,
+        "23": 8,
+        "p": 33554566
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": null,
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [],
+      "rewards": {
+        "reprewards": [
+          [
+            47,
+            50
+          ]
+        ],
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "915a3624df20e43e4d10ccbe270631fc0a5e4291f807fe5d8cf1e8a62dd16e70",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 721,
+      "ownQuest": {
+        "category": 1337,
+        "category2": 2,
+        "id": 721,
+        "level": 35,
+        "name": "A Sign of Hope",
+        "reprewards": [
+          [
+            47,
+            100
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 1,
+        "type": 81,
+        "xp": 2750,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "A Sign of Hope",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "A Sign of Hope",
+        "4": 35,
+        "5": 35,
+        "6": 4294967373,
+        "17": 1517,
+        "22": 722,
+        "23": 8,
+        "p": 33558662
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        720
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [],
+      "rewards": {
+        "reprewards": [
+          [
+            47,
+            100
+          ]
+        ],
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "8c835a36f0e7da48d03a69972e669036b3be2e15168accae04a1d34a5cf8a9aa",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 710,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 710,
+        "level": 37,
+        "name": "Study of the Elements: Rock",
+        "reqlevel": 35,
+        "side": 3,
+        "xp": 2850,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Study of the Elements: Rock",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Study of the Elements: Rock",
+        "4": 35,
+        "5": 37,
+        "17": 3,
+        "22": 711,
+        "23": 8,
+        "p": 646
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": null,
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4626,
+          "label": "Small Stone Shard",
+          "quantity": 10,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "3f1060ef48e893ac22e58e8d43115e7692b7797d054faf89baa50a2f7f12ddf5",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 711,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 711,
+        "level": 39,
+        "name": "Study of the Elements: Rock",
+        "reqlevel": 35,
+        "side": 3,
+        "xp": 3000,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Study of the Elements: Rock",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Study of the Elements: Rock",
+        "4": 35,
+        "5": 39,
+        "17": 3,
+        "22": 712,
+        "23": 8,
+        "p": 4742
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        710
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4627,
+          "label": "Large Stone Slab",
+          "quantity": 3,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "19bb05ab9c6fe461ca38d7f14652f1a92562166ca87dc3cc71c26d8d069ba0ff",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 712,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 712,
+        "level": 42,
+        "name": "Study of the Elements: Rock",
+        "reqlevel": 35,
+        "side": 3,
+        "xp": 3450,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Study of the Elements: Rock",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Study of the Elements: Rock",
+        "4": 35,
+        "5": 42,
+        "17": 3,
+        "23": 8,
+        "p": 21126
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        711
+      ],
+      "inGroupWith": [
+        714
+      ],
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4628,
+          "label": "Bracers of Rock Binding",
+          "quantity": 5,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "13bcc9ac6f8e25ddfdededa9ce3959a2349beadc17332b656434322d2e95d267",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 713,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 713,
+        "level": 37,
+        "name": "Coolant Heads Prevail",
+        "reqlevel": 35,
+        "side": 3,
+        "xp": 2850,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Coolant Heads Prevail",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Coolant Heads Prevail",
+        "4": 35,
+        "5": 37,
+        "17": 3,
+        "22": 714,
+        "23": 8,
+        "p": 646
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": null,
+      "inGroupWith": null,
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 3829,
+          "label": "Frost Oil",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "1cbc076d2211bd502f8f1631fa562bddf736a3caeefc2743c72de73103ce6c8a",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 714,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 714,
+        "level": 37,
+        "name": "Gyro... What?",
+        "reqlevel": 35,
+        "side": 3,
+        "xp": 2850,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Gyro... What?",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Gyro... What?",
+        "4": 35,
+        "5": 37,
+        "17": 3,
+        "22": 715,
+        "23": 8,
+        "p": 21126
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        713
+      ],
+      "inGroupWith": [
+        712
+      ],
+      "requiresPanel": [],
+      "objectiveProvidedTables": [
+        {
+          "id": 4389,
+          "label": "Gyrochronatom",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "e7e07c43b1b7c94b914945fb273e62e7dc21de51b84ce93f401db035cc4e41a3",
+      "actualUnavailableBanner": false
+    },
+    {
+      "id": 715,
+      "ownQuest": {
+        "category": 3,
+        "category2": 0,
+        "id": 715,
+        "itemrewards": [
+          [
+            4624,
+            1
+          ],
+          [
+            4623,
+            2
+          ]
+        ],
+        "level": 37,
+        "name": "Liquid Stone",
+        "reqlevel": 35,
+        "side": 3,
+        "xp": 2100,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Liquid Stone",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Liquid Stone",
+        "4": 35,
+        "5": 37,
+        "17": 3,
+        "23": 8,
+        "p": 4742
+      },
+      "preQuestGroup": null,
+      "preQuestSingle": [
+        714
+      ],
+      "inGroupWith": null,
+      "requiresPanel": [
+        714,
+        712
+      ],
+      "objectiveProvidedTables": [
+        {
+          "id": 929,
+          "label": "Healing Potion",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "id": 3823,
+          "label": "Lesser Invisibility Potion",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "rewards": {
+        "itemrewards": [
+          [
+            4624,
+            1
+          ],
+          [
+            4623,
+            2
+          ]
+        ],
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "sourceHTMLSHA256": "85bde0857a7a1c1c603569da98e058a1d8b4f84dfa19807645724e35bdd0f2c9",
+      "actualUnavailableBanner": false
+    }
+  ],
+  "rawDeepLBatches": [
+    {
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestSHA256": "914302f93451a6f0bbb72e4ab85346521022e26137351aaaf382122fe00c131e",
+      "responseFile": "deepl-g1-b1-response.json",
+      "responseSHA256": "14092be377a4ca136ba6ed4496584de2ca70097c442ab8a9db3dc777e25c5589",
+      "indexFile": "deepl-g1-b1-index.json",
+      "indexSHA256": "eab993c6e6625140dea92cced1fedde3336f897c4b569e6ceb7c564d708755ca",
+      "texts": 25,
+      "characters": 4021,
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "requestFile": "deepl-g1-b2-request.json",
+      "requestSHA256": "f66426e70c597824c8a8d9b3862874e649c1e52115d1e77f3f73e0768df9d847",
+      "responseFile": "deepl-g1-b2-response.json",
+      "responseSHA256": "1d8c75b040418eef77b38d3120ed7ed77a89569991a0d2ab0740434687e19a53",
+      "indexFile": "deepl-g1-b2-index.json",
+      "indexSHA256": "9d7ab9eba716b182f23f9d15a8420a17f0e432e2008a20e017863084411e3a86",
+      "texts": 4,
+      "characters": 623,
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "requestFile": "deepl-g1-b3-request.json",
+      "requestSHA256": "e2f3eb90221622f2c7149c4bf7512adf89b585c7fb2b44ca94893de353a66c1e",
+      "responseFile": "deepl-g1-b3-response.json",
+      "responseSHA256": "79677d8e1e3f257343abd2ed877a68134f9c121cc09984e9904fd532fdf1d429",
+      "indexFile": "deepl-g1-b3-index.json",
+      "indexSHA256": "c9e38f5c8adc302a7dc0ca2b4daf5f95dcf07800852f3afbfc4b61d598f0113c",
+      "texts": 5,
+      "characters": 786,
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestSHA256": "790a59e1cda2e21842042b3ce10a34f673f1c3692ef18fbd3b693bfb79397c59",
+      "responseFile": "deepl-g2-b1-response.json",
+      "responseSHA256": "d559652774d029cd56045e3d762826d9a803c8429773521142d1b80c59551adc",
+      "indexFile": "deepl-g2-b1-index.json",
+      "indexSHA256": "71c53c193eab1ffdf000698c03f396436b4ba4e08172d4002e172cc6071c3982",
+      "texts": 28,
+      "characters": 4024,
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestSHA256": "f890c95d731367bae7424533c4678a893a8ac6bc8afc0f27ba72df97a4289086",
+      "responseFile": "deepl-g3-b1-response.json",
+      "responseSHA256": "c89abdf8d86379345aea19295bc578fe95ddc0c889d15ad2df7f758471fe4e1a",
+      "indexFile": "deepl-g3-b1-index.json",
+      "indexSHA256": "ebe8795d6be2784f7351b4c52695b07ecc8111ebf0c7100616792da855dba102",
+      "texts": 21,
+      "characters": 3931,
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestSHA256": "ed31969bb76e8d8da3014c124a4e922bc6c5324af60c90f49bcf24f9b9268086",
+      "responseFile": "deepl-g3-b2-response.json",
+      "responseSHA256": "46648063460000367d9029c71ad70a700ec955a903d09d5c3ed073f510fa5ce1",
+      "indexFile": "deepl-g3-b2-index.json",
+      "indexSHA256": "27cd7932f463f43e075ec7459f0e06f9728978d563736a6e49385bffeae44173",
+      "texts": 9,
+      "characters": 1658,
+      "ignoredParameters": [
+        "context"
+      ]
+    }
+  ],
+  "all95FieldTraces": [
+    {
+      "id": 304,
+      "field": "title",
+      "englishSHA256": "9ef2bc9ad85193a69ebefc87e76da38ee56141d68bac80f5084335993a6a7653",
+      "reviewedMyanmarSHA256": "edfb5b34f9d4065ff59db5c0149f4bec8e6aaa853b940a574933f3bdcea082b8",
+      "rawDeepLSHA256": "adb5613da1bc0fd1512084a07d497d0727f35a6002e7d853a41e83705dfe1b3f",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 0,
+      "responseIndex": 0
+    },
+    {
+      "id": 304,
+      "field": "detail",
+      "englishSHA256": "3033b955b13a959ed02f80b5cfc32410e0768745c8e8aa3153ab27bc3fd0c8f1",
+      "reviewedMyanmarSHA256": "7512953fc4bd642f1e40a28f95cd05fa2b3de857b4062fe73bcccf8d1f330544",
+      "rawDeepLSHA256": "11ec62af2fc54564f70b2d5b428da07f6976b8d49bc1f635c09399741e7cc1af",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 1,
+      "responseIndex": 1
+    },
+    {
+      "id": 304,
+      "field": "objective",
+      "englishSHA256": "56b1cfdd35a20816e1fb977e02417ab4b2422278322208e0124fe841ce3cc814",
+      "reviewedMyanmarSHA256": "f68d0aaac694237c5ace0b594f31804b80a64e44579108b1e4ea275af7054397",
+      "rawDeepLSHA256": "0b083534c344961649c491d48708d575eb15fffe5c56dedbe2305b92e06049f5",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 2,
+      "responseIndex": 2
+    },
+    {
+      "id": 304,
+      "field": "progress",
+      "englishSHA256": "39c216e64dd5259fe12cc428a61a6c5fbb7bd0c819fe135b520906279c93cae2",
+      "reviewedMyanmarSHA256": "43db28e93f6611f1ead0b9f15523b62308b849a07015c047f5445158156c8804",
+      "rawDeepLSHA256": "76ca0dc1d2a770f74cc5b90b0c8f25e65acfa938ff398de7dec64e2737d83e18",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 3,
+      "responseIndex": 3
+    },
+    {
+      "id": 304,
+      "field": "complete",
+      "englishSHA256": "9fffa4f5b8b9b23495056f985cd0332179aba5ed2bdd2c8465a9708e5929e580",
+      "reviewedMyanmarSHA256": "d68d486a31f08d421b311f758f95f50cac6d617f283a7214033382dcb4d9f22c",
+      "rawDeepLSHA256": "240303082debfba9338dbc5f28d37fe7be81751a1bd016468ca909515531d9b1",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 4,
+      "responseIndex": 4
+    },
+    {
+      "id": 705,
+      "field": "title",
+      "englishSHA256": "b90a09eb9384a5c1342515ed56ac4e5ddcc1441f190b18d5c172f73233ae4ab3",
+      "reviewedMyanmarSHA256": "7b6b7fa75f23626679e19997c58fc0af095543e717d714951d6df880fcef00a8",
+      "rawDeepLSHA256": "9f661e86cee8e33fa3c02595090069dd8638af2e53cf7cf4ba4dc9c1b9d3b050",
+      "requestFile": "deepl-g1-b3-request.json",
+      "requestIndex": 0,
+      "responseIndex": 0
+    },
+    {
+      "id": 705,
+      "field": "detail",
+      "englishSHA256": "3f43afc82482b82f960d6f833308aac1a63dd2aad8b463833649f6d3162f13dd",
+      "reviewedMyanmarSHA256": "1404f1bae759ca4a5217ba1d71b10bb734914121fc273b57cd4d2bb76e67900d",
+      "rawDeepLSHA256": "de4fbaa8142fcf7c207fdd9f99c6ed17b8c9363d8fe8227c5d091171c85dbaeb",
+      "requestFile": "deepl-g1-b3-request.json",
+      "requestIndex": 1,
+      "responseIndex": 1
+    },
+    {
+      "id": 705,
+      "field": "objective",
+      "englishSHA256": "5dffd5ab41629d924eebfd886fa3fa932b62338142b59ec473adb2c90ecbdcc6",
+      "reviewedMyanmarSHA256": "172a3be657a69cdc5326a3a8e768af3b3d3378c507ccf9c97c162680285900da",
+      "rawDeepLSHA256": "ee8caf1f27f37dd57e51102c9ed0d0dc0ca16f7ec30530f1fa4f77172478433c",
+      "requestFile": "deepl-g1-b3-request.json",
+      "requestIndex": 2,
+      "responseIndex": 2
+    },
+    {
+      "id": 705,
+      "field": "progress",
+      "englishSHA256": "8bc27edbd762638320509235be117ac7026f46c165a0aefda418f32bdc42166b",
+      "reviewedMyanmarSHA256": "d3532f771d9a0c456f389d2a2cea1d6c3471cd37fa8e92479df70bdb93686263",
+      "rawDeepLSHA256": "e7b3e8fdb81c30831a69e4c47cbe36e81b138a019735342302e50f2652af5929",
+      "requestFile": "deepl-g1-b3-request.json",
+      "requestIndex": 3,
+      "responseIndex": 3
+    },
+    {
+      "id": 705,
+      "field": "complete",
+      "englishSHA256": "5163bf20b22962a30900c3fc8100a378573c5db1e65278b4019ecf348273672b",
+      "reviewedMyanmarSHA256": "6999f2b72f65caf6f6d9739d03b9268337340fce0bd3fd25d371861b19deaca8",
+      "rawDeepLSHA256": "36026072c14a49476adf6500b98e8dd8523aeee22daf58e56a6bb1c325df8495",
+      "requestFile": "deepl-g1-b3-request.json",
+      "requestIndex": 4,
+      "responseIndex": 4
+    },
+    {
+      "id": 687,
+      "field": "title",
+      "englishSHA256": "1dc5f20287d0975c7f67b2a0c7f5ba1556a44aafbbc2c70aa4d14a33fa94680e",
+      "reviewedMyanmarSHA256": "0e415b82924fd124a41e929c8b8abb4282ddda9b2c8a74f954ab7ba5ca57f09e",
+      "rawDeepLSHA256": "f0d688df4964fcf14e416669d3978b7f3f801b17ea608cfc247090554d982284",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 5,
+      "responseIndex": 5
+    },
+    {
+      "id": 687,
+      "field": "detail",
+      "englishSHA256": "e322fab813b9cd977b9b259c975d1e281e70cc5b45248ff5c3856b850d0a03cd",
+      "reviewedMyanmarSHA256": "6da4fe817e8a3946476b49c953880d9d152ef3785d0d42a41fe82886c3043138",
+      "rawDeepLSHA256": "062985389873bbeb904093ec2066c8187cc611e0f1126a6ff218a81ed3c2729a",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 6,
+      "responseIndex": 6
+    },
+    {
+      "id": 687,
+      "field": "objective",
+      "englishSHA256": "e555c3970e44d4d6d09d9d99f33cb2d5445f7ea091affcb08e655a2e1e612524",
+      "reviewedMyanmarSHA256": "97b3c29b3aeb0da16fd844b3b57f9f45e22edf69f60ca3637e13ca1be5e2ee12",
+      "rawDeepLSHA256": "cae691f4996d1d2e521e85973786e8feee19cc2b0cc99e02d74fa3abfbe94031",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 7,
+      "responseIndex": 7
+    },
+    {
+      "id": 687,
+      "field": "progress",
+      "englishSHA256": null,
+      "reviewedMyanmarSHA256": null
+    },
+    {
+      "id": 687,
+      "field": "complete",
+      "englishSHA256": "f7978e0b9eb094335a606597cbdcd203d409900cb83baa03f59e93d8819b149f",
+      "reviewedMyanmarSHA256": "a092e3a6e7f605ef98077274d5afcf471e0820d3aa20b91884b5d1606ca18ce7",
+      "rawDeepLSHA256": "4dbd37dd828dcdeba728f028dc230920c263b9dd388a67046613d8621f37a9a5",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 8,
+      "responseIndex": 8
+    },
+    {
+      "id": 692,
+      "field": "title",
+      "englishSHA256": "5bbfab32dcd267aaf73a9479539f9101f75a33e5a6d535be5ba0c66640aa8ab3",
+      "reviewedMyanmarSHA256": "a5568b067144ed43d1a5efc50cf173d56fb7a40a2457238f6d5ca3c548043322",
+      "rawDeepLSHA256": "c1f83a70c12d7c32adfbf47bbe91b21c786455289af95620250237337731221d",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 9,
+      "responseIndex": 9
+    },
+    {
+      "id": 692,
+      "field": "detail",
+      "englishSHA256": "84ed1b5bbed13f61d1617932966cd21dcc6958ce5d311c2ff8016586e93010d8",
+      "reviewedMyanmarSHA256": "f5cc4c212a3646e6b8340b4b864df34d06833b8a456644701051ca85cc0ffad2",
+      "rawDeepLSHA256": "f7e2de195ad2569086ab2e8ac9d6e6c1e989d8a5bd0afe05a4e11c7c1141ccc1",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 10,
+      "responseIndex": 10
+    },
+    {
+      "id": 692,
+      "field": "objective",
+      "englishSHA256": "0489e5b4462e6f7f94fc719f8d44b85c3a5e6d38465dd7ac80057ec96687219b",
+      "reviewedMyanmarSHA256": "5c242a1d05e47af9350ffa6d1e8ff576ef983009aa6e282dcab04fe9b7312b08",
+      "rawDeepLSHA256": "75c2270e3bbee1d2526817145d000286fa0ffa6c93b7465688af05f153fda3f7",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 11,
+      "responseIndex": 11
+    },
+    {
+      "id": 692,
+      "field": "progress",
+      "englishSHA256": "347a4e9a01699bf1848376e5a6fd63f97643baebc4b2f7e7687c4c77e4178d47",
+      "reviewedMyanmarSHA256": "168fe6cb09d5c888afef2497f8cf91a1a30aadce690e8b871ceef1c91b236519",
+      "rawDeepLSHA256": "45e2604ece0539449f7d3528ae31fa5c6feb1035078144694103e147b1e35656",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 12,
+      "responseIndex": 12
+    },
+    {
+      "id": 692,
+      "field": "complete",
+      "englishSHA256": "6118aecb18a8f942dc6a76dd47eecef8daf95568947a7588deda2d2feb033e54",
+      "reviewedMyanmarSHA256": "b85ce1fe589d81f70cd5b6ec0a20e82fb14633cce3d5397d15bf72aaf26139e4",
+      "rawDeepLSHA256": "41c75cdf47e778674209734fcdba453ba0db377fd9765406b03aa23a83095d7f",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 13,
+      "responseIndex": 13
+    },
+    {
+      "id": 709,
+      "field": "title",
+      "englishSHA256": "02c362cbaf31a872237b72736181ace3734e75d975cab318417eec5bdf7fd022",
+      "reviewedMyanmarSHA256": "1aab8df754a97f22a7ba1b7d91f9da0c1c32f470a23995701c0b64885c67bfa0",
+      "rawDeepLSHA256": "d87e9c749a5cc9f5d4d2a4523fb1b52104d8d711797a21d01277c2d7f2cebc85",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 14,
+      "responseIndex": 14
+    },
+    {
+      "id": 709,
+      "field": "detail",
+      "englishSHA256": "c11ffe5b2b17169e329d5944fa5b763cfc4dcaad0a0a8b8e7f0b5c9a3ce9b25b",
+      "reviewedMyanmarSHA256": "46be780c44821dc415028e8b4cd6a7fd97b1a031b4c8e7bc317066dc469e1f8f",
+      "rawDeepLSHA256": "bcb4ee4ef70bc031b6f57280a72cfb4fcca51e420bc5d287de84316c36af52c3",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 15,
+      "responseIndex": 15
+    },
+    {
+      "id": 709,
+      "field": "objective",
+      "englishSHA256": "1b6df39d3a775459d610d0d049e129220a085a819c6d287192dcd2132094886b",
+      "reviewedMyanmarSHA256": "a0e1af7e96bc9db060364ea77bfa5ef88910015a00ea325b8b3d40087b6258c1",
+      "rawDeepLSHA256": "6eef656158ac6295620fc515fab0c986f97868274c2bf9a18cabada036d83b60",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 16,
+      "responseIndex": 16
+    },
+    {
+      "id": 709,
+      "field": "progress",
+      "englishSHA256": "c70592f787525c9be672174ef537285f41fb7bccff76443d50fcf47515005df5",
+      "reviewedMyanmarSHA256": "615a94a22790fa2947b211914632ab72704909ff07a39f509a29d2c8d06cb9c6",
+      "rawDeepLSHA256": "7bda6fd6fb08c74c2b2781f28b80e9949c35d7ad47d78b88bee4c83b1e86c6fe",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 17,
+      "responseIndex": 17
+    },
+    {
+      "id": 709,
+      "field": "complete",
+      "englishSHA256": "069b140ae9e42b8ef4847c919781d1b1bf32fc219abe7b0c1998c225912a4843",
+      "reviewedMyanmarSHA256": "bf0d42ab0c4ef6c0297191c6d1dde52508fa38bc024f288c89a621b0231d2940",
+      "rawDeepLSHA256": "77a48a0f89e10b039b6fd40a9790d20c9d8aefab35e03a153e84710cb964f503",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 18,
+      "responseIndex": 18
+    },
+    {
+      "id": 727,
+      "field": "title",
+      "englishSHA256": "af5055d5e9c07aa0d92eea56733c7af4a3c2ac1bebf86bcf0942e938eea5d9b2",
+      "reviewedMyanmarSHA256": "ad3ae34ddfe3eb4124666a04c5bd73caf990b3b4c2dd6861bb43b8cc78c0393a",
+      "rawDeepLSHA256": "f9238a3cb1630c9c52f564b37bf0da358686193dd2e665f24cd7bce7dc2a4e95",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 19,
+      "responseIndex": 19
+    },
+    {
+      "id": 727,
+      "field": "detail",
+      "englishSHA256": "ec60b3c37357dcde370b2eb5f6061deda66f31df7c8915f1bdc1eb0407b01ec7",
+      "reviewedMyanmarSHA256": "2ae45e8f046210fba889865b812a5834c11a0901522ff7365bc524af45ff1720",
+      "rawDeepLSHA256": "1addf776ae7061561c750de51a4b3ea8da4b3e3e7f08851ea141644bdb7ed432",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 20,
+      "responseIndex": 20
+    },
+    {
+      "id": 727,
+      "field": "objective",
+      "englishSHA256": "f3fc6bf58363504018dc534772d2b8d8fa90583dac6a2b8de0419d9500e609a2",
+      "reviewedMyanmarSHA256": "a4e12b92162023c1e43cb417a2ac7e44e07e96329eadf079778bca9f3314517e",
+      "rawDeepLSHA256": "dd2b2a81591f239efc25863c93103dbeb9ab979d8119c3f9ca65b76a44cb60d0",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 21,
+      "responseIndex": 21
+    },
+    {
+      "id": 727,
+      "field": "progress",
+      "englishSHA256": "777e954e672a2c7e69d00cd0dfef21810a73d539ed02ba5e4cb205aa83203386",
+      "reviewedMyanmarSHA256": "2c095b99b78616a8665271586991f8f9a9a8bfd7f8e3f34a4cd81bbbc18dfeac",
+      "rawDeepLSHA256": "50446f4e683d0c3c64df3f1f5d38ef9ae4cb1c559b9b4a2142629bd7d40ef654",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 22,
+      "responseIndex": 22
+    },
+    {
+      "id": 727,
+      "field": "complete",
+      "englishSHA256": "4f24023422229e5688b84230d5546331ed0984c37aed3580785f7fe55cf90429",
+      "reviewedMyanmarSHA256": "013ba23ffb24019e5a9412a1537a76bd48b1a1b11a4c1c5a8cd797199f27e214",
+      "rawDeepLSHA256": "df17e5fc061d0be48a237d5c8db379c7c30d240590d2f68096fe949b4a771cbd",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 23,
+      "responseIndex": 23
+    },
+    {
+      "id": 735,
+      "field": "title",
+      "englishSHA256": "48eda6ea67438d57525e44434b2b50fe02bed1167277bdbe9136b091e59c028a",
+      "reviewedMyanmarSHA256": "e88705b8f99461f5531baf58bdc897489c720d311daac8fed5a5922c4ef3294c",
+      "rawDeepLSHA256": "e88705b8f99461f5531baf58bdc897489c720d311daac8fed5a5922c4ef3294c",
+      "requestFile": "deepl-g1-b1-request.json",
+      "requestIndex": 24,
+      "responseIndex": 24
+    },
+    {
+      "id": 735,
+      "field": "detail",
+      "englishSHA256": "06cc7f2c3c426e9740f03a959b190ec313e13783de7a598afedc487186f693a2",
+      "reviewedMyanmarSHA256": "a0b781347f51c6e502dbaee6acf8fe451c43c9bdf4f0da6960b705c26af1eea8",
+      "rawDeepLSHA256": "f362f95deacbb5d536d65660af79d0ddc9ad4354530bcf83c78af76e9d142581",
+      "requestFile": "deepl-g1-b2-request.json",
+      "requestIndex": 0,
+      "responseIndex": 0
+    },
+    {
+      "id": 735,
+      "field": "objective",
+      "englishSHA256": "e7ef4350fefb1250c46ac60ba3d8af0c471ab5ffbeef4821d61f15fe869c07f8",
+      "reviewedMyanmarSHA256": "bcf293c2d3902575b719bb9503455243fb20ec5e68e93e3838d7c9edc56e3a03",
+      "rawDeepLSHA256": "527ae03fa4043df134f999366ff199e38a190244c03d028d62a0c02aebaee9b5",
+      "requestFile": "deepl-g1-b2-request.json",
+      "requestIndex": 1,
+      "responseIndex": 1
+    },
+    {
+      "id": 735,
+      "field": "progress",
+      "englishSHA256": "aa2c4befa4d5f77889826d2e654895ee93ed7db4ab3cabdb070c5fe65c2aecf1",
+      "reviewedMyanmarSHA256": "c912d674d64e57d19900bb812d435b9dffc71be3f88c7765c0db1f52fae18fb1",
+      "rawDeepLSHA256": "9ef757116159dff4655751aa58a19ccbbd9a239308bbf7fb9d9c20d802f13977",
+      "requestFile": "deepl-g1-b2-request.json",
+      "requestIndex": 2,
+      "responseIndex": 2
+    },
+    {
+      "id": 735,
+      "field": "complete",
+      "englishSHA256": "74a25bb89c21e7a26df334ec064c917d3203ff52ddc30a48adce2eab0ee81aed",
+      "reviewedMyanmarSHA256": "b37edccbaa414bad589997ce02d45f80ea331854060404f61f672776352c2500",
+      "rawDeepLSHA256": "6648b30ea227aee6d4a26705dbbd70b4355f6e28fa4c260109be2029b442caa3",
+      "requestFile": "deepl-g1-b2-request.json",
+      "requestIndex": 3,
+      "responseIndex": 3
+    },
+    {
+      "id": 728,
+      "field": "title",
+      "englishSHA256": "a44112bc7caeee80f8c9549257899f3a942f9dbc255772fff72318769e2d2ce9",
+      "reviewedMyanmarSHA256": "8ce21422fb86836e80fd671d1d301d8fb1af60e5b8f383b81e29eaa711043df1",
+      "rawDeepLSHA256": "d6c4c256783d998bf9d0ae48918f0900c8b50807371a95f5a692016423580f52",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 0,
+      "responseIndex": 0
+    },
+    {
+      "id": 728,
+      "field": "detail",
+      "englishSHA256": "dce300cc413e38d27486ac1c50fdd70a1f489f46d85631c5e070dfa2a5903093",
+      "reviewedMyanmarSHA256": "4e0a7c5c68b64514849a0a71653c4b4f6010b00b110591c44d52202d0b5d315f",
+      "rawDeepLSHA256": "ace961e068be8452145fa8489e98eb070771a914993cdffd14f046174d3a6498",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 1,
+      "responseIndex": 1
+    },
+    {
+      "id": 728,
+      "field": "objective",
+      "englishSHA256": "d4ca463db96f09a6bca3e6bfb6c74bbf964bbe1fc4725473a278dc7773ade7cc",
+      "reviewedMyanmarSHA256": "c2c631b162a543d3d271394f443895a18448fcb8cb3b0cefc49e77c14686956c",
+      "rawDeepLSHA256": "22702b9125a8ffee6170f5021f93bdeb23290eec6bf8b78560daac0d6ccb56e0",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 2,
+      "responseIndex": 2
+    },
+    {
+      "id": 728,
+      "field": "progress",
+      "englishSHA256": "48a9b4c3d9a2ebe14f7cc72cf1252e8f152558356184c20e46daf8a086117043",
+      "reviewedMyanmarSHA256": "e087c0b895b1da7b9113ea04366aa7ec0c23db1029627c167e1e8d3533ebf24d",
+      "rawDeepLSHA256": "ff223909f0a295a3c627643f7c67a2998eba04c6f6c885c4a1ed74dbf6890738",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 3,
+      "responseIndex": 3
+    },
+    {
+      "id": 728,
+      "field": "complete",
+      "englishSHA256": "bad256b18c3b82a9753800151fbc3e3595bacf47de94ca52ee86429058811de0",
+      "reviewedMyanmarSHA256": "653b8ecb0b81a43b2d878269775479248e3fd8da621f7f49be64d90550a5c776",
+      "rawDeepLSHA256": "ce0ddfecd60c97d6d3d29875accbe03e324a68cfcc9ec0eb5edc27c9f9343fd8",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 4,
+      "responseIndex": 4
+    },
+    {
+      "id": 736,
+      "field": "title",
+      "englishSHA256": "48eda6ea67438d57525e44434b2b50fe02bed1167277bdbe9136b091e59c028a",
+      "reviewedMyanmarSHA256": "e88705b8f99461f5531baf58bdc897489c720d311daac8fed5a5922c4ef3294c",
+      "rawDeepLSHA256": "bb3d5e97dce005aa7fb03b5e2289f17b05160b4b86c419225543c3f9a53ac031",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 5,
+      "responseIndex": 5
+    },
+    {
+      "id": 736,
+      "field": "detail",
+      "englishSHA256": "488e1e5893b8ab07b25e1ae00445fa6c45f704d7112b706c0b269e7cdb8d9813",
+      "reviewedMyanmarSHA256": null,
+      "rawDeepLSHA256": "b6b9371f1f80083a6cd4cc4555eda971025493b0c016f30f6e79c15c2d308d8c",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 6,
+      "responseIndex": 6
+    },
+    {
+      "id": 736,
+      "field": "objective",
+      "englishSHA256": "85c80046016a12e7fcc6b815eedbc968030da52282aef6ff7f16219dafeb80a4",
+      "reviewedMyanmarSHA256": "d655e6fd69cdcff2eb1f97a2886b8c0c40cbf7c68a382136bfeeea91d6e5b77f",
+      "rawDeepLSHA256": "380630d9d4d4f494226de8b94cd15f4ba237770e2a9afe8d8a6501153489cdd5",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 7,
+      "responseIndex": 7
+    },
+    {
+      "id": 736,
+      "field": "progress",
+      "englishSHA256": "72576055d33d3ac8b0493f5f9ff7a7ed5d9804366ed7d9d70ef49c78bbb4ad58",
+      "reviewedMyanmarSHA256": "d4815a795a1f27e4185611c4955bc43050f9e0ecb8141aa32dc06b06d16752bc",
+      "rawDeepLSHA256": "aea90be3fee4826d77909c6f0087846007fa831a1ea24eef4c32bbafe5faf82d",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 8,
+      "responseIndex": 8
+    },
+    {
+      "id": 736,
+      "field": "complete",
+      "englishSHA256": "791c3b1f19bb478de2070da46998b0d0e0719983ae8a5900966adab92f9044a3",
+      "reviewedMyanmarSHA256": "2bbb0e77c411b7541900c00d20ef3985b3dcb3ec2af8fe8b9f56d706cbdf3be4",
+      "rawDeepLSHA256": "6fc92ea821f261e64ec7b32ab974502c781ecb835595edb8474a3b11c45d18d1",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 9,
+      "responseIndex": 9
+    },
+    {
+      "id": 737,
+      "field": "title",
+      "englishSHA256": "1697c1f05bce4863f72fe6881336dab4100294668c1532e604046fce3b7a878e",
+      "reviewedMyanmarSHA256": "8d253c286be2aa375ad42fdb242fd9eeeb99316cbeb4e776a32f5f235a770afe",
+      "rawDeepLSHA256": "8d253c286be2aa375ad42fdb242fd9eeeb99316cbeb4e776a32f5f235a770afe",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 10,
+      "responseIndex": 10
+    },
+    {
+      "id": 737,
+      "field": "detail",
+      "englishSHA256": "a6e8314a5ff622d5a2d17bfb6b5fe1429880cb71514516af4c941d182bbbeddf",
+      "reviewedMyanmarSHA256": "29fd52903d8e570229a93f5b9ea5fed5cd6766be99749193d3166129dcaee344",
+      "rawDeepLSHA256": "e1bf7b114921b87250e79e58bcc9ee7c848f0b0197cb6913ec86f27a368edf8f",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 11,
+      "responseIndex": 11
+    },
+    {
+      "id": 737,
+      "field": "objective",
+      "englishSHA256": "71b15f22e8bf279a9610ad33ad873ef175870b61ac723ebc5b0abaabf190bf72",
+      "reviewedMyanmarSHA256": "0d0cff6ec0392950bf9c49c540e8021ad27806501de8680cc09b7c897fa5b191",
+      "rawDeepLSHA256": "5fabd8b79e2b76a1dc44a427283d32db224da5d381e54e1141fc6e2e54512829",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 12,
+      "responseIndex": 12
+    },
+    {
+      "id": 737,
+      "field": "progress",
+      "englishSHA256": "0d6bb0372cb6a5739612f06bab2b433d04e2b5ad1c01571d4b353382f9cfcc53",
+      "reviewedMyanmarSHA256": "f3020f815f269d6a7a369c03194f8d9d77de044fb0efccab64044cd5dab3b498",
+      "rawDeepLSHA256": "5345ac8b33a97dc11d256bab4b3dbe687e21cd60800591fe7f50c042ce39a160",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 13,
+      "responseIndex": 13
+    },
+    {
+      "id": 737,
+      "field": "complete",
+      "englishSHA256": "0bfebce761690a0df15c24b10854934af1a2f368dc0d191886b28b954f841ec5",
+      "reviewedMyanmarSHA256": "99f6a4a4ee73ef86b9bbd8e33cdb822e5461091bd0514c805bba9d88b42e8120",
+      "rawDeepLSHA256": "ae10ace2d9bf7163acc45780d5a3d9639f0b5d6a32b2ae5ac41ec715b539b499",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 14,
+      "responseIndex": 14
+    },
+    {
+      "id": 719,
+      "field": "title",
+      "englishSHA256": "5089cf85c609c7034cefffc1f1250fbe7c932b1a503fc50ca4d5c9800daf8232",
+      "reviewedMyanmarSHA256": "1abec6f300d51b2d2f6389e948208cb787ba03c69a51ace4e06c222daf8b0b12",
+      "rawDeepLSHA256": "62007759c7983521f15bf47166d21892f06e27385e55098e7eabca280eaf7553",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 15,
+      "responseIndex": 15
+    },
+    {
+      "id": 719,
+      "field": "detail",
+      "englishSHA256": "570eaba9ac012c4ab8c56a811eb9204f084197505f7d6470b29de6c87f10644e",
+      "reviewedMyanmarSHA256": "a378019de12274547178ff852021d6f05ec874d1351f582b5b34ca8515b2ffbe",
+      "rawDeepLSHA256": "ca1a20e72a4b5b4ce21cb69dd01b238c2df319e89903cd9a6ede1bfb326570a7",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 16,
+      "responseIndex": 16
+    },
+    {
+      "id": 719,
+      "field": "objective",
+      "englishSHA256": "dc76b11f09216cb50c24d28721318c1e55bf7a002d64d705c80f372224fa5cea",
+      "reviewedMyanmarSHA256": "1668e14a78127fbde98a2be81d6a3576ccd244a6708fdcc6293cde730af41c60",
+      "rawDeepLSHA256": "11aba3b7284826bdc1898a128aa8903e76caae7182c8ae4286230806ae0adab1",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 17,
+      "responseIndex": 17
+    },
+    {
+      "id": 719,
+      "field": "progress",
+      "englishSHA256": "e2fcca4eebc92ac7df9510feb5d0bf7b9c7555c74eec2ecc5d44d232811748dc",
+      "reviewedMyanmarSHA256": "052f4c00f5868bbb3c01c7f808fbe77369360cb98a16f214125d1586e8ef1804",
+      "rawDeepLSHA256": "43ff12bc521acde9b99fcf92e7da2558947a9b3ad8087ee91853501d72ffed4f",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 18,
+      "responseIndex": 18
+    },
+    {
+      "id": 719,
+      "field": "complete",
+      "englishSHA256": "3da7bdd2dd4ce509a7320451d29c9ec4357fabbad02500b138c552b71ff56562",
+      "reviewedMyanmarSHA256": "c765adfb418c05eb53d0554d4caa1d549364e6c4b15f6c18db4ab8ac87b35b2a",
+      "rawDeepLSHA256": "97a1617007ead37e56cc2dc8dc3d10b740351cebaf5a2b9f2de9fa2f224678ad",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 19,
+      "responseIndex": 19
+    },
+    {
+      "id": 720,
+      "field": "title",
+      "englishSHA256": "6ce79c4ee67441f50b47b7d490389366c180d1fea7456e73ea0ebd7f5a0c3214",
+      "reviewedMyanmarSHA256": "8c6d513637bfafe041a0a2b922d1034b483c9b19e412f8a24925d4c0527a900b",
+      "rawDeepLSHA256": "c2f1b81d70be9e512d1795909b8db1b87a9961424ba5a4e8d6f2e7792a87fd2a",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 20,
+      "responseIndex": 20
+    },
+    {
+      "id": 720,
+      "field": "detail",
+      "englishSHA256": "1bbc4a6bd7584a6cd1e3ed9278b4ecae22e6754af4c7f7fb79321a4043c83779",
+      "reviewedMyanmarSHA256": "716e8208a2781bf19eb253c05f7bad3996d01f5960c845d23cc1342d6948877e",
+      "rawDeepLSHA256": "b0725609cd69d27085d833bbccf166c20913778d236d969eb116f3a399571dc0",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 21,
+      "responseIndex": 21
+    },
+    {
+      "id": 720,
+      "field": "objective",
+      "englishSHA256": "36568df7a25862dd0c9660ba02e6367cd3b639c330beb6a70135173c43da2fe1",
+      "reviewedMyanmarSHA256": "91ac1f8e8911dabfabb0e3f3da9acbc654f2e435cb2206894528f98b60a972a4",
+      "rawDeepLSHA256": "f427aa6fbf7a27c0c896da53d013f5ccb3a01fe7c3e6c9fea106565e87d6767c",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 22,
+      "responseIndex": 22
+    },
+    {
+      "id": 720,
+      "field": "progress",
+      "englishSHA256": null,
+      "reviewedMyanmarSHA256": null
+    },
+    {
+      "id": 720,
+      "field": "complete",
+      "englishSHA256": "41adb65b0bc9936663caa8d7fbdc977c8152962c4ab359d357ccdd72bf5c6683",
+      "reviewedMyanmarSHA256": "5d90fbdda0cf2506f0f2d16ede989d8678b2946789e50a0473509a496f61f418",
+      "rawDeepLSHA256": "e6c1ed28fdbb444132b8671d5551364fd208f7339d6312694958de389c678ec1",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 23,
+      "responseIndex": 23
+    },
+    {
+      "id": 721,
+      "field": "title",
+      "englishSHA256": "6ce79c4ee67441f50b47b7d490389366c180d1fea7456e73ea0ebd7f5a0c3214",
+      "reviewedMyanmarSHA256": "8c6d513637bfafe041a0a2b922d1034b483c9b19e412f8a24925d4c0527a900b",
+      "rawDeepLSHA256": "c2f1b81d70be9e512d1795909b8db1b87a9961424ba5a4e8d6f2e7792a87fd2a",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 24,
+      "responseIndex": 24
+    },
+    {
+      "id": 721,
+      "field": "detail",
+      "englishSHA256": "4e4b2388f16563764d3a69871f2127273157ac0af39567739ac135cf64b349b7",
+      "reviewedMyanmarSHA256": "0ef60a1433b2a97116b79ebffed05cb7399405bbfbed3fe46856f248f0f42233",
+      "rawDeepLSHA256": "00ce94640c492f939b1ced527fe29bb4a0c16810f09c5c14e476c8bc1f47b2c9",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 25,
+      "responseIndex": 25
+    },
+    {
+      "id": 721,
+      "field": "objective",
+      "englishSHA256": "d7333d0cf72caf7e55f261841f221e340b10848f1e398eb5b3fb453767bd91f9",
+      "reviewedMyanmarSHA256": "7992a7b9c48687805b36b610d5867efef554f9aeb854a96501a90bcbacd24cb7",
+      "rawDeepLSHA256": "1f387775b5a890c96ffcc69d0ec96336d4b63f5ee78c48173f52587df2554559",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 26,
+      "responseIndex": 26
+    },
+    {
+      "id": 721,
+      "field": "progress",
+      "englishSHA256": null,
+      "reviewedMyanmarSHA256": null
+    },
+    {
+      "id": 721,
+      "field": "complete",
+      "englishSHA256": "38ae82ecf5944745b8b6e0ddffc80edbe00907c562e6caf95dd8ec6201aa76ee",
+      "reviewedMyanmarSHA256": "82fd50c6b99a181bbe60bad23cabd423553c33f01c711157cdc004c80347fef7",
+      "rawDeepLSHA256": "1fe620c4d1ff405fb4d18ce379121391471bd4402e27ce6a3331205782ac2852",
+      "requestFile": "deepl-g2-b1-request.json",
+      "requestIndex": 27,
+      "responseIndex": 27
+    },
+    {
+      "id": 710,
+      "field": "title",
+      "englishSHA256": "2bad4552fcae8d8a045d5a42d081e1d4a936aeba7f400f9aa687c685bdec74a7",
+      "reviewedMyanmarSHA256": "54cd6cc2e70bc18a88114eb2d34ce99378fd3373236d59b2a405a06d7023846e",
+      "rawDeepLSHA256": "ac0024b96a25acd47a6eb9e37a25ec39fd58fc6389d59a2d73a3b1e16c498ac7",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 0,
+      "responseIndex": 0
+    },
+    {
+      "id": 710,
+      "field": "detail",
+      "englishSHA256": "6cb34fccd758510d5112889481c4cef140a0fe82a419353a60fcc0727d751351",
+      "reviewedMyanmarSHA256": "16c8914704aa5c622cc9bd4ffcf3899bf036c4b466b6ab0ed988b1665f55c3c3",
+      "rawDeepLSHA256": "5f843df34999e94a2a23d3112326bfc37e88dc1fb6a8c38c21395dbedde818cd",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 1,
+      "responseIndex": 1
+    },
+    {
+      "id": 710,
+      "field": "objective",
+      "englishSHA256": "65271c71f26ba7e003988560adb63d7531a1b041bcd61562e6eeccf3577eb015",
+      "reviewedMyanmarSHA256": "f38d5d81688f6e016314358ede7baf5e61f2bc69cb81cbbe79b8aacb3ea61aae",
+      "rawDeepLSHA256": "18fc30d745fe97243acc937fbf485bc2d625ab510475aa8703f59bc9acc47a2a",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 2,
+      "responseIndex": 2
+    },
+    {
+      "id": 710,
+      "field": "progress",
+      "englishSHA256": "a3c53afc0204ea413d32448bf6f8de7ab60f662f2fd8a4eb6a9c1c67705b7409",
+      "reviewedMyanmarSHA256": "531b84f1c536a6178c1d2a86ee7dde66aa56837155762f4508a32577770d6b36",
+      "rawDeepLSHA256": "ac308c89dfb577e28c63f0ba13d16c42382d76587a6808ca4bf8cbb36c1b9a73",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 3,
+      "responseIndex": 3
+    },
+    {
+      "id": 710,
+      "field": "complete",
+      "englishSHA256": "35b4f08692a48325248be531030a711098c9792d6fed14dbe81c5697243cf819",
+      "reviewedMyanmarSHA256": "45dd5ae067f61b773953de9ff15fb27292170b3023827cbbc0db48523d8289b0",
+      "rawDeepLSHA256": "98dbe7f4ce67eebcb0324c614ae9345dc669021d5998a1acd85c4c498e3a8b69",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 4,
+      "responseIndex": 4
+    },
+    {
+      "id": 711,
+      "field": "title",
+      "englishSHA256": "2bad4552fcae8d8a045d5a42d081e1d4a936aeba7f400f9aa687c685bdec74a7",
+      "reviewedMyanmarSHA256": "54cd6cc2e70bc18a88114eb2d34ce99378fd3373236d59b2a405a06d7023846e",
+      "rawDeepLSHA256": "ac0024b96a25acd47a6eb9e37a25ec39fd58fc6389d59a2d73a3b1e16c498ac7",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 5,
+      "responseIndex": 5
+    },
+    {
+      "id": 711,
+      "field": "detail",
+      "englishSHA256": "ef3462451a1e724c3ab588719fc3ee2da32c0160c33ab621f12983e51182fc9e",
+      "reviewedMyanmarSHA256": "15a77137913ffd084b6cf243fad986f69f87e42a71b3d6f5f997b36f810c4db9",
+      "rawDeepLSHA256": "878bd25fa0b5f4130630ce35817e3759962b0702ccf9ca4dfa971e0a53be8520",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 6,
+      "responseIndex": 6
+    },
+    {
+      "id": 711,
+      "field": "objective",
+      "englishSHA256": "1635981e344b8f6d7c862746a3ce0f15ccb1152986dcea7ff57df754f7b20c64",
+      "reviewedMyanmarSHA256": "05cb04091005e4c003ffe251821ab797660601d0718aa8bc1293307c3e50f816",
+      "rawDeepLSHA256": "6f3e6f602d833b162bd4031709b289c0cbb858a99d9a266e18a09551edc8ddee",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 7,
+      "responseIndex": 7
+    },
+    {
+      "id": 711,
+      "field": "progress",
+      "englishSHA256": "b7793e000014f7ae2df20469cd111ef4ca6736d125feca2b0d88e43278bb4461",
+      "reviewedMyanmarSHA256": "06625e29e9d7f0c540c2183933818af0b65b341eb99972f418b45f607e411c72",
+      "rawDeepLSHA256": "12e6e463ac266aea7f933a0a21371329dc877bbf09cb9c60a61418c883df4ea7",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 8,
+      "responseIndex": 8
+    },
+    {
+      "id": 711,
+      "field": "complete",
+      "englishSHA256": "3f9cf9665f6d7e5b98d0f9191661e033df9f80bb6d8f4fa01e49ec5a2297ee1d",
+      "reviewedMyanmarSHA256": "ec2fbf8a535e8fff012dd4bd39d542989788d8f694b22f1f080db261d4af8b67",
+      "rawDeepLSHA256": "85bbf392f37313ab447fb9533ef485c29411dd9c606a3d0830202fdbc88cec57",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 9,
+      "responseIndex": 9
+    },
+    {
+      "id": 712,
+      "field": "title",
+      "englishSHA256": "2bad4552fcae8d8a045d5a42d081e1d4a936aeba7f400f9aa687c685bdec74a7",
+      "reviewedMyanmarSHA256": "54cd6cc2e70bc18a88114eb2d34ce99378fd3373236d59b2a405a06d7023846e",
+      "rawDeepLSHA256": "83507737eea4054f790d5532fb5808bc1679211e94bcb00fc492447f296f9b30",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 10,
+      "responseIndex": 10
+    },
+    {
+      "id": 712,
+      "field": "detail",
+      "englishSHA256": "3ab693e22358732ebef0992b48b839454652f1fb7bde03cdd35a205c913967a1",
+      "reviewedMyanmarSHA256": "62aea85cf5ae9b76655e2d3984a813eca53c7e6a44785346c331805296e0ae7e",
+      "rawDeepLSHA256": "3258de969fe952b95bae22381fa5eb122211e1f479e3e12d4e39adb9a6816e43",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 11,
+      "responseIndex": 11
+    },
+    {
+      "id": 712,
+      "field": "objective",
+      "englishSHA256": "c55103d504d27200a1e9986c90d505da18e94533d14052cec9a11081d89eedc8",
+      "reviewedMyanmarSHA256": "a602b94885a940f48796d527588c4d5732e8d38ba94965d7ad3d24396b9cbac7",
+      "rawDeepLSHA256": "97a785338672fae05cedbe711eedb3b809f3899f4bc669639d73641b525660bb",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 12,
+      "responseIndex": 12
+    },
+    {
+      "id": 712,
+      "field": "progress",
+      "englishSHA256": "e605ebbdce5f2c164ddde29268d04bc05cc6d3c64edaa5f7f188479d02a4472c",
+      "reviewedMyanmarSHA256": "ce8e6b54ede99367d3035923b7b8bcf9cdc984d90f17afdfc2d46b7fea131202",
+      "rawDeepLSHA256": "26e54c93af0ea6c9b030160257d1ca505d6a426e153850a5a8486e99f1c38986",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 13,
+      "responseIndex": 13
+    },
+    {
+      "id": 712,
+      "field": "complete",
+      "englishSHA256": "68e81980f219ca7b82f12510d9897d2d802f1be76a0ab6af2d20929be89b027f",
+      "reviewedMyanmarSHA256": "0dda3091ad663d4a25db661ee20ebc842f0657a5a887f2e467795098677a0f67",
+      "rawDeepLSHA256": "21c7cee239e69d167e1b0d8ead3432b09b6f01860094a7b0885e0889d04eedc7",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 14,
+      "responseIndex": 14
+    },
+    {
+      "id": 713,
+      "field": "title",
+      "englishSHA256": "2ac932893e124e5570d987382076b39a9949ef0c82c320648b221227802c670c",
+      "reviewedMyanmarSHA256": "249da79f44498e4f8df3adaa3a73349f457a00ed6747889778201e7b15f849ab",
+      "rawDeepLSHA256": "90b12cf5b604187ef9fee0717bb4cd9876684685dd081a6ec1dd21d13544783f",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 15,
+      "responseIndex": 15
+    },
+    {
+      "id": 713,
+      "field": "detail",
+      "englishSHA256": "f46982faff80248c88118e021976f27e3b9a2c787f744b8a52bf8c6b1f045828",
+      "reviewedMyanmarSHA256": "bc02c437a59ffa1921f8ea5b1a1daeee4d2a83ca5e8ea428ee9bd4a334200aeb",
+      "rawDeepLSHA256": "9ef5b482aaf2eb2f4630666c0400c9e19566b9647b2365ebdcc18bc1b05e44c2",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 16,
+      "responseIndex": 16
+    },
+    {
+      "id": 713,
+      "field": "objective",
+      "englishSHA256": "0b8ae04d405213a45d00fd8d11c712b0a15f945947c42126f4b094abf345045c",
+      "reviewedMyanmarSHA256": "77ef960eae05b3c766b0b705e53f39d98352382680019b39a59fb8f4a9fee3f6",
+      "rawDeepLSHA256": "5247491ec1035c60430fc941294cb937f6541cd88b25d13fd6a020077a911ab0",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 17,
+      "responseIndex": 17
+    },
+    {
+      "id": 713,
+      "field": "progress",
+      "englishSHA256": "982796326d83e938ec736db53ba05ed405be5850c1acfa4409f8f11cc7bb724e",
+      "reviewedMyanmarSHA256": "d9701aad05ac8bf6b4bf510136d9602ea1b6537b8a94a9dc2a59e724df717ff6",
+      "rawDeepLSHA256": "f5c2c50623c69abff3ffdd9a31335f526c1a7ecc7c81e11158ff67450371b2a6",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 18,
+      "responseIndex": 18
+    },
+    {
+      "id": 713,
+      "field": "complete",
+      "englishSHA256": "bdeba379e8e0054261c930afafa2e0f072644cac43a9c02876840b49c718d77b",
+      "reviewedMyanmarSHA256": "a788e0c69d39fb6e5a88780a401a866937a617d9ec193e0af2eb76f5862ed821",
+      "rawDeepLSHA256": "a1e1973ec60245e389d370fd3d2a3dfa56155e77b848e1080bd4e2647293176b",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 19,
+      "responseIndex": 19
+    },
+    {
+      "id": 714,
+      "field": "title",
+      "englishSHA256": "d7825995383d68e1924875dcedd6e3844c954e6322d41dc152272a11e887b4a2",
+      "reviewedMyanmarSHA256": "0a8ddb6a24a0184c0b7f5bfe3e29d38e33e42776e238af966ec62a0a7eaa998c",
+      "rawDeepLSHA256": "fcfa76ea94da123bec390c040aa8b3513370a18f917b74d1e4abf8deeb5e9bb3",
+      "requestFile": "deepl-g3-b1-request.json",
+      "requestIndex": 20,
+      "responseIndex": 20
+    },
+    {
+      "id": 714,
+      "field": "detail",
+      "englishSHA256": "9eea5504b23957d3cf4bfde4a1f2b7edabd36d69ca979fe9b575299dc5e46042",
+      "reviewedMyanmarSHA256": "673ea556b0b6a2e6f2afeb385bb223c07599b755a5d82f87f2430c754f10bc9f",
+      "rawDeepLSHA256": "4973d5f9eb0585458c28e4f4973574f6e8441746f10cf2e0e5cf30a32ee7c3ce",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 0,
+      "responseIndex": 0
+    },
+    {
+      "id": 714,
+      "field": "objective",
+      "englishSHA256": "e22897efcd494f673f6be6baebf932dc61b45d878f10aa417ac91be1b763dc06",
+      "reviewedMyanmarSHA256": "dc0703216847aa9a5f51de3ba470fd09cb53065f5629242c906830dcdc19aa3d",
+      "rawDeepLSHA256": "f669564d3acc35331c2c69f81e3167c116a529fd88b3c8f250fd52e51152a729",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 1,
+      "responseIndex": 1
+    },
+    {
+      "id": 714,
+      "field": "progress",
+      "englishSHA256": "1a83fc192332f90fe721dbcaca38532f67a40d800d5a29dcfa3169f8137b5c6b",
+      "reviewedMyanmarSHA256": "0920b197ef412bcebf2f5b132dfc9d171ac4b1e17683af7254b76a00f0a16cbf",
+      "rawDeepLSHA256": "ea2fbc4380257fec666536523aedcb60803d6f2efb08f751afc36fc5dfa20282",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 2,
+      "responseIndex": 2
+    },
+    {
+      "id": 714,
+      "field": "complete",
+      "englishSHA256": "5a646e51b480feb776d03df8a8ded8cbf625d306a69c1e30f396bf45cfbc7e48",
+      "reviewedMyanmarSHA256": "8ec5504989753ef5d7b0d5afb8ea3f0f9a9fe48e1bd55c79a73fca9340c6afc3",
+      "rawDeepLSHA256": "3526c5cc4a110910cf59afcc5ad9587812924e5511e06350cda66f7d73762fba",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 3,
+      "responseIndex": 3
+    },
+    {
+      "id": 715,
+      "field": "title",
+      "englishSHA256": "ccf9691c9f9a6bb5f90a01e8af3188f87cd14b073010c0609de75e43f24a7eb4",
+      "reviewedMyanmarSHA256": "1af0d219da094f66b4b98d53cf3a076c61c50fd5552cdc069f671015b85a4769",
+      "rawDeepLSHA256": "d79d0a1f350822201d530805b3cf1e9aaeac8b44e12a1246cb9cc9c0d62d7414",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 4,
+      "responseIndex": 4
+    },
+    {
+      "id": 715,
+      "field": "detail",
+      "englishSHA256": "cfcf422a537ad54dacbc770031d92120c0ec8a489ed6f5cdb88f83b9435677f8",
+      "reviewedMyanmarSHA256": "7c464351e1616edf36f20cabe8fd49b4d4552bd1d82d45e4763bdd391a908aa7",
+      "rawDeepLSHA256": "309ed7facbf4ff4818c7f3cf05fadfad3ae815ad8485bc5eaed8cf2fec0d06ad",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 5,
+      "responseIndex": 5
+    },
+    {
+      "id": 715,
+      "field": "objective",
+      "englishSHA256": "1fa846ebafe1016261efbbfbbe947fab56b2dc9a1f4e853a7e765b1ef84a8563",
+      "reviewedMyanmarSHA256": "9312e729714369443ed4b3f0979a0a52b074d396b78b45fcd54568d7c9619e93",
+      "rawDeepLSHA256": "1c462ffc391266ef29fdf23fbb24f271456ecec692bd323f09cd75d3cc59e37f",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 6,
+      "responseIndex": 6
+    },
+    {
+      "id": 715,
+      "field": "progress",
+      "englishSHA256": "86676d9591654dedb9f7540f97f3c6c3500585fe611371cad1a85ff6e6f24cb5",
+      "reviewedMyanmarSHA256": "e06f961cddd19b4f3e7ccd2fea5ed487c11c4b2f78e6c71f0747447e0f365fdf",
+      "rawDeepLSHA256": "d4f7c0d234bfd1598ebf27dbc150629df00eb11ac7fdcc39b3c55f94e593033d",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 7,
+      "responseIndex": 7
+    },
+    {
+      "id": 715,
+      "field": "complete",
+      "englishSHA256": "c85485871c13f019fe8cd62836eca0dcd115fb275e93ca3800b57a610a100d8c",
+      "reviewedMyanmarSHA256": "6d412cd56802d48a4c148bda8caf14dbd518c93db9618f4dd0600e508a611447",
+      "rawDeepLSHA256": "0867d3602eaf417b42b512187c4ff8a479281565abb998688b3fd68a22ac1386",
+      "requestFile": "deepl-g3-b2-request.json",
+      "requestIndex": 8,
+      "responseIndex": 8
+    }
+  ],
+  "sourceAwareIndependentControls": [
+    {
+      "id": 304,
+      "field": "detail",
+      "englishSourcePhrase": "Many of my soldiers",
+      "sourceBoundMyanmarSpan": "စစ်သား အများကြီး",
+      "wrongMeaningControl": "စစ်သား အများစု",
+      "englishSHA256": "3033b955b13a959ed02f80b5cfc32410e0768745c8e8aa3153ab27bc3fd0c8f1",
+      "reviewedMyanmarSHA256": "7512953fc4bd642f1e40a28f95cd05fa2b3de857b4062fe73bcccf8d1f330544",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 304,
+      "field": "complete",
+      "englishSourcePhrase": "will not bring back",
+      "sourceBoundMyanmarSpan": "ပြန်ခေါ်ပေးနိုင်မှာ မဟုတ်ပေမဲ့",
+      "wrongMeaningControl": "ပြန်ခေါ်ပေးနိုင်ပြီး",
+      "englishSHA256": "9fffa4f5b8b9b23495056f985cd0332179aba5ed2bdd2c8465a9708e5929e580",
+      "reviewedMyanmarSHA256": "d68d486a31f08d421b311f758f95f50cac6d617f283a7214033382dcb4d9f22c",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 687,
+      "field": "complete",
+      "englishSourcePhrase": "no I'm not",
+      "sourceBoundMyanmarSpan": "မတောင်းပန်ဘူး",
+      "wrongMeaningControl": "တောင်းပန်တယ်",
+      "englishSHA256": "f7978e0b9eb094335a606597cbdcd203d409900cb83baa03f59e93d8819b149f",
+      "reviewedMyanmarSHA256": "a092e3a6e7f605ef98077274d5afcf471e0820d3aa20b91884b5d1606ca18ce7",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 692,
+      "field": "progress",
+      "englishSourcePhrase": "trap her again",
+      "sourceBoundMyanmarSpan": "ပြန်ချုပ်နှောင်ချင်ရင်",
+      "wrongMeaningControl": "လွှတ်ပေးချင်ရင်",
+      "englishSHA256": "347a4e9a01699bf1848376e5a6fd63f97643baebc4b2f7e7687c4c77e4178d47",
+      "reviewedMyanmarSHA256": "168fe6cb09d5c888afef2497f8cf91a1a30aadce690e8b871ceef1c91b236519",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 709,
+      "field": "detail",
+      "englishSourcePhrase": "before the works of any dwarf",
+      "sourceBoundMyanmarSpan": "လက်ရာထက်မဆို ပိုရှေးကျတဲ့",
+      "wrongMeaningControl": "လက်ရာတွေပြီးမှ လုပ်ထားတဲ့",
+      "englishSHA256": "c11ffe5b2b17169e329d5944fa5b763cfc4dcaad0a0a8b8e7f0b5c9a3ce9b25b",
+      "reviewedMyanmarSHA256": "46be780c44821dc415028e8b4cd6a7fd97b1a031b4c8e7bc317066dc469e1f8f",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 727,
+      "field": "detail",
+      "englishSourcePhrase": "he'll think you one of them",
+      "sourceBoundMyanmarSpan": "ထင်လိမ့်မယ်",
+      "wrongMeaningControl": "တကယ်ဝင်သွားမယ်",
+      "englishSHA256": "ec60b3c37357dcde370b2eb5f6061deda66f31df7c8915f1bdc1eb0407b01ec7",
+      "reviewedMyanmarSHA256": "2ae45e8f046210fba889865b812a5834c11a0901522ff7365bc524af45ff1720",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 728,
+      "field": "progress",
+      "englishSourcePhrase": "drive the weak mad",
+      "sourceBoundMyanmarSpan": "အားနည်းသူကိုတော့ ရူးသွပ်သွားစေလိမ့်မယ်",
+      "wrongMeaningControl": "အားကြီးသူကိုတော့ ရူးသွပ်သွားစေလိမ့်မယ်",
+      "englishSHA256": "48a9b4c3d9a2ebe14f7cc72cf1252e8f152558356184c20e46daf8a086117043",
+      "reviewedMyanmarSHA256": "e087c0b895b1da7b9113ea04366aa7ec0c23db1029627c167e1e8d3533ebf24d",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 735,
+      "field": "detail",
+      "englishSourcePhrase": "three items of power",
+      "sourceBoundMyanmarSpan": "ပစ္စည်း သုံးခု",
+      "wrongMeaningControl": "ပစ္စည်း နှစ်ခု",
+      "englishSHA256": "06cc7f2c3c426e9740f03a959b190ec313e13783de7a598afedc487186f693a2",
+      "reviewedMyanmarSHA256": "a0b781347f51c6e502dbaee6acf8fe451c43c9bdf4f0da6960b705c26af1eea8",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 736,
+      "field": "complete",
+      "englishSourcePhrase": "great skill, or great fortune",
+      "sourceBoundMyanmarSpan": "ကျွမ်းကျင်မှု အလွန်ကောင်းလို့ပဲဖြစ်ဖြစ်၊ ကံ အလွန်ကောင်းလို့ပဲဖြစ်ဖြစ်",
+      "wrongMeaningControl": "ကျွမ်းကျင်မှုနဲ့ ကံနှစ်မျိုးစလုံး ကောင်းလို့",
+      "englishSHA256": "791c3b1f19bb478de2070da46998b0d0e0719983ae8a5900966adab92f9044a3",
+      "reviewedMyanmarSHA256": "2bbb0e77c411b7541900c00d20ef3985b3dcb3ec2af8fe8b9f56d706cbdf3be4",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 737,
+      "field": "complete",
+      "englishSourcePhrase": "If THEY are freed",
+      "sourceBoundMyanmarSpan": "သူတို့ လွတ်မြောက်ခဲ့ရင်",
+      "wrongMeaningControl": "သူတို့ မလွတ်မြောက်ခဲ့ရင်",
+      "englishSHA256": "0bfebce761690a0df15c24b10854934af1a2f368dc0d191886b28b954f841ec5",
+      "reviewedMyanmarSHA256": "99f6a4a4ee73ef86b9bbd8e33cdb822e5461091bd0514c805bba9d88b42e8120",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 719,
+      "field": "detail",
+      "englishSourcePhrase": "nearly everyone",
+      "sourceBoundMyanmarSpan": "လူအားလုံးနီးပါးကို",
+      "wrongMeaningControl": "လူအားလုံးကို",
+      "englishSHA256": "570eaba9ac012c4ab8c56a811eb9204f084197505f7d6470b29de6c87f10644e",
+      "reviewedMyanmarSHA256": "a378019de12274547178ff852021d6f05ec874d1351f582b5b34ca8515b2ffbe",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 719,
+      "field": "objective",
+      "englishSourcePhrase": "south of Hammertoe's Dig Site",
+      "sourceBoundMyanmarSpan": "တောင်ဘက်က Prospector Ryedol",
+      "wrongMeaningControl": "မြောက်ဘက်က Prospector Ryedol",
+      "englishSHA256": "dc76b11f09216cb50c24d28721318c1e55bf7a002d64d705c80f372224fa5cea",
+      "reviewedMyanmarSHA256": "1668e14a78127fbde98a2be81d6a3576ccd244a6708fdcc6293cde730af41c60",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 720,
+      "field": "objective",
+      "englishSourcePhrase": "is alive",
+      "sourceBoundMyanmarSpan": "အသက်ရှင်နေကြောင်း",
+      "wrongMeaningControl": "သေဆုံးနေကြောင်း",
+      "englishSHA256": "36568df7a25862dd0c9660ba02e6367cd3b639c330beb6a70135173c43da2fe1",
+      "reviewedMyanmarSHA256": "91ac1f8e8911dabfabb0e3f3da9acbc654f2e435cb2206894528f98b60a972a4",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 721,
+      "field": "detail",
+      "englishSourcePhrase": "only to stop them",
+      "sourceBoundMyanmarSpan": "တားဖို့သက်သက်ပဲ",
+      "wrongMeaningControl": "ကူညီဖို့သက်သက်ပဲ",
+      "englishSHA256": "4e4b2388f16563764d3a69871f2127273157ac0af39567739ac135cf64b349b7",
+      "reviewedMyanmarSHA256": "0ef60a1433b2a97116b79ebffed05cb7399405bbfbed3fe46856f248f0f42233",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 711,
+      "field": "detail",
+      "englishSourcePhrase": "west of here or southeast",
+      "sourceBoundMyanmarSpan": "အနောက်ဘက်ကို ထပ်သွားရင်ဖြစ်ဖြစ်၊ အရှေ့တောင်ဘက်",
+      "wrongMeaningControl": "အနောက်ဘက်ကို ထပ်သွားပြီးမှ အရှေ့တောင်ဘက်",
+      "englishSHA256": "ef3462451a1e724c3ab588719fc3ee2da32c0160c33ab621f12983e51182fc9e",
+      "reviewedMyanmarSHA256": "15a77137913ffd084b6cf243fad986f69f87e42a71b3d6f5f997b36f810c4db9",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 711,
+      "field": "complete",
+      "englishSourcePhrase": "half a dozen tauren",
+      "sourceBoundMyanmarSpan": "ခြောက်ယောက်",
+      "wrongMeaningControl": "တစ်ဒါဇင်",
+      "englishSHA256": "3f9cf9665f6d7e5b98d0f9191661e033df9f80bb6d8f4fa01e49ec5a2297ee1d",
+      "reviewedMyanmarSHA256": "ec2fbf8a535e8fff012dd4bd39d542989788d8f694b22f1f080db261d4af8b67",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 712,
+      "field": "detail",
+      "englishSourcePhrase": "southwest of here",
+      "sourceBoundMyanmarSpan": "အနောက်တောင်ဘက်မှာ",
+      "wrongMeaningControl": "အရှေ့တောင်ဘက်မှာ",
+      "englishSHA256": "3ab693e22358732ebef0992b48b839454652f1fb7bde03cdd35a205c913967a1",
+      "reviewedMyanmarSHA256": "62aea85cf5ae9b76655e2d3984a813eca53c7e6a44785346c331805296e0ae7e",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 713,
+      "field": "complete",
+      "englishSourcePhrase": "If the enchantments don't last a century",
+      "sourceBoundMyanmarSpan": "နှစ်တစ်ရာ မခံရင်",
+      "wrongMeaningControl": "နှစ်တစ်ရာ ခံရင်",
+      "englishSHA256": "bdeba379e8e0054261c930afafa2e0f072644cac43a9c02876840b49c718d77b",
+      "reviewedMyanmarSHA256": "a788e0c69d39fb6e5a88780a401a866937a617d9ec193e0af2eb76f5862ed821",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 714,
+      "field": "complete",
+      "englishSourcePhrase": "possibly longer",
+      "sourceBoundMyanmarSpan": "အများကြီး ပိုကြာလည်း ကြာနိုင်တယ်",
+      "wrongMeaningControl": "အခုချက်ချင်းပြီးပြီ",
+      "englishSHA256": "5a646e51b480feb776d03df8a8ded8cbf625d306a69c1e30f396bf45cfbc7e48",
+      "reviewedMyanmarSHA256": "8ec5504989753ef5d7b0d5afb8ea3f0f9a9fe48e1bd55c79a73fca9340c6afc3",
+      "negativeResult": "rejected"
+    },
+    {
+      "id": 715,
+      "field": "detail",
+      "englishSourcePhrase": "both might come in handy real soon if he pulls this off",
+      "sourceBoundMyanmarSpan": "သူ အောင်မြင်သွားရင် မကြာခင်မှာ နှစ်မျိုးစလုံး အသုံးတည့်လာနိုင်တယ်",
+      "wrongMeaningControl": "သူမအောင်မြင်လည်း နှစ်မျိုးစလုံးလိုအပ်တယ်",
+      "englishSHA256": "cfcf422a537ad54dacbc770031d92120c0ec8a489ed6f5cdb88f83b9435677f8",
+      "reviewedMyanmarSHA256": "7c464351e1616edf36f20cabe8fd49b4d4552bd1d82d45e4763bdd391a908aa7",
+      "negativeResult": "rejected"
+    }
+  ],
+  "numericTargetControls": [
+    {
+      "id": 705,
+      "field": "objective",
+      "target": "Blue Pearls",
+      "quantity": 9,
+      "wrongCount": "rejected",
+      "sameCountWrongTarget": "rejected"
+    },
+    {
+      "id": 710,
+      "field": "objective",
+      "target": "Small Stone Shards",
+      "quantity": 10,
+      "wrongCount": "rejected",
+      "sameCountWrongTarget": "rejected"
+    },
+    {
+      "id": 711,
+      "field": "objective",
+      "target": "Large Stone Slabs",
+      "quantity": 3,
+      "wrongCount": "rejected",
+      "sameCountWrongTarget": "rejected"
+    },
+    {
+      "id": 712,
+      "field": "objective",
+      "target": "Bracers of Rock Binding",
+      "quantity": 5,
+      "wrongCount": "rejected",
+      "sameCountWrongTarget": "rejected"
+    }
+  ],
+  "exactMaintainedPronunciationsVerified": [
+    "Dun Modr",
+    "Thandol Span",
+    "Dark Iron dwarves",
+    "Roggo",
+    "Wetlands",
+    "warlock",
+    "dwarves",
+    "Dark Iron",
+    "Twilight's Hammer",
+    "Badlands",
+    "Lady",
+    "Myzrael",
+    "goblin",
+    "Vile Reef",
+    "Stranglethorn",
+    "Uldaman",
+    "dwarf",
+    "Ironforge",
+    "Gerrig Bonegrip",
+    "Forlorn Cavern",
+    "Dwarf",
+    "titan",
+    "Dark Irons",
+    "Muradin",
+    "Undercity",
+    "Lordaeron",
+    "Keeper Bel'dugur",
+    "mages",
+    "tauren",
+    "ogres",
+    "Kharanos",
+    "Alterac"
+  ],
+  "formalHoldsVerified": [
+    [
+      736,
+      "detail"
+    ]
+  ],
+  "documentaryFindings": [
+    {
+      "file": "source-boundaries.json",
+      "authorFileSHA256": "f525e4fc8bf6de3f4ca73c75a2f01bc7f5538f8681ce300fea76b04ff3e42b96",
+      "jsonPath": [
+        "735",
+        "objectiveProvidedTables",
+        3,
+        "provided"
+      ],
+      "oldValue": false,
+      "newValue": true,
+      "sourceEvidence": {
+        "file": "735-wowhead.html",
+        "sourceHTMLSHA256": "7169545d2328a8b3a931560f16639bc7d9a57787a0021f706f9a3d5de6d1a35b",
+        "phrase": "Provided item:",
+        "itemID": 4649,
+        "label": "Bonegrip's Note",
+        "installedSummaryStartItem": 4649
+      },
+      "reason": "This separate icon table follows the literal Provided item: heading; the note is a supplied item, not a fourth required relic. Installed S11 corroborates the same note ID."
+    },
+    {
+      "file": "source-boundaries.json",
+      "authorFileSHA256": "f525e4fc8bf6de3f4ca73c75a2f01bc7f5538f8681ce300fea76b04ff3e42b96",
+      "jsonPath": [
+        "736",
+        "objectiveProvidedTables",
+        3,
+        "provided"
+      ],
+      "oldValue": false,
+      "newValue": true,
+      "sourceEvidence": {
+        "file": "736-wowhead.html",
+        "sourceHTMLSHA256": "eacde6c7066abe7f05339e51f80be8802cdab7f52437bab61cbdf2f9610698ec",
+        "phrase": "Provided item:",
+        "itemID": 4650,
+        "label": "Bel'dugur's Note",
+        "installedSummaryStartItem": 4650
+      },
+      "reason": "This separate icon table follows the literal Provided item: heading; the note is a supplied item, not a fourth required relic. Installed S11 corroborates the same note ID."
+    }
+  ],
+  "pins": {
+    "upstream-reference.json": "9fa1fe8a6fbe298060f8879ddc94e335c7a119e50abe8248e22221244f989564",
+    "metadata-reference.json": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a",
+    "metadata.json": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "installed-records.json": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summary-metadata.json": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "selection.json": "6f1171383c6ec32952bc6d25bb96f94723197b77e10991d655a32042493401c2",
+    "current-primary-own-id-metadata.json": "86f979ace0417f6c09a529a6f3624051824df5e50ac1713adfae410e965f99de",
+    "maintained-pronunciations.json": "79fc4305782e29bb0489933746bbbeebf6c057f05ec7c3d8a432fc9c95b48676",
+    "maintained-identity-screen.json": "57eba7999fb8a3edf356b1804b566a6031bc4d1d9ca4e8c6949c6149cf084840"
+  },
+  "claim": "Automated evidence supplements a separate actual full English/Myanmar reread of all 95 slots; no native or live proof."
+}

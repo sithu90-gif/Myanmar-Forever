@@ -1,0 +1,62 @@
+{
+  "result": "PASS",
+  "controls": [
+    {
+      "id": 705,
+      "field": "objective",
+      "sourceBoundSpan": "Blue Pearls (ဘလူး ပါးလ်ဇ်) 9 လုံး",
+      "wrongMeaningControl": "Blue Pearls (ဘလူး ပါးလ်ဇ်) 8 လုံး",
+      "goodPassed": true,
+      "wrongRejected": true
+    },
+    {
+      "id": 304,
+      "field": "objective",
+      "sourceBoundSpan": "Dun Modr (ဒန်မိုဒါ) အပြင်ဘက်",
+      "wrongMeaningControl": "Dun Modr (ဒန်မိုဒါ) အတွင်းဘက်",
+      "goodPassed": true,
+      "wrongRejected": true
+    },
+    {
+      "id": 735,
+      "field": "detail",
+      "sourceBoundSpan": "ပစ္စည်း သုံးခု",
+      "wrongMeaningControl": "ပစ္စည်း နှစ်ခု",
+      "goodPassed": true,
+      "wrongRejected": true
+    },
+    {
+      "id": 692,
+      "field": "progress",
+      "sourceBoundSpan": "သူမကို ပြန်ချုပ်နှောင်ချင်ရင်",
+      "wrongMeaningControl": "သူမကို ပြန်လွှတ်ပေးချင်ရင်",
+      "goodPassed": true,
+      "wrongRejected": true
+    },
+    {
+      "id": 709,
+      "field": "detail",
+      "sourceBoundSpan": "သူတို့နာမည်တွေ မပြောနိုင်ဘူး၊ သူတို့ ကြားသွားနိုင်တယ်",
+      "wrongMeaningControl": "သူတို့နာမည်တွေ ပြောနိုင်တယ်၊ သူတို့ မကြားနိုင်ဘူး",
+      "goodPassed": true,
+      "wrongRejected": true
+    },
+    {
+      "id": 735,
+      "field": "complete",
+      "sourceBoundSpan": "တကယ် မင်းမှာ တာဝန်ရှိတာဆိုရင်",
+      "wrongMeaningControl": "မင်းမှာ တာဝန်မရှိပေမဲ့",
+      "goodPassed": true,
+      "wrongRejected": true
+    },
+    {
+      "id": 705,
+      "field": "complete",
+      "ordered": [
+        "အမှုန့်ဖြစ်အောင် ချေလိုက်ပြီး",
+        "ရောလိုက်ရုံပဲ"
+      ],
+      "sameTokensReverseOrderRejected": true
+    }
+  ]
+}

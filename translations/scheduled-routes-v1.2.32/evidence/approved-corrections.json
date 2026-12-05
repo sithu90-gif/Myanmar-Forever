@@ -1,0 +1,268 @@
+{
+  "result": "Source-supported independent corrections approved under exact source/author hash guards",
+  "acceptedFields": {
+    "badlands_routes": [],
+    "class_routes": [
+      "79945.detail"
+    ],
+    "valley_routes": []
+  },
+  "pronunciationOverrides": {},
+  "annotationExceptionRemovals": {
+    "badlands_routes": [],
+    "class_routes": [],
+    "valley_routes": []
+  },
+  "semanticContractChanges": [],
+  "acceptedEvidenceCorrections": [
+    {
+      "partition": "badlands_routes",
+      "file": "source-boundaries.json",
+      "authorFileSHA256": "f525e4fc8bf6de3f4ca73c75a2f01bc7f5538f8681ce300fea76b04ff3e42b96",
+      "correctedFileSHA256": "9d570a407ee46a432283397583d7121316a8b44661e3d3da893740384fc894d0",
+      "correctionCount": 2,
+      "changes": [
+        {
+          "file": "source-boundaries.json",
+          "authorFileSHA256": "f525e4fc8bf6de3f4ca73c75a2f01bc7f5538f8681ce300fea76b04ff3e42b96",
+          "jsonPath": [
+            "735",
+            "objectiveProvidedTables",
+            3,
+            "provided"
+          ],
+          "oldValue": false,
+          "newValue": true,
+          "sourceEvidence": {
+            "file": "735-wowhead.html",
+            "sourceHTMLSHA256": "7169545d2328a8b3a931560f16639bc7d9a57787a0021f706f9a3d5de6d1a35b",
+            "phrase": "Provided item:",
+            "itemID": 4649,
+            "label": "Bonegrip's Note",
+            "installedSummaryStartItem": 4649
+          },
+          "reason": "This separate icon table follows the literal Provided item: heading; the note is a supplied item, not a fourth required relic. Installed S11 corroborates the same note ID."
+        },
+        {
+          "file": "source-boundaries.json",
+          "authorFileSHA256": "f525e4fc8bf6de3f4ca73c75a2f01bc7f5538f8681ce300fea76b04ff3e42b96",
+          "jsonPath": [
+            "736",
+            "objectiveProvidedTables",
+            3,
+            "provided"
+          ],
+          "oldValue": false,
+          "newValue": true,
+          "sourceEvidence": {
+            "file": "736-wowhead.html",
+            "sourceHTMLSHA256": "eacde6c7066abe7f05339e51f80be8802cdab7f52437bab61cbdf2f9610698ec",
+            "phrase": "Provided item:",
+            "itemID": 4650,
+            "label": "Bel'dugur's Note",
+            "installedSummaryStartItem": 4650
+          },
+          "reason": "This separate icon table follows the literal Provided item: heading; the note is a supplied item, not a fourth required relic. Installed S11 corroborates the same note ID."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/badlands_routes/source-boundaries.json",
+      "correctedPublicPath": "evidence/badlands_routes/source-boundaries.json"
+    },
+    {
+      "partition": "class_routes",
+      "file": "identity-contracts.json",
+      "authorFileSHA256": "950a9473a725cc69a333125fea271e21b4e2763f6df05e5905f3f9c715d2d1a7",
+      "correctedFileSHA256": "c6e548e30b1feacbfd1de8bb92a191883ecf957374f0a9231aa28ee195f59786",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "identity-contracts.json",
+          "authorFileSHA256": "950a9473a725cc69a333125fea271e21b4e2763f6df05e5905f3f9c715d2d1a7",
+          "jsonPath": [
+            "contracts",
+            9
+          ],
+          "oldValue": {
+            "id": 79946,
+            "field": "objective",
+            "terms": [
+              "Aeonas",
+              "Katherine the Pure",
+              "Scarlet Monastery"
+            ],
+            "englishSHA256": "eece88f2ee4c89ea7851d94adef6af6812188994f598b46f051e2427b80e790c"
+          },
+          "newValue": {
+            "id": 79946,
+            "field": "objective",
+            "terms": [
+              "Aeonas",
+              "Katherine the Pure",
+              "Scarlet Monastery"
+            ],
+            "englishSHA256": "eece88f2ee4c89ea7851d94adef6af6812188994f598b46f051e2427b80e790c",
+            "englishTerms": [
+              "Aeonas",
+              "Katherine",
+              "Scarlet Monastery"
+            ]
+          },
+          "sourceEvidence": {
+            "sourceFile": "class_routes/79946-wowhead.html",
+            "sourceHTMLSHA256": "afcb24c6c7c07f89c7543f43b74d391bcb09fddaf3ec942919c9c45d1fe574b7",
+            "sourceEnglish": "Speak with Katherine to learn more about Aeonas, and then find him in the Scarlet Monastery.",
+            "englishSHA256": "eece88f2ee4c89ea7851d94adef6af6812188994f598b46f051e2427b80e790c",
+            "currentOwnInfobox": "Start: [url=/forever/npc=5492/katherine-the-pure]Katherine the Pure[/url]",
+            "currentMapper": {
+              "id": 5492,
+              "name": "Katherine the Pure"
+            },
+            "installedRecordQuestGiver": [
+              [
+                5492
+              ]
+            ]
+          },
+          "reason": "English uses the short name Katherine. The full Myanmar NPC identity is supported by this exact quest primary infobox and mapper plus installed giver 5492. Add separate English needles while preserving all full Myanmar identity terms. Replace the whole existing contract object to add englishTerms without weakening the target contract."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/class_routes/identity-contracts.json",
+      "correctedPublicPath": "evidence/class_routes/identity-contracts.json"
+    },
+    {
+      "partition": "valley_routes",
+      "file": "identity-contracts.json",
+      "authorFileSHA256": "f0a1826749fb373f07349ba3ac6478ff5852db7f665972be8beae2ac1e2c0d32",
+      "correctedFileSHA256": "c5ea843e737896217616aeab3970a80ebd15a6b3bef726ce3fd8cd0974952d75",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "identity-contracts.json",
+          "authorFileSHA256": "f0a1826749fb373f07349ba3ac6478ff5852db7f665972be8beae2ac1e2c0d32",
+          "jsonPath": [
+            "contracts",
+            7
+          ],
+          "oldValue": {
+            "id": 93062,
+            "field": "objective",
+            "terms": [
+              "Gelkis Clan",
+              "Valley of Bones",
+              "Haggard Bones"
+            ],
+            "englishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c"
+          },
+          "newValue": {
+            "id": 93062,
+            "field": "objective",
+            "terms": [
+              "Gelkis Clan",
+              "Valley of Bones",
+              "Haggard Bones"
+            ],
+            "englishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c",
+            "englishTerms": [
+              "Gelkis Clan",
+              "Valley of Bones",
+              "failed summons"
+            ]
+          },
+          "sourceEvidence": {
+            "canonicalEnglishObjective": "Maintain your reputation with the Gelkis Clan, and dispel the curses from 8 failed summons throughout the Valley of Bones.",
+            "canonicalEnglishSHA256": "f776ce59a5d02c86a32af30b62e3953afd8424e9b166e26605d20a87d4f5cd5c",
+            "sourceDetailBodyEvidence": "I noticed that there are skeletons stuck just underneath the rocky soil further into the valley. I believe these are failed summons from the Outcast Necromancers, doomed perhaps forever to an existence smothered in dirt.",
+            "primaryHTMLFile": "valley_routes/93062-wowhead.html",
+            "primaryHTMLSHA256": "0564c2bf3119749c9fd116e247c6b80973befb7a4abeb49d0c99adb66167297b",
+            "exactPrimaryTargetTableRow": "<tr data-icon-list-quantity=\"8\"><th><ul><li><var>&nbsp;</var></li></ul></th><td><a href=\"/forever/npc=253446/haggard-bones-laid-to-rest\">Haggard Bones laid to rest</a><span class=\"icon-list-quantity-wrapper\" data-icon-list-quantity=\"8\">&nbsp;(<span class=\"icon-list-quantity\">8</span>)</span></td></tr>",
+            "targetNPCID": 253446,
+            "targetDisplayLabel": "Haggard Bones laid to rest",
+            "primaryTargetQuantity": 8,
+            "installedMetadataFile": "metadata.json",
+            "installedMetadataSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+            "installedObjectiveJSONPath": [
+              "93062",
+              "8",
+              0
+            ],
+            "installedTargetJSONPath": [
+              "93062",
+              "10",
+              0,
+              0
+            ],
+            "installedTargetRecord": [
+              253446,
+              null,
+              17
+            ],
+            "installedAuxiliaryFlagDecision": "17 is retained as an auxiliary record flag, not a quantity; source narrative and current table agree on8 bodies.",
+            "reviewedMyanmarSHA256": "e00166c9a4fec91e4bd51b999d21bd603c32a2806ac35b7187746447e9332640",
+            "reviewedMyanmarIdentityDecision": "Haggard Bones is supported by exact current own-quest target table and independently corroborating installed target ID. Myanmar identifies eight summoned skeleton bodies, not eight summoning attempts; no text correction."
+          },
+          "reason": "The contract terms test retained Myanmar/UI identities. Haggard Bones is a genuine source-table alias but does not occur in canonical English prose. Add explicit englishTerms for the English hash-bound source phrase while retaining all existing terms and the valid Myanmar identity."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/valley_routes/identity-contracts.json",
+      "correctedPublicPath": "evidence/valley_routes/identity-contracts.json"
+    }
+  ],
+  "independentReportSHA256": {
+    "badlands_routes": "c263f8629b60dc307ee294d080ea3c33d94504aa2aa2437a9e65f1899bdfb0a0",
+    "class_routes": "3ecbda257838efed6e604978799bd3765f80aa06f4b602315dd00e5e56805922",
+    "valley_routes": "2ed917b3ad1c23c70d6cf40fa5d9e3cfb55ec8dc5b898c5f022ad71c18a71f01"
+  },
+  "additionalHolds": [],
+  "semanticContractExclusions": [],
+  "additionalSemanticContracts": [],
+  "additionalIdentityContracts": [
+    {
+      "id": 79945,
+      "field": "detail",
+      "terms": [
+        "Orders from the Grand Crusader"
+      ],
+      "englishTerms": [
+        "orders from the Grand Crusader"
+      ],
+      "englishSHA256": "d12bc0ab755121fad06f9c20eb763a96ffeaee4a2b0d7cc9f3f0966052bf1d50",
+      "reviewedMyanmarSHA256": "3725519f2c9ec6e1c00a0bccc484284f0d128f1b96eb0e3b2ed6fd5293445456",
+      "candidateMyanmarSHA256": "f40dfa0bf2ed88f061ab66530801005ba9418a9f35249c22eb09a8039aab3381",
+      "reason": "Exact named item 216610 is linked in this Description, independently displayed from the title and objective.",
+      "sourceFile": "class_routes/79945-wowhead.html",
+      "sourceHTMLSHA256": "8936eab4a598906ffb5d280dd2b96fe0a0fe93e5ffd74d5f901778cb4eacbdc7",
+      "sourcePhrase": "orders from the Grand Crusader",
+      "meaningfulBadControl": {
+        "case": "remove linked named item while keeping orders semantics and all other identities",
+        "mutantMyanmarSHA256": "3725519f2c9ec6e1c00a0bccc484284f0d128f1b96eb0e3b2ed6fd5293445456",
+        "result": "rejected"
+      }
+    }
+  ],
+  "priorCatalogTextChanges": false,
+  "renderedCompanionDisposition": "Frozen author HTML stays historical in source work; not published. Final download HTML is generated from corrected candidate fields, not stale author notes.",
+  "nativeMyanmarProofreading": "pending",
+  "liveClientVerification": "not tested",
+  "supplementalEvidenceReports": {
+    "valley_routes": [
+      {
+        "file": "valley_routes-review-contract-binding.json",
+        "sha256": "51e662fe583962d7b1c99dac5bfb1f85bb4462b1c49536a1deb06cd88bfec969"
+      }
+    ]
+  },
+  "affectedDocumentaryReviews": {
+    "valley_routes": {
+      "file": "valley_routes-review-contract-correction.json",
+      "sha256": "072160558d1ce18bf9477324daa4bf2470b72dcbf5d4dc7b2e11ec07a79bcee3"
+    },
+    "class_routes": {
+      "file": "class_routes-correction-review.json",
+      "sha256": "208e2219c26986d717b417c8e22d0aa6adfb07bc14a8307ecc4abc0d91e391d9"
+    },
+    "badlands_routes": {
+      "file": "badlands_routes-correction-review.json",
+      "sha256": "636f901df3ec5e86dba8f37a625354569bdefe5b1123a031ea3ec322160bc332"
+    }
+  }
+}
