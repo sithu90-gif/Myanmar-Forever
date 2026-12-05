@@ -1,0 +1,255 @@
+{
+  "result": "PASS",
+  "sourceIdentityContracts": 10,
+  "additionalIdentityContracts": 0,
+  "numericTargetBindings": 5,
+  "writtenTargetBindings": 1,
+  "orderedTaskContracts": 4,
+  "actionContracts": 13,
+  "directionBindings": 2,
+  "negativeCases": [
+    {
+      "case": "Wrong objective identity 1373",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 93128",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 1375",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 1380",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 1381",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 6142",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 6143",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 5381",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 5581",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong objective identity 6027",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 6142",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 6143",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target quantity 5581",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 1373.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 1373.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93128.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 93128.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 1375.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 1380.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 1381.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 6142.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 6142.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 6143.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 6143.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 5381.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 5581.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Remove reviewed condition 6027.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 93128",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 1380",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 1381",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap task stages 6027",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 6143.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong direction/place binding 6027.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent swap unequal Myrmidon/Sorceresses counts preserving 7/7/5 multiset",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent invert only-survivor clause",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent invert truth condition",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent remove no-authority negation",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent reverse northwest of speaker",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent reverse both north relations",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent reverse mouthpiece and horn stages",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent replace statue hand placement with foot",
+      "result": "rejected"
+    },
+    {
+      "case": "Independent fabricate absent Progress",
+      "result": "rejected"
+    }
+  ],
+  "guardedFieldHashes": {
+    "6142": {
+      "title": "d869b0f1878712834fdc84796e2719a2c1cf0ce42e19f01ade3203e8544d3444",
+      "detail": "ee1fe42cb08b98c8e72d7a9e22751d7a9c6f7f86236249005ab8ae78527c79e1",
+      "objective": "28955d56595a4d74cd395d885c3aa8537a5cd802465f033b3e459ab3b26985ff",
+      "progress": "1c373618cc20684e35cc24f2b27c2f32a4e2e5be9ec0109ba14df1561e633f84",
+      "complete": "88e322bb452c86c67280803ec9a5be49a2f99952780f79d37bf47455b3518149"
+    },
+    "6143": {
+      "title": "6d3eb3894971b0c65764e7d50c6c197e43c409b7d50f17e532156982c0a869d1",
+      "detail": "b8ae70b6aadb1b2916e492f99bffcf16e9e91592ede32be8b49990aecab6a5a9",
+      "objective": "0a06369a4779a1dcbb2fedf747a3c9031c63280ebc2d9099b96a33e85cfb68e9",
+      "progress": null,
+      "complete": "60367330e1ac2e54e7c82a5ce9c265d05e280af3f9a91913d1c945128c6aab9e"
+    },
+    "5381": {
+      "title": "988dcf7edfb0c04e1027350a2b7fc806259e37954455dfa76dbe23da8ce3136f",
+      "detail": "8824dfeaeb2769e86b364ec7d4746bcc892e4ba6f04be57da310849bdee2612c",
+      "objective": "9bc0a003683b8770139afd3442212785eeacdaacfca93e195b82a9cd49060ed6",
+      "progress": "9afb76d047bbec3b9d44a23d8c3f54b5192b6e6811e806456dde6c7afea1557b",
+      "complete": "7e40122194d465962edaec739885215f9032ec99ef0882a462afac600173cc2c"
+    },
+    "5581": {
+      "title": "5344478a2e6c1644b1c9f3c135565195321a3c805d783a5499c2145fc6053831",
+      "detail": "0760b31279b0b754da65bf186371d8f7757c053b94625e0cc7ff29a7049e23a0",
+      "objective": "ce83b32ca03e59fa681a45056760b3c892a547b903166c1a5eb273c396777728",
+      "progress": "200e2eae1f61d8c37ae179304034c87c9f066c3252ef8a51040fe1afb6fbd1c9",
+      "complete": "6e9e5b32d79bf92a3ef8a34874fb374e37ad6bd6f266e18be406255535c6c98c"
+    },
+    "6027": {
+      "title": "d989e86b0a660d39ffe7d7bc43830e02cef3f48a781e6e3efce235397c10262d",
+      "detail": "1fbc15502a5d610eb4e36de245e32055447721b9b4ec945ec638764d6479efd6",
+      "objective": "1f4a1b995328678096fb4902d6bd5b2242dbcd3f92981e95f514eb2fa4ee9caf",
+      "progress": "01fcfed1c6db991538f8c59bff37a621d1e03320350809ba6a26631669ab0423",
+      "complete": "3216ad1cfbaab7cc52bc4a221d9430a03b178b40a873b4652ba54d94d6aa0aa3"
+    },
+    "1373": {
+      "title": "4b54c1522b0d5ae5d89d8b6b2de5f530c70b7464298792d34a5813245905e4a9",
+      "detail": "d22269e3409ab6751bf7761e26ba30aba37f5b60cb88d6c55010250005775985",
+      "objective": "35dd2f06cee562311a3f53c56ed18b8e40418321fcf1defaa2b70c12ed587069",
+      "progress": "fd562e86c0aa258fd8c948680ee75e0bb7af7fc62e482aeac816c7f6b250596a",
+      "complete": "84c6864bf9f3ac1f34ae4703367d0fb8a4cabf69169d53d55e4ecfa3491b784d"
+    },
+    "93128": {
+      "title": "8fef5b63de2dfad17b6de4933841326fec59b7da3bc30f43731111287d2738aa",
+      "detail": "0e95ede70223fa77037beda3c695f2ceabab84712bf1e31e0fd3a7bd66b606ee",
+      "objective": "ccd379006b3edf1125a24af92c77c63c3e0681f7843e00226f233f4c0e155d00",
+      "progress": "0bae2020a088a296f34011611f5235e90331416b62a2b35c5b9cf175e06b91b4",
+      "complete": "8bf866960b9ebcf349fe645de1f6bd6da9cba01a6f3ec76cd5b93e9c24bb64aa"
+    },
+    "1375": {
+      "title": "60d47e7294297bfc2ee71e36c391a4911c50dc2bb38632a741bf927a561dacb9",
+      "detail": "9252c16844e1b4a69a9ec5868a565b1796b1296f857dd0e5e14239535f3d686a",
+      "objective": "aedec75cbd5b017dbcb29efddb09dd1184bfaee63c2676c92b8a40d39db9ca29",
+      "progress": "2fbb5584ebbb0c7f418017a7304a5ccefc54504780d31007463eb1f81821dbf3",
+      "complete": "d15f702e93a5e7a067a8f26a2c06ea6174462728720d8ca66bdafac1575eeb82"
+    },
+    "1380": {
+      "title": "bcd25af3bee4f4006f5ee9d24ad5cf69fdd17f7416330a47e7e9050ac03e65f9",
+      "detail": "c92acb0b6204115bb4d31df31ccbd23918f14c02188b3ea3c47f86df5193b5d4",
+      "objective": "f19e11fd9b88227eaff6c636e27d4ddc336db5776cf1abb2c7e059f92e67b464",
+      "progress": "a3656249ba879047931220d7ee192f9c14be18554743ca4a43d598b76135d693",
+      "complete": "df6f6953973870f78f46e4314574786074b4ccb30a7233dba06f91529f9c0489"
+    },
+    "1381": {
+      "title": "bcd25af3bee4f4006f5ee9d24ad5cf69fdd17f7416330a47e7e9050ac03e65f9",
+      "detail": "391d15b2996ddaa26edfc90c471dfb95e7ea36ca26fd23e03bbf4d145d12c630",
+      "objective": "c15469b31e0097ccf6b337a9e6e251d5c8285413d0f0fc5b186e4f43b4e5cd2f",
+      "progress": "f48402d9f60f474c0a5a3f7554edf5d78cbb7ba34d1aa27a280cdddfb62f2660",
+      "complete": "d8d349a0172247dbf8e04df4e23d43ba17899c93b7505f9cfa48e28a926919ad"
+    }
+  },
+  "claim": "Source-grounded regressions supplement separate assisted bilingual review; not native proofreading or current live verification.",
+  "actualSharedValidatorSHA256": "8e83312df41d4ab82bdcfce41c5ad3fd50638e671c466880da78d2c4b453b5ed",
+  "independentExtraNegatives": 9
+}

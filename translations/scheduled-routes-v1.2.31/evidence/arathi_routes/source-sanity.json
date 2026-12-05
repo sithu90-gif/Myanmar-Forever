@@ -1,0 +1,2281 @@
+{
+  "638": {
+    "id": 638,
+    "ownPrimary": {
+      "category": 33,
+      "category2": 0,
+      "id": 638,
+      "level": 37,
+      "name": "Trollbane",
+      "reprewards": [
+        [
+          530,
+          25
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "xp": 710,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Trollbane",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2497
+        ]
+      ],
+      "3": [
+        [
+          2703
+        ]
+      ],
+      "8": [
+        "Travel to Hammerfall in the Arathi Highlands and speak with Zengu."
+      ],
+      "26": [
+        [
+          530,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Trollbane",
+        "4": 32,
+        "5": 37,
+        "6": 8589934770,
+        "17": 33,
+        "22": 639,
+        "23": 8,
+        "27": 639,
+        "p": 33554566
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Тролебій",
+        "detail": "Після смерті Тораса Тролебоя та руйнації Стромварту, Вол'джин велів нам докласти всіх зусиль, щоб забрати у людей легендарний меч Трол'калар. Тоді ми зможемо скористатися ним в наших майбутніх битвах з тролями Зул'Ґуруба.\n\nЗенґу, один із наших досвідчених мисливців, вирушив до Молотобою, що на північному сході височини Араті, щоб простежити за цим.",
+        "objective": "Вирушайте до Молотобою на височину Араті та поговоріть із Зенґу.",
+        "progress": null,
+        "complete": "Як справи, {клас:к}? Вол'джин дав нам непросте завдання і ми із задоволенням приймемо будь-яку допомогу.",
+        "en": "Trollbane",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "Trollbane"
+    ],
+    "sourceHTMLSHA256": "d84cd996cb004c1137978afb709754ffd19126d8460252852d362d7c4ec73ed6",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": null,
+    "nextQuestInChain": 639,
+    "linkedHTMLLabels": [
+      "Zengu",
+      "Zengu"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "With Thoras Trollbane dead and Stromgarde in ruins, Vol'jin has instructed that we make every effort to spirit the legendary sword Trol'kalar from the"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [
+      "progress"
+    ],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "639": {
+    "id": 639,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 639,
+      "level": 37,
+      "money": 4000,
+      "name": "Sigil of Strom",
+      "reprewards": [
+        [
+          530,
+          100
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "type": 1,
+      "xp": 2850,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sigil of Strom",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2703
+        ]
+      ],
+      "3": [
+        [
+          2703
+        ]
+      ],
+      "8": [
+        "Get the Sigil of Strom for Zengu in Hammerfall."
+      ],
+      "10": {
+        "3": [
+          [
+            4440,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "28": [
+        638
+      ],
+      "S": {
+        "1": "Sigil of Strom",
+        "4": 32,
+        "5": 37,
+        "6": 8589934770,
+        "17": 45,
+        "22": 640,
+        "23": 8,
+        "p": 167772806
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Сигіла Строма",
+        "detail": "В давні часи, тролі воювали проти імперії Аратора і їхній лідер, лорд Іґнай Стромський, названий Тролебоєм, був найсильнішим з них. Він йшов у бій, тримаючи в руках Трол'калар — \"вбивцю тролів\", їхньою давньою мовою.\n\nАле тепер сини Тролебоя слабкі, а їхнє королівство занепало.\n\nМеч захищений кількома сигілами, які були розподілені між захисниками Стромварта, і ми повинні їх відшукати!\n\nПершу сигілу захопив Синдикат, і вона має бути у когось з їхніх членів в Стромварті.",
+        "objective": "Дістаньте сигілу Строма для Зенґу з Молотобою.",
+        "progress": "Ти вже {стать:знайшов:знайшла} першу сигілу? Скоріш за все вона в одного з агентів Синдикату в Стромварті.",
+        "complete": "Чудово... Це гарний початок для збору всіх сигіл, що знадобляться нам, щоб витягти Трол'калар з могили Тролебоя.",
+        "en": "Sigil of Strom",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "Sigil of Strom"
+    ],
+    "sourceHTMLSHA256": "f2f1e009d3d8c9d16166bb1fd0a8252bcc7d5fe5cacbb941c4f129bcf0db89dd",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": null,
+    "nextQuestInChain": 640,
+    "linkedHTMLLabels": [
+      "Sigil of Strom",
+      "Zengu",
+      "Sigil of Strom"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "In ancient times, trolls fought against the Arathorian Empire and our most capable adversary, Lord Ignaeus of Strom, named Trollbane. He rode into bat"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "640": {
+    "id": 640,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 640,
+      "level": 40,
+      "money": 5000,
+      "name": "The Broken Sigil",
+      "reprewards": [
+        [
+          76,
+          100
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "type": 1,
+      "xp": 3150,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "The Broken Sigil",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2703
+        ]
+      ],
+      "3": [
+        [
+          2706
+        ]
+      ],
+      "8": [
+        "Retrieve the 11 Sigil Fragments from the defenders in Stromgarde, and bring them to Tor'gan in Hammerfall."
+      ],
+      "10": {
+        "3": [
+          [
+            4450,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        639
+      ],
+      "26": [
+        [
+          76,
+          100
+        ]
+      ],
+      "S": {
+        "1": "The Broken Sigil",
+        "4": 32,
+        "5": 40,
+        "6": 8589934770,
+        "17": 45,
+        "22": 641,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Зламана сигіла",
+        "detail": "Могила Тораса Троллебоя захищена трьома сигілами, одну з яких ти {стать:відібрав:відібрала} у Синдикату. Інші дві дістати буде складніше, оскільки ними володіє ополчення Стромварта.\n\nСигіла Торадіна була розділена на одинадцять частин його сином, Ґаленом, які він розподілив між захисників Стромварта. Збери фрагменти сигіли та віднеси їх Тор'ґану, тролю-шаману — він зможе скласти їх в єдине ціле.",
+        "objective": "Заберіть 11 фрагментів сигіли у захисників Стромварта та принесіть їх Тор'ґану в Молотобій.",
+        "progress": "Тром'ка, {клас:к}. Зенґу повідомив, що тобі потрібна моя допомога.",
+        "complete": "А, то тобі треба відновити сигілу? Це буде не надто складно... Всі частини, здається, на місці, а магічну структуру буде легко відновити.\n\nМабуть, тобі краще заплющити очі...",
+        "en": "The Broken Sigil",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "The Broken Sigil"
+    ],
+    "sourceHTMLSHA256": "5ddc73ef62d3c5f3fdeb5d4ca44c79aa31250810eb1eaea529cead61309ce165",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      639
+    ],
+    "nextQuestInChain": 641,
+    "linkedHTMLLabels": [
+      "Sigil Fragments",
+      "Tor'gan",
+      "Sigil Fragment",
+      "Tor'gan",
+      "Zengu"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Thoras Trollbane's tomb is protected by three sigils--the first of which you retrieved from the Syndicate. The other two will be harder to get, as the"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "641": {
+    "id": 641,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 641,
+      "level": 40,
+      "name": "Sigil of Thoradin",
+      "reprewards": [
+        [
+          530,
+          25
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "xp": 315,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sigil of Thoradin",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2706
+        ]
+      ],
+      "3": [
+        [
+          2703
+        ]
+      ],
+      "8": [
+        "Bring the restored Sigil of Thoradin to Zengu in Hammerfall."
+      ],
+      "13": [
+        640
+      ],
+      "26": [
+        [
+          530,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Sigil of Thoradin",
+        "4": 32,
+        "5": 40,
+        "6": 8589934770,
+        "11": 4453,
+        "17": 45,
+        "22": 643,
+        "p": 33558662
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Сигіла Торадіна",
+        "detail": "Реконструкція пройшла бездоганно. Тепер сигілу можна використати, щоб відкрити печатку на могилі Тролебоя. Повертайся до Зенґу, у нього точно знайдеться завдання для тебе.",
+        "objective": "Віднесіть відновлену сигілу Торадіна до Зенґу в Молотобій.",
+        "progress": "{ім'я}! Ти вже {стать:дістав:дістала} другу сигілу?",
+        "complete": "Ми на півдорозі до того, щоб витягти Трол'калар з гробниці Тролебоя. Ми точно не знаємо, де знаходиться третя сигіла, оскільки її власники постійно пересуваються по Араті. Але я вірю, що тобі вдасться її відшукати.",
+        "en": "Sigil of Thoradin",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "Sigil of Thoradin"
+    ],
+    "sourceHTMLSHA256": "8da42ffb96f08fd1768843c2ff380543a2e6898408bb563b17124b16b06e94ad",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      640
+    ],
+    "nextQuestInChain": 643,
+    "linkedHTMLLabels": [
+      "Sigil of Thoradin",
+      "Zengu",
+      "Sigil of Thoradin",
+      "Zengu"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "The reconstruction worked flawlessly. The sigil can now be used to unlock the seal on Trollbane's tomb. Return it to Zengu, no doubt he has additional"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "643": {
+    "id": 643,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 643,
+      "level": 41,
+      "money": 5500,
+      "name": "Sigil of Arathor",
+      "reprewards": [
+        [
+          530,
+          100
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "type": 1,
+      "xp": 3300,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sigil of Arathor",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2703
+        ]
+      ],
+      "3": [
+        [
+          2703
+        ]
+      ],
+      "8": [
+        "Retrieve the Sigil of Arathor and return it to Zengu in Hammerfall."
+      ],
+      "10": {
+        "3": [
+          [
+            4458,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        641
+      ],
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Sigil of Arathor",
+        "4": 32,
+        "5": 41,
+        "6": 8589934770,
+        "17": 45,
+        "22": 644,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Сигіла Аратора",
+        "detail": "Вони ледве утримують Стромварт, не кажучи вже про Араті. Людський принц збирає рештки кавалерії в околицях. Я не розумію навіщо він це робить, але хто може зрозуміти мислення людей, еге ж?.\n\nЯкими б не були його наміри, важливіше те, що він віддав одну зі своїх сигіл лейтенанту Доблекличу, командиру кавалерії. Знайди його і принеси мені цю сигілу.",
+        "objective": "Добудьте сигілу Аратора та віддайте її Зенґу в Молотобій.",
+        "progress": "Доблеклича буде непросто вистежити, {ім'я}. Верхи на коні він може швидко пересуватися. Та попри це, нам потрібна ця сигіла.",
+        "complete": "Втрата командира кавалерії стане серйозним ударом для захисників Стромварта. А ще краще те, що нас від Трол'калара відділяє лише одна сигіла.",
+        "en": "Sigil of Arathor",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "Sigil of Arathor"
+    ],
+    "sourceHTMLSHA256": "853f813b745124f8e742bd2e4c5ccd838d6741895d3581a99b7534172a933200",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      641
+    ],
+    "nextQuestInChain": 644,
+    "linkedHTMLLabels": [
+      "Lieutenant Valorcall",
+      "Sigil of Arathor",
+      "Zengu",
+      "Sigil of Arathor",
+      "Arathi Highlands"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Though they can barely be said to control Stromgarde, let alone the whole of Arathi Highlands, the human prince trots the remnants of his cavalry over"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "644": {
+    "id": 644,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 644,
+      "level": 42,
+      "money": 5500,
+      "name": "Sigil of Trollbane",
+      "reprewards": [
+        [
+          530,
+          100
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "type": 1,
+      "xp": 3450,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sigil of Trollbane",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2703
+        ]
+      ],
+      "3": [
+        [
+          2703
+        ]
+      ],
+      "8": [
+        "Kill Prince Galen Trollbane and bring the Sigil of Trollbane to Zengu in Hammerfall."
+      ],
+      "10": {
+        "3": [
+          [
+            4466,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        643
+      ],
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Sigil of Trollbane",
+        "4": 32,
+        "5": 42,
+        "6": 8589934770,
+        "17": 45,
+        "22": 645,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Сигіла Тролебоя",
+        "detail": "Остання сигіла, необхідна для відкриття гробниці Тораса Тролебоя, знаходиться в його сина. Він засів глибоко в Стромварті, в каплиці, яку утримує ополчення. Принц Ґален добре захищений і є вмілим воїном, тож це завдання може бути найскладнішим.",
+        "objective": "Вбийте принца Ґален Тролебоя та принесіть його сигілу до Зенґу в Молотобій.",
+        "progress": "Ти {стать:повернувся:повернулася}, {ім'я}. Вже {стать:покінчив:покінчила} з родом Іґная Тролебоя?",
+        "complete": "Який сьогодні вдалий день, {клас:к}. Кров Тролебоїв більше не буде переслідувати мій народ, а сигіли, необхідні для отримання Трол'калара, тепер у нашому розпорядженні. Скоро, дуже скоро, ми вдаримо по мерзенних тролях Зул'Ґуруба.",
+        "en": "Sigil of Trollbane",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "Sigil of Trollbane"
+    ],
+    "sourceHTMLSHA256": "66dd04ed1470754a1375cfffdecc5350f4a3617d383a413a3c447aeb447537d4",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      643
+    ],
+    "nextQuestInChain": 645,
+    "linkedHTMLLabels": [
+      "Superior Healing Potion",
+      "Sigil of Trollbane",
+      "Zengu",
+      "Sigil of Trollbane"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "The final of the sigils needed to unlock the tomb of Thoras Trollbane is held by his son personally. He resides deep within Stromgarde, in a chapel in"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "645": {
+    "id": 645,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 645,
+      "level": 42,
+      "name": "Trol'kalar",
+      "reprewards": [
+        [
+          530,
+          25
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "type": 1,
+      "xp": 860,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Trol'kalar",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2703
+        ]
+      ],
+      "3": [
+        null,
+        [
+          2703
+        ]
+      ],
+      "8": [
+        "Retrieve Trol'kalar from Trollbane's tomb in Stromgarde."
+      ],
+      "13": [
+        644
+      ],
+      "26": [
+        [
+          530,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Trol'kalar",
+        "4": 32,
+        "5": 42,
+        "6": 8589934770,
+        "11": 4467,
+        "17": 45,
+        "22": 646,
+        "p": 33558662
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Трол'калар",
+        "detail": "Що це? Коли всі чотири сигіли опинилися поруч, вони утворили одну сигілу. Вона повинна зняти закляття з могили Тролебоя.\n\nРештки Тролебоя поховані у святилищі позаду каплиці Стромварта. Здобудь Трол'калар.",
+        "objective": "Дістаньте Трол'калар із могили Тролебоя в Стромварті.",
+        "progress": "Лінії на могилі Тролебоя збігаються з сяючими лініями сигіли Іґная...",
+        "complete": "Коли лінії на могилі Тролебоя та на сигілі Іґная збігаються, спалах світла поглинає сигілу і легендарний меч Трол'калар вивільняється з рук кам'яної статуї.",
+        "en": "Trol'kalar",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "Trol'kalar"
+    ],
+    "sourceHTMLSHA256": "ff51c304e968d928d5ffc4a9fb6f0ade1ca3638b8104bb0ed50a031ae4904c99",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      644
+    ],
+    "nextQuestInChain": 646,
+    "linkedHTMLLabels": [
+      "Trollbane's tomb",
+      "Sigil of Ignaeus",
+      "Trollbane's tomb",
+      "Sigil of Ignaeus",
+      "Trollbane's tomb",
+      "Sigil of Ignaeus"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "What's this? With the four sigils brought together, they have formed together to create one sigil. There can be no doubt that this will be able to bre"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "646": {
+    "id": 646,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 646,
+      "itemchoices": [
+        [
+          4508,
+          1
+        ],
+        [
+          4507,
+          1
+        ],
+        [
+          270082,
+          1
+        ],
+        [
+          270083,
+          1
+        ]
+      ],
+      "level": 42,
+      "name": "Trol'kalar",
+      "reprewards": [
+        [
+          530,
+          150
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "type": 1,
+      "xp": 4300,
+      "envChange": {
+        "status": "updated",
+        "labels": [
+          "rewards_changed"
+        ],
+        "lines": [
+          "Rewards: adds Choice of Blooded Pants, Choice of Ceremonial Gown"
+        ],
+        "notShown": [
+          "Rewards: adds Choice of Blooded Pants, Choice of Ceremonial Gown"
+        ]
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Trol'kalar",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        null,
+        [
+          2703
+        ]
+      ],
+      "3": [
+        [
+          2703
+        ]
+      ],
+      "8": [
+        "Deliver Trol'kalar to Zengu in Hammerfall."
+      ],
+      "13": [
+        645
+      ],
+      "26": [
+        [
+          530,
+          150
+        ]
+      ],
+      "S": {
+        "1": "Trol'kalar",
+        "4": 32,
+        "5": 42,
+        "6": 8589934770,
+        "11": 4468,
+        "17": 45,
+        "p": 33558662
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Трол'калар",
+        "detail": "Сяйво повільно згасає і меч Трол'калар вивільняється з каменю.",
+        "objective": "Віднесіть Трол'калар до Зенґу в Молотобій.",
+        "progress": "{ім'я}! Тобі вдалося забрати меч?",
+        "complete": "Поколіннями сили Строма та Аратора винищували тролів. Тепер їхня найсильніша зброя в наших руках. Більше ми не будемо топтатися на місці в дрімучих лісах Зул'Ґуруба!\n\nТвоя допомога неоціненна, {ім'я}, і тролі Темного Списа в боргу перед тобою!\n\nЯ подбаю про те, щоб цей меч доставили до Німбої в Ґром'ґол.",
+        "en": "Trol'kalar",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "Trol'kalar"
+    ],
+    "sourceHTMLSHA256": "af4836372701061668de64014adfccf49517d0646f220e1156fb8c59b0108d05",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      645
+    ],
+    "nextQuestInChain": null,
+    "linkedHTMLLabels": [
+      "Pit Fighter's Shield",
+      "Zengu",
+      "Sheathed Trol'kalar",
+      "Blood-tinged Armor",
+      "Pit Fighter's Shield",
+      "Ceremonial Gown",
+      "Blooded Pants"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "The light slowly fades, the sword Trol'kalar, held within a stone sheath has been released."
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "663": {
+    "id": 663,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 663,
+      "level": 35,
+      "name": "Land Ho!",
+      "reprewards": [
+        [
+          21,
+          25
+        ],
+        [
+          87,
+          -125
+        ]
+      ],
+      "reqlevel": 35,
+      "side": 3,
+      "xp": 690,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Land Ho!",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2766
+        ]
+      ],
+      "3": [
+        [
+          2610
+        ]
+      ],
+      "8": [
+        "Talk to Captain O'Breen in Faldir's Cove."
+      ],
+      "26": [
+        [
+          21,
+          25
+        ],
+        [
+          87,
+          -125
+        ]
+      ],
+      "S": {
+        "1": "Land Ho!",
+        "4": 35,
+        "5": 35,
+        "17": 45,
+        "23": 8,
+        "p": 33554566
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Земля!",
+        "detail": "Лоло бачити крихітку-{раса:з}! Лоло завжди напоготові!\n\nВітаю в бухті Фалдіра! Капітан О'Брін сказав, що ми тут застрягати на кілька годин. Якраз достатньо, щоб зібрати скарби та повернутись до Грабіжної Бухти.\n\nАле Лоло думати, що ми тут застрягати надовго. Ми втратити два кораблі з нашої ескадри. Бідний «Дух Срібнохвою» і «Дівоча примха». Тепер вони спочивати на дні моря!\n\nЛоло радити тобі піти до капітана О'Бріна і поговорити з ним, якщо ти теж хочеш застрягати тут.",
+        "objective": "Поговоріть з капітаном О'Бріном в бухті Фалдіра.",
+        "progress": null,
+        "complete": "О, здоров будь.\n\nЯке це все нещастя! Морський Ріг забере мій корабель, якщо дізнається, що тут сталося!\n\nОдна з цих хитрих професорських штуковин знайшла скарб біля бухти. Я повів «Провісника» до берега і подав сигнал «Духу Срібнохвою» і «Дівочій примсі», щоб вони приєдналися.\n\nТоді море зашуміло, вода відійшла від берега й обидва кораблі врізалися в риф.\n\nАле це був не просто риф, це було щось інше...\n\nДопоможи моїй команді, і отримаєш щедру винагороду.",
+        "en": "Land Ho!",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Land Ho!"
+    ],
+    "sourceHTMLSHA256": "b00801c781f17e70e5c55bfac0073bc9eecf3623b3ad69a4ed772358f03f39d1",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": null,
+    "nextQuestInChain": null,
+    "linkedHTMLLabels": [],
+    "stateBoundaries": {
+      "detail": [
+        "Lolo sees a tiny <race>! Always on the lookout, Lolo is!\n\nWelcome to Faldir's Cove.  Captain O'Breen said we'd only be here for a few hours.  Just lon"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [
+      "progress"
+    ],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "662": {
+    "id": 662,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 662,
+      "itemrewards": [
+        [
+          4511,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Deep Sea Salvage",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 35,
+      "side": 3,
+      "xp": 3150,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Deep Sea Salvage",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2767
+        ]
+      ],
+      "3": [
+        [
+          2767
+        ]
+      ],
+      "8": [
+        "First Mate Nilzlix wants you to retrieve the Charts and Logs from the Maiden's Folly and the Spirit of Silverpine."
+      ],
+      "10": {
+        "3": [
+          [
+            4487,
+            null,
+            0
+          ],
+          [
+            4489,
+            null,
+            0
+          ],
+          [
+            4488,
+            null,
+            0
+          ],
+          [
+            4490,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        663
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Deep Sea Salvage",
+        "4": 35,
+        "5": 40,
+        "17": 45,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Глибоководні пошуки",
+        "detail": "О'Брін повів кораблі в бухту. Ми були впевнені, що знайдемо тут скарби. \"Провісник\" безпечно пришвартувався, але коли «Дівоча примха» та «Дух Срібнохвою» наблизилися до берега, вода почала швидко знижуватися. Я такого в житті не бачив!\n\nЦі два кораблі налетіли на щось... схоже на храм у рифі. Вони так швидко потонули, це була справжня трагедія.\n\nМи маємо повернути їхні бортові журнали та карти, перш ніж відчалити. Не можна залишити таку важливу інформацію для сторонніх очей!",
+        "objective": "Перший помічник Нілзлікс просить вас дістати журнали та карти з «Дівочої примхи» та «Духу Срібнохвою».",
+        "progress": "Як проходять пошуки, {ім'я}? Нам дуже потрібно повернути суднові журнали та карти з «Дівочої примхи» та «Духу Срібнохвою».\n\nЯкщо ця інформація попаде в чужі руки, командувач флоту Морський Ріг викине нас за борт.\n\nЦе якщо ми взагалі виберемося звідси...",
+        "complete": "Звістка про те, що ця важлива інформація в безпеці, має трохи заспокоїти наше начальство в Грабіжній Бухті. Молодець, {ім'я}.",
+        "en": "Deep Sea Salvage",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Deep Sea Salvage"
+    ],
+    "sourceHTMLSHA256": "a6b7d026c9124050d7fdeeb85d98e24c1b1ee0fe412abfb175cc2980f961281d",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      663
+    ],
+    "nextQuestInChain": null,
+    "linkedHTMLLabels": [
+      "Lolo the Lookout",
+      "First Mate Nilzlix",
+      "Maiden's Folly Charts",
+      "Maiden's Folly Log",
+      "Spirit of Silverpine Charts",
+      "Spirit of Silverpine Log",
+      "Black Water Hammer"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "O'Breen led the ships into the cove.  We were certain this is where the treasure could be found.  The Harbinger docked safely but as the Maiden's Foll"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "664": {
+    "id": 664,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 664,
+      "itemrewards": [
+        [
+          4509,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Drowned Sorrows",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 35,
+      "side": 3,
+      "xp": 3150,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Drowned Sorrows",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2769
+        ]
+      ],
+      "3": [
+        [
+          2769
+        ]
+      ],
+      "8": [
+        "Captain Steelgut in Faldir's Cove wants you to kill 10 Daggerspine Raiders and 3 Daggerspine Sorceresses."
+      ],
+      "10": [
+        [
+          [
+            2595,
+            null,
+            0
+          ],
+          [
+            2596,
+            null,
+            0
+          ]
+        ]
+      ],
+      "13": [
+        663
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Drowned Sorrows",
+        "4": 35,
+        "5": 40,
+        "17": 45,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Затонулий смуток",
+        "detail": "Ох, життя — жахлива штука! Я мав би зараз лежати на морському дні, а не сидіти тут, біля вогнища, дихаючи свіжим морським повітрям.\n\nМоя команда намагалася врятувати «Дівочу примху». Хай вони спочивають з миром...\n\nО'Брін спокійно дійшов до берега, а нам не пощастило. Море просто вирішило нас потопити, я клянусь.\n\nОсь ми пливемо — і ось наступна хвиля накриває нас з головою. А ці тварюки! Вони вбили всіх, хто вижив. Підле нагівське кодло. Але я якимось чином врятувався, і прийшов до тями вже тут, на березі.\n\nЯ хочу, щоб ці мерзотники здохли!",
+        "objective": "Капітан Сталепуз з бухти Фалдіра просить вас убити 10 рейдерів та 3 чарівниць Клинкоспинів.",
+        "progress": "Може, мені варто піти й вбити тих наг самотужки? Очевидно, що ти цього не зробиш.\n\nМоже, я знайду спиці, щоб ти {стать:міг:могла} себе чимось зайняти.",
+        "complete": "Гарна робота, {ім'я}.\n\nЦі тварюки отримали по заслугах. Хоч це й не поверне ні мій корабель, ні команду, але смерть цих наг дає хоч якусь втіху.",
+        "en": "Drowned Sorrows",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Drowned Sorrows"
+    ],
+    "sourceHTMLSHA256": "ff302ecfb007824aace00824522795eb7c39b9b9db6a6a262e8b173a0c3cf74f",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      663
+    ],
+    "nextQuestInChain": null,
+    "linkedHTMLLabels": [
+      "Lolo the Lookout",
+      "Captain Steelgut",
+      "Daggerspine Raiders",
+      "Daggerspine Sorceresses",
+      "Daggerspine Raider",
+      "Daggerspine Sorceress",
+      "Seawolf Gloves"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Argh, 'tis a horrible life. I should be in a watery grave right now, not sittin' here by the fire, breathin' fresh air.\n\nThe crew tried so hard to sav"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "665": {
+    "id": 665,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 665,
+      "level": 40,
+      "name": "Sunken Treasure",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 35,
+      "side": 3,
+      "xp": 3150,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sunken Treasure",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2768
+        ]
+      ],
+      "3": [
+        [
+          2774
+        ]
+      ],
+      "8": [
+        "Escort Professor Phizzlethorpe to the cave and back."
+      ],
+      "9": [
+        "Defend Professor Phizzlethorpe",
+        {
+          "45": [
+            [
+              33.87,
+              80.6
+            ]
+          ]
+        }
+      ],
+      "13": [
+        663
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Sunken Treasure",
+        "4": 35,
+        "5": 40,
+        "17": 45,
+        "22": 666,
+        "23": 2,
+        "24": 2,
+        "p": 33558918
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Затонулий скарб",
+        "detail": "Тепер, коли ми стали повноправними рейдерами Чорноводдя, ми повинні допомогти містеру О'Бріну знайти загублений ельфійський скарб.\n\nБез сторонньої допомоги знайти самоцвіти в морі майже неможливо. Доктор сконструював спеціальні окуляри, які мають нам допомогти. Йому потрібно зарядити ці окуляри енергією зачарованого каменю з печери, що знаходиться трохи вище по схилу пагорба.\n\nАле ця печера проклята! Коли ми наблизилися до неї, на нас напали! Захисти мене, і я зможу витягнути енергію з каменю і спрямувати її в окуляри.",
+        "objective": "Проведіть професора Горлошипа до печери та назад.",
+        "progress": "Ніколи базікати! Ми маємо зарядити окуляри енергією каменю!",
+        "complete": "Окуляри працюють відмінно! Молодець, {ім'я}.",
+        "en": "Sunken Treasure",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Sunken Treasure"
+    ],
+    "sourceHTMLSHA256": "7108866f0869e7b715abd634aa8f977f57851856cc24be9943cd97450b36e288",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      663
+    ],
+    "nextQuestInChain": 666,
+    "linkedHTMLLabels": [
+      "Vengeful Surge",
+      "Professor Phizzlethorpe"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Now that we are full-fledged Blackwater Raiders it is our job to help Mr. O'Breen locate the lost elven treasure.\n\nIt is next to impossible to find th"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "666": {
+    "id": 666,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 666,
+      "itemchoices": [
+        [
+          4547,
+          1
+        ],
+        [
+          4548,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Sunken Treasure",
+      "reprewards": [
+        [
+          21,
+          150
+        ],
+        [
+          87,
+          -750
+        ]
+      ],
+      "reqlevel": 35,
+      "side": 3,
+      "xp": 3900,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sunken Treasure",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2774
+        ]
+      ],
+      "3": [
+        [
+          2774
+        ]
+      ],
+      "8": [
+        "Doctor Draxlegauge in Faldir's Cove wants you to collect 10 Elven Gems and return the Goggles of Gem Hunting once you are done."
+      ],
+      "10": {
+        "3": [
+          [
+            4492,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        665
+      ],
+      "26": [
+        [
+          21,
+          150
+        ],
+        [
+          87,
+          -750
+        ]
+      ],
+      "S": {
+        "1": "Sunken Treasure",
+        "4": 35,
+        "5": 40,
+        "11": 4491,
+        "17": 45,
+        "22": 668,
+        "p": 33559174
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Затонулий скарб",
+        "detail": "Ці скарби лежали на морському дні так довго, що самоцвіти вкрилися вапняним нальотом і перетворились на каміння. Але сила цих окулярів дасть змогу легко їх знайти.\n\nІ все завдяки геніальності гномів!\n\nЯ позичу тобі ці окуляри, {ім'я}, і ти зможеш знайти втрачені скарби для капітана О'Бріна.\n\nЯ б і сам поплив туди, але... гм... ну, у мене є важливі наукові справи на безпечній, сухій землі.... от.",
+        "objective": "Доктор Датчикокрут з бухти Фалдіра просить вас зібрати 10 ельфійських самоцвітів і повернутися з окулярами для пошуку самоцвітів.",
+        "progress": "Ну що, окуляри працюють? Все функціонує як треба? Я можу їх підрегулювати, якщо треба.\n\nА, і поверни окуляри, як закінчиш. Я впевнений, що капітан О'Брін знайде їм ще багато застосувань.",
+        "complete": "Неймовірно, {ім'я}! Капітан буде дуже задоволений! Почекай, ось ще звістку отримає командувач флоту Морський Ріг!",
+        "en": "Sunken Treasure",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Sunken Treasure"
+    ],
+    "sourceHTMLSHA256": "870c978c118c89e985a356e611840c811eeb3d0c3fa3c67fad06dd02aaca9ca1",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      665
+    ],
+    "nextQuestInChain": 668,
+    "linkedHTMLLabels": [
+      "Doctor Draxlegauge",
+      "Elven Gems",
+      "Goggles of Gem Hunting",
+      "Elven Gem",
+      "Goggles of Gem Hunting",
+      "Goggles of Gem Hunting",
+      "Gnomish Zapper",
+      "Servomechanic Sledgehammer"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "The treasure has been on the sea floor so long that the gems have calcified into thick stone. But the power harnessed in these goggles will allow you "
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "668": {
+    "id": 668,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 668,
+      "level": 40,
+      "name": "Sunken Treasure",
+      "reprewards": [
+        [
+          21,
+          50
+        ],
+        [
+          87,
+          -250
+        ]
+      ],
+      "reqlevel": 35,
+      "side": 3,
+      "xp": 1550,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sunken Treasure",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2774
+        ]
+      ],
+      "3": [
+        [
+          2610
+        ]
+      ],
+      "8": [
+        "Take the Elven Gems to Captain O'Breen."
+      ],
+      "13": [
+        666
+      ],
+      "26": [
+        [
+          21,
+          50
+        ],
+        [
+          87,
+          -250
+        ]
+      ],
+      "S": {
+        "1": "Sunken Treasure",
+        "4": 35,
+        "5": 40,
+        "11": 4493,
+        "17": 45,
+        "22": 669,
+        "p": 33558662
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Затонулий скарб",
+        "detail": "Не змушуй капітана О'Бріна чекати. Він захоче побачити ці коштовності на власні очі. Зрештою, ми тут саме для цього!\n\nПісля кількох тижнів співпраці з цими піратами ми з професором зрозуміли, що їхні скарби краще зайвий раз не тримати при собі.\n\nОсь, {ім'я}, віднеси це О'Бріну.",
+        "objective": "Віднесіть ельфійські самоцвіти до капітана О'Бріна.",
+        "progress": "Гей, {клас:к}. Що привело тебе на місток?",
+        "complete": "Тож гноми врешті-решт виявилися корисними? Я знав, що ми не дарма взяли з собою цих коротунів!",
+        "en": "Sunken Treasure",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Sunken Treasure"
+    ],
+    "sourceHTMLSHA256": "4e1ca6e9d61eba3ec457327eadb5b79aa1bd2933d5235f51afeccac49c053e58",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      666
+    ],
+    "nextQuestInChain": 669,
+    "linkedHTMLLabels": [
+      "Elven Gems",
+      "Elven Gems"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Let's not leave Captain O'Breen waiting. He'll want to see these gems first hand. After all, that's why we're here!\n\nAnd after a few weeks of consorti"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "669": {
+    "id": 669,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 669,
+      "level": 40,
+      "name": "Sunken Treasure",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 35,
+      "side": 3,
+      "xp": 3150,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sunken Treasure",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2610
+        ]
+      ],
+      "3": [
+        [
+          2487
+        ]
+      ],
+      "8": [
+        "Take the Sample Elven Gem to Fleet Master Seahorn in Booty Bay."
+      ],
+      "13": [
+        668
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Sunken Treasure",
+        "4": 35,
+        "5": 40,
+        "11": 4502,
+        "17": 45,
+        "22": 670,
+        "p": 33558662
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Затонулий скарб",
+        "detail": "Командувач флоту Морський Ріг захоче негайно почути про нашу знахідку.\n\nАле, як бачиш, ми поки що не в тому становищі, що вирушити звідси. Мало того, що за зараз відплив, так ще й ці тварюки не спускають з нас очей.\n\nТи можеш добряче нам допомогти, якщо скажеш командувачу флоту Морському Рогу в Грабіжній Бухті, що ми знайшли скарб і працюємо над тим, щоб дістати ще. Віднеси йому цей зразок як доказ.",
+        "objective": "Віднесіть зразок ельфійського самоцвіту до командувача флоту Морського Рога в Грабіжну Бухту.",
+        "progress": "Що привело тебе в Грабіжну Бухту, {клас:к}?",
+        "complete": "А, старий Тряс О'Брін! Я знав, що вибрав правильного капітана для цього завдання.",
+        "en": "Sunken Treasure",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Sunken Treasure"
+    ],
+    "sourceHTMLSHA256": "75037a36b2f067f1feeae6338952fcdb3101b73376dcecc1461920a85b33fb6f",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      668
+    ],
+    "nextQuestInChain": 670,
+    "linkedHTMLLabels": [
+      "Sample Elven Gem",
+      "Fleet Master Seahorn",
+      "Sample Elven Gem",
+      "Fleet Master Seahorn",
+      "Fleet Master Seahorn",
+      "Shakes O'Breen"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Fleet Master Seahorn will want to hear about our find at once.\n\nBut as you can see, we're not in much of a position to get out of here. Not only is th"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "670": {
+    "id": 670,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 670,
+      "level": 40,
+      "name": "Sunken Treasure",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 35,
+      "side": 3,
+      "xp": 3150,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Sunken Treasure",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        [
+          2487
+        ]
+      ],
+      "3": [
+        [
+          2610
+        ]
+      ],
+      "8": [
+        "Deliver Seahorn's Letter to Shakes O'Breen in Arathi Highlands."
+      ],
+      "13": [
+        669
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Sunken Treasure",
+        "4": 35,
+        "5": 40,
+        "11": 4494,
+        "17": 45,
+        "22": 667,
+        "p": 33558662
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Затонулий скарб",
+        "detail": "Слухай, {ім'я}, ти, здається, любиш пригоди. Мій флот не зможе відплисти з Грабіжної Бухти, доки не поповнить припаси.\n\nВ цих землях назрівають темні речі, тож мені потрібно передати надсекретну кореспонденцію Трясу О'Бріну на узбережжя Араті.\n\nЧи можу я довірити тобі це важливе завдання?",
+        "objective": "Віднесіть лист Морського Рога до капітана О'Бріна на височину Араті.",
+        "progress": "Ну що, Морський Ріг задоволений? Б'юся об заклад, його посмішка була ширшою за його капелюх!",
+        "complete": "Дякую тобі за цю довгу й небезпечну подорож. Ти добре {стать:послужив:послужила} рейдерам Чорноводдя.",
+        "en": "Sunken Treasure",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Sunken Treasure"
+    ],
+    "sourceHTMLSHA256": "94e7c14159da00a5b422f606bd41e0c9ecc496d284b25bb0195d449667fe424f",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      669
+    ],
+    "nextQuestInChain": 667,
+    "linkedHTMLLabels": [
+      "Shakes O'Breen",
+      "Arathi Highlands",
+      "Seahorn's Sealed Letter",
+      "Shakes O'Breen"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Say, <name>, you seem to be an adventurous type. My fleet is stuck in Booty Bay until we can restock.\n\nThere are some heavy things brewing here and ab"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "651": {
+    "id": 651,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 651,
+      "level": 38,
+      "money": 4500,
+      "name": "Stones of Binding",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 2850,
+      "envChange": {
+        "status": "updated",
+        "labels": [
+          "rewards_changed"
+        ],
+        "lines": [
+          "Money 45s instead of none"
+        ],
+        "notShown": [
+          "Money 45s instead of none"
+        ]
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Stones of Binding",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        null,
+        [
+          2701
+        ]
+      ],
+      "3": [
+        null,
+        [
+          2702
+        ]
+      ],
+      "8": [
+        "Gather the Burning Key, the Cresting Key and the Thundering Key from the Stone of West Binding, the Stone of East Binding and the Stone of Outer Binding.",
+        "",
+        "Bring them to the Stone of Inner Binding."
+      ],
+      "10": {
+        "3": [
+          [
+            4483,
+            null,
+            0
+          ],
+          [
+            4484,
+            null,
+            0
+          ],
+          [
+            4485,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        642
+      ],
+      "S": {
+        "1": "Stones of Binding",
+        "4": 30,
+        "5": 38,
+        "17": 45,
+        "22": 652,
+        "23": 8,
+        "p": 4742
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Камені Поневолення",
+        "detail": "Чотири камені Поневолення розкидані по височині Араті. Ці камені тримають мене ув'язненою під землею.\n\nЩоб відкрити їх, треба спочатку відкрити найсильніший із них: камінь Внутрішнього Поневолення. А для цього треба зібрати ключі з інших трьох.\n\nЦі камені охороняються вартовими, але якщо в тебе вистачить винахідливості... чи удачі — ти зможеш перемогти їх.",
+        "objective": "Зберіть палаючий, бурунистий та буревійний ключі з каменів Західного, Східного та Зовнішнього Поневолення.\n\nПринесіть їх до каменю Внутрішнього Поневолення.",
+        "progress": "Перед вами камінь Внутрішнього Поневолення. Це найсильніший з каменів Поневолення і за його допомогою можна відкрити інші камені.",
+        "complete": "<Голос Мізраель лунає з каменю.>\n\nТобі вдалося! Ти {стать:відкрив:відкрила} камені Поневолення! Я відчуваю як мої кайдани слабнуть, а моя свобода стає все ближчою.\n\nТи {стать:благородний:благородна} {клас}, {ім'я}. {стать:Мій рятівник!:Моя рятівниця!}",
+        "en": "Stones of Binding",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Stones of Binding"
+    ],
+    "sourceHTMLSHA256": "d398517a3938afb03c92c5912ce82b579639ec5cee81c94570772f41f30bea09",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      642
+    ],
+    "nextQuestInChain": 652,
+    "linkedHTMLLabels": [
+      "Burning Key",
+      "Cresting Key",
+      "Thundering Key",
+      "Stone of Inner Binding",
+      "Burning Key",
+      "Cresting Key",
+      "Thundering Key",
+      "Stone of Inner Binding",
+      "Stone of Inner Binding"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Four Stones of Binding are scattered throughout Arathi.  These stones keep me pinned beneath the earth.\n\nTo unlock them you must unlock the strongest:"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "652": {
+    "id": 652,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 652,
+      "level": 42,
+      "name": "Breaking the Keystone",
+      "reqlevel": 30,
+      "side": 3,
+      "type": 1,
+      "xp": 3450,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Breaking the Keystone",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        null,
+        [
+          2702
+        ]
+      ],
+      "3": [
+        null,
+        [
+          2688
+        ]
+      ],
+      "8": [
+        "Find and kill Fozruk. Bring the Rod of Order to the Keystone in the Arathi Highlands."
+      ],
+      "10": {
+        "3": [
+          [
+            4469,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        651
+      ],
+      "S": {
+        "1": "Breaking the Keystone",
+        "4": 30,
+        "5": 42,
+        "17": 45,
+        "22": 653,
+        "23": 8,
+        "p": 4742
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Розбити ключ-камінь",
+        "detail": "Відкриття каменів Поневолення ослабило мої кайдани, але дещо ще утримує мене. Це ключ-камінь, який ти бачиш серед інших каменів кола. І ключем від нього володіє Фозрук, один із моїх тюремників.\n\nТи маєш добути ключ, який кам'яні вартові називають скіпетром порядку, у Фозрука і використати його, щоб відкрити ключ-камінь.\n\n{ім'я}, ти так багато для мене {стать:зробив:зробила}. Ще трохи... і моя вдячність стрясе цю землю!",
+        "objective": "Знайдіть і вбийте Фозрука. Принесіть скіпетр порядку до ключа-каменя на височину Араті.",
+        "progress": "Ключ-камінь заряджений потужною силою геомантії...",
+        "complete": "Ви поміщаєте скіпетр в ключ-камінь і відчуваєте, як земля під вами починає тремтіти...",
+        "en": "Breaking the Keystone",
+        "faction": "Both"
+      }
+    ],
+    "englishAliases": [
+      "Breaking the Keystone"
+    ],
+    "sourceHTMLSHA256": "8d309cac0b7e54fca9a69961d834717f1fcb0df58acad3e14437741875aaea83",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      651
+    ],
+    "nextQuestInChain": 653,
+    "linkedHTMLLabels": [
+      "Refuge Pointe Defender",
+      "Rod of Order",
+      "Keystone",
+      "Arathi Highlands",
+      "Rod of Order",
+      "Keystone",
+      "Rod of Order",
+      "Keystone",
+      "Keystone",
+      "keystone"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "Opening the Stones of Binding loosened much of my confinement, but a lock still holds me chained.  It is the Keystone you see among this circle of sto"
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "653": {
+    "id": 653,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 653,
+      "level": 40,
+      "name": "Myzrael's Allies",
+      "reqlevel": 30,
+      "side": 1,
+      "xp": 2350,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Myzrael's Allies",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        null,
+        [
+          2688
+        ]
+      ],
+      "3": [
+        [
+          2786
+        ]
+      ],
+      "8": [
+        "Speak with Gerrig Bonegrip in the Forlorn Cavern of Ironforge."
+      ],
+      "13": [
+        652
+      ],
+      "S": {
+        "1": "Myzrael's Allies",
+        "4": 30,
+        "5": 40,
+        "6": 4294967373,
+        "17": 45,
+        "22": 687,
+        "23": 8,
+        "p": 4230
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Союзники Мізраель",
+        "detail": "<Мізраель говорить.>\n\nВільна! Я ВІЛЬНА! Тепер я можу вільно набиратися сил, сховавшись від моїх поневолювачів. Бо якби я постала перед ними зараз, вони б перемогли мене і знову ув'язнили.\n\nАле прийде час, я зустрінусь з ними й вони пошкодують, що забрали в мене свободу!\n\nТи {стать:благородний союзник:благородна союзниця}, {ім'я}. Мені скоро знову знадобиться твоя допомога. Коли я буду готова, ти викличеш мене на поверхню.\n\nПоговори з Ґерріґом Кісткохватом. Ти знайдеш його в Залізогарті, в Закинутій Печері. Він знає, як мене викликати.",
+        "objective": "Поговоріть з Ґерріґом Кісткохватом в Закинутій Печері, що в Залізогарті.",
+        "progress": null,
+        "complete": "Пані сповістила мене про твій прихід, {клас:к}. Вітаю у моїй оселі — як і ти, я готовий служити вищій меті.",
+        "en": "Myzrael's Allies",
+        "faction": "Alliance"
+      }
+    ],
+    "englishAliases": [
+      "Myzrael's Allies"
+    ],
+    "sourceHTMLSHA256": "9f828f12f7bec19faac579912da0b93636aa01d2ed5a043edb3a6cd223bdf9b6",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      652
+    ],
+    "nextQuestInChain": 687,
+    "linkedHTMLLabels": [
+      "Gerrig Bonegrip",
+      "Gerrig Bonegrip"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "<Myzrael speaks.>\n\nFree!  I AM FREE!  I am free to gather strength, hidden from my captors.  For if they faced me now they would surely overpower and "
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [
+      "progress"
+    ],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  },
+  "688": {
+    "id": 688,
+    "ownPrimary": {
+      "category": 45,
+      "category2": 0,
+      "id": 688,
+      "level": 40,
+      "name": "Myzrael's Allies",
+      "reqlevel": 30,
+      "side": 2,
+      "xp": 315,
+      "envChange": {
+        "status": "updated",
+        "labels": [
+          "rewards_changed"
+        ],
+        "lines": [
+          "Experience 315 instead of 2350"
+        ],
+        "notShown": [
+          "Experience 315 instead of 2350"
+        ]
+      }
+    },
+    "ownGathererRecords": [
+      {
+        "name_enus": "Myzrael's Allies",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      }
+    ],
+    "installedRecord": {
+      "2": [
+        null,
+        [
+          2688
+        ]
+      ],
+      "3": [
+        [
+          2787
+        ]
+      ],
+      "8": [
+        "Speak with Zaruk in Hammerfall."
+      ],
+      "13": [
+        652
+      ],
+      "S": {
+        "1": "Myzrael's Allies",
+        "4": 30,
+        "5": 40,
+        "6": 8589934770,
+        "17": 45,
+        "22": 687,
+        "23": 8,
+        "p": 4230
+      }
+    },
+    "allUAVariants": [
+      {
+        "title": "Союзники Мізраель",
+        "detail": "<Мізраель говорить.>\n\nВільна! Я ВІЛЬНА! Тепер я можу вільно набиратися сил, сховавшись від моїх поневолювачів. Бо якби я постала перед ними зараз, вони б перемогли мене і знову ув'язнили.\n\nАле прийде час, я зустрінусь з ними й вони пошкодують, що забрали в мене свободу!\n\nТи {стать:благородний союзник:благородна союзниця}, {ім'я}. Мені скоро знову знадобиться твоя допомога. Коли я буду готова, ти викличеш мене на поверхню.\n\nПоговори з Заруком в Молотобої. Він знає, як мене викликати.",
+        "objective": "Поговоріть з Заруком в Молотобої.",
+        "progress": null,
+        "complete": "Вітаю, {клас:к}. Пані сповістила мене про твій прихід, і якщо ми хочемо повернути її на поверхню, нам потрібно багато чого обговорити...",
+        "en": "Myzrael's Allies",
+        "faction": "Horde"
+      }
+    ],
+    "englishAliases": [
+      "Myzrael's Allies"
+    ],
+    "sourceHTMLSHA256": "69d988309230fbaa13764eaca3e0b79f233a9b30742197c4fa30b9222061f959",
+    "eligibility": "Primary own-ID present with current states and no unavailable/unused environment status; live acceptance untested.",
+    "preQuestGroup": null,
+    "preQuestSingle": [
+      652
+    ],
+    "nextQuestInChain": 687,
+    "linkedHTMLLabels": [
+      "Zaruk",
+      "Zaruk"
+    ],
+    "stateBoundaries": {
+      "detail": [
+        "<Myzrael speaks.>\n\nFree!  I AM FREE!  I am free to gather strength, hidden from my captors.  For if they faced me now they would surely overpower and "
+      ],
+      "progress": [],
+      "complete": []
+    },
+    "unavailableFields": [
+      "progress"
+    ],
+    "secondary": "60.tools HTTP403; no fallback adopted."
+  }
+}

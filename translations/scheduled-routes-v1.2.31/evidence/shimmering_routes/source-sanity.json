@@ -1,0 +1,2240 @@
+{
+  "1100": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1100,
+      "level": 34,
+      "name": "Lonebrow's Journal",
+      "reqlevel": 29,
+      "side": 1,
+      "type": 1,
+      "xp": 1350,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Lonebrow's Journal",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": {
+        "3": [
+          5791
+        ]
+      },
+      "3": [
+        [
+          4048
+        ]
+      ],
+      "8": [
+        "Read Henrig Lonebrow's Journal."
+      ],
+      "S": {
+        "1": "Lonebrow's Journal",
+        "4": 29,
+        "5": 34,
+        "6": 4294967373,
+        "11": 5790,
+        "17": 400,
+        "22": 1101,
+        "p": 134
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Журнал Однобрового",
+        "detail": "Ви повільно розгортаєте пошарпаний щоденник Генріґа Однобрового...",
+        "objective": "Прочитайте щоденник Генріґа Однобрового.",
+        "progress": "Судячи з твого стурбованого погляду, сталося щось погане...",
+        "complete": "Кажеш, ти {стать:знайшов:знайшла} цей щоденник у мертвого дворфа? Дай-но мені трохи часу, я прогляну сторінки...",
+        "en": "Lonebrow's Journal",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Lonebrow's Journal"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Lonebrow's Journal (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5790,
+            "label": "Lonebrow's Journal"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "7859b0aca7f51f018b78159537247ea2ade1894400cfaa1c29feac845cb398cf"
+  },
+  "1101": {
+    "ownQuest": {
+      "category": 491,
+      "category2": 2,
+      "id": 1101,
+      "itemchoices": [
+        [
+          4197,
+          1
+        ],
+        [
+          6742,
+          1
+        ],
+        [
+          6725,
+          1
+        ]
+      ],
+      "itemrewards": [
+        [
+          274084,
+          1
+        ]
+      ],
+      "level": 34,
+      "name": "The Crone of the Kraul",
+      "reqlevel": 29,
+      "side": 1,
+      "type": 81,
+      "xp": 3350,
+      "envChange": {
+        "status": "updated",
+        "labels": [
+          "rewards_changed"
+        ],
+        "lines": [
+          "Rewards: adds Quilboar Blaster",
+          "Rewards: no longer \"Mage-Eye\" Blunderbuss"
+        ],
+        "notShown": [
+          "Rewards: adds Quilboar Blaster",
+          "Rewards: no longer \"Mage-Eye\" Blunderbuss"
+        ]
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "The Crone of the Kraul",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4048
+        ]
+      ],
+      "3": [
+        [
+          4048
+        ]
+      ],
+      "8": [
+        "Bring Razorflank's Medallion to Falfindel Waywarder in Thalanaar."
+      ],
+      "10": {
+        "3": [
+          [
+            5792,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        1100
+      ],
+      "S": {
+        "1": "The Crone of the Kraul",
+        "4": 29,
+        "5": 34,
+        "6": 4294967373,
+        "17": 1717,
+        "23": 8,
+        "p": 4742
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Відьма краалю",
+        "detail": "Бідний Гералат! І цей дворф... Однобровий. Яка хоробра душа...\n\nЇх зусилля не будуть марними. Ця відьма... Чарлґа Бритвобока... ми маємо її зупинити.\n\nЩо ж, штурм краалю буде непростим, та у нас немає часу чекати на підмогу з Дарнас. {ім'я}, тобі доведеться знайти компаньйонів і вбити відьму.\n\nПринеси мені медальйон Бритвобокої як доказ.",
+        "objective": "Принесіть медальйон Бритвобокої Фалфінделу Шляхостражу в Таланаар.",
+        "progress": "Поки Чарлґа Бритвобока збирає сили в краалі Бритвоболотих, ці землі в небезпеці.",
+        "complete": "Нарешті ця відьма згинула. Це чудова новина, {ім'я}.\n\nВ ці важки часи дуже приємно зустріти таку хоробру душу, як ти.\n\nТепер, коли слуги Бритвобокої не несуть загрозу, ми можемо продовжити наші досліди в цих землях. Можливо тепер ми дізнаємось, що спричинило порчу на місці поховання Аґамаґґана.\n\nОднак, я боюсь, що причина у зраді...",
+        "en": "The Crone of the Kraul",
+        "faction": "Alliance"
+      }
+    ],
+    "UAEnglishAliases": [
+      "The Crone of the Kraul"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Razorflank's Medallion (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5792,
+            "label": "Razorflank's Medallion"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "labels": "Berylline Pads\nStonefist Girdle\nMarbled Buckler",
+        "links": [
+          {
+            "type": "item",
+            "id": 4197,
+            "label": "Berylline Pads"
+          },
+          {
+            "type": "item",
+            "id": 6742,
+            "label": "Stonefist Girdle"
+          },
+          {
+            "type": "item",
+            "id": 6725,
+            "label": "Marbled Buckler"
+          }
+        ],
+        "quantities": []
+      },
+      {
+        "labels": "Quilboar Blaster",
+        "links": [
+          {
+            "type": "item",
+            "id": 274084,
+            "label": "Quilboar Blaster"
+          }
+        ],
+        "quantities": []
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "item",
+            "id": 5792,
+            "label": "Razorflank's Medallion"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "c8f2efb3d4ccfae101df1a38c3409e6ca2e7155a3351720b70882a5132bdb968"
+  },
+  "1107": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1107,
+      "level": 35,
+      "money": 7500,
+      "name": "Encrusted Tail Fins",
+      "reqlevel": 28,
+      "side": 3,
+      "type": 1,
+      "xp": 3450,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Encrusted Tail Fins",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4453
+        ]
+      ],
+      "3": [
+        [
+          4453
+        ]
+      ],
+      "8": [
+        "Bring 10 Encrusted Tail Fins to Wizzle Brassbolts in the Shimmering Flats."
+      ],
+      "10": {
+        "3": [
+          [
+            5796,
+            null,
+            0
+          ]
+        ]
+      },
+      "12": [
+        1104,
+        1105
+      ],
+      "S": {
+        "1": "Encrusted Tail Fins",
+        "4": 28,
+        "5": 35,
+        "17": 400,
+        "23": 8,
+        "p": 2694
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Засіб проти тертя",
+        "detail": "Наш болід — найшвидша штукенція, яку можна знайти на рівнинах. Настільки швидка що... Я боюся, що тертя просто розірве її на частини!\n\nЩоб запобігти цьому, мені потрібно зробити матеріал, яким можна буде покрити рухливі частини машини. Цей матеріал повинен бути міцним, але не крихким, і також має бути стійким до соляної корозії, інакше він довго не протягне на Мерехтливій рівнині.\n\nТи коли-небудь {стать:чув:чула} про Підступний риф, {ім'я}? Він знаходиться біля узбережжя Тернистої долини. Там живуть Солонолускі мурлоки живуть, і їхні хвостові плавники чудово підійдуть для мого матеріалу.",
+        "objective": "Принесіть 10 вкритих сіллю хвостових плавників Віззлу Латуноболту на Мерехтливі рівнини.",
+        "progress": "Ти {стать:приніс:принесла} хвостові плавники? Якщо я не зможу захистити болід від його ж власної швидкості, вона не довго протягне.",
+        "complete": "Дякую, {ім'я}! Після того, як я подрібню плавники та об'єднаю їх з іншими інгредієнтами, матеріал буде готовий. І після цього болід буде вбережений від власної швидкості.\n\nПринаймні, поки не вріжеться у щось...",
+        "en": "Encrusted Tail Fins",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Encrusted Tail Fins"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Encrusted Tail Fin (10)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5796,
+            "label": "Encrusted Tail Fin"
+          }
+        ],
+        "quantities": [
+          "10",
+          "10"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "4fbd3dc7856765827ca378526e531564f56a5eb98edf45d1c8bcac239e1896d3"
+  },
+  "1148": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1148,
+      "level": 35,
+      "name": "Parts of the Swarm",
+      "reprewards": [
+        [
+          530,
+          100
+        ]
+      ],
+      "reqlevel": 28,
+      "side": 2,
+      "xp": 2750,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Parts of the Swarm",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": {
+        "3": [
+          5877
+        ]
+      },
+      "3": [
+        [
+          3428
+        ]
+      ],
+      "8": [
+        "Bring 1 Silithid Heart, 5 Silithid Talons, and 3 Intact Silithid Carapaces, to Korran at the Crossroads."
+      ],
+      "10": {
+        "3": [
+          [
+            5855,
+            null,
+            0
+          ],
+          [
+            5854,
+            null,
+            0
+          ],
+          [
+            5853,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          530,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Parts of the Swarm",
+        "4": 28,
+        "5": 35,
+        "6": 8589934770,
+        "11": 5877,
+        "17": 400,
+        "22": 1184,
+        "34": 1147,
+        "p": 33555078
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Частини рою",
+        "detail": "Ви уважно оглядаєте панцир. Покрутивши його в руках, ви розумієте, що хітинове покриття щільно переплетене, що робить панцир неймовірно міцним. Ви досі не бачили нічого подібного. Ви оглядаєте рештки далі, і розумієте, наскільки ці створіння сильні та розвинені.\n\nДивлячись знову на панцир, ви думаєте, що Коррану було б цікаво вивчити цих істот детальніше. Це допомогло б йому дізнатися, що це за створіння, та звідки вони беруться.",
+        "objective": "Принесіть 1 серце, 5 кігтів та 3 цілі панцири силітидів Коррану на Перехрестя.",
+        "progress": "Ох, пройшло чимало часу з тої пори, як ти {стать:приходив:приходила} до мене, {ім'я}. Чим я можу тобі допомогти? Ти виглядаєш так, ніби ти нещодавно {стать:брав:брала} участь у битві. Добре... це добре для Орди та для тебе. Чим більше битв ти побачиш, тим корисніше і сильніше ти будеш.",
+        "complete": "О, то ти нещодавно {стать:бачився:бачилася} з Моктаром? Він завжди дбав про мене. Прикро чути про те, що він витрачає свій час на те, щоб наглядати за своєю групою, замість того, щоб самому брати участь в бою. Та я впевнений, що він отримує задоволення від вбивства членів Ліги дослідників.\n\nТи {стать:вчинив:вчинила} правильно, принісши мені ці зразки, {ім'я}. Разом з цими яйцями, які ми знайшли на Полі велетнів, це дасть мені чудовий початок в дослідженні того, що це за комахи, і чого вони взагалі хочуть.",
+        "en": "Parts of the Swarm",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Parts of the Swarm"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Silithid Heart (1)\nSilithid Talon (5)\nIntact Silithid Carapace (3)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5855,
+            "label": "Silithid Heart"
+          },
+          {
+            "type": "item",
+            "id": 5854,
+            "label": "Silithid Talon"
+          },
+          {
+            "type": "item",
+            "id": 5853,
+            "label": "Intact Silithid Carapace"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1",
+          "5",
+          "5",
+          "3",
+          "3"
+        ]
+      },
+      {
+        "labels": "Cracked Silithid Carapace (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5877,
+            "label": "Cracked Silithid Carapace"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 3428,
+            "label": "Korran"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "7899d54322c2c46ede089a342503c72afc693171c3ee6977b9a9e91aa15ffa81"
+  },
+  "1184": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1184,
+      "itemchoices": [
+        [
+          6737,
+          1
+        ],
+        [
+          6738,
+          1
+        ]
+      ],
+      "level": 35,
+      "money": 1800,
+      "name": "Parts of the Swarm",
+      "reprewards": [
+        [
+          76,
+          50
+        ]
+      ],
+      "reqlevel": 28,
+      "side": 2,
+      "xp": 1350,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Parts of the Swarm",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          3428
+        ]
+      ],
+      "3": [
+        [
+          4485
+        ]
+      ],
+      "8": [
+        "Return to Belgrom Rockmaul in Orgrimmar."
+      ],
+      "13": [
+        1148
+      ],
+      "26": [
+        [
+          76,
+          50
+        ]
+      ],
+      "S": {
+        "1": "Parts of the Swarm",
+        "4": 28,
+        "5": 35,
+        "6": 8589934770,
+        "17": 400,
+        "23": 8,
+        "p": 33558662
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Частини рою",
+        "detail": "Повертайся до Белґрома в Оргріммар та скажи йому, що Моктар зробить усе, що від нього вимагається в Тисячі Шипів. Також скажи йому, що я роблю прогрес у дослідженнях, і сподіваюся скоро дізнатися ще більше. Він буде радий це почути.",
+        "objective": "Поверніться до Белґрома Скелебоя в Орґріммар.",
+        "progress": null,
+        "complete": "Я вдячний тобі за твої зусилля, {клас:к}. Воєвождь із задоволенням послухає, {стать:яким наполегливим:якою наполегливою} ти {стать:був:була}, виконуючи свої обов'язки.\n\nО, і звичайно, я зазначу йому твоє ім'я. Він часто зі мною розмовляє та дуже цінує мою думку.\n\nА тепер іди, у мене ще багато справ. Якщо будеш говорити з Корраном, і у нього будуть новини про цих створінь — повертайся до мене. Я думаю, що до цих створінь не варто ставитися легковажно.",
+        "en": "Parts of the Swarm",
+        "faction": "Horde"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Parts of the Swarm"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Dryleaf Pants\nBleeding Crescent",
+        "links": [
+          {
+            "type": "item",
+            "id": 6737,
+            "label": "Dryleaf Pants"
+          },
+          {
+            "type": "item",
+            "id": 6738,
+            "label": "Bleeding Crescent"
+          }
+        ],
+        "quantities": []
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "ba9727a2eabe8db034460e6bf0b4d6f114336332d06f947eb5d93b9733088ae2"
+  },
+  "5361": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 5361,
+      "level": 35,
+      "money": 2500,
+      "name": "Family Tree",
+      "reprewards": [
+        [
+          81,
+          75
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 2,
+      "xp": 2050,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Family Tree",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          10537
+        ]
+      ],
+      "3": [
+        [
+          11259
+        ]
+      ],
+      "8": [
+        "Deliver Cliffwatcher Longhorn Report to Nataka Longhorn at Ghost Walker Post in Desolace."
+      ],
+      "26": [
+        [
+          81,
+          75
+        ]
+      ],
+      "S": {
+        "1": "Family Tree",
+        "4": 32,
+        "5": 35,
+        "6": 8589934770,
+        "11": 13507,
+        "17": 400,
+        "p": 33554566
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Родинне дерево",
+        "detail": "Мій брат Натака знаходиться на заставі Блукаючих Привидів в Спустошищі. Я хотів би попросити тебе... чи не {стать:міг би:могла б} ти передати йому цей звіт? Минув рік з того часу, як я востаннє писав, і ось зараз кентаври знову щось затівають. Мій брат має дізнатися про це.\n\nПрямуй в Каміннопазуристі гори, на захід від Перехрестя, а потім прямуй на захід, в Обвуглену долину. Спустошище знаходиться на південь від долини. Йди дорогою на південь і побачиш заставу Блукаючих Привидів.",
+        "objective": "Доставте звіт спостерігача скель Довгорогого до Натаки Довгорогого на заставу Блукаючих Привидів, що в Спустошищі.",
+        "progress": "Які в тебе новини, {клас:к}? Повідомлення від мого брата, кажеш? Ну тоді давай сюди цей звіт!",
+        "complete": "Я не знаю, що тебе пов'язує з моїм братом, але схоже, що він довіряє тобі, {клас:к}.\n\nЯ, Натака Довгорогий, вітаю тебе на заставі Блукаючих Привидів. {Клас:н} нам тут точно не завадить! Поговори з іншими, можливо ти комусь знадобишся.",
+        "en": "Family Tree",
+        "faction": "Horde"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Family Tree"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Cliffwatcher Longhorn Report (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 13507,
+            "label": "Cliffwatcher Longhorn Report"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "4a8010111c9979c54b0a0c5b6cf28e161e390c7084968969e71ce570b7e1d050"
+  },
+  "1111": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1111,
+      "level": 36,
+      "name": "Wharfmaster Dizzywig",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 1400,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Wharfmaster Dizzywig",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4452
+        ]
+      ],
+      "3": [
+        [
+          3453
+        ]
+      ],
+      "8": [
+        "Bring Kravel's Parts Order to Wharfmaster Dizzywig in Ratchet."
+      ],
+      "S": {
+        "1": "Wharfmaster Dizzywig",
+        "4": 30,
+        "5": 36,
+        "11": 5799,
+        "17": 400,
+        "22": 1112,
+        "p": 134
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Завідувач причалу Запаморок",
+        "detail": "Моя робота полягає в тому, щоб виконувати замовлення покупців. І гноми замовили у мене комплект запчастин, який прибув до Брашпиля ще тиждень тому. Але у мене не було нагоди забрати їх.\n\n{стать:Готовий:Готова} до невеликої прогулянки? Вирушай до Брашпиля та віддай це замовлення запчастин завідувачу причалу Запамороку — він має бути на причалі.\n\nЗроби це для мене, і я знайду для тебе більше роботи.\n\nРобота, між іншим, {стать:друже:подруго}, потенційно дуже прибуткова...",
+        "objective": "Принесіть замовлення запчастин Крейвела завідувачу причалу Запамороку в Брашпиль.",
+        "progress": "Наступний! Відправлення чи отримання?",
+        "complete": "О, так! Запчастини для Крейвела. Радий, що ти тут. Ці штуки пролежали тут не один день, і я вже переживав, що вони поржавіють!",
+        "en": "Wharfmaster Dizzywig",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Wharfmaster Dizzywig"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Kravel's Parts Order (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5799,
+            "label": "Kravel's Parts Order"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 3453,
+            "label": "Wharfmaster Dizzywig"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "23fd3c03e9375c8bd9a63f32425c3f1c9015fe92c0bf7ce7b28289b404f16e42"
+  },
+  "1112": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1112,
+      "level": 36,
+      "money": 2000,
+      "name": "Parts for Kravel",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 1400,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Parts for Kravel",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          3453
+        ]
+      ],
+      "3": [
+        [
+          4452
+        ]
+      ],
+      "8": [
+        "Bring Kravel's Parts to Kravel Koalbeard in the Shimmering Flats."
+      ],
+      "13": [
+        1111
+      ],
+      "S": {
+        "1": "Parts for Kravel",
+        "4": 30,
+        "5": 36,
+        "11": 5800,
+        "17": 400,
+        "22": 1114,
+        "p": 4230
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Запчастини для Крейвела",
+        "detail": "Ось пакунок для Крейвела, {ім'я}. Коли віднесеш, скажи йому... захоче ще особливих замовлень — най розрахується з боргами спершу!",
+        "objective": "Віднесіть Крейвелу Вуглебороду його запчастини на Мерехтливі рівнини.",
+        "progress": "Ти вже {стать:забрав:забрала} запчастини з Брашпиля?",
+        "complete": "О, запчастини, ти {стать:приніс:принесла} їх! Треба віддати їх гномам, але спершу....\n\nДавай обережненько заберемо одну маленьку штучку...",
+        "en": "Parts for Kravel",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Parts for Kravel"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Kravel's Parts (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5800,
+            "label": "Kravel's Parts"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "cd69df647f8c5a459447907211f7a46142a2095649a77d68879815bcdd4e336f"
+  },
+  "1114": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1114,
+      "level": 36,
+      "money": 1000,
+      "name": "Delivery to the Gnomes",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 700,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Delivery to the Gnomes",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4452
+        ]
+      ],
+      "3": [
+        [
+          4454
+        ]
+      ],
+      "8": [
+        "Bring the Delicate Car Parts to Fizzle Brassbolts in Shimmering Flats."
+      ],
+      "13": [
+        1112
+      ],
+      "S": {
+        "1": "Delivery to the Gnomes",
+        "4": 30,
+        "5": 36,
+        "11": 5802,
+        "17": 400,
+        "22": 1115,
+        "p": 4230
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Доставка гномам",
+        "detail": "Що ж, тепер, коли у мене є все, що мені потрібно, віддай ці запчастини Фіззлу Латуноболту. Він дуже довго чекав на них. Впевнений, що він навіть не помітить відсутність однієї маленької деталі.\n\nНе варто навіть говорити йому, що я її забрав. Ця деталька зовсім крихітна й абсолютно не потрібна.\n\nСлово честі.",
+        "objective": "Віднесіть крихкі запчастини для машини Фіззлу Латуноболту на Мерехтливі рівнини.",
+        "progress": "У тебе є дещо для мене? Чудово! Давай-но подивимось...",
+        "complete": "Це вони! Мої гідрохраповики та підсилювальні болти! Саме те, що треба! Дякую!",
+        "en": "Delivery to the Gnomes",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Delivery to the Gnomes"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Delicate Car Parts (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5802,
+            "label": "Delicate Car Parts"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 4454,
+            "label": "Fizzle Brassbolts"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "6ffda1627b93cf7c51306c8c631b60eb2061a869e175a50a0908bc170ce6190c"
+  },
+  "1115": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1115,
+      "level": 36,
+      "name": "The Rumormonger",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 1400,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "The Rumormonger",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4452
+        ]
+      ],
+      "3": [
+        [
+          773
+        ]
+      ],
+      "8": [
+        "Talk to Krazek in Booty Bay."
+      ],
+      "13": [
+        1114
+      ],
+      "S": {
+        "1": "The Rumormonger",
+        "4": 30,
+        "5": 36,
+        "17": 400,
+        "22": 1116,
+        "23": 8,
+        "p": 4230
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Пліткар",
+        "detail": "Що ж, з гномами ми розібрались, саме час для послуги гоблінам!\n\nКажуть, що гоблінський пілот Назз Пароварченко не завжди виступав під цим іменем. І мені цікаво, чому він змінив його. Дуже цікаво... чи таємниця це? І наскільки ця таємниця цінна для нього?\n\nЯкщо хтось і знає правду, то це хіба що Кронжек з Грабіжної Бухти, на півдні Тернистої долини. Поговори з Кронжеком і запитай у нього про пілота.\n\nЯкщо отримаєш цінну інформацію — ми знайдемо, як отримати з неї вигоду.",
+        "objective": "Поговоріть з Кронжеком в Грабіжній Бухті.",
+        "progress": null,
+        "complete": "Хочеш дізнатись про Назза Пароварченка? Це ж наче пілот з Мерехтливих рівнин?\n\nТак, я можу роздобути інформацію про нього... але це буде аж ніяк не просто. І не швидко.\n\nІ не дешево.",
+        "en": "The Rumormonger",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "The Rumormonger"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 773,
+            "label": "Krazek"
+          },
+          {
+            "type": "npc",
+            "id": 773,
+            "label": "Krazek"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "fac9b80fe7102c4c306caa870511f4ef4e1e5b2cbce29ece5af5f7ce03a46e45"
+  },
+  "1116": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1116,
+      "level": 36,
+      "name": "Dream Dust in the Swamp",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 3500,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Dream Dust in the Swamp",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          773
+        ]
+      ],
+      "3": [
+        [
+          773
+        ]
+      ],
+      "8": [
+        "Bring 10 Specks of Dream Dust to Krazek in Booty Bay. Dream Dust is gathered from the dragon whelps of the Swamp of Sorrows."
+      ],
+      "10": {
+        "3": [
+          [
+            5803,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        1115
+      ],
+      "S": {
+        "1": "Dream Dust in the Swamp",
+        "4": 30,
+        "5": 36,
+        "17": 8,
+        "22": 1117,
+        "23": 8,
+        "p": 4742
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Пудра блаженства на болоті",
+        "detail": "Збір інформації на Назза — це непроста справа, {ім'я}. Зовсім непроста. Але якщо вже ти {стать:прийшов:прийшла} аж з Мерехтливих рівнин за нею... може ще трішки пройдешся?\n\nЕмм... чому б тобі не зібрати для мене дещо, поки я виходжу на своїх інформаторів?\n\nХмм... що ж би це могло бути? Як щодо пудри блаженства з дракончиків на болоті Скорбот? О так, я б хотів трішки цієї пудри в колекцію до свого нюхального тютюну.\n\nДістань її для мене, {ім'я}, і я поділюсь з тобою всією потрібною тобі інформацією.",
+        "objective": "Принесіть 10 дрібок пудри блаженства Кронжеку в Грабіжну Бухту. Пудру можна зібрати з дракончиків на болоті Скорбот.",
+        "progress": "Ти вже {стать:повернувся:повернулась}? {стать:Дістав:Дістала} мою пудру блаженства?",
+        "complete": "Ти тільки глянь на це! Це ж пудра блаженства!\n\nНу і як тобі болото, {ім'я}? Кажуть, що там нормальної їжі й вдень зі свічками не знайдеш.",
+        "en": "Dream Dust in the Swamp",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Dream Dust in the Swamp"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Speck of Dream Dust (10)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5803,
+            "label": "Speck of Dream Dust"
+          }
+        ],
+        "quantities": [
+          "10",
+          "10"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "16eba9c5c10f30e06b1e29b2181a4d8792597d4a54dbed605b077038956d3bb1"
+  },
+  "1117": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1117,
+      "level": 36,
+      "money": 7500,
+      "name": "Rumors for Kravel",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 3500,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Rumors for Kravel",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          773
+        ]
+      ],
+      "3": [
+        [
+          4452
+        ]
+      ],
+      "8": [
+        "Bring the Goblin Rumors to Kravel Koalbeard in the Shimmering Flats."
+      ],
+      "13": [
+        1116
+      ],
+      "S": {
+        "1": "Rumors for Kravel",
+        "4": 30,
+        "5": 36,
+        "11": 5804,
+        "17": 400,
+        "22": 1118,
+        "p": 4230
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Чутки для Крейвела",
+        "detail": "Мені довелось зробити декілька послуг, подарувати декому рідкісну пляшку ельфійського вина, і навіть робити складні висновки самостійно! І все ж я знайшов інформацію, яку ти {стать:шукав:шукала}.\n\nОсь, я написав листа з дуже цікавими рядками про нашого дружка, Назза Пароварченка. Роби з цим, що хочеш — для мене це надто небезпечна інформація.\n\nАле нікому не кажи де її {стать:дістав:дістала}!",
+        "objective": "Віднесіть гоблінські чутки Крейвелу Вуглебороду на Мерехтливі рівнини.",
+        "progress": "{стать:Знайшов:Знайшла} щось на Назза Пароварченка? Будь-що, що він хотів би залишити у таємниці?",
+        "complete": "Так-так-так! Це цікаво... дуже цікаво. Хех, мабуть, я мушу вклонитись перед гоблінським пілотом під час наступної зустрічі.\n\nЦе дуже цінна інформація, {ім'я}. Певен, що Назз добряче заплатить за те, щоб його таємниця залишалась... таємницею.",
+        "en": "Rumors for Kravel",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Rumors for Kravel"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Goblin Rumors (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5804,
+            "label": "Goblin Rumors"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "bf51205ecc578e7d212cd1af283ed9c814f6456e57606194ef21fcd392940723"
+  },
+  "1180": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1180,
+      "level": 37,
+      "name": "Goblin Sponsorship",
+      "reprewards": [
+        [
+          470,
+          25
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          87,
+          -125
+        ]
+      ],
+      "reqlevel": 29,
+      "side": 3,
+      "xp": 710,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Goblin Sponsorship",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          3391
+        ]
+      ],
+      "3": [
+        [
+          4631
+        ]
+      ],
+      "8": [
+        "Speak with Wharfmaster Lozgil in Booty Bay."
+      ],
+      "13": [
+        1178
+      ],
+      "26": [
+        [
+          470,
+          25
+        ],
+        [
+          21,
+          25
+        ],
+        [
+          87,
+          -125
+        ]
+      ],
+      "S": {
+        "1": "Goblin Sponsorship",
+        "4": 29,
+        "5": 37,
+        "17": 400,
+        "22": 1181,
+        "23": 8,
+        "p": 33558662
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Гоблінська підтримка",
+        "detail": "Повернемося до того, за чим ти {стать:прийшов:прийшла}. Я знаю, що обіцяв Поззіку новенький паливний регулятор, але я все ще його не отримав. Ревілґаз з Грабіжної Бухти сказав, що вислав його, але схоже, що він кудись зник.\n\nЯкщо це правда, то ми не зможемо нічого з цим поробити. Принаймні, ми можемо дізнатися, чи його відправили з Грабіжної Бухти.\n\nПоговори із завідувачем причалу Лозґілом, він може подивитися у свої записи.",
+        "objective": "Поговоріть із завідувачем причалу Лозґілом в Грабіжній Бухті.",
+        "progress": null,
+        "complete": "Доставка до Брашпиля? Дай-но мені перевірити записи...\n\nНі, єдиною доставкою до Брашпиля є чоботи від Мжичника. Більше нічого такого немає, тільки обладнання для будівництва та інструменти. Жодних запчастин для перегонів.",
+        "en": "Goblin Sponsorship",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Goblin Sponsorship"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 4631,
+            "label": "Wharfmaster Lozgil"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "af4a070002789856f48b160069182ab9c0223e6e1fb969d4957d4981cd262f2b"
+  },
+  "1181": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1181,
+      "level": 37,
+      "name": "Goblin Sponsorship",
+      "reqlevel": 29,
+      "side": 3,
+      "xp": 285,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Goblin Sponsorship",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4631
+        ]
+      ],
+      "3": [
+        [
+          2496
+        ]
+      ],
+      "8": [
+        "Speak with Baron Revilgaz in Booty Bay."
+      ],
+      "13": [
+        1180
+      ],
+      "S": {
+        "1": "Goblin Sponsorship",
+        "4": 29,
+        "5": 37,
+        "17": 400,
+        "22": 1182,
+        "23": 8,
+        "p": 4230
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Гоблінська підтримка",
+        "detail": "Боюся, я більше нічим не зможу тобі допомогти, {ім'я}. Якщо ти хочеш дізнатися подробиці, раджу тобі поговорити з самим бароном. Ніхто не знає справи Ревілґаза краще за самого Ревілґаза.\n\nТи знайдеш його на верхньому поверсі таверни, що на іншому боці гавані.",
+        "objective": "Поговоріть з бароном Ревілґазом в Грабіжній Бухті.",
+        "progress": null,
+        "complete": "О, так, я розумію, про що ти. Ні, я не зможу тобі допомогти. Мої хлопці мали добути креслення паливного регулятора, але вони повернулися з порожніми руками.",
+        "en": "Goblin Sponsorship",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Goblin Sponsorship"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "5b8a553ee34be0a285f11b38c68ecfc2ff1e16096bb22834df031232a6763282"
+  },
+  "1182": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1182,
+      "level": 37,
+      "money": 4000,
+      "name": "Goblin Sponsorship",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 29,
+      "side": 3,
+      "xp": 2850,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Goblin Sponsorship",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          2496
+        ]
+      ],
+      "3": [
+        [
+          2496
+        ]
+      ],
+      "8": [
+        "Bring the Fuel Regulator Blueprints to Baron Revilgaz in Booty Bay."
+      ],
+      "10": {
+        "3": [
+          [
+            5852,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        1181
+      ],
+      "21": [
+        5851
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Goblin Sponsorship",
+        "4": 29,
+        "5": 37,
+        "17": 400,
+        "22": 1183,
+        "23": 8,
+        "p": 34607750
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Гоблінська підтримка",
+        "detail": "Розумієш, подрібнювачі ТзНБ \"Авантюра\", поруч з озером Назферіті, що на півночі Тернистої долини, оснащені новими моделями паливного регулятора. Я подумав, що це могло б бути корисним для Поззіка. Та на жаль, Коззл, тамтешній бригадир, виявився дещо кмітливішим, ніж я думав.\n\nМожливо, тобі більше пощастить, і ти отримаєш креслення. Мені відомо, що він тримає їх у своєму будинку, але вони певно під замком.",
+        "objective": "Принесіть креслення паливного регулятора барону Ревілґазу в Грабіжну Бухту.",
+        "progress": "Як би сильно я не хотів це визнавати, але ця команда гномів досить хороша. Нашим хлопцям потрібно краще старатися.",
+        "complete": "А тепер, дай-но я зроблю копію цих креслень для особистого користування, а ці ти можеш віднести Поззіку. Не хотілося б, щоб він подумав, що один з його спонсорів кинув його.",
+        "en": "Goblin Sponsorship",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Goblin Sponsorship"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Fuel Regulator Blueprints (1)\nCozzle's Key (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5852,
+            "label": "Fuel Regulator Blueprints"
+          },
+          {
+            "type": "item",
+            "id": 5851,
+            "label": "Cozzle's Key"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": []
+      }
+    ],
+    "sourceHTMLSHA256": "8deaf49a5d0477187680fbcad1b0613b9c965d86589ad3534b9f924b62292ec0"
+  },
+  "1183": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1183,
+      "level": 37,
+      "name": "Goblin Sponsorship",
+      "reqlevel": 29,
+      "side": 3,
+      "xp": 710,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Goblin Sponsorship",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          2496
+        ]
+      ],
+      "3": [
+        [
+          4630
+        ]
+      ],
+      "8": [
+        "Deliver the Fuel Regulator Blueprints to Pozzik on the Shimmering Flats."
+      ],
+      "13": [
+        1182
+      ],
+      "S": {
+        "1": "Goblin Sponsorship",
+        "4": 29,
+        "5": 37,
+        "11": 5852,
+        "17": 400,
+        "22": 1186,
+        "p": 4230
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Гоблінська підтримка",
+        "detail": "Ось, тепер ти {стать:готовий:готова}, можеш йти. Передавай Поззіку мої найщиріші вітання і скажи йому, що якщо йому щось знадобиться, то хай не соромиться попросити у мене. Я буду чекати новин про те, як він поб'є свій рекорд на треку.",
+        "objective": "Принесіть креслення паливного регулятора Поззіку на Мерехтливі рівнини.",
+        "progress": "{Ім'я}! Тобі вдалося знайти паливний регулятор?",
+        "complete": "Я сподівався, що він прибуде в готовому вигляді, але це дає нам унікальну можливість покращити конструкцію. Дякую, {ім'я}. Скоро я зможу створити покращені креслення регулятора, зібрати його і встановити.",
+        "en": "Goblin Sponsorship",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Goblin Sponsorship"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Fuel Regulator Blueprints (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5852,
+            "label": "Fuel Regulator Blueprints"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 4630,
+            "label": "Pozzik"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "886470605bfe7187655812a44ca6b679383c82efcbfde98ad31a5a09b3aca544"
+  },
+  "1186": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1186,
+      "level": 37,
+      "name": "The Eighteenth Pilot",
+      "reqlevel": 29,
+      "side": 3,
+      "xp": 285,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "The Eighteenth Pilot",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4630
+        ]
+      ],
+      "3": [
+        [
+          4706
+        ]
+      ],
+      "8": [
+        "Speak with Razzeric on the Shimmering Flats."
+      ],
+      "13": [
+        1183
+      ],
+      "S": {
+        "1": "The Eighteenth Pilot",
+        "4": 29,
+        "5": 37,
+        "17": 400,
+        "22": 1187,
+        "23": 8,
+        "p": 4230
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Вісімнадцятий пілот",
+        "detail": "Я буду зайнятий, працюючи над цим новим паливним регулятором для наших болідів, але якщо ти хочеш допомогти нашій команді, то поговори з Раззеріком. Він наш пілот... хм, наш вісімнадцятий пілот, якщо точніше. І він любить додавати власні модифікації до наших болідів.\n\nВін трохи схиблений, тож не дивуйся, якщо що.",
+        "objective": "Поговоріть з Раззеріком на Мерехтливих рівнинах.",
+        "progress": null,
+        "complete": "Ти {стать:той:та} {раса:н}, що {стать:допомагав:допомагала} Поззіку, чи не так? Колись і я був таким як ти: зайчик на побігеньках, який допомагав механікам на піт-стопах.\n\nТепер подивись-но на мене! Я — найкращий пілот гоблінів!",
+        "en": "The Eighteenth Pilot",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "The Eighteenth Pilot"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 4706,
+            "label": "Razzeric"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "0ab20b365b4be2c0cbbcb8a4bc851cf86bae6eb26d4eff78291eef5feb8a620b"
+  },
+  "1187": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1187,
+      "level": 41,
+      "money": 5500,
+      "name": "Razzeric's Tweaking",
+      "reprewards": [
+        [
+          470,
+          100
+        ]
+      ],
+      "reqlevel": 29,
+      "side": 3,
+      "xp": 3300,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Razzeric's Tweaking",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4706
+        ]
+      ],
+      "3": [
+        [
+          4706
+        ]
+      ],
+      "8": [
+        "Retrieve the Seaforium Booster for Razzeric in the Shimmering Flats."
+      ],
+      "10": {
+        "3": [
+          [
+            5862,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        1186
+      ],
+      "26": [
+        [
+          470,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Razzeric's Tweaking",
+        "4": 29,
+        "5": 41,
+        "17": 400,
+        "22": 1188,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Налаштування Раззеріка",
+        "detail": "Поззік — чудовий механік, я це знаю, але він боїться додати потужності та вирватися вперед. Але це не про мене.\n\nПісля того, як Поззік закінчить працювати з болідом, я внесу кілька модифікацій, ну, ти знаєш, послаблю обмежувачі, приберу кілька частин з корпуса та додам більше палива!\n\nЯ замовив сифорієвий прискорювач від Шріва з Ґізморія, що в Пристроблясі, але дирижабль, на якому летів прискорювач, розбився в Бруднолипкій трясовині! Я маю врятувати прискорювач, {ім'я}!",
+        "objective": "Знайдіть сифорієвий прискорювач для Раззеріка на Мерехтливих рівнинах.",
+        "progress": "І як я маю з'явитися на треку без прискорювача? Це якась нісенітниця, я тобі кажу.",
+        "complete": "Тільки-но подивися на цю красу! 7 кілограмів чистої сифорієвої сили! Щойно я прикріплю цю штуку до свого боліда, я буду ганяти по треку так швидко, що обжену гномів двічі!",
+        "en": "Razzeric's Tweaking",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Razzeric's Tweaking"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Seaforium Booster (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5862,
+            "label": "Seaforium Booster"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "item",
+            "id": 5862,
+            "label": "seaforium booster"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "914c5fbe772117d393457843d52a89a8ad9a94375410c7fb9886c4808c783259"
+  },
+  "1188": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1188,
+      "level": 41,
+      "name": "Safety First",
+      "reprewards": [
+        [
+          369,
+          25
+        ]
+      ],
+      "reqlevel": 29,
+      "side": 3,
+      "xp": 820,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Safety First",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4706
+        ]
+      ],
+      "3": [
+        [
+          4708
+        ]
+      ],
+      "8": [
+        "Bring the Seaforium Booster to Shreev in Gadgetzan."
+      ],
+      "13": [
+        1187
+      ],
+      "26": [
+        [
+          369,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Safety First",
+        "4": 29,
+        "5": 41,
+        "11": 5862,
+        "17": 400,
+        "22": 1189,
+        "p": 33558662
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Безпека понад усе",
+        "detail": "Чекай, що це? Шрів залишив запобіжники увімкненими. Але ж це обмежить потужність, яку я можу вичавити з прискорювача. Я ж казав йому, щоб відключив! Так не годиться.\n\nТи маєш віднести це в Гізморій, що в Пристроблясі, та змусити Шріва прибрати це.",
+        "objective": "Принесіть сифорієвий прискорювач Шріву в Пристроблях.",
+        "progress": "Наскільки я розумію, ти знаєш, що в Гізморії є все для роботи з будь-якими механізмами. Чим я можу допомогти?",
+        "complete": "Тільки Раззерік зміг з першого погляду зрозуміти, що я поставив сюди запобіжник. Цей прискорювач майже повністю складається з вибухового сифорію. Я модифікував його так, що його потужність буде збільшуватися поступово, але Раззерік не заспокоїться, поки не підірветься до біса зі своїм драндулетом!",
+        "en": "Safety First",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Safety First"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Seaforium Booster (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5862,
+            "label": "Seaforium Booster"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 4708,
+            "label": "Shreev"
+          },
+          {
+            "type": "npc",
+            "id": 4708,
+            "label": "Shreev"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "ad3ff0f32a287b17821c0fd31dc5164a41b57521ac523f16139a527d6c100a76"
+  },
+  "1189": {
+    "ownQuest": {
+      "category": 400,
+      "category2": 1,
+      "id": 1189,
+      "itemchoices": [
+        [
+          6726,
+          1
+        ],
+        [
+          6727,
+          1
+        ]
+      ],
+      "level": 41,
+      "name": "Safety First",
+      "reprewards": [
+        [
+          470,
+          25
+        ]
+      ],
+      "reqlevel": 29,
+      "side": 3,
+      "xp": 820,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Safety First",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4708
+        ]
+      ],
+      "3": [
+        [
+          4706
+        ]
+      ],
+      "8": [
+        "Return the Modified Seaforium Booster to Razzeric on the Shimmering Flats."
+      ],
+      "13": [
+        1188
+      ],
+      "26": [
+        [
+          470,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Safety First",
+        "4": 29,
+        "5": 41,
+        "11": 5865,
+        "17": 400,
+        "p": 33558662
+      }
+    },
+    "metadataSchema": {
+      "12": "preQuestGroup",
+      "13": "preQuestSingle",
+      "S22": "nextQuestInChain"
+    },
+    "UAvariants": [
+      {
+        "title": "Безпека понад усе",
+        "detail": "Ось, я зробив те, що просив Раззерік. Просто скажи йому, щоб він діяв якомога обережніше, коли він вимкне запобіжник. Якщо він припуститься хоча б найменшої помилки, він не рухатиметься вперед, а перетвориться на купку попелу на треку.\n\nА нам би не хотілося шукати дев'ятнадцятого пілота.",
+        "objective": "Поверніть модифікований сифорієвий прискорювач Раззеріку на Мерехтливі рівнини.",
+        "progress": "Уявляєш, Поззік поклав в болід відро з піском! Як я зможу розвинути максимальну швидкість з відром піску під сидінням?",
+        "complete": "Ось так набагато краще! Хотів би я бачити пики цих гномів, коли я запущу цю крихітку.\n\nЯк прикро, що я буду зайнятий встановленням нового рекорду треку!",
+        "en": "Safety First",
+        "faction": "Both"
+      }
+    ],
+    "UAEnglishAliases": [
+      "Safety First"
+    ],
+    "eligibility": "Exact own-ID active primary with installed record; no unavailable banner; source support, not live pickup proof.",
+    "unavailableBannerMatches": [],
+    "objectiveProvidedRewardTables": [
+      {
+        "labels": "Modified Seaforium Booster (Provided) (1)",
+        "links": [
+          {
+            "type": "item",
+            "id": 5865,
+            "label": "Modified Seaforium Booster"
+          }
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      },
+      {
+        "labels": "Razzeric's Customized Seatbelt\nRazzeric's Racing Grips",
+        "links": [
+          {
+            "type": "item",
+            "id": 6726,
+            "label": "Razzeric's Customized Seatbelt"
+          },
+          {
+            "type": "item",
+            "id": 6727,
+            "label": "Razzeric's Racing Grips"
+          }
+        ],
+        "quantities": []
+      }
+    ],
+    "bodyLinkedIdentities": [
+      {
+        "field": "detail",
+        "links": [
+          {
+            "type": "npc",
+            "id": 4706,
+            "label": "Razzeric"
+          }
+        ]
+      }
+    ],
+    "sourceHTMLSHA256": "91f305ae891b4665004145758c0df547c89fe663a61120753801cb22f7e99619"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-05T07:05:08.547454+00:00",
+  "identityContracts": 20,
+  "semanticContracts": 17,
+  "negativeControls": [
+    {
+      "name": "wrong_fragment_count",
+      "id": 640,
+      "field": "objective",
+      "sourceEnglishSHA256": "348038a519a5d74f21e68556a524eba586356ca33417c0bc83f122a5eb77253a",
+      "positiveMyanmarSHA256": "36a4c50cfe423c9bb717d86a6b47beb445d6715767b81337837d62a3a4e9c92e",
+      "negativeMyanmarSHA256": "e24b115320757f236fdc6ffe7c11eab458347d51eee1a96369ef050a1df98615",
+      "meaning": "Eleven Sigil Fragments changed to twelve.",
+      "result": "REJECTED as expected",
+      "failure": "('Myanmar numeric target', '640', 'objective', {'term': 'Sigil Fragments', 'quantity': 11})"
+    },
+    {
+      "name": "same_digit_multiset_wrong_targets",
+      "id": 664,
+      "field": "objective",
+      "sourceEnglishSHA256": "9fe281b99d5561275b2433b3f2e3d3c96d86c85c3be1ebb2eaddcecdef8999bf",
+      "positiveMyanmarSHA256": "3478ada940fbc700fc63c515ad717db3809ea3d2c2e870dcaf7f06165ad5b8b7",
+      "negativeMyanmarSHA256": "b8587276160a4c968000babd02b2d875628b6ad31560888f98b7ec9d898684df",
+      "meaning": "10raiders/3sorceresses swapped while both names and digit counts remain present.",
+      "result": "REJECTED as expected",
+      "failure": "('Myanmar numeric target', '664', 'objective', {'term': 'Daggerspine Raiders', 'quantity': 10})"
+    },
+    {
+      "name": "written_eleven_changed",
+      "id": 640,
+      "field": "detail",
+      "sourceEnglishSHA256": "2cf26f6c90971f4deec4ed763d0346034ec557c5a80c0f1307ee892d0c8c6ce4",
+      "positiveMyanmarSHA256": "913a5922dc2814f31b340f09f5a6b766d235c4351d11bab55613f14346bedb96",
+      "negativeMyanmarSHA256": "110839642c78a63a8335996a7883c862174a2302fce4abd86ea16a2459dcf4b0",
+      "meaning": "Eleven written pieces changed to twelve without changing ASCII digits.",
+      "result": "REJECTED as expected",
+      "failure": "('Meaning', 'written', '640', 'detail')"
+    },
+    {
+      "name": "wrong_compass_relation",
+      "id": 638,
+      "field": "detail",
+      "sourceEnglishSHA256": "c45829b999da9f25173e3c02224bd38e04b09251c27feba392add12f86ebfa91",
+      "positiveMyanmarSHA256": "898664762e55dda77c9745f5a9729052b11153e4dbc77f528cd3c8d868d80dca",
+      "negativeMyanmarSHA256": "b5604e3e392ac6328228e88ca73b1a8348febc029f246bc6dbc3334f0b76a8e8",
+      "meaning": "Hammerfall northeast relation changed to southeast.",
+      "result": "REJECTED as expected",
+      "failure": "('Direction target', 638, 'detail')"
+    },
+    {
+      "name": "clever_or_lucky_changed_to_and",
+      "id": 651,
+      "field": "detail",
+      "sourceEnglishSHA256": "a9d93be8c07fbd1e2cad27398c4255a54b08939f85a578cf9addbb1b27d3554c",
+      "positiveMyanmarSHA256": "f9f6e21d8d604545144a623b41e34483c2965db6875062c40f979cc97c357eeb",
+      "negativeMyanmarSHA256": "9b3f7bcf4d3987f78a6376ef6d85e73ce41c64bd9310bbff5adce3b05c222adc",
+      "meaning": "Alternative clever OR lucky condition changed to combined condition.",
+      "result": "REJECTED as expected",
+      "failure": "('Meaning', 'actions', '651', 'detail')"
+    },
+    {
+      "name": "delivery_before_collection",
+      "id": 651,
+      "field": "objective",
+      "sourceEnglishSHA256": "10295f79bebdf5a1e7d5f654d250d9c8e27e3f32da2f855c3781807d26696d7a",
+      "positiveMyanmarSHA256": "701d2dab81a0a4caf2c13743350b9be10b356b9d2c65240f88edafffacdc20f1",
+      "negativeMyanmarSHA256": "e47b2500cae658176933a10618205bf9d8c2cd04ba673e8c89c75520bd4b481a",
+      "meaning": "Collection/delivery stage phrases swapped while names/counts otherwise survive.",
+      "result": "REJECTED as expected",
+      "failure": "('Order', 651, 'objective')"
+    },
+    {
+      "name": "lost_escort_return_leg",
+      "id": 665,
+      "field": "objective",
+      "sourceEnglishSHA256": "0cc3284957866c6dcfa4df6d73e97465b70a7a665133b715906d04d6228e9b6b",
+      "positiveMyanmarSHA256": "6d46850bad9dc94d2f2105d607f661abfcdb924b2766968758a3d2d8c614c938",
+      "negativeMyanmarSHA256": "1fb14cc8563f6817d61840b6989563af143060c27409cf5f8a1069d528a177cf",
+      "meaning": "Escort out-and-back changed to outbound-only.",
+      "result": "REJECTED as expected",
+      "failure": "('Meaning', 'actions', '665', 'objective')"
+    },
+    {
+      "name": "keep_goggles_instead_of_return",
+      "id": 666,
+      "field": "objective",
+      "sourceEnglishSHA256": "c61ac83b9205870da349dd22c2604a39af27e1d53d041bad2ac46d9dac5e11f7",
+      "positiveMyanmarSHA256": "511d19ce9a2ec1b73936984387d062a6dba43599600396b950b937bbf5c09823",
+      "negativeMyanmarSHA256": "cc3c94f7e68d3a3250e08ca8c948cdd0b5dbb4ebda901875fae3a92f2a55cc8c",
+      "meaning": "Return goggles obligation negated.",
+      "result": "REJECTED as expected",
+      "failure": "('Meaning', 'actions', '666', 'objective')"
+    },
+    {
+      "name": "inverse_disclosure_condition",
+      "id": 662,
+      "field": "progress",
+      "sourceEnglishSHA256": "3100341260d19f0d97fd82235dfcb1a1407649181d4c4c3602a600683d492968",
+      "positiveMyanmarSHA256": "53c7caa511ffbf58650d8436bafc86236adff01dbb8e6af9259b61f69f806d4f",
+      "negativeMyanmarSHA256": "77b46d528622c4ac132ef69bb65c751a8f2401674f1484a0ec2ca08bc1cbe28a",
+      "meaning": "Plank threat attached to information NOT falling into enemy hands.",
+      "result": "REJECTED as expected",
+      "failure": "('Meaning', 'actions', '662', 'progress')"
+    },
+    {
+      "name": "confidential_delivery_reversed",
+      "id": 670,
+      "field": "detail",
+      "sourceEnglishSHA256": "c911fbbbd78654e9f7cb4ab51ee1c187626ffcb7b8b3aeda9e28a3d241f84588",
+      "positiveMyanmarSHA256": "e0d014595a3c61eec8944b1f6b8692c3ff15432744ebc1494dcdb5b6d60fe3c7",
+      "negativeMyanmarSHA256": "b70d4f34d946e628a384be7eec1287b7d72012541ba7b4c17afbbfc4e2596bcb",
+      "meaning": "Confidential message delivery changed to public delivery.",
+      "result": "REJECTED as expected",
+      "failure": "('Meaning', 'actions', '670', 'detail')"
+    },
+    {
+      "name": "present_vulnerability_condition_removed",
+      "id": 653,
+      "field": "detail",
+      "sourceEnglishSHA256": "a8aadf0f818bfc11e0b9323edd56dd8dd8cd9f9dd423106bfd6c70843594502f",
+      "positiveMyanmarSHA256": "79512c37433db62ab434bea839d3795c6c7e864c10022493710d69bbc537cd16",
+      "negativeMyanmarSHA256": "8f66cb1d3c6a3c32bff072613ff5ae2671c4b3597a98d4109640c1bfc9083d7c",
+      "meaning": "Present hypothetical vulnerability changed to victory assertion.",
+      "result": "REJECTED as expected",
+      "failure": "('Meaning', 'actions', '653', 'detail')"
+    }
+  ],
+  "allNegativeControlsRejected": true,
+  "editedSHA256Before": "eaf46ef44a642d21237c46922dbf422cc07546f7b6d26704f1e0c70b030580ee",
+  "editedSHA256After": "eaf46ef44a642d21237c46922dbf422cc07546f7b6d26704f1e0c70b030580ee",
+  "unicodeStage": "Actual Unicode Myanmar before font encoding",
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}

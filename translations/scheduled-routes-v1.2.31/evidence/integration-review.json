@@ -1,0 +1,22 @@
+{
+  "status": "all independent findings resolved; checks repeated",
+  "independentlyReviewedQuestIDs": 50,
+  "corrections": [
+    {
+      "partition": "shimmering_routes",
+      "id": 1182,
+      "field": "detail",
+      "englishSHA256": "7670d07cb74c7e73f377f2e031c15135fffd8e6591812ac783a118bc40477574",
+      "priorMyanmarSHA256": "b3af2df168a7061efd78c466b023bb4613944877f48a68138c3a382a97a28e8e",
+      "correctedMyanmarSHA256": "f746a2b9574641a33165cde7c0cc90636378bd162c4d159cf9273040099594c1",
+      "reason": "The source body explicitly identifies Cozzle as the foreman, and the exact same pinned quest page maps NPC4723 as Foreman Cozzle for item5851 Cozzle's Key. The field keeps only Cozzle and translates the identifying rank, losing the recognizable English full NPC identity. Retain Foreman Cozzle with one combined pronunciation, preserving every other source meaning and every other Myanmar byte. The Foreman phonetic core ဖောမန် is maintained in Foreman Oslow/Stonebrow/Bonds; Cozzle ကော့ဇယ် is the author's source-specific assisted proposal."
+    }
+  ],
+  "pronunciationDecisions": {
+    "Foreman Cozzle": "ဖောမန် ကော့ဇယ်"
+  },
+  "sourceEvidenceCorrectionCount": 0,
+  "sourceEvidenceCorrectionReceipt": "evidence/source-evidence-dispositions.json",
+  "nativeMyanmarProofreading": "pending",
+  "liveClientVerification": "not tested"
+}

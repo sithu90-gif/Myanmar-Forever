@@ -1,0 +1,720 @@
+{
+  "result": "PASS",
+  "partition": "arathi_routes",
+  "questIDs": 20,
+  "fieldSlots": 100,
+  "sourcedFields": 96,
+  "enabledFields": 96,
+  "unavailableFields": [
+    {
+      "id": 638,
+      "field": "progress"
+    },
+    {
+      "id": 663,
+      "field": "progress"
+    },
+    {
+      "id": 653,
+      "field": "progress"
+    },
+    {
+      "id": 688,
+      "field": "progress"
+    }
+  ],
+  "formalHolds": 0,
+  "candidateHashesBefore": {
+    "edited.json": "eaf46ef44a642d21237c46922dbf422cc07546f7b6d26704f1e0c70b030580ee",
+    "pronunciations.json": "8f5767151dc2a255d66efdfe501daf0c52b5bdeb6aea17a37cdcc0d0152d8c1e",
+    "review-audit.json": "45003ea64da9d8dfe9a87a2a4d08a66043c537239dcffd971512e992ef6674ad",
+    "annotation-exceptions.json": "ef7e47490a9ce00b448c0743a6c6b95441a11bdfb4015cde53230f958f62ffb7",
+    "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+  },
+  "candidateHashesAfter": {
+    "edited.json": "eaf46ef44a642d21237c46922dbf422cc07546f7b6d26704f1e0c70b030580ee",
+    "pronunciations.json": "8f5767151dc2a255d66efdfe501daf0c52b5bdeb6aea17a37cdcc0d0152d8c1e",
+    "review-audit.json": "45003ea64da9d8dfe9a87a2a4d08a66043c537239dcffd971512e992ef6674ad",
+    "annotation-exceptions.json": "ef7e47490a9ce00b448c0743a6c6b95441a11bdfb4015cde53230f958f62ffb7",
+    "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+  },
+  "candidateBasenames": [
+    "edited.json",
+    "pronunciations.json",
+    "review-audit.json",
+    "annotation-exceptions.json",
+    "accepted-corrections.json"
+  ],
+  "comparisonToFrozenAuthor": {
+    "edited.json": "byte-identical",
+    "pronunciations.json": "byte-identical",
+    "review-audit.json": "byte-identical",
+    "annotation-exceptions.json": "byte-identical",
+    "accepted-corrections.json": "Root receipt has empty changes and originalAuthorImmutable true; agrees with independent review requiring zero corrections."
+  },
+  "checks": {
+    "actualCandidateLinguisticLint": "PASS",
+    "actualCandidateBuildReleaseValidateFields": "PASS20quests100slots",
+    "allCanonicalCurrentEnglishMyanmarAuditHashes": "PASS100slots",
+    "allPrimaryHTMLFieldsReparsed": "PASS20sources",
+    "nullConservation": "PASSfourunavailableProgressslots",
+    "paragraphDigitsSupportedMarkers": "PASS96availablefields",
+    "candidateSourceIdentitySemanticContracts": "PASSactualindependentverifierfunctions19meaningfulnegativecontrolsrejected",
+    "semanticVerifierFileSHA256": "59e75ed1aa2ff636476146f4e34f71946ee13d137ddb5b4d38a13b8c6bd7ab5a",
+    "semanticExecution": "Only pure verify/bad function definitions and actual baseline/19negative call AST nodes executed against candidate dictionary; no original helper report writes or source mutations.",
+    "negativeControls": [
+      {
+        "name": "11 fragments changed to12",
+        "id": 640,
+        "field": "objective",
+        "englishSHA256": "348038a519a5d74f21e68556a524eba586356ca33417c0bc83f122a5eb77253a",
+        "positiveMyanmarSHA256": "36a4c50cfe423c9bb717d86a6b47beb445d6715767b81337837d62a3a4e9c92e",
+        "negativeMyanmarSHA256": "e24b115320757f236fdc6ffe7c11eab458347d51eee1a96369ef050a1df98615",
+        "result": "REJECTED"
+      },
+      {
+        "name": "10raiders3sorceresses target/count swap",
+        "id": 664,
+        "field": "objective",
+        "englishSHA256": "9fe281b99d5561275b2433b3f2e3d3c96d86c85c3be1ebb2eaddcecdef8999bf",
+        "positiveMyanmarSHA256": "3478ada940fbc700fc63c515ad717db3809ea3d2c2e870dcaf7f06165ad5b8b7",
+        "negativeMyanmarSHA256": "e8e2cb183788864e7e2e1a5563b943054829d0874ceb85d88d95e0bdee65735e",
+        "result": "REJECTED"
+      },
+      {
+        "name": "10 gems changed to11",
+        "id": 666,
+        "field": "objective",
+        "englishSHA256": "c61ac83b9205870da349dd22c2604a39af27e1d53d041bad2ac46d9dac5e11f7",
+        "positiveMyanmarSHA256": "511d19ce9a2ec1b73936984387d062a6dba43599600396b950b937bbf5c09823",
+        "negativeMyanmarSHA256": "3a6ced209b1070658d4de3726f1795b2e0161a96fbd045477421df53ac8c5c70",
+        "result": "REJECTED"
+      },
+      {
+        "name": "written eleven changed to twelve",
+        "id": 640,
+        "field": "detail",
+        "englishSHA256": "2cf26f6c90971f4deec4ed763d0346034ec557c5a80c0f1307ee892d0c8c6ce4",
+        "positiveMyanmarSHA256": "913a5922dc2814f31b340f09f5a6b766d235c4351d11bab55613f14346bedb96",
+        "negativeMyanmarSHA256": "110839642c78a63a8335996a7883c862174a2302fce4abd86ea16a2459dcf4b0",
+        "result": "REJECTED"
+      },
+      {
+        "name": "four sigils changed to three",
+        "id": 645,
+        "field": "detail",
+        "englishSHA256": "409c0cf32763ce99b40afe8a151947fd1eb9bd5f59a4b0fd0a0f31476208f13f",
+        "positiveMyanmarSHA256": "d0bae730fbcb7e3d70d800a1d693a37998d145bf526a9ef08f6ab9b790df751c",
+        "negativeMyanmarSHA256": "3848d9ebbce772b7e617661de327dcdab8512692f76117451df0b5e5ce463680",
+        "result": "REJECTED"
+      },
+      {
+        "name": "northeast changed southeast",
+        "id": 638,
+        "field": "detail",
+        "englishSHA256": "c45829b999da9f25173e3c02224bd38e04b09251c27feba392add12f86ebfa91",
+        "positiveMyanmarSHA256": "898664762e55dda77c9745f5a9729052b11153e4dbc77f528cd3c8d868d80dca",
+        "negativeMyanmarSHA256": "b5604e3e392ac6328228e88ca73b1a8348febc029f246bc6dbc3334f0b76a8e8",
+        "result": "REJECTED"
+      },
+      {
+        "name": "OR condition changed AND",
+        "id": 651,
+        "field": "detail",
+        "englishSHA256": "a9d93be8c07fbd1e2cad27398c4255a54b08939f85a578cf9addbb1b27d3554c",
+        "positiveMyanmarSHA256": "f9f6e21d8d604545144a623b41e34483c2965db6875062c40f979cc97c357eeb",
+        "negativeMyanmarSHA256": "9b3f7bcf4d3987f78a6376ef6d85e73ce41c64bd9310bbff5adce3b05c222adc",
+        "result": "REJECTED"
+      },
+      {
+        "name": "banishment changed killing",
+        "id": 651,
+        "field": "detail",
+        "englishSHA256": "a9d93be8c07fbd1e2cad27398c4255a54b08939f85a578cf9addbb1b27d3554c",
+        "positiveMyanmarSHA256": "f9f6e21d8d604545144a623b41e34483c2965db6875062c40f979cc97c357eeb",
+        "negativeMyanmarSHA256": "f998235124839df97a2842ff19a1a245b51b7ddd7b98908be7253ade54e587f0",
+        "result": "REJECTED"
+      },
+      {
+        "name": "escort loses return leg",
+        "id": 665,
+        "field": "objective",
+        "englishSHA256": "0cc3284957866c6dcfa4df6d73e97465b70a7a665133b715906d04d6228e9b6b",
+        "positiveMyanmarSHA256": "6d46850bad9dc94d2f2105d607f661abfcdb924b2766968758a3d2d8c614c938",
+        "negativeMyanmarSHA256": "1fb14cc8563f6817d61840b6989563af143060c27409cf5f8a1069d528a177cf",
+        "result": "REJECTED"
+      },
+      {
+        "name": "goggles return negated",
+        "id": 666,
+        "field": "objective",
+        "englishSHA256": "c61ac83b9205870da349dd22c2604a39af27e1d53d041bad2ac46d9dac5e11f7",
+        "positiveMyanmarSHA256": "511d19ce9a2ec1b73936984387d062a6dba43599600396b950b937bbf5c09823",
+        "negativeMyanmarSHA256": "cc3c94f7e68d3a3250e08ca8c948cdd0b5dbb4ebda901875fae3a92f2a55cc8c",
+        "result": "REJECTED"
+      },
+      {
+        "name": "readiness inverted Alliance",
+        "id": 653,
+        "field": "detail",
+        "englishSHA256": "a8aadf0f818bfc11e0b9323edd56dd8dd8cd9f9dd423106bfd6c70843594502f",
+        "positiveMyanmarSHA256": "79512c37433db62ab434bea839d3795c6c7e864c10022493710d69bbc537cd16",
+        "negativeMyanmarSHA256": "cd744494110c07e18ae3236ef9e514907c0197f7440ccb654abcc8930af8360e",
+        "result": "REJECTED"
+      },
+      {
+        "name": "readiness inverted Horde",
+        "id": 688,
+        "field": "detail",
+        "englishSHA256": "402c1479060184682bddc197e079aba99b45ea80a5900361ae452e1f54511632",
+        "positiveMyanmarSHA256": "ca469e509e1b67b504d89e599aeaf3a2af74c4b653678b7c00ca73caf6f608cf",
+        "negativeMyanmarSHA256": "446de1db11157ba0c9cf88a5dcee3ec2ff1a0d668c7e8f604983f73ddf234925",
+        "result": "REJECTED"
+      },
+      {
+        "name": "confidentiality replaced public",
+        "id": 670,
+        "field": "detail",
+        "englishSHA256": "c911fbbbd78654e9f7cb4ab51ee1c187626ffcb7b8b3aeda9e28a3d241f84588",
+        "positiveMyanmarSHA256": "e0d014595a3c61eec8944b1f6b8692c3ff15432744ebc1494dcdb5b6d60fe3c7",
+        "negativeMyanmarSHA256": "b70d4f34d946e628a384be7eec1287b7d72012541ba7b4c17afbbfc4e2596bcb",
+        "result": "REJECTED"
+      },
+      {
+        "name": "tomb behind chapel inverted",
+        "id": 645,
+        "field": "detail",
+        "englishSHA256": "409c0cf32763ce99b40afe8a151947fd1eb9bd5f59a4b0fd0a0f31476208f13f",
+        "positiveMyanmarSHA256": "d0bae730fbcb7e3d70d800a1d693a37998d145bf526a9ef08f6ab9b790df751c",
+        "negativeMyanmarSHA256": "73c07064ccbcd0d441717da7028eb6241178d112afb967224b57b8568d8e367f",
+        "result": "REJECTED"
+      },
+      {
+        "name": "cave uphill inverted downhill",
+        "id": 665,
+        "field": "detail",
+        "englishSHA256": "c60b018b0f3f148bc306b247486ea8206a81a9ca29b6707f8d6a6786d3f719e3",
+        "positiveMyanmarSHA256": "7032b84ea8c815bcbe14027084d1db07db078340e48f9a10af9a9fbd8de667fe",
+        "negativeMyanmarSHA256": "65b36cdca8c15860a387fdc9e0657844688150f9c5877b6c82061d282d90b310",
+        "result": "REJECTED"
+      },
+      {
+        "name": "giants omitted",
+        "id": 653,
+        "field": "detail",
+        "englishSHA256": "a8aadf0f818bfc11e0b9323edd56dd8dd8cd9f9dd423106bfd6c70843594502f",
+        "positiveMyanmarSHA256": "79512c37433db62ab434bea839d3795c6c7e864c10022493710d69bbc537cd16",
+        "negativeMyanmarSHA256": "48bda1dbc26602b293914e913f201d679638cce7636a6e753f2617b665b5bd7d",
+        "result": "REJECTED"
+      },
+      {
+        "name": "source shop omitted",
+        "id": 653,
+        "field": "detail",
+        "englishSHA256": "a8aadf0f818bfc11e0b9323edd56dd8dd8cd9f9dd423106bfd6c70843594502f",
+        "positiveMyanmarSHA256": "79512c37433db62ab434bea839d3795c6c7e864c10022493710d69bbc537cd16",
+        "negativeMyanmarSHA256": "f1800bc60537fbcdb57dffeb8446ff8ea1858c61cf27076a6ab87696a46dee22",
+        "result": "REJECTED"
+      },
+      {
+        "name": "destination Ratchet changed",
+        "id": 670,
+        "field": "progress",
+        "englishSHA256": "c37ea9c1f61d8cf3531fcd5e5f0636527c5412e4961c402bfb7aa773df4a2126",
+        "positiveMyanmarSHA256": "6b6e30468eb5340ad1ae1db8b484ff57755eb9982a763962e6bfaa639b1da9cb",
+        "negativeMyanmarSHA256": "509c1de4f1b3f03015367b0ee6f2c316adbad87b2315531acdc9882e60216250",
+        "result": "REJECTED"
+      },
+      {
+        "name": "order kill/deliver reversed",
+        "id": 652,
+        "field": "objective",
+        "englishSHA256": "b2e349dcc03c1af7a972dfb2ce3505d5bacf2f3e5a88775a6c67083202c8876d",
+        "positiveMyanmarSHA256": "23bdd29db43018c725e193becf508c2782a933e893be93c1dfb7d8981615ea93",
+        "negativeMyanmarSHA256": "5ea7d2a00668ecd768e6743702fbb31ec4fac90799566e2057b1bef609c53020",
+        "result": "REJECTED"
+      }
+    ],
+    "fieldHashes": {
+      "638": {
+        "title": {
+          "englishSHA256": "36943fcf2fc2f8816dcf2846b9e3e7fedc1f72b9676833c328966c1b6a47ac9c",
+          "candidateMyanmarSHA256": "eb04a523155e6fc23526887177eaa53f1d27befda22d46c02385557a195e4f77"
+        },
+        "detail": {
+          "englishSHA256": "c45829b999da9f25173e3c02224bd38e04b09251c27feba392add12f86ebfa91",
+          "candidateMyanmarSHA256": "898664762e55dda77c9745f5a9729052b11153e4dbc77f528cd3c8d868d80dca"
+        },
+        "objective": {
+          "englishSHA256": "a62be46b77af0381136e987a082c7dd260ac60bf6c8e723b1a6a88b5e9552322",
+          "candidateMyanmarSHA256": "12c71ed7a135fc944ba71ef78f59c51ce4d0c4d37d1e1699ef7792d84eeb8208"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "candidateMyanmarSHA256": null
+        },
+        "complete": {
+          "englishSHA256": "ebb34d0a096dec318de8bef93e0978ee35b13c493fa8fc96fc37c466b7fb7c5e",
+          "candidateMyanmarSHA256": "c5a7be93ff13b6461e28c30dbb3a36ac82e27f831a147d2fbf13b76a8bd2e0fa"
+        }
+      },
+      "639": {
+        "title": {
+          "englishSHA256": "35cd9c97ce51e7a4933c7a777ee91caa388c5d5a2fd353416e6f92c21fbed203",
+          "candidateMyanmarSHA256": "250f0f98b282a42f28d6a36729c894cd4d18df345d38c1f868898e4865e3e740"
+        },
+        "detail": {
+          "englishSHA256": "d93f7583a6d61e1d6f5070b764fb75f3fccf3c7eeec02bf84444d248ce6bcf99",
+          "candidateMyanmarSHA256": "b906bca18170a9b5b9d7ea769ae7b5930190b7847729387d6f486da7dab3b14d"
+        },
+        "objective": {
+          "englishSHA256": "a739d7c75569adcc7d36b3c7f7153ad95a67e07698fbec349f8af2578f208e97",
+          "candidateMyanmarSHA256": "d660df4ec448b84a485d026de6758af0c573285e1a1fcfe05641d1fd276adf7c"
+        },
+        "progress": {
+          "englishSHA256": "f1d2f0b04eb6a3d608dc29b40bc5e8970ae149c430d9314961e2d73f92ba1d45",
+          "candidateMyanmarSHA256": "ee7a9021dfde3fd0b7f0ea6fec42aa812e050da58cc7f74f516c751278bd24b5"
+        },
+        "complete": {
+          "englishSHA256": "8b98a04e71d0e20f1a768f91ad3bf63dd1375cc1a747eab08ddb633eb69db3f2",
+          "candidateMyanmarSHA256": "0b7443927245f2e1e4bdafff9b12491864b14e0264d5da20ceec8e5b8c9fd832"
+        }
+      },
+      "640": {
+        "title": {
+          "englishSHA256": "d9fcbb26ab25d913c44beb134398fd07e8d6c3cd0f0afd8aafeefb2210f31271",
+          "candidateMyanmarSHA256": "2bdfef35e5d493094377c7d231ea9917789df4e8fe18b19828ef20347d9bf33c"
+        },
+        "detail": {
+          "englishSHA256": "2cf26f6c90971f4deec4ed763d0346034ec557c5a80c0f1307ee892d0c8c6ce4",
+          "candidateMyanmarSHA256": "913a5922dc2814f31b340f09f5a6b766d235c4351d11bab55613f14346bedb96"
+        },
+        "objective": {
+          "englishSHA256": "348038a519a5d74f21e68556a524eba586356ca33417c0bc83f122a5eb77253a",
+          "candidateMyanmarSHA256": "36a4c50cfe423c9bb717d86a6b47beb445d6715767b81337837d62a3a4e9c92e"
+        },
+        "progress": {
+          "englishSHA256": "3e3ca2cb55d5a35bf177548b8772af4fb579e76cf8c06d90a204b4fa9f70de08",
+          "candidateMyanmarSHA256": "5702e435d7603a614701a7580cee69054df9e8bf8fdda84caf44aaf37e7694cb"
+        },
+        "complete": {
+          "englishSHA256": "4ada166f449f93d6c36663b9c476f30d1a22a04cdb44f948ad8b6a1f17fd8ca7",
+          "candidateMyanmarSHA256": "fe5bb10212bbc133c6801e8da32eef8ed7434e37cae50b69b284672b63a2878b"
+        }
+      },
+      "641": {
+        "title": {
+          "englishSHA256": "e8bc7ce3f1b9873507fe8d673a34b08e5d0cae513a9b2d67a1eda39018d45e07",
+          "candidateMyanmarSHA256": "93c90dba143665c5f8eebc783a7786c14229f9e3010abf06fdb71c2af6b9fd19"
+        },
+        "detail": {
+          "englishSHA256": "e5bf40258f0181993039b3c4acb686a04c5eb6f11a583efffe41f4227bbb8d58",
+          "candidateMyanmarSHA256": "7ff72b9b470c4c20f4fb2a14c1ee4fd3f019470aa0c2fa80a15355fce5054be0"
+        },
+        "objective": {
+          "englishSHA256": "a332b8d186c30334ed632357ad2a1b00be73d13e9392646e312fe4c9c3441491",
+          "candidateMyanmarSHA256": "b2e91cdcca066c4b704907ecd20dfcd64f9954d562e5c3ba2b7f8cc6702cd16d"
+        },
+        "progress": {
+          "englishSHA256": "018a330e0abbb5d8a2e7537062c0f473db293d111998cf24638cdf9af8169af8",
+          "candidateMyanmarSHA256": "c3b23ceec08cdb01cef706dc16e13b5f319600cfc0b9ca63aff365a1b2c0bd3f"
+        },
+        "complete": {
+          "englishSHA256": "8aad47d3c2129b1f31017f7c12473f3106da050eda4b560b8771c0afb4c6aa4d",
+          "candidateMyanmarSHA256": "5090469d81a14f772e7e4f1f357e8f0bdc648c17a7ad73a89bbfbba1b648f577"
+        }
+      },
+      "643": {
+        "title": {
+          "englishSHA256": "d33ae413925aac3c8913e9737b617b88a4f24d0b01bb83a011384be38e09245f",
+          "candidateMyanmarSHA256": "1a6761217c2315028f48ebe55202578ae8bf7c6efb27fe91e3f0e6bd75305b5b"
+        },
+        "detail": {
+          "englishSHA256": "a8b24f96a8eddf7a12bdfb1a7a6b0c3ae2ca1b8ee323e9dfe3386d0b6db218ef",
+          "candidateMyanmarSHA256": "252ec79c8cd7b2e5b45c39edcc058d39cb1b07478ed89e0780bdfdc911a97982"
+        },
+        "objective": {
+          "englishSHA256": "09c2940718a7ca936f025ec2e3b9226eb1b3967f87b2958c85430ee4b9e6fa45",
+          "candidateMyanmarSHA256": "b9f19570c0279109c52cd2e895340f0ae7c51ba6a38642b3fa2abc085881f81a"
+        },
+        "progress": {
+          "englishSHA256": "369ff20bc5ce56baf4a3a13068d2299bef776be517570289c9f393baf4b3b630",
+          "candidateMyanmarSHA256": "df62a05257e7301531e781914f1aeead68592e9c4f6ad1ed5401b281ffa40c07"
+        },
+        "complete": {
+          "englishSHA256": "ad148c89d35cd458e98e331635564ec3328f8c2da9d7a9367b4ca522737967dc",
+          "candidateMyanmarSHA256": "1943a21fc82000cc8192d23ed8778b447093d6f4a47e3fb7d0be0c5e1866308a"
+        }
+      },
+      "644": {
+        "title": {
+          "englishSHA256": "9640e42e80dc0df2960b4e0ada47f3e89604011c9bba1ab1787268820f58d84a",
+          "candidateMyanmarSHA256": "018487cb8c4e9289b04c93989171f31b2a773fc10c8a9b6df9f8a340d6abe937"
+        },
+        "detail": {
+          "englishSHA256": "619ba7777d01f5d8f4b05c62d4cf6aa7e053484b995ca47674d6c7d2bb09cb83",
+          "candidateMyanmarSHA256": "f63d2569bd1c73caf94edb939a95b7d9acc12b777189aeb2ad67195db6e8e17b"
+        },
+        "objective": {
+          "englishSHA256": "69fa62589f90f8c6b51b13375cf5592ba94dcaf2bb37c49e3778c69b15001fbd",
+          "candidateMyanmarSHA256": "3fa4c754eff429ff0f0e705c76e53747c43cffe59ab17ce5f3fc884b2e581038"
+        },
+        "progress": {
+          "englishSHA256": "5e46c876cb6b379ee9fddfa3c99342e14faf40878a40319056c0c66717518307",
+          "candidateMyanmarSHA256": "0cfead32a9f171f721b6f41e58041a2010db7cc5af0ace281d17ac33c4d90ef2"
+        },
+        "complete": {
+          "englishSHA256": "610a5218cd205a884e01264fbe731b0f8eadb9ff31e7bf4d059bfe7edf1971fb",
+          "candidateMyanmarSHA256": "18ad7acea6884ad27d925e12a83ff2cfdca0e8818c116b58aa365f50d025a86d"
+        }
+      },
+      "645": {
+        "title": {
+          "englishSHA256": "f02f0a36afefd660e0e8467da86c02e4e40de4ec6de99ae4b5c8c4080869abd1",
+          "candidateMyanmarSHA256": "14acdf1610e606992ef492890c53c4576826b8a822e64e942ec915704e30d430"
+        },
+        "detail": {
+          "englishSHA256": "409c0cf32763ce99b40afe8a151947fd1eb9bd5f59a4b0fd0a0f31476208f13f",
+          "candidateMyanmarSHA256": "d0bae730fbcb7e3d70d800a1d693a37998d145bf526a9ef08f6ab9b790df751c"
+        },
+        "objective": {
+          "englishSHA256": "c013fedba8ce7dd94337eef9c62edb45bf2a7e94d1d60bdf324099b47c729b43",
+          "candidateMyanmarSHA256": "2b1da11c92816446064990cd85b202ea5563f198276b1374e9546b630da7d47d"
+        },
+        "progress": {
+          "englishSHA256": "d4caa2eb9cf80e891dbc555f5cf62c3a0e63ee92627f674e68430394914cffda",
+          "candidateMyanmarSHA256": "f7463dd3508f882bf14c612dbe11a80cf30bc9625872eabca7a85ae3ea948f5d"
+        },
+        "complete": {
+          "englishSHA256": "8a95ed3a552ee7c3e8266ac13814dc40dd79d2a674d405ef5cfaec838c67338f",
+          "candidateMyanmarSHA256": "4bceb28c5ec710b9e43b13dffb4a651bf5f4f955895b765b15c80af71111d92d"
+        }
+      },
+      "646": {
+        "title": {
+          "englishSHA256": "f02f0a36afefd660e0e8467da86c02e4e40de4ec6de99ae4b5c8c4080869abd1",
+          "candidateMyanmarSHA256": "14acdf1610e606992ef492890c53c4576826b8a822e64e942ec915704e30d430"
+        },
+        "detail": {
+          "englishSHA256": "043a3a1afae90f1f4b16967784bdd727f40bc10ffce2250549fca25b2abaf586",
+          "candidateMyanmarSHA256": "c3609d060dcab4f8a1de3cce5d99a281b075c45c84dfe540682b164769526881"
+        },
+        "objective": {
+          "englishSHA256": "d2b39f810c1502d8356a3c246404635504019ebd1b3078f821926fc6811fdf67",
+          "candidateMyanmarSHA256": "a441491562a925502a3b0786cc1c5c3a8080665c782544005df9f25142f24257"
+        },
+        "progress": {
+          "englishSHA256": "f8ad20aa8869ec44f6e7f7be995d662929e81c58156b7d5aa84ef780895b0ec6",
+          "candidateMyanmarSHA256": "a9df957812a61021c27126fc81f4cc8fb9dbc0440d53d3f11b8b5eb0d46f999f"
+        },
+        "complete": {
+          "englishSHA256": "898ba347d1613745adcc29b748f95f4df672fc23023dffda2f297e43f9320159",
+          "candidateMyanmarSHA256": "28baeb93bc4dc1a5ffacda79d84413c5d99bf54933caa55f0a65be539ff9d6ca"
+        }
+      },
+      "662": {
+        "title": {
+          "englishSHA256": "2cfcda1c1c076ee6785694aa277eabc3afa053abe05bf55a47dcee071544069b",
+          "candidateMyanmarSHA256": "6a6dd80f7b223758cd4e3804da00e4932a67eff40400e7dd44ad5d7a5160fc52"
+        },
+        "detail": {
+          "englishSHA256": "5ace652f1cff3ce0fc0b110bbd6e0cc1071223b774290c4e23962c83a8590c21",
+          "candidateMyanmarSHA256": "9604db6a5c14f6031cc120a4de44b1d3c659df4f534260a8219b23325f30930b"
+        },
+        "objective": {
+          "englishSHA256": "735e78681c9f2df0fff1aba0bc40b451034c2e07884edf6aa2fff4f33c04faf8",
+          "candidateMyanmarSHA256": "77179830ae162982175302c70af2eb5d1a003f36328bdacae336a83dd1174002"
+        },
+        "progress": {
+          "englishSHA256": "3100341260d19f0d97fd82235dfcb1a1407649181d4c4c3602a600683d492968",
+          "candidateMyanmarSHA256": "53c7caa511ffbf58650d8436bafc86236adff01dbb8e6af9259b61f69f806d4f"
+        },
+        "complete": {
+          "englishSHA256": "d2a15255c5183500399f8ecc16b5c8a2f6b8471ba801c3a6230afae31bc2c54c",
+          "candidateMyanmarSHA256": "e0cdf4410c6bf2df49b587909a32eaeab9da58efab590c41581e8c3e25f925b9"
+        }
+      },
+      "663": {
+        "title": {
+          "englishSHA256": "eec67c000cec36dd8750040d9a97ce776319bbbde2b182a3dfdb3e38fbc60c9e",
+          "candidateMyanmarSHA256": "f44d8325f4cbad9f9e92e8faf9b9cdf4fac11c859f5f8b753e4680528e3a265e"
+        },
+        "detail": {
+          "englishSHA256": "3dcf6eafe337c66590d06f1b2c1e10475886f798d11eb78bda1f9350c4ca67d0",
+          "candidateMyanmarSHA256": "d127be747ed37c88999325df54c8b7706dd97f4d4fc7d5c8579fde71b3f85a13"
+        },
+        "objective": {
+          "englishSHA256": "1dcc723d8dc56b79f2ecbcc16ad96c2cfe3fc644e2ae86a4c4b9579c42655b91",
+          "candidateMyanmarSHA256": "94dc5805c69b450a568eaf44891c9d8bcb3a9b8ee43223b562235632aae89a3c"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "candidateMyanmarSHA256": null
+        },
+        "complete": {
+          "englishSHA256": "07f8515e6c1aed2bacee0be8f91ba6b38eb91d7c6c82a6b95d5476d79797f624",
+          "candidateMyanmarSHA256": "b768993bd95fc87d03697a060eed39d6bb50970ede57df1e7c38dbc87d989e7d"
+        }
+      },
+      "664": {
+        "title": {
+          "englishSHA256": "ecfa359779a8ca631fff34b4e0baa3b2b3e711c3e12e8f0800aba92710c8f850",
+          "candidateMyanmarSHA256": "689a59fd169e9dba86acb48e35c5439bc53d3396106ec62ad152cf843c077c1d"
+        },
+        "detail": {
+          "englishSHA256": "3ca8d80538ee17cd01ed365bda02e97abb60f6f290e17af89998ee452328183d",
+          "candidateMyanmarSHA256": "d0870239a96d9df517a9cdfbca73e1df1cf163f8b9a72aef192f68d54d75c5cd"
+        },
+        "objective": {
+          "englishSHA256": "9fe281b99d5561275b2433b3f2e3d3c96d86c85c3be1ebb2eaddcecdef8999bf",
+          "candidateMyanmarSHA256": "3478ada940fbc700fc63c515ad717db3809ea3d2c2e870dcaf7f06165ad5b8b7"
+        },
+        "progress": {
+          "englishSHA256": "5a67944172eea52e5c6667b1d650ead10f45d35f3fc16bf0658259023ecceb2c",
+          "candidateMyanmarSHA256": "424c3277c70f549d5b40bd403e27db9d9d495692890abf292fe4fb9ed13097c9"
+        },
+        "complete": {
+          "englishSHA256": "aa8274cf1677991623a9c48310dde5531ed079bc2d0caf2798d9ee0fde0ad133",
+          "candidateMyanmarSHA256": "238bf99abf4a5872fc9e2d94b29df1a0e21e8fbf8dcc5b8f338a7c4eec9d7b19"
+        }
+      },
+      "665": {
+        "title": {
+          "englishSHA256": "b99fedf63009d6bb761f79252ed3df0b2ab8559fc6dad3d65ade4058a07751dc",
+          "candidateMyanmarSHA256": "05f93f4b554130e0cd08c0956e85ba5b2fc057d446445b0dfd6df2e9a8ac901b"
+        },
+        "detail": {
+          "englishSHA256": "c60b018b0f3f148bc306b247486ea8206a81a9ca29b6707f8d6a6786d3f719e3",
+          "candidateMyanmarSHA256": "7032b84ea8c815bcbe14027084d1db07db078340e48f9a10af9a9fbd8de667fe"
+        },
+        "objective": {
+          "englishSHA256": "0cc3284957866c6dcfa4df6d73e97465b70a7a665133b715906d04d6228e9b6b",
+          "candidateMyanmarSHA256": "6d46850bad9dc94d2f2105d607f661abfcdb924b2766968758a3d2d8c614c938"
+        },
+        "progress": {
+          "englishSHA256": "93e64b02d3b31f0c4143620b1d85cfa2c47660c3b66c5244f8e7496f93de0b2b",
+          "candidateMyanmarSHA256": "830c616eb574a543982cf5b4196451dc402c8d3162003a0eb23395da62f02e43"
+        },
+        "complete": {
+          "englishSHA256": "f95e461acb213ec5030b6829ddc420cbb043d6758b8a5f96b2eb9a3822a3c716",
+          "candidateMyanmarSHA256": "dfe596cdab0f41e88886b01a8e4fe92721e4ff48e5bc306c8452e3558a3da630"
+        }
+      },
+      "666": {
+        "title": {
+          "englishSHA256": "b99fedf63009d6bb761f79252ed3df0b2ab8559fc6dad3d65ade4058a07751dc",
+          "candidateMyanmarSHA256": "05f93f4b554130e0cd08c0956e85ba5b2fc057d446445b0dfd6df2e9a8ac901b"
+        },
+        "detail": {
+          "englishSHA256": "e2434e22adb1ab7d25aa7cfdfddf6c77b78f746216dc330440d9df71cbb349e1",
+          "candidateMyanmarSHA256": "4502946e4e87c84358bc136a0bc9d4ca6a80fb3d77da80046a33691bc1ca14ea"
+        },
+        "objective": {
+          "englishSHA256": "c61ac83b9205870da349dd22c2604a39af27e1d53d041bad2ac46d9dac5e11f7",
+          "candidateMyanmarSHA256": "511d19ce9a2ec1b73936984387d062a6dba43599600396b950b937bbf5c09823"
+        },
+        "progress": {
+          "englishSHA256": "2807b40d333524a55114df305ab270c107cb8bc00bf347c0fea49d5efc468ccf",
+          "candidateMyanmarSHA256": "d2455bdf90d4c6577a50a2ae647851d93767ef8225c56549e4aa65803b69e0b9"
+        },
+        "complete": {
+          "englishSHA256": "09ca1aa5dada593614e51c4eca920db4b5d9b14f887e521665ac7949cae539ff",
+          "candidateMyanmarSHA256": "66b73a902c66d3997b75c6283506da4fe3ada21d0790c8cc4d346d49be0ff93a"
+        }
+      },
+      "668": {
+        "title": {
+          "englishSHA256": "b99fedf63009d6bb761f79252ed3df0b2ab8559fc6dad3d65ade4058a07751dc",
+          "candidateMyanmarSHA256": "05f93f4b554130e0cd08c0956e85ba5b2fc057d446445b0dfd6df2e9a8ac901b"
+        },
+        "detail": {
+          "englishSHA256": "4bea1f53b7dd5488535d6af8d28cd6b9f21e84cdefd3d0145f0e8201897bde70",
+          "candidateMyanmarSHA256": "6e42f5d8fca2498d3e6f875f592911b8c97015a58625d7a9cafe4fb92f55b71e"
+        },
+        "objective": {
+          "englishSHA256": "4589db6c03c51226965f8736c174b0578e04ee294c9aa99300ac4a8a919545bb",
+          "candidateMyanmarSHA256": "f8d5234733f5d5ddf4b23155dcf7e81aa9edfac5173f45b74c5f093dc96ae729"
+        },
+        "progress": {
+          "englishSHA256": "a144d9bd5c1e82d4cee940844b16bb8e9442415568a44dafcfe74f5940605921",
+          "candidateMyanmarSHA256": "08a8296d17893ce895d2903d02fbbc5947d8674febd1c04ab888cd53d8ee618c"
+        },
+        "complete": {
+          "englishSHA256": "59e365a6dff66ea514ef5492e5217c7a935e1db6b1ad8087949c2461a3fb80c5",
+          "candidateMyanmarSHA256": "9991f49cb1740c8e158e58c3df0931408826187e6c65da6d5b002ee7f6ff4c62"
+        }
+      },
+      "651": {
+        "title": {
+          "englishSHA256": "2702484a602a3ddcef7adb450833b7ce2029c107c160aab430f6b539562652e1",
+          "candidateMyanmarSHA256": "716b5bc41f650b63127416c182b94e17e28b841efde5f2d828f22ca0ed811be5"
+        },
+        "detail": {
+          "englishSHA256": "a9d93be8c07fbd1e2cad27398c4255a54b08939f85a578cf9addbb1b27d3554c",
+          "candidateMyanmarSHA256": "f9f6e21d8d604545144a623b41e34483c2965db6875062c40f979cc97c357eeb"
+        },
+        "objective": {
+          "englishSHA256": "10295f79bebdf5a1e7d5f654d250d9c8e27e3f32da2f855c3781807d26696d7a",
+          "candidateMyanmarSHA256": "701d2dab81a0a4caf2c13743350b9be10b356b9d2c65240f88edafffacdc20f1"
+        },
+        "progress": {
+          "englishSHA256": "ae3eb4165d239e8e70ae3bc8918d57a8a642215a16169fab00b1c0e5e2ae1fe9",
+          "candidateMyanmarSHA256": "98de8947110b7c7b5c6b9f93d9c45c3770bf7cf050120c01e16f6b7d8fb2965f"
+        },
+        "complete": {
+          "englishSHA256": "d22649f94ddf01ebc42f752c2ac21c799029825d927bf549f5f30f28cb70f654",
+          "candidateMyanmarSHA256": "5517527b403159c614f06a57f5a1f109021123addb83e46c657dda854df33c61"
+        }
+      },
+      "652": {
+        "title": {
+          "englishSHA256": "362e64db878aadaf56b7ec4da3731422dd2a380d3997749f814f154ad52fedd2",
+          "candidateMyanmarSHA256": "27290dc0d729451f9d262aec468f40548f07fa60a5037ead6e314f574ce50da9"
+        },
+        "detail": {
+          "englishSHA256": "819f72123a9da27e0659aeb585e2ba36c4b116651e902eb8d40317452560c669",
+          "candidateMyanmarSHA256": "9c33306da738d46d558d3e365b8fd6c24a8c1f27ebd23450ee541075d5f976bd"
+        },
+        "objective": {
+          "englishSHA256": "b2e349dcc03c1af7a972dfb2ce3505d5bacf2f3e5a88775a6c67083202c8876d",
+          "candidateMyanmarSHA256": "23bdd29db43018c725e193becf508c2782a933e893be93c1dfb7d8981615ea93"
+        },
+        "progress": {
+          "englishSHA256": "4f53827721ad3bfdf5edf5e60c1533e3f75e5ea9d565361722cb31f4f90410b5",
+          "candidateMyanmarSHA256": "13c9360dc8215cba40fecbcf275336b17ccdb7d27d9c985bc98c7083b34de858"
+        },
+        "complete": {
+          "englishSHA256": "e2bad45727109beb005a25cc47413e77f09d7fdbb9ca7094fc780de8aa53b751",
+          "candidateMyanmarSHA256": "3f8e6073152748714f60ae0c5605cf79f514eb6d4abc7843579e8b75ac082a74"
+        }
+      },
+      "653": {
+        "title": {
+          "englishSHA256": "475b3018e7b8d5f31ccec03037990641483c75b7c4b323e5439a07c81dcb5e7d",
+          "candidateMyanmarSHA256": "3273fea80d396191b3731e72f2e4d0dbb8e018b686018f1c1de89530f66a7bb6"
+        },
+        "detail": {
+          "englishSHA256": "a8aadf0f818bfc11e0b9323edd56dd8dd8cd9f9dd423106bfd6c70843594502f",
+          "candidateMyanmarSHA256": "79512c37433db62ab434bea839d3795c6c7e864c10022493710d69bbc537cd16"
+        },
+        "objective": {
+          "englishSHA256": "291a6eb328c8c61017b3a600cc656c6c74654242740438cb64b3f43ddc1e6b9b",
+          "candidateMyanmarSHA256": "d32656cae1afd4afb9d08a9dc4e9bd8785845c23db0131b27caeffc05ed41836"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "candidateMyanmarSHA256": null
+        },
+        "complete": {
+          "englishSHA256": "a9a4b4298e39e558876232ffdd2d4828b781d9b158d87a744dfb9ec07482cbe5",
+          "candidateMyanmarSHA256": "7af7377ffaf65bbe222a23fa93f2e1fb5ebe67102c98ce2fa53aea2726885967"
+        }
+      },
+      "669": {
+        "title": {
+          "englishSHA256": "b99fedf63009d6bb761f79252ed3df0b2ab8559fc6dad3d65ade4058a07751dc",
+          "candidateMyanmarSHA256": "05f93f4b554130e0cd08c0956e85ba5b2fc057d446445b0dfd6df2e9a8ac901b"
+        },
+        "detail": {
+          "englishSHA256": "9bbc1106990c3a1cf2e03436fa79ed4b7919e9b814531c889ffecd5552e71512",
+          "candidateMyanmarSHA256": "033dcb0fef1a43b5bac6bec945f8b60be7f1f605e189f05ff495a4acf6602e5b"
+        },
+        "objective": {
+          "englishSHA256": "4ea3b30fa10bd90fbe0027fd1efac9bf5a15687b4dc014dec5a95e3acc0ed590",
+          "candidateMyanmarSHA256": "e9e82ed76924d2cfa5da08f19069b2fc1ba63ed078e7ea5fad8f279a71452b16"
+        },
+        "progress": {
+          "englishSHA256": "9cff0a49515e31a9711a3e967d84ae11f9c19ede823b0dae9b4cfeee0fbd0c75",
+          "candidateMyanmarSHA256": "89d90386845013525c3bb9ac67076c573087f84d59acd47bd38357486f04e691"
+        },
+        "complete": {
+          "englishSHA256": "becdb67ca8823b791ff55ccee19e91a15a5a586329a892f2783f0b8907237cd6",
+          "candidateMyanmarSHA256": "2d3e0b8edfdb0ce899e9c4340204dda7415394375895c9da3e59be39dbc261fb"
+        }
+      },
+      "670": {
+        "title": {
+          "englishSHA256": "b99fedf63009d6bb761f79252ed3df0b2ab8559fc6dad3d65ade4058a07751dc",
+          "candidateMyanmarSHA256": "05f93f4b554130e0cd08c0956e85ba5b2fc057d446445b0dfd6df2e9a8ac901b"
+        },
+        "detail": {
+          "englishSHA256": "c911fbbbd78654e9f7cb4ab51ee1c187626ffcb7b8b3aeda9e28a3d241f84588",
+          "candidateMyanmarSHA256": "e0d014595a3c61eec8944b1f6b8692c3ff15432744ebc1494dcdb5b6d60fe3c7"
+        },
+        "objective": {
+          "englishSHA256": "5fded5f29e8e032b08e54c6d090fbde21819e26ce99a677dd8e8059fadb926c2",
+          "candidateMyanmarSHA256": "17426f9322a229bb163d680d04f0268dda130aa6706e4f5c4edd394ba6f2ddb4"
+        },
+        "progress": {
+          "englishSHA256": "c37ea9c1f61d8cf3531fcd5e5f0636527c5412e4961c402bfb7aa773df4a2126",
+          "candidateMyanmarSHA256": "6b6e30468eb5340ad1ae1db8b484ff57755eb9982a763962e6bfaa639b1da9cb"
+        },
+        "complete": {
+          "englishSHA256": "4ddf38fabd5ebd9204753bdb3d6e46ce2427790017b46eb3281b855be75c1978",
+          "candidateMyanmarSHA256": "69ba0af8358659a9c95cbfcbcd3799a57664f8aa4320b98e62b0f1575e24f64a"
+        }
+      },
+      "688": {
+        "title": {
+          "englishSHA256": "475b3018e7b8d5f31ccec03037990641483c75b7c4b323e5439a07c81dcb5e7d",
+          "candidateMyanmarSHA256": "3273fea80d396191b3731e72f2e4d0dbb8e018b686018f1c1de89530f66a7bb6"
+        },
+        "detail": {
+          "englishSHA256": "402c1479060184682bddc197e079aba99b45ea80a5900361ae452e1f54511632",
+          "candidateMyanmarSHA256": "ca469e509e1b67b504d89e599aeaf3a2af74c4b653678b7c00ca73caf6f608cf"
+        },
+        "objective": {
+          "englishSHA256": "a2b90352a217fcafdbfd0de7c1b4c328386ede6515ec7be55be69050c7b89195",
+          "candidateMyanmarSHA256": "5352c2ed9a1007ee6a7ed41bc59318aaec9988b8b398fa1ec19a46fce3681173"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "candidateMyanmarSHA256": null
+        },
+        "complete": {
+          "englishSHA256": "f3e9dbfc7636392e8e704a681194d47022287d7a719ccc9e8b5601cc3cd770b3",
+          "candidateMyanmarSHA256": "bfb177d9053243f566f94748c91a3d128cfe498eb5f85f5f244cb30d67bfb49e"
+        }
+      }
+    }
+  },
+  "frozenBefore": {
+    "result": "PASS",
+    "manifestSHA256": "3c11dac0544e40cf8d3cc7f3f251296ff0f943802dab76449f4acd472a8b7aa3",
+    "allAuthorFiles": 68,
+    "allFileHashesMatch": true
+  },
+  "frozenAfter": {
+    "result": "PASS",
+    "manifestSHA256": "3c11dac0544e40cf8d3cc7f3f251296ff0f943802dab76449f4acd472a8b7aa3",
+    "allAuthorFiles": 68,
+    "allFileHashesMatch": true
+  },
+  "originalIndependentReview": {
+    "file": "arathi_routes.json",
+    "beforeSHA256": "a5486f15f93e807f8da77cdb11c70e3eba83dd8b34736c732dacd161d49fe434",
+    "afterSHA256": "a5486f15f93e807f8da77cdb11c70e3eba83dd8b34736c732dacd161d49fe434",
+    "unchanged": true,
+    "fullBilingualReread": "Prior independent review read every English/Myanmar slot in8+6+6 groups; candidate fourcontentfiles are byte-identical to those reviewed originals."
+  },
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-05T06:36:22.854790+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "sourceEnglishSHA256": "b11055810722beaaa85d27559782978d91afd336323d39d3178ac613fbfed688",
+  "candidateFolder": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\afternoon-2026-12-05\\root-reviewed\\arathi_routes",
+  "noTextChangesExpected": true,
+  "authorCandidateProductGitStateMutations": [],
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationNativeApproval": "pending",
+  "currentLiveForeverVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "checkedAtUTC": "2026-12-05T07:19:16.387287+00:00"
+}

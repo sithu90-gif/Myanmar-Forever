@@ -1,0 +1,65 @@
+{
+  "result": "Source-supported independent corrections approved under exact source/author hash guards",
+  "acceptedFields": {
+    "arathi_routes": [],
+    "shimmering_routes": [
+      "1182.detail"
+    ],
+    "desolace_routes": []
+  },
+  "pronunciationOverrides": {
+    "Foreman Cozzle": "ဖောမန် ကော့ဇယ်"
+  },
+  "annotationExceptionRemovals": {
+    "arathi_routes": [],
+    "shimmering_routes": [],
+    "desolace_routes": []
+  },
+  "semanticContractChanges": [],
+  "acceptedEvidenceCorrections": [],
+  "independentReportSHA256": {
+    "arathi_routes": "a5486f15f93e807f8da77cdb11c70e3eba83dd8b34736c732dacd161d49fe434",
+    "shimmering_routes": "c47601eb79f301af05c61bb54a5436d6a43f003cfdb467f536efed10a0d045a2",
+    "desolace_routes": "5ebbeb9051f0a06d5db09d1058c27d64bdb02efab93a84621655c504302a108e"
+  },
+  "additionalHolds": [],
+  "semanticContractExclusions": [],
+  "additionalSemanticContracts": [],
+  "additionalIdentityContracts": [
+    {
+      "id": 1182,
+      "field": "detail",
+      "englishTerms": [
+        "Cozzle",
+        "foreman"
+      ],
+      "terms": [
+        "Foreman Cozzle (ဖောမန် ကော့ဇယ်)"
+      ],
+      "englishSHA256": "7670d07cb74c7e73f377f2e031c15135fffd8e6591812ac783a118bc40477574",
+      "myanmarSHA256": "f746a2b9574641a33165cde7c0cc90636378bd162c4d159cf9273040099594c1",
+      "proposedMyanmarSHA256": "f746a2b9574641a33165cde7c0cc90636378bd162c4d159cf9273040099594c1",
+      "reviewedMyanmarSHA256": "b3af2df168a7061efd78c466b023bb4613944877f48a68138c3a382a97a28e8e",
+      "sourceEvidence": {
+        "file": "1182-wowhead.html",
+        "sha256": "8deaf49a5d0477187680fbcad1b0613b9c965d86589ad3534b9f924b62292ec0",
+        "sourcePhrase": "Cozzle, the foreman out there",
+        "mapperNPCID": 4723,
+        "mapperName": "Foreman Cozzle",
+        "mapperItem": "Cozzle's Key",
+        "itemID": 5851
+      },
+      "meaning": "Preserve the identifying NPC rank as well as Cozzle name; the canonical English prose names both separately and the same-source NPC mapper gives the full identity.",
+      "meaningfulBadControl": {
+        "remove": "Foreman Cozzle (ဖောမန် ကော့ဇယ်)",
+        "replaceWith": "Cozzle (ကော့ဇယ်)",
+        "expected": "rejected",
+        "actuallyTested": "PASS; baseline omission rejected, full proposed annotation accepted, removal of rank rejected"
+      }
+    }
+  ],
+  "priorCatalogTextChanges": false,
+  "renderedCompanionDisposition": "Frozen author HTML stays historical in source work; not published. Final download HTML is generated from corrected candidate fields, not stale author notes.",
+  "nativeMyanmarProofreading": "pending",
+  "liveClientVerification": "not tested"
+}

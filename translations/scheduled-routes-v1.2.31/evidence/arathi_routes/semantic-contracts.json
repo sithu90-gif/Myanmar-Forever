@@ -1,0 +1,201 @@
+{
+  "numeric": [
+    {
+      "id": 640,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Sigil Fragments",
+          "quantity": 11
+        }
+      ]
+    },
+    {
+      "id": 664,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Daggerspine Raiders",
+          "quantity": 10
+        },
+        {
+          "term": "Daggerspine Sorceresses",
+          "quantity": 3
+        }
+      ]
+    },
+    {
+      "id": 666,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Elven Gems",
+          "quantity": 10
+        }
+      ]
+    }
+  ],
+  "written": [
+    {
+      "id": 640,
+      "field": "detail",
+      "needles": [
+        "ဆစ်ဂျစ်လ်သုံးခု",
+        "ပထမတစ်ခု",
+        "ကျန်နှစ်ခု",
+        "ဆယ့်တစ်ပိုင်းခွဲ"
+      ],
+      "meaning": "Three sigils total, first recovered, other two; Thoradin sigil divided eleven pieces."
+    },
+    {
+      "id": 645,
+      "field": "detail",
+      "needles": [
+        "ဆစ်ဂျစ်လ်လေးခု",
+        "တစ်ခုတည်းအဖြစ် ပေါင်းစည်း"
+      ],
+      "meaning": "Four sigils combine into one; do not silently reconcile earlier story counts."
+    },
+    {
+      "id": 651,
+      "field": "detail",
+      "needles": [
+        "လေးတုံး",
+        "ကျန်သုံးတုံး"
+      ],
+      "meaning": "Four binding stones and keys from the other three."
+    }
+  ],
+  "actions": [
+    {
+      "id": 651,
+      "field": "detail",
+      "needles": [
+        "ဉာဏ်ကောင်းရင်၊ ဒါမှမဟုတ် ကံကောင်းရင်",
+        "နှင်ထုတ်ဖို့ နည်းလမ်း ရှာတွေ့နိုင်မယ်"
+      ],
+      "meaning": "Clever OR lucky may find ways to banish, not mandatory combined condition."
+    },
+    {
+      "id": 651,
+      "field": "progress",
+      "needles": [
+        "တခြားကျောက်တွေ ဖွင့်ဖို့ ဒီကျောက်ကို အရင်ဖွင့်ရမယ်"
+      ],
+      "meaning": "Inner stone must unlock before the others open."
+    },
+    {
+      "id": 665,
+      "field": "objective",
+      "needles": [
+        "အသွားအပြန် လိုက်ပါစောင့်ရှောက်ပေးပါ"
+      ],
+      "meaning": "Escort to cave AND back."
+    },
+    {
+      "id": 666,
+      "field": "objective",
+      "needles": [
+        "ပြီးသွားရင် Goggles of Gem Hunting",
+        "ပြန်ပေးစေချင်တယ်"
+      ],
+      "forbidden": [
+        "ပြန်မပေးစေချင်တယ်"
+      ],
+      "meaning": "Return borrowed goggles when finished, not keep them."
+    },
+    {
+      "id": 662,
+      "field": "progress",
+      "needles": [
+        "ရန်သူလက်ထဲ ကျသွားရင်",
+        "ပင်လယ်ထဲ ချပစ်မှာ",
+        "ထွက်နိုင်မယ်ဆိုမှ"
+      ],
+      "meaning": "Enemy disclosure causes plank threat, itself conditional on escape."
+    },
+    {
+      "id": 670,
+      "field": "detail",
+      "needles": [
+        "ရိက္ခာပြန်မဖြည့်နိုင်မချင်း",
+        "ဘေးကင်းကင်း၊ လျှို့လျှို့ဝှက်ဝှက်"
+      ],
+      "meaning": "Fleet cannot depart until restocked; delivery safely and confidentially."
+    },
+    {
+      "id": 653,
+      "field": "detail",
+      "needles": [
+        "အခုသာ ငါ့ကို သူတို့ရင်ဆိုင်ရင်",
+        "အနိုင်ယူပြီး ထပ်ချုပ်နှောင်ကြဦးမှာ",
+        "ငါ အဆင်သင့်ဖြစ်တဲ့အခါ"
+      ],
+      "meaning": "Present confrontation would overpower and imprison again; later summoning requires readiness."
+    },
+    {
+      "id": 688,
+      "field": "detail",
+      "needles": [
+        "အခုသာ ငါ့ကို သူတို့ရင်ဆိုင်ရင်",
+        "အနိုင်ယူပြီး ထပ်ချုပ်နှောင်ကြဦးမှာ",
+        "ငါ အဆင်သင့်ဖြစ်တဲ့အခါ"
+      ],
+      "meaning": "Same condition independently checked on Horde route."
+    }
+  ],
+  "ordered": [
+    {
+      "id": 651,
+      "field": "objective",
+      "terms": [
+        "စုယူပါ",
+        "Stone of Inner Binding"
+      ],
+      "meaning": "Collect keys then deliver them to inner stone; natural Myanmar puts source-stones before key list."
+    },
+    {
+      "id": 652,
+      "field": "objective",
+      "terms": [
+        "Fozruk",
+        "သတ်ပါ",
+        "Rod of Order",
+        "Keystone"
+      ],
+      "meaning": "Find/kill Fozruk, then take Rod to Keystone."
+    }
+  ],
+  "directions": [
+    {
+      "id": 638,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Hammerfall",
+          "direction": "အရှေ့မြောက်",
+          "span": "Arathi Highlands (အာရာသီ ဟိုင်းလန်းဒ်စ်) ရဲ့ အရှေ့မြောက်ဘက်က Hammerfall (ဟဲမ်မာဖောလ်)"
+        }
+      ],
+      "meaning": "Hammerfall is northeastern Arathi Highlands."
+    }
+  ],
+  "formalHolds": [],
+  "englishSHA256": {
+    "640.objective": "348038a519a5d74f21e68556a524eba586356ca33417c0bc83f122a5eb77253a",
+    "664.objective": "9fe281b99d5561275b2433b3f2e3d3c96d86c85c3be1ebb2eaddcecdef8999bf",
+    "666.objective": "c61ac83b9205870da349dd22c2604a39af27e1d53d041bad2ac46d9dac5e11f7",
+    "640.detail": "2cf26f6c90971f4deec4ed763d0346034ec557c5a80c0f1307ee892d0c8c6ce4",
+    "645.detail": "409c0cf32763ce99b40afe8a151947fd1eb9bd5f59a4b0fd0a0f31476208f13f",
+    "651.detail": "a9d93be8c07fbd1e2cad27398c4255a54b08939f85a578cf9addbb1b27d3554c",
+    "651.progress": "ae3eb4165d239e8e70ae3bc8918d57a8a642215a16169fab00b1c0e5e2ae1fe9",
+    "665.objective": "0cc3284957866c6dcfa4df6d73e97465b70a7a665133b715906d04d6228e9b6b",
+    "662.progress": "3100341260d19f0d97fd82235dfcb1a1407649181d4c4c3602a600683d492968",
+    "670.detail": "c911fbbbd78654e9f7cb4ab51ee1c187626ffcb7b8b3aeda9e28a3d241f84588",
+    "653.detail": "a8aadf0f818bfc11e0b9323edd56dd8dd8cd9f9dd423106bfd6c70843594502f",
+    "688.detail": "402c1479060184682bddc197e079aba99b45ea80a5900361ae452e1f54511632",
+    "651.objective": "10295f79bebdf5a1e7d5f654d250d9c8e27e3f32da2f855c3781807d26696d7a",
+    "652.objective": "b2e349dcc03c1af7a972dfb2ce3505d5bacf2f3e5a88775a6c67083202c8876d",
+    "638.detail": "c45829b999da9f25173e3c02224bd38e04b09251c27feba392add12f86ebfa91"
+  }
+}

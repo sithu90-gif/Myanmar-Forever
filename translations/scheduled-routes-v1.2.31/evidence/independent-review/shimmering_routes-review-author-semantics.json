@@ -1,0 +1,180 @@
+{
+  "result": "PASS",
+  "positiveContracts": {
+    "numeric": 3,
+    "written": 7,
+    "actions": 25,
+    "ordered": 5,
+    "directions": 4
+  },
+  "sourceHashBindings": 35,
+  "meaningfulNegativeControls": [
+    {
+      "name": "wrong requested fin count",
+      "id": 1107,
+      "field": "objective",
+      "mutationFrom": "10 ခု",
+      "mutationTo": "11 ခု",
+      "rejected": true,
+      "globalDigitCountsConserved": false
+    },
+    {
+      "name": "unequal target/count swap preserving all numbers",
+      "id": 1148,
+      "field": "objective",
+      "mutationFrom": "Silithid Heart (ဆီလစ်သစ်ဒ် ဟာ့တ်) 1 ခု၊ Silithid Talons (ဆီလစ်သစ်ဒ် တဲလန်ဇ်) 5 ခုနှင့် Intact Silithid Carapaces (အင်တက်တ် ဆီလစ်သစ်ဒ် ကဲရပေ့စ်စ်) 3 ခုကို Crossroads (ခရော့စ်ရိုးဒ်စ်) ရှိ Korran (ကော်ရန်) ထံ ယူဆောင်ပါ။",
+      "mutationTo": "Silithid Heart (ဆီလစ်သစ်ဒ် ဟာ့တ်) 5 ခု၊ Silithid Talons (ဆီလစ်သစ်ဒ် တဲလန်ဇ်) 1 ခုနှင့် Intact Silithid Carapaces (အင်တက်တ် ဆီလစ်သစ်ဒ် ကဲရပေ့စ်စ်) 3 ခုကို Crossroads (ခရော့စ်ရိုးဒ်စ်) ရှိ Korran (ကော်ရန်) ထံ ယူဆောင်ပါ။",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "wrong dream dust target",
+      "id": 1116,
+      "field": "objective",
+      "mutationFrom": "Specks of Dream Dust",
+      "mutationTo": "dragon whelps",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "north turned south at same Stonetalon destination",
+      "id": 5361,
+      "field": "detail",
+      "mutationFrom": "Crossroads (ခရော့စ်ရိုးဒ်စ်) ၏ မြောက်ဘက်ရှိ Stonetalon Mountain",
+      "mutationTo": "Crossroads (ခရော့စ်ရိုးဒ်စ်) ၏ တောင်ဘက်ရှိ Stonetalon Mountain",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "correct north but wrong destination",
+      "id": 5361,
+      "field": "detail",
+      "mutationFrom": "မြောက်ဘက်ရှိ Stonetalon Mountain",
+      "mutationTo": "မြောက်ဘက်ရှိ Charred Vale",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "conditional Korran news inverted",
+      "id": 1184,
+      "field": "complete",
+      "mutationFrom": "သူ့မှာ သတင်းရှိရင်",
+      "mutationTo": "သူ့မှာ သတင်းမရှိရင်",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "paid tab condition reversed",
+      "id": 1112,
+      "field": "detail",
+      "mutationFrom": "အကြွေးစာရင်းကို အရင် ရှင်းရမယ်",
+      "mutationTo": "အကြွေးစာရင်းကို ရှင်းဖို့ မလိုဘူး",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "collision safety condition removed",
+      "id": 1107,
+      "field": "complete",
+      "mutationFrom": "မတိုက်မိသရွေ့တော့",
+      "mutationTo": "တိုက်မိလည်း",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "eighteenth changed to eighth as actual rawMT error",
+      "id": 1186,
+      "field": "detail",
+      "mutationFrom": "ဆယ့်ရှစ်ယောက်မြောက်",
+      "mutationTo": "ရှစ်ယောက်မြောက်",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "15 pounds changed to 7 kilograms as UA variant",
+      "id": 1187,
+      "field": "complete",
+      "mutationFrom": "ဆယ့်ငါးပေါင်",
+      "mutationTo": "ခုနစ်ကီလိုဂရမ်",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "twice changed to once",
+      "id": 1187,
+      "field": "complete",
+      "mutationFrom": "နှစ်ခါတောင်",
+      "mutationTo": "တစ်ခါတောင်",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "safety current ON inverted",
+      "id": 1188,
+      "field": "detail",
+      "mutationFrom": "လုံခြုံရေးအထိန်းကို ဖွင့်ထားခဲ့တယ်",
+      "mutationTo": "လုံခြုံရေးအထိန်းကို ပိတ်ထားခဲ့တယ်",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "eleven allusion changed to twelve",
+      "id": 1188,
+      "field": "complete",
+      "mutationFrom": "ဆယ့်တစ်အထိ",
+      "mutationTo": "ဆယ့်နှစ်အထိ",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "payload increase reversed",
+      "id": 1188,
+      "field": "complete",
+      "mutationFrom": "ပေါက်ကွဲပစ္စည်း ပိုထုတ်လွှတ်နိုင်အောင် ငါ ပြင်ပြီးသား",
+      "mutationTo": "ပေါက်ကွဲပစ္စည်း လျော့ထုတ်လွှတ်နိုင်အောင် ငါ ပြင်ပြီးသား",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "hypothetical nineteenth changed to current eighteenth",
+      "id": 1189,
+      "field": "detail",
+      "mutationFrom": "ဆယ့်ကိုးယောက်မြောက်",
+      "mutationTo": "ဆယ့်ရှစ်ယောက်မြောက်",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "slightestmistake forward movement reversed",
+      "id": 1189,
+      "field": "detail",
+      "mutationFrom": "ရှေ့ကို ရွေ့မှာ မဟုတ်ဘူး",
+      "mutationTo": "ရှေ့ကို ရွေ့သွားမယ်",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "actual modification stages swapped",
+      "id": 1187,
+      "field": "detail",
+      "mutationFrom": "Pozzik (ပေါ့ဇစ်ခ်) က စက်ပြင်တော်တယ်ဆိုတာ ငါ သိတယ်။ ဒါပေမဲ့ ပေါက်ကွဲအားတွေ အပြည့်တင်ပြီး တွယ်စီးလိုက်ဖို့တော့ သူ ကြောက်တယ်။ ငါကတော့ မကြောက်ဘူး။\n\nPozzik ပြိုင်ကားတစ်စီး ပြင်ပြီးတာနဲ့ ငါ ကိုယ့်စိတ်ကြိုက် နည်းနည်း ထပ်ပြင်တယ်။ သိတဲ့အတိုင်း ထိန်းချုပ်မှုတွေ ဖြေလျှော့တာ၊ ဘောင်အစိတ်အပိုင်းတွေ ဖြုတ်တာ၊ ပြီးတော့ စွမ်းအား ပိုတင်တာပေါ့။\n\nGadgetzan (ဂက်ဂျက်ဇန်) က Gizmorium (ဂစ်ဇ်မိုးရီယမ်) ဆိုင်မှာရှိတဲ့ Shreev (ရှရီဗ်) ဆီက seaforium booster (ဆီးဖိုရီယမ် ဘူးစ်တာ) တစ်ခု ငါ မှာထားတယ်။ ဒါပေမဲ့ အဲဒါ သယ်လာတဲ့ zeppelin (ဇက်ပလင်) က Dustwallow Marsh (ဒတ်စ်တ်ဝါလို မားရှ်) မှာ ပျက်ကျသွားတယ်တဲ့။ ငါ အဲဒါကို ရမှဖြစ်မယ်၊ <name>။",
+      "mutationTo": "Pozzik (ပေါ့ဇစ်ခ်) က စက်ပြင်တော်တယ်ဆိုတာ ငါ သိတယ်။ ဒါပေမဲ့ ပေါက်ကွဲအားတွေ အပြည့်တင်ပြီး တွယ်စီးလိုက်ဖို့တော့ သူ ကြောက်တယ်။ ငါကတော့ မကြောက်ဘူး။\n\nPozzik ပြိုင်ကားတစ်စီး ပြင်ပြီးတာနဲ့ ငါ ကိုယ့်စိတ်ကြိုက် နည်းနည်း ထပ်ပြင်တယ်။ သိတဲ့အတိုင်း ဘောင်အစိတ်အပိုင်းတွေ ဖြုတ်တာ၊ ထိန်းချုပ်မှုတွေ ဖြေလျှော့တာ၊ ပြီးတော့ စွမ်းအား ပိုတင်တာပေါ့။\n\nGadgetzan (ဂက်ဂျက်ဇန်) က Gizmorium (ဂစ်ဇ်မိုးရီယမ်) ဆိုင်မှာရှိတဲ့ Shreev (ရှရီဗ်) ဆီက seaforium booster (ဆီးဖိုရီယမ် ဘူးစ်တာ) တစ်ခု ငါ မှာထားတယ်။ ဒါပေမဲ့ အဲဒါ သယ်လာတဲ့ zeppelin (ဇက်ပလင်) က Dustwallow Marsh (ဒတ်စ်တ်ဝါလို မားရှ်) မှာ ပျက်ကျသွားတယ်တဲ့။ ငါ အဲဒါကို ရမှဖြစ်မယ်၊ <name>။",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    },
+    {
+      "name": "build before sketch wrong stage sequence",
+      "id": 1183,
+      "field": "complete",
+      "mutationFrom": "တပ်ဆင်ပြီးသား ဖြစ်မယ်လို့ ငါ မျှော်လင့်ထားတာ။ ဒါပေမဲ့ ဒီလိုဆိုလည်း အခြေခံကစပြီး ဒီဇိုင်းကို ပိုကောင်းအောင် ပြင်ဆင်နိုင်တဲ့ ရှားပါးအခွင့်အရေး ရတာပဲ။ ကျေးဇူးပဲ၊ <name>။ ပိုကောင်းတဲ့ ပုံစံရေးဆွဲချက်တွေ ဆွဲပြီး ပစ္စည်းကို တည်ဆောက်၊ မကြာခင် တပ်ဆင်နိုင်တော့မယ်။",
+      "mutationTo": "တပ်ဆင်ပြီးသား ဖြစ်မယ်လို့ ငါ မျှော်လင့်ထားတာ။ ဒါပေမဲ့ ဒီလိုဆိုလည်း အခြေခံကစပြီး ဒီဇိုင်းကို ပိုကောင်းအောင် ပြင်ဆင်နိုင်တဲ့ ရှားပါးအခွင့်အရေး ရတာပဲ။ ကျေးဇူးပဲ၊ <name>။ ပိုကောင်းတဲ့ ပစ္စည်းကို တည်ဆောက် ပုံစံရေးဆွဲချက်တွေ ဆွဲပြီး၊ မကြာခင် တပ်ဆင်နိုင်တော့မယ်။",
+      "rejected": true,
+      "globalDigitCountsConserved": true
+    }
+  ],
+  "allRejected": true,
+  "actualLintAndBuildValidate": "PASS",
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested",
+  "checkedAtUTC": "2026-12-05T07:13:00.791345+00:00"
+}

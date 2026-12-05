@@ -2195,3 +2195,43 @@ if A.quests[540] and A.quests[1218] and A.quests[581] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:5December morning source targets,distinct faction/chain steps,source absences and source-resolved Wetlands completion.')
 end
+
+-- 5December afternoon: distinct new-ID state and source-identity regressions.
+if A.quests[638] and A.quests[1100] and A.quests[93128] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({638,639,640,641,643,644,645,646,662,663,664,665,666,668,651,652,653,669,670,688,1100,1101,1107,1111,1112,1114,1115,1116,1117,1148,1180,1181,1182,1183,1184,1186,1187,1188,1189,5361,6142,6143,5381,5581,6027,1373,93128,1375,1380,1381}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'Afternoon5December quest identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'Afternoon5December exactID/state routing:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'Afternoon5December exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','Afternoon5December null state fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown(),'Afternoon5December wrongtitle accepted:'..id)
+    assert(MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','Afternoon5December wrongtitle fallback:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:5DecemberAfternoon50 records,150 dialogue states and50 wrong-title controls.')
+end
+if A.quests[638] and A.quests[1100] and A.quests[93128] then
+  for _,c in ipairs({{638,"objective",{"Hammerfall","Arathi Highlands","Zengu"}},{639,"objective",{"Sigil of Strom","Zengu","Hammerfall"}},{640,"objective",{"Sigil Fragments","Stromgarde","Tor'gan","Hammerfall"}},{641,"objective",{"Sigil of Thoradin","Zengu","Hammerfall"}},{643,"objective",{"Sigil of Arathor","Zengu","Hammerfall"}},{644,"objective",{"Prince Galen Trollbane","Sigil of Trollbane","Zengu","Hammerfall"}},{645,"objective",{"Trol'kalar","Trollbane's tomb","Stromgarde"}},{646,"objective",{"Trol'kalar","Zengu","Hammerfall"}},{663,"objective",{"Captain O'Breen","Faldir's Cove"}},{662,"objective",{"First Mate Nilzlix","Charts","Logs","Maiden's Folly","Spirit of Silverpine"}},{664,"objective",{"Captain Steelgut","Faldir's Cove","Daggerspine Raiders","Daggerspine Sorceresses"}},{665,"objective",{"Professor Phizzlethorpe"}},{666,"objective",{"Doctor Draxlegauge","Faldir's Cove","Elven Gems","Goggles of Gem Hunting"}},{668,"objective",{"Elven Gems","Captain O'Breen"}},{669,"objective",{"Sample Elven Gem","Fleet Master Seahorn","Booty Bay"}},{670,"objective",{"Seahorn's Letter","Shakes O'Breen","Arathi Highlands"}},{651,"objective",{"Burning Key","Cresting Key","Thundering Key","Stone of West Binding","Stone of East Binding","Stone of Outer Binding","Stone of Inner Binding"}},{652,"objective",{"Fozruk","Rod of Order","Keystone","Arathi Highlands"}},{653,"objective",{"Gerrig Bonegrip","Forlorn Cavern","Ironforge"}},{688,"objective",{"Zaruk","Hammerfall"}},{1100,"objective",{"Henrig Lonebrow's Journal"}},{1101,"objective",{"Razorflank's Medallion","Thalanaar","Falfindel Waywarder"}},{1107,"objective",{"Encrusted Tail Fins","Shimmering Flats","Wizzle Brassbolts"}},{1111,"objective",{"Kravel's Parts Order","Ratchet","Wharfmaster Dizzywig"}},{1112,"objective",{"Kravel's Parts","Shimmering Flats","Kravel Koalbeard"}},{1114,"objective",{"Delicate Car Parts","Shimmering Flats","Fizzle Brassbolts"}},{1115,"objective",{"Booty Bay","Krazek"}},{1116,"objective",{"Specks of Dream Dust","Booty Bay","Krazek","Dream Dust","Swamp of Sorrows","dragon whelps"}},{1117,"objective",{"Goblin Rumors","Shimmering Flats","Kravel Koalbeard"}},{1148,"objective",{"Silithid Heart","Silithid Talons","Intact Silithid Carapaces","Crossroads","Korran"}},{1180,"objective",{"Booty Bay","Wharfmaster Lozgil"}},{1181,"objective",{"Booty Bay","Baron Revilgaz"}},{1182,"objective",{"Fuel Regulator Blueprints","Booty Bay","Baron Revilgaz"}},{1183,"objective",{"Fuel Regulator Blueprints","Shimmering Flats","Pozzik"}},{1184,"objective",{"Orgrimmar","Belgrom Rockmaul"}},{1186,"objective",{"Shimmering Flats","Razzeric"}},{1187,"objective",{"Seaforium Booster","Shimmering Flats","Razzeric"}},{1188,"objective",{"Seaforium Booster","Gadgetzan","Shreev"}},{1189,"objective",{"Modified Seaforium Booster","Shimmering Flats","Razzeric"}},{5361,"objective",{"Cliffwatcher Longhorn Report","Desolace","Ghost Walker Post","Nataka Longhorn"}},{1373,"objective",{"Draenethyst Shard","Uthek the Wise","Gelkis Village","Desolace"}},{93128,"objective",{"Khan Jhen","Magram Village","Uthek the Wise","Gelkis Village","Desolace"}},{1375,"objective",{"Head of Khan Shaka","Warug","Magram Village","Desolace"}},{1380,"objective",{"Maraudine Key Fragment","Uthek the Wise","Gelkis Village"}},{1381,"objective",{"Maraudine Key Fragment","Warug","Magram Village","Desolace"}},{6142,"objective",{"Soft-shelled Clam Meat","Mai'Lahii","Shadowprey Village"}},{6143,"objective",{"Slitherblade Myrmidon","Slitherblade Naga","Slitherblade Sorceresses","Drulzegar","Shadowprey","Desolace"}},{5381,"objective",{"Demon Box","Demon Pick","Thunder Axe Fortress","Taiga Wisemane","Shadowprey Village"}},{5581,"objective",{"Mannoroc Coven","Taiga Wisemane","Shadowprey Village"}},{6027,"objective",{"Book of the Ancients","Azore Aldamort","Ethel Rethor"}},{1182,"detail",{"Cozzle","foreman"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'Afternoon5December source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'Afternoon5December source target lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{638,"progress"},{663,"progress"},{653,"progress"},{688,"progress"},{1184,"progress"},{1115,"progress"},{1180,"progress"},{1181,"progress"},{1186,"progress"},{6143,"progress"}}) do assert(not A.quests[r[1]][r[2]],'Afternoon5December invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({}) do assert(not A.quests[r[1]][r[2]],'Afternoon5December held source enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[645].en==A.quests[646].en and A.quests[645].detail~=A.quests[646].detail,'Trolkalar same-title steps collapsed')
+  assert(A.quests[653].en==A.quests[688].en and A.quests[653].objective~=A.quests[688].objective,'Myzrael faction task steps collapsed')
+  assert(A.quests[665].en==A.quests[666].en and A.quests[665].objective~=A.quests[666].objective,'Sunken Treasure same-title steps collapsed')
+  assert(A.quests[1188].en==A.quests[1189].en and A.quests[1188].objective~=A.quests[1189].objective,'Safety First same-title steps collapsed')
+  assert(A.quests[470].complete and A.quests[1274].detail and not A.quests[679].objective and not A.quests[511].progress,'Earlier repairs or source holds changed')
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:5December afternoon source identities,distinct chain/faction steps and guarded source absences.')
+end

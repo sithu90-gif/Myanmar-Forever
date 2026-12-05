@@ -1,0 +1,414 @@
+{
+  "result": "PASS",
+  "partition": "shimmering_routes",
+  "id": 5361,
+  "field": "detail",
+  "decision": "RETAIN_ENABLED_WITH_CORROBORATED_REGIONAL_DIRECTION",
+  "formalHoldRequired": false,
+  "englishSHA256": "d5b872062a43a7ff91dc442498388b703a0c62266a04b2a4c246062b720d17b2",
+  "reviewedMyanmarSHA256": "436caf6cc5e7e7023d934d24011a3e1839868642daa27e479009fe4dc4a17f9b",
+  "sourceHTMLSHA256": "4a8010111c9979c54b0a0c5b6cf28e161e390c7084968969e71ce570b7e1d050",
+  "sourceURL": "https://www.wowhead.com/forever/quest%3D5361/family-tree",
+  "sourceEnglishDirection": "Stonetalon Mountain north of the Crossroads",
+  "sourceUADirection": "на захід від Перехрестя (west of the Crossroads)",
+  "rationale": "The evidence supports northwest rather than mutually exclusive north-only or west-only locations. Current primary quest1060 describes Stonetalon as northwest from a giver located in the Crossroads vicinity. Current primary1061 explicitly describes the road west of the Crossroads; its exact same-map endpoint35.2,27.8 lies west and north of the Crossroads center52.04,30.03. Independently, installed Forever map records place both named Stonetalon hubs north and west of Crossroads in world coordinates. Quest5361 and the Myanmar field describe Stonetalon as located north of Crossroads; neither directs the player to take the north-bound road from town. Therefore both the English north component and UA west component can be geographically true. This resolves the broad regional direction discrepancy without changing or inventing source text. The west-road approach remains explicit in the evidence and is not represented as a north-road route.",
+  "interpretationScope": "Evidence-backed static regional-location reconciliation. Not a current live-client journey, not proof of every path node, current pickup, or native proofreading.",
+  "currentPrimaryReferences": [
+    {
+      "id": 1060,
+      "sourceURL": "https://www.wowhead.com/forever/quest%3D1060/letter-to-jinzil",
+      "sourceFile": "independent-review/shimmering_routes-review-direction-sources/1060-wowhead.html",
+      "sourceHTMLSHA256": "f9704a02f3d61e5788bd22e38fae1855e5495179e136d1bc4b25116dc87aa951",
+      "detailEnglishSHA256": "d13a175b48f12905a2c3571c9bf65875fca7cf963fc07b62cb4d6212704b07e8",
+      "ownQuest": {
+        "category": 17,
+        "category2": 1,
+        "id": 1060,
+        "level": 20,
+        "name": "Letter to Jin'Zil",
+        "reprewards": [
+          [
+            530,
+            100
+          ]
+        ],
+        "reqlevel": 15,
+        "side": 2,
+        "xp": 1550,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownType5Gatherer": {
+        "name_enus": "Letter to Jin'Zil",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "objectiveMapper": {
+        "parent": "fweiuasf",
+        "objectives": {
+          "17": {
+            "zone": "The Barrens",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Darsok Swiftdagger",
+                  "coord": [
+                    51.6,
+                    30.8
+                  ],
+                  "coords": [
+                    [
+                      51.6,
+                      30.8
+                    ]
+                  ],
+                  "id": 3449,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          },
+          "406": {
+            "zone": "Stonetalon Mountains",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Witch Doctor Jin'Zil",
+                  "coord": [
+                    74.4,
+                    97.8
+                  ],
+                  "coords": [
+                    [
+                      74.4,
+                      97.8
+                    ],
+                    [
+                      74.6,
+                      97.8
+                    ]
+                  ],
+                  "id": 3995,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            17,
+            1
+          ],
+          [
+            406,
+            1
+          ]
+        ],
+        "missing": 0
+      },
+      "sourcePhrase": "Stonetalon, far to the northwest of here",
+      "secondaryStatus": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": 1061,
+      "sourceURL": "https://www.wowhead.com/forever/quest%3D1061/the-spirits-of-stonetalon",
+      "sourceFile": "independent-review/shimmering_routes-review-direction-sources/1061-wowhead.html",
+      "sourceHTMLSHA256": "2b6d9434773a1e523155ad0bf2c430af0b96eac52e1ed47029ccb1e7744d9bb8",
+      "detailEnglishSHA256": "4d03bcd8d92dc9e14ae9b11777fa0f0f1dfffab29914906bc2d113ba45e1f4c1",
+      "ownQuest": {
+        "category": 406,
+        "category2": 1,
+        "id": 1061,
+        "level": 17,
+        "name": "The Spirits of Stonetalon",
+        "reprewards": [
+          [
+            76,
+            25
+          ]
+        ],
+        "reqlevel": 13,
+        "side": 2,
+        "xp": 315,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownType5Gatherer": {
+        "name_enus": "The Spirits of Stonetalon",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "objectiveMapper": {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1637": {
+            "zone": "Orgrimmar",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Zor Lonetree",
+                  "coord": [
+                    39,
+                    38
+                  ],
+                  "coords": [
+                    [
+                      38.4,
+                      38.2
+                    ],
+                    [
+                      39,
+                      37.4
+                    ],
+                    [
+                      39,
+                      38
+                    ]
+                  ],
+                  "id": 4047,
+                  "reactalliance": -1,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          },
+          "17": {
+            "zone": "The Barrens",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Seereth Stonebreak",
+                  "coord": [
+                    35.2,
+                    27.8
+                  ],
+                  "coords": [
+                    [
+                      35.2,
+                      27.8
+                    ]
+                  ],
+                  "id": 4049,
+                  "reactalliance": -1,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1637,
+            1
+          ],
+          [
+            17,
+            1
+          ]
+        ],
+        "missing": 0
+      },
+      "sourcePhrase": "follow the road west of the Barrens' Crossroads",
+      "secondaryStatus": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "sameMapApproachCalculation": {
+    "coordinateSystem": "Both endpoint and Crossroads center expressed on the north-up Barrens map; smaller x is west, smaller y is north. DarsokStart51.6,30.8 is within1percentagepoint of the installed Crossroads center; no exact source coordinate was conflated with a neighboring record.",
+    "CrossroadsCenterFromInstalledExplore": [
+      52.04,
+      30.03
+    ],
+    "DarsokOwnStartPrimary1060": {
+      "type": 1,
+      "point": "start",
+      "name": "Darsok Swiftdagger",
+      "coord": [
+        51.6,
+        30.8
+      ],
+      "coords": [
+        [
+          51.6,
+          30.8
+        ]
+      ],
+      "id": 3449,
+      "reactalliance": 0,
+      "reacthorde": 1
+    },
+    "SeerethOwnEndPrimary1061": {
+      "type": 1,
+      "point": "end",
+      "name": "Seereth Stonebreak",
+      "coord": [
+        35.2,
+        27.8
+      ],
+      "coords": [
+        [
+          35.2,
+          27.8
+        ]
+      ],
+      "id": 4049,
+      "reactalliance": -1,
+      "reacthorde": 1
+    },
+    "approachEndpointMinusCrossroadsPercentPoints": {
+      "x": -16.84,
+      "y": -2.23
+    },
+    "conclusion": "western border approach lies northwest of Crossroads, supporting both broad north and west descriptions"
+  },
+  "installedMapProof": {
+    "addon": "OpenMap",
+    "installedVersion": "v0.8.16",
+    "dataDeclaredClientBuild": "1.60.1.70245",
+    "coordinateOrientationEvidence": "Map/Close.lua519 labels maximum worldX and worldY as the northwest corner.",
+    "flightNodes": {
+      "25": {
+        "name": "Crossroads, The Barrens",
+        "continentID": 1,
+        "worldX": -441.8,
+        "worldY": -2596.1
+      },
+      "29": {
+        "name": "Sun Rock Retreat, Stonetalon Mountains",
+        "continentID": 1,
+        "worldX": 966.6,
+        "worldY": 1040.3
+      },
+      "33": {
+        "name": "Stonetalon Peak, Stonetalon Mountains",
+        "continentID": 1,
+        "worldX": 2681.1,
+        "worldY": 1461.7
+      }
+    },
+    "derivedWorldOffsetsFromCrossroads": [
+      {
+        "target": "Sun Rock Retreat, Stonetalon Mountains",
+        "northYards": 1408.4,
+        "westYards": 3636.4
+      },
+      {
+        "target": "Stonetalon Peak, Stonetalon Mountains",
+        "northYards": 3122.9,
+        "westYards": 4057.8
+      }
+    ],
+    "sourceFiles": {
+      "Data/Forever/FlightData.lua": {
+        "installedPath": "C:\\Program Files (x86)\\World of Warcraft\\_forever_\\Interface\\AddOns\\OpenMap\\Data\\Forever\\FlightData.lua",
+        "sha256": "a155313a72d6ad6c9f2d3a8fdf171157b8ed97c716b6c4b6859d961e7f812daf",
+        "exactLines": [
+          {
+            "line": 1,
+            "text": "-- The flight network (WoW Forever's tables, build 1.60.1.70245): nodes and the paths flights take."
+          },
+          {
+            "line": 29,
+            "text": "\t\t[25] = { \"Crossroads, The Barrens\", 1, -441.8, -2596.1, 2 },"
+          },
+          {
+            "line": 33,
+            "text": "\t\t[29] = { \"Sun Rock Retreat, Stonetalon Mountains\", 1, 966.6, 1040.3, 2 },"
+          },
+          {
+            "line": 37,
+            "text": "\t\t[33] = { \"Stonetalon Peak, Stonetalon Mountains\", 1, 2681.1, 1461.7, 1 },"
+          }
+        ]
+      },
+      "Data/Forever/Explore.lua": {
+        "installedPath": "C:\\Program Files (x86)\\World of Warcraft\\_forever_\\Interface\\AddOns\\OpenMap\\Data\\Forever\\Explore.lua",
+        "sha256": "e3688eea0d8fa40c14a61dc3e6d4dbfd3cbbb7c836aad3efc100a0b06037b3cf",
+        "exactLines": [
+          {
+            "line": 108,
+            "text": "\t\t\t[\"155:155:431:118\"] = { 750, { 380 }, 0.5204, 0.3003, \"gcU5gSU5gcWKgyWagyW6hSW6hdV5hoV5hoVJhdU5\" },   -- The Crossroads"
+          },
+          {
+            "line": 504,
+            "text": "\t\t\t[\"150:150:389:320\"] = { 847, { 460 }, 0.4701, 0.6040, \"c5iccjiccjnJdPoNgZoNgZkAgvkAgZic\" },   -- Sun Rock Retreat"
+          },
+          {
+            "line": 508,
+            "text": "\t\t\t[\"230:355:210:234\"] = { 847, { 465 }, 0.3268, 0.6654, \"Vji9THmoTHrWTdrWTdsZU3ufadt9adqTbJpQbJnJadmoadlDZDi9\" },   -- The Charred Vale"
+          }
+        ]
+      },
+      "Map/Close.lua": {
+        "installedPath": "C:\\Program Files (x86)\\World of Warcraft\\_forever_\\Interface\\AddOns\\OpenMap\\Map\\Close.lua",
+        "sha256": "092aee702efa0bd666c94aecbc045b09a61edf76431fe5d05b0b459ae57f7bff",
+        "exactLines": [
+          {
+            "line": 519,
+            "text": "\tlocal u0, v0 = S.FromYards(c[2], c[5], c[6])       -- north-west: max X, max Y"
+          }
+        ]
+      },
+      "OpenMap.toc": {
+        "installedPath": "C:\\Program Files (x86)\\World of Warcraft\\_forever_\\Interface\\AddOns\\OpenMap\\OpenMap.toc",
+        "sha256": "8f7c0e885f82a3d1a34beb3437893880abd655e7d80520c277b21bab8261b39d",
+        "exactLines": [
+          {
+            "line": 19,
+            "text": "## Version: v0.8.16"
+          }
+        ]
+      }
+    },
+    "limitations": "Installed addon data generated from a declared client build; not a fresh live API read."
+  },
+  "otherOriginalRouteStages": "West into Charred Vale, south into Desolace and south toward Ghost Walker Post remain exactly as the canonical English and Myanmar. Installed Explore places Charred Vale west of Sun Rock Retreat within Stonetalon; this is supporting regional evidence, not a claim to have walked every route stage.",
+  "fetchCommand": "work/venv/Scripts/python.exe -B -X utf8 work/Myanmar-Forever-v1.2.31/tools/fetch_quest_sources.py --output work/afternoon-2026-12-05/independent-review/shimmering_routes-review-direction-sources --metadata work/afternoon-2026-12-05/metadata.json --ids 1060 1061",
+  "referenceFetchedJSONSHA256": "a3fc862c08fd940cc876aa9146763cf098ce2123c130f9db2ef51a1da176e76d",
+  "authorAndCandidateMutation": "NONE",
+  "frozenAuthorFilesBeforeAfter": {
+    "result": "PASS",
+    "count": 59,
+    "manifestSHA256": "f266908afd98597c7bc19fa18079ab3f4ffcdfe58163ef8cc52a1cb4f227291f"
+  },
+  "originalIndependentReviewSHA256": "c47601eb79f301af05c61bb54a5436d6a43f003cfdb467f536efed10a0d045a2",
+  "existingCorrectionReviewSHA256": "4b46a5531670ba4dc459c96ea39214cacf8347c53f099854644c12e31daaef4c",
+  "candidateHashesUnchanged": {
+    "accepted-corrections.json": "5109bfce109824d4a785f552757a27147d288372c24082990e62e5ccc17aec03",
+    "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "edited.json": "293476f9eca5b3cccd482954122890d2d37e3ff21d17dfa951646fa27027fa23",
+    "pronunciations.json": "8109260a485c95a6020e308fb050d7fe4edd353a92638b68a3822204f0f13537",
+    "review-audit.json": "f614c806432d53e57dbe85a1770016fd9b7716f3fce3ccb29a056fdd76872c57"
+  },
+  "additionalHolds": [],
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveForeverVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "checkedAtUTC": "2026-12-05T07:25:37.872467+00:00"
+}
