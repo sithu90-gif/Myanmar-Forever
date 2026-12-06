@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "validatorSourceFile": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-12-07\\verify_workers.py",
+  "validatorSourceSHA256": "df860032080b56e5eeec7a6e030498898c3144df6fd0414f4389926042f7d377",
+  "scope": "magister_routes",
+  "logicChanged": false,
+  "onlyWriteTargetReplacement": {
+    "original": "(W/filename if len(groups)==3 else W/groups[0]/filename).write_text",
+    "replacement": "(W/groups[0]/'scoped-root-validator-receipt.json').write_text",
+    "occurrences": 1
+  },
+  "receiptFile": "scoped-root-validator-receipt.json",
+  "receiptSHA256": "fcfb7a52704b0582af0f0df5b9d49ab00e6705ee773cde21d6d9c3f89392dc77",
+  "checkedAtUTC": "2026-12-06T21:01:57.486610+00:00"
+}

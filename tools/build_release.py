@@ -200,7 +200,7 @@ def reviewed_hold_test_source(source_text, drafts):
     # The preserved starter snapshot excluded these travel quests from its
     # original scope. A composed, field-reviewed later route may include them.
     # Adapt only the build copy and retain all other placeholder exclusions.
-    reviewed_routes={'467':"Stonegear's Search",'466':'Search for Incendicite','256':"WANTED: Chok'sul",'86776':'Ingredients for the Forge'}
+    reviewed_routes={'467':"Stonegear's Search",'466':'Search for Incendicite','256':"WANTED: Chok'sul",'86776':'Ingredients for the Forge','2500':'Badlands Reagent Run','2501':'Badlands Reagent Run II'}
     released={qid:title for qid,title in reviewed_routes.items() if drafts.get(qid)}
     if released:
         for qid in released:
@@ -210,6 +210,11 @@ def reviewed_hold_test_source(source_text, drafts):
         if '86776' in released:
             reviewed_forge_hashes={'title': '7e62060a19ba0137d6f3c9f43269bb33a3f0bbc2d398e5805197ef6c981155d5', 'detail': 'cc618bdc40c60d31d24ab7c98f68558236d7eb5e277068a7a907b73c916847ec', 'objective': 'd36b1c9f240c77e8d3c3494a2a2025495d706c9b9c7e23e67a0c54b76f440ba7', 'progress': 'c479611292786046c7e61bc44c8f1750e326a0ab8361ef1a6cabb25c27b39e45', 'complete': '27a8c06d17db441e3034d597dc5e06bd549022cafbbaa49dd34905ece6eb5f11'}
             assert {f:text_sha(drafts['86776'].get(f)) for f in FIELDS}==reviewed_forge_hashes, 'Forge route requires its exact independently reviewed fields'
+        # Later Alliance reagent routes require their exact five independently reviewed fields.
+        reviewed_reagent_hashes={'2500': {'title': '8bdbfd5e7e1d5ba4d5fd4b7fbd5858d1f90619881b6013e5133c14b8881f3cda', 'detail': '186d4fbdea06b3322eb53402b336f872d88a206f5c8b92368abe711a32945b39', 'objective': '9491d6516806c0cc1d272ed872e99c8a8ab60e38985628c97aa97fa38c835266', 'progress': '49328c95b101ac7c2557747b40d9cc2d1273fd5af1030cead7a1e28aaa38d22e', 'complete': 'e8a1f0c323c67684e1d3f39d38069b526e9459394e276034ce0869e3066620e4'}, '2501': {'title': '9952d68831b49495b8d71764f6d43ea2e67c21ddf9f7a75919f588215bb72ae4', 'detail': '8605e661ed1375bf68108a2568b4bda5900cd4425c36c060e8a7ba23d90747c5', 'objective': '54be624935299e4ad19eddb2c02000c147dd6de8c4c6ce000eb1286c4dd82dd2', 'progress': '958079beec91801ad9946271ecbd9a227f1141b5aab38d797b9740756f32d02a', 'complete': '20eb5e2e27ce6a1bc06099e3337ea73e3a4ea21ae31dae14055606b1e9a57e1e'}}
+        for qid,expected in reviewed_reagent_hashes.items():
+            if qid in released:
+                assert {f:text_sha(drafts[qid].get(f)) for f in FIELDS}==expected, 'Reagent route requires its exact independently reviewed fields'
         excluded=[5841,7673,7674,7675,7676,467,466,86776,256,2500,2501,3182]
         old="for _,id in ipairs({"+','.join(map(str,excluded))+"}) do\n  assert(not A.quests[id],'Out-of-scope/placeholder quest released')\nend"
         assert source_text.count(old)==1, 'Historical route-exclusion assertion changed; review the test update'

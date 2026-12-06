@@ -1,0 +1,261 @@
+{
+  "result": "PASS",
+  "allRequiredFindingsResolved": true,
+  "affectedDocumentaryReviews": {},
+  "acceptedDocumentaryCorrections": [],
+  "heldSourceConflicts": [
+    {
+      "id": 97821,
+      "field": "complete",
+      "reason": "Conflicting faction-specific same-ID completion. Exact current own quest is Both with Alliance NPC269577 Dorgaron and Horde NPC269647 Mus'hale; primary completion names Dorgaron archaeologist, UA Horde variant describes an injured Tauren with different speech. No supported runtime faction/speaker selector or sanitized live capture resolves this field. Hold the entire field, preserving genuine current-English translation proposal; do not choose one branch or neutralize.",
+      "sourceEnglish": "<Dorgaron leaps to the side as you emerge seemingly from thin air offering the artifact to the archaeologist.>\n\nWhoa! Where did you come from?\n\n<His attention darts toward the artifact and he shifts his posture to appraise it from different angles.>\n\nWhere in the Badlands did you find this? Such an incredible find, and one I will be marking down in the books right away. Why don't you take it with you on your adventures, and someday you can add it to a museum?",
+      "rawDeepLProposal": "သင်သည် လေထဲကနေ ပေါ်လာသလို ထင်ရင်း ရှေးဟောင်းပညာရှင်ထံ အမွေအနှစ်ကို လှူဒါန်းရန် လက်ထဲထိုးပြလိုက်သည်နှင့် Dorgaron သည် ဘေးဘက်သို့ တစ်ချက်ခုန်ကပ်ကာ ကိုယ်နေရာကို ပြောင်း၍ အမျိုးမျိုးသော ထောင့်မှ အကဲခတ်သည်။\n\nဟေ့! ဘယ်ကနေ ပေါ်လာတာလဲ?\n\n<သူ့အာရုံက အရာဝတ္ထုဆီသို့ ချက်ချင်းပြေးကပ်ပြီး၊ အမျိုးမျိုးသော ထောင့်မှ ကြည့်ရှု၍ တန်ဖိုးသုံးသပ်ရန် ကိုယ်နေကိုယ်ထားကို ပြောင်းလဲလိုက်သည်။>\n\nဒီဟာကို ဘက်ဒ်လန်ဒ်စ်ဒေသရဲ့ ဘယ်နေရာမှာ တွေ့ခဲ့တာလဲ။ အံ့ဩဖွယ် ရှာဖွေတွေ့ရှိမှုပါပဲ၊ ချက်ချင်း စာအုပ်ထဲမှာ မှတ်တမ်းတင်မယ်။ မင်း စွန့်စားခန်းတွေမှာ ယူသွားပြီး တစ်နေ့မှာ ပြတိုက်ထဲ ထည့်သွင်းနိုင်မယ်နော်။",
+      "reviewedMyanmarProposal": "<မင်းက လေထဲကနေ ရုတ်တရက်ပေါ်လာသလို ရှေးဟောင်းသုတေသနပညာရှင်ဆီ ရှေးဟောင်းပစ္စည်းကို လှမ်းကမ်းလိုက်တဲ့အခါ Dorgaron (ဒေါဂါရွန်) က ဘေးဘက်ကို ခုန်ရှောင်လိုက်တယ်။>\n\nဟာ! မင်း ဘယ်ကပေါ်လာတာလဲ။\n\n<သူ့အာရုံက ရှေးဟောင်းပစ္စည်းဆီ ချက်ချင်းရောက်သွားပြီး ထောင့်မျိုးစုံကနေ အကဲခတ်ဖို့ ကိုယ်နေဟန်ထား ပြောင်းလိုက်တယ်။>\n\nBadlands (ဘက်ဒ်လန်းဒ်ဇ်) ရဲ့ ဘယ်နေရာမှာ ဒါကိုတွေ့တာလဲ။ အံ့ဩစရာတွေ့ရှိမှုပါပဲ။ ငါ ချက်ချင်း မှတ်တမ်းရေးထားရမယ်။ မင်းစွန့်စားခရီးတွေမှာ ယူသွားပါလား။ တစ်နေ့ကျတော့ ပြတိုက်တစ်ခုဆီ မင်းပေးအပ်နိုင်တာပေါ့။",
+      "rawDeepLRequestFile": "deepl-g3-02-request.json",
+      "rawDeepLResponseFile": "deepl-g3-02-response.json",
+      "rawDeepLIndexFile": "deepl-g3-02-index.json",
+      "requestIndex": 0,
+      "responseIndex": 0,
+      "responseTargetIndex": 0,
+      "evidenceFiles": [
+        "97821-wowhead.html",
+        "269577-npc-wowhead.html",
+        "269647-npc-wowhead.html",
+        "npc-source-reference.json",
+        "source-inspection.json"
+      ],
+      "secondaryEnglishVariant": "unavailable: sixty403; UA text is Ukrainian and was not back-translated or invented",
+      "enabled": false,
+      "nativeMyanmarProofreading": "pending",
+      "currentLiveVerification": "not tested",
+      "englishSHA256": "ace3c6cb15ad4cdd194eb0a8624ede47386ad82e3a7c35794c74caa120f606fc",
+      "rawDeepLSHA256": "45b76547d94701ada11df2219e77cd13b346c4efa3df98eb5a72c0d0a9175ce2",
+      "reviewedMyanmarProposalSHA256": "c87710a4191f8c968e1b76692a69efd4831c475499ff0f773fdc9df95331e3cb",
+      "rawDeepLRequestSHA256": "1be7cfdb577fd904feb9f2c04bf7da8de8477dfbae5e4e15a5865d4765e86771",
+      "rawDeepLResponseSHA256": "fe18cc2483c1703d775ded318a2d542bb42c79d668d3e6ee5fb4f36f68db08a8",
+      "rawDeepLIndexSHA256": "07dce926f3722d678cd9b0ee82eecdd1911b9982b8ddda8f70669b133a33246e"
+    },
+    {
+      "id": 96018,
+      "field": "objective",
+      "reason": "Current objective Ancient Mana Crystals is unlinked; exact own quest table and item255667 page name Coalesced Mana Crystal. No exact alias proof. Full field held; no guessed target substitution. Current item271882 Pile of Pylon Parts is separately confirmed provided item.",
+      "sourceEnglish": "Acquire the Mana Sieve from within the temple in Shen'dralas and use it to collect Ancient Mana Crystals. Once you have acquired enough mana, empower the pylons and return to Mordent Evenshade.",
+      "rawDeepLProposal": "Shen'dralas ရှိ ဘုရားကျောင်းအတွင်းမှ Mana Sieve ကို ရယူပြီး ၎င်းဖြင့် ရှေးဟောင်း မာနာ ခရစ်စတယ်များကို စုဆောင်းပါ။ မာနာ လုံလောက်စွာ ရရှိလာသောအခါ ပိုင်လွန်များကို စွမ်းအင်ဖြည့်၍ Mordent Evenshade သို့ ပြန်သွားပါ။",
+      "englishSHA256": "ffd6f2c515068e2242365ceb07515056b210605b8b693024fee5da5bf08df43a",
+      "editedSHA256": null,
+      "rawDeepLSHA256": "67a8b5e8609b71704423429c8d6c19f16059bd5cf0d1248cfad2ebaf1b09feef",
+      "rawDeepLRequestFile": "deepl-g1-01-request.json",
+      "rawDeepLResponseFile": "deepl-g1-01-response.json",
+      "rawDeepLIndexFile": "deepl-g1-01-index.json",
+      "requestIndex": 12,
+      "responseIndex": 12,
+      "responseTargetIndex": 0,
+      "additionalEvidence": "pylon-item-source-check.json",
+      "currentLiveVerification": "not tested"
+    }
+  ],
+  "semanticContractExclusions": [],
+  "sourceCaveats": {
+    "badlands_routes": [
+      "795 is Horde side2 in exact current own/Gatherer and installed mask; UA Both is metadata-only discrepancy. Current quest level50 vs installed55 recorded, not treated as live proof.",
+      "17 installed/current required level38 agree; do not infer36from adjacent Horde2202.",
+      "UA Both labels for17/706/762/795/1139/2501 differ from current own faction metadata; dialogue was individually checked and no runtime generic aliases were added.",
+      "97821 has Alliance Dorgaron269577 and Horde Mus'hale269647 endpoints. Current English Dorgaron archaeologist completion conflicts with UA Horde injured Tauren; unsupported speaker selector means full complete hold. Shared other fields reviewed independently.",
+      "795detail/objective and1559detail/objective/progress remain source-absent null; no invented text.",
+      "Geographic chapters are not asserted to be a single linear chain or all-level/all-race coverage."
+    ],
+    "magister_routes": [
+      {
+        "id": 96018,
+        "field": "objective",
+        "status": "full formal hold retained",
+        "reason": "Ancient Mana Crystals is unlinked in objective; item255667 actual H1/g_items and quest table say Coalesced Mana Crystal, without exact alias proof. Item271882 provided Pile of Pylon Parts uses4 Coalesced Mana Crystals per repair; this does not authorize a guessed replacement. All other fields reviewed separately."
+      },
+      {
+        "ids": [
+          93450,
+          93341,
+          93125
+        ],
+        "status": "source factions recorded separately",
+        "reason": "Current side3 for93450/93341 differs from UA Horde; current side2 for93125 differs from UA Both. Current exact-ID Gatherer agrees; no claim that source metadata proves live pickup/all-race availability."
+      },
+      {
+        "id": 93601,
+        "field": "complete",
+        "status": "current generic race source retained",
+        "reason": "Exact current Gatherer reqrace0 and repeated <race> markers do not support UA Dwarf-specific line; extra UA snort stage has no current English counterpart and is not invented."
+      },
+      {
+        "id": 93404,
+        "status": "current49 connected continuation",
+        "reason": "Current own-ID and installed summary both level49; geographic route chapter completion is not full-level-band coverage."
+      },
+      {
+        "status": "secondary unavailable",
+        "reason": "All20 fresh60.tools source attempts return403. Current primary is available for94 fields and6 progress slots remain source-unavailable."
+      }
+    ],
+    "desolace_routes": [
+      "Current English primary controls meaning; UA per-ID aliases/fields/current-wording differences independently checked.",
+      "All 13 secondary fetches returned 403; no fabricated secondary content or unsupported state used.",
+      "Fresh rendered web releases/latest was stale 1.1.4; direct official API and tag peel confirm 1.2.1.",
+      "Saved sanitized-capture evidence reports 478 already-covered states across 229 IDs, no remaining saved gaps; no new live test was performed for these quests.",
+      "Frozen fetched.json is valid UTF8 raw repository-fetcher JSON with CRLF; preserved byte-for-byte. Root owns the raw-evidence-formatting disposition; no enabled text issue."
+    ]
+  },
+  "finalReviews": {
+    "badlands_routes": "f1308fa861679dac07e7efdb1263a6c7bf982bfa89fac9cb9424bffc6552d58b",
+    "magister_routes": "41e70f1dd97cc54c842dbb344bfa42ec0878a13c3b1fe52854346ca997fb87eb",
+    "desolace_routes": "7cf58a0973a933e22e8e61f274e83f77099628966da1f08da1b0888c7887b341"
+  },
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-06T20:37:20.202462+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "metadataPins": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "deferredCandidates": {
+    "policy": "Each own-ID current eligibility checked before draft; no blanket mission exclusion.",
+    "excludedSourceCandidates": [
+      {
+        "id": 81730,
+        "sourceHTMLSHA256": "8a6f375e6243ca3e42ac0b30bc0ef6080a215366d1b6dfbb561d969010c58a85",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81730/duskwood-mission-i-defeat-worgen",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81731,
+        "sourceHTMLSHA256": "75f6e0b6995dc657f5368cb4707158ba47a9bbb24272b4a2d9db5d48b1f8de62",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81731/duskwood-mission-ii-defeat-ogres",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81732,
+        "sourceHTMLSHA256": "2d83eed383cb470650c2ebe2d2a28c81832237cef7f029e06781d35fd90be1b3",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81732/duskwood-mission-iii-defeat-dragonkin",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81733,
+        "sourceHTMLSHA256": "143ad79baa6ddd59e5638924018d520117e4e14e11e36d5c07e1d257a677abf8",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81733/duskwood-mission-iv-ogre-intelligence",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81734,
+        "sourceHTMLSHA256": "64bcbb227e35cf4bbb4c8958617d80ad7f9398ef20fd9bcd4fe5fd7d1b8cc8aa",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81734/duskwood-mission-v-worgen-intelligence",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81735,
+        "sourceHTMLSHA256": "9648ca3ea0aeac9319a11855dcc583cd3563a89d0b50aba0fff9b46b15e94669",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81735/duskwood-mission-vi-dragon-intelligence",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81736,
+        "sourceHTMLSHA256": "4168ced2276763f5cc5c6bcaae4afad4358e78d1a872e6d760b427ec67bf41fe",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81736/duskwood-mission-vii-recover-shadowscythe",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81737,
+        "sourceHTMLSHA256": "a65918c5fd7b29dfdd0fb3c4530e84d9ebd2c7344ee4a0b4e83def868f0de5e4",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81737/duskwood-mission-viii-recover-ogre-magi-text",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81738,
+        "sourceHTMLSHA256": "0c6f626f8e193f5974999d35597605574966aea96a5b917c730631aeaec991a9",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81738/duskwood-mission-ix-recover-dragon-egg",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81739,
+        "sourceHTMLSHA256": "5095881b26ec566354c0a8f15d480c9f5d3013c1eaa78f25bc19f3e12fc00c6f",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81739/duskwood-mission-x-nightmare-moss",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81740,
+        "sourceHTMLSHA256": "2eea9d7eef36d63e19c806f4f91bcc9e7699d8101bb7773a2c66df3f57b67287",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81740/duskwood-mission-xi-cold-iron-ore",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81741,
+        "sourceHTMLSHA256": "e8c915c2b2ec121704d49c08827642144c0210ec7197fec3d7f0c62eae072d72",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81741/duskwood-mission-xii-dream-touched-dragonscale",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81742,
+        "sourceHTMLSHA256": "5a9a358ded8be6de495bd7a5be82bb7e1fe1e176fe1fc2bcd339066a81247038",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81742/duskwood-mission-xiii-defeat-ylanthrius",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81743,
+        "sourceHTMLSHA256": "442402149cd019289f0c664e5b6229235108e7ca9ce6723348791ad61e20c511",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81743/duskwood-mission-xiv-defeat-vvarczul",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81744,
+        "sourceHTMLSHA256": "857d3565b82b6e5aeef16a914d6765c763225ab3a40e515065e1425b18f1e2d7",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81744/duskwood-mission-xv-defeat-amokarok",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81745,
+        "sourceHTMLSHA256": "65036ad1b0b99b9ee5f59f84ea48381c6671979a498d0b8b32dcfca01e24e0ef",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81745/duskwood-mission-xvi-rescue-kroll-mountainshade",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81746,
+        "sourceHTMLSHA256": "ea3b0f62a4067801d2da8d3e0dc40e88a5dd75d86deab8c5fd5943e8f60737a3",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81746/duskwood-mission-xvii-rescue-alara-grovemender",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      },
+      {
+        "id": 81747,
+        "sourceHTMLSHA256": "9927342f06646afa7674880339f60c530df5443cf6a9d38b5adc9e0797b7f29d",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D81747/duskwood-mission-xviii-rescue-elenora-marshwalker",
+        "reason": "Current own page explicitly says this quest is no longer available. No draft/count; each ID checked separately."
+      }
+    ],
+    "pendingCurrentEnglishSources": [
+      {
+        "id": 636,
+        "reason": "BothcurrentEnglishsources403;notobsolete,no draft."
+      }
+    ],
+    "deferredParallelVariants": [
+      97171,
+      97446,
+      98166,
+      99326,
+      81570
+    ]
+  },
+  "EnglishSourcePolicy": "Currentprimarycontrols234canonicalEnglishfields;16source-unavailable slotsstaynull and2unsupported/conflictingfieldsstayheldwithgenuineproposals.All12430prior slotsunchangedincluding470/1274guardedrepairsandinheritedholds.Noexistingfill/runtimecapabilitychange.",
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}

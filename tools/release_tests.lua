@@ -2319,3 +2319,43 @@ if A.quests[97074] and A.quests[716] and A.quests[92743] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:6December afternoon source identities,distinct race/branch stages,source absences and unsupported selector holds.')
 end
+
+-- 7December morning: new exact-ID/state and distinct race/branch steps.
+if A.quests[2258] and A.quests[92914] and A.quests[6141] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({17,706,762,778,782,793,795,1139,1419,1420,1559,2202,2203,2258,2500,2501,97821,92914,96010,96018,93016,93394,93450,93546,96060,99257,99258,93341,93362,93594,93404,93601,93604,93606,93609,93644,93125,261,1052,1053,5501,6132,6134,6141,79229,79235,79236,79242,94841,94895}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'7DecemberMorning new identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'7DecemberMorning exactID/state:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'7DecemberMorning exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','7DecemberMorning null fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown() and MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','7DecemberMorning wrongtitle accepted:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:7DecemberMorning50 records,150 dialogue states and50 wrong-title controls.')
+end
+if A.quests[2258] and A.quests[92914] and A.quests[6141] then
+  for _,c in ipairs({{2258,"objective",{"Buzzard Gizzards","Crag Coyote Fangs","Rock Elemental Shards","Jarkal Mossmeld","Kargath","Badlands"}},{2202,"objective",{"Magenta Fungus Caps","Jarkal Mossmeld","Kargath"}},{2203,"objective",{"empty thaumaturgy vessels","scorched guardian dragons","Badlands","Jarkal Mossmeld","Kargath"}},{2500,"objective",{"Ghak Healtouch","Badlands","Thelsamar"}},{17,"objective",{"Magenta Fungus Caps","Ghak Healtouch","Thelsamar"}},{2501,"objective",{"empty thaumaturgy vessels","scorched guardian dragons","Badlands","Ghak Healtouch","Thelsamar"}},{1419,"objective",{"Coyote Jawbones","Neeka Bloodscar","Kargath"}},{1420,"objective",{"Neeka's Report","Helgrum the Swift","Stonard"}},{782,"objective",{"Boss Tho'grun","Sign of the Earth","Gorn","Kargath"}},{793,"objective",{"Sign of the Earth","Pillars of Diamond","Opal","Amethyst","Runestones","Seal of the Earth","Blacklash","Hematus","Blacklash's Bindings","Chains of Hematus","Gorn"}},{795,"progress",{"Seal of the Earth","Amethyst Runestone","Opal Runestone","Diamond Runestone"}},{762,"objective",{"Ambassador Infernus","Angor Fortress","Advisor Belgrum","Ironforge"}},{1139,"objective",{"Tablet of Will","Advisor Belgrum","Ironforge"}},{778,"objective",{"Fam'retor Guardian","Lotwil's Shackles of Elemental Binding","Lotwil Veriatus"}},{706,"objective",{"Black Drake's Heart","Sigrun Ironhew"}},{1559,"complete",{"engineer","flash bombs"}},{97821,"objective",{"Badlands"}},{92914,"objective",{"Shen'dralas"}},{96010,"objective",{"Pylon Shard","Pylon Fragment","Mordent Evenshade","Magram","Gelkis"}},{96018,"detail",{"Mana Sieve","Shen'dralas"}},{93016,"objective",{"Mordent Evenshade","Shen'dralas"}},{93394,"objective",{"Magister Kirandis","Shen'dralas"}},{93450,"objective",{"Vindael","Phantasmal Blade","Shen'dralas"}},{93546,"objective",{"Spectral Iron Deposits","Spectral Iron Ore","Vindael","Shen'dralas"}},{96060,"objective",{"Phantasmal Blade","Shen'dralas","Vindael"}},{99257,"objective",{"Decrepit Pylon Protector","Depleted Crystal Heart","Historian Biraxas","Shen'dralas"}},{99258,"objective",{"Depleted Crystal Heart","Unstable Mana Rift","Historian Biraxas","Shen'dralas"}},{93341,"objective",{"Forlorn Gardens","Mithera","Shen'dralas"}},{93362,"objective",{"Forlorn Garden","Mithera","Shen'dralas"}},{93594,"objective",{"Woodwyrd","Forlorn Gardens","Shen'dralas","Desolace"}},{93404,"objective",{"Maraudon","Vial of Earth Song Water","Woodwyrd","Forlorn Gardens","Desolace"}},{93601,"objective",{"Bristleback Retreat","quilboar"}},{93604,"objective",{"Razorfen Downs","Virulent Blood of Agamaggan","Kog'thug the Brave","Bristleback Retreat","Desolace","Razorfen Kraul","Blood of Agamaggan"}},{93606,"objective",{"Quolga the Wise","Benevolent Bouquet","Virulent Blood of Agamaggan","Forlorn Gardens","Shen'dralas","Desolace"}},{93609,"objective",{"Forlorn Necklace","Mithera","Shen'dralas","Desolace"}},{93644,"detail",{"Evenshade","Shen'dralas"}},{93125,"objective",{"Gelkis","Rokren","Outcast Hideaway","Nerlokh","Valley of Bones"}},{6141,"objective",{"Brother Anton","Desolace"}},{261,"objective",{"Undead Ravagers","Brother Anton","Nijel's Point"}},{1052,"objective",{"Brother Anton","Letter of Commendation","Raleigh the Devout","Southshore"}},{1053,"objective",{"High Inquisitor Whitemane","Scarlet Commander Mograine","Herod the Scarlet Champion","Houndmaster Loksey","Raleigh the Devout","Southshore"}},{5501,"objective",{"Kodo Bones","Kodo Graveyard","Bibbly F'utzbuckle","Kormek's Hut"}},{6132,"objective",{"Melizza Brimbuzzle","Hornizz Brimbuzzle","Kodo Graveyard","Desolace"}},{6134,"objective",{"Ghost-o-plasms","Crate of Ghost Magnets","Hornizz Brimbuzzle","Desolace"}},{79229,"objective",{"Desolace"}},{79235,"objective",{"Desolace"}},{79236,"objective",{"Cherry Grog","Tokal","Booty Bay"}},{79242,"objective",{"Illari Duskfeather","Arathi Highlands"}},{94841,"objective",{"Lost Shipping Crate","Friz Frazzlespark","Powderfuse Port","Riverglades"}},{94895,"objective",{"Lost Shipping Crate","Friz Frazzlespark","Powderfuse Port","Riverglades"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'7DecemberMorning source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'7DecemberMorning source identity lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{795,"detail"},{795,"objective"},{1559,"detail"},{1559,"objective"},{1559,"progress"},{93394,"progress"},{99258,"progress"},{93362,"progress"},{93594,"progress"},{93601,"progress"},{93125,"progress"},{6141,"progress"},{79229,"progress"},{79235,"progress"},{94841,"progress"},{94895,"progress"}}) do assert(not A.quests[r[1]][r[2]],'7DecemberMorning invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({{97821,"complete"},{96018,"objective"}}) do assert(not A.quests[r[1]][r[2]],'7DecemberMorning unsupported field enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[2258].en==A.quests[2500].en and A.quests[2258].objective~=A.quests[2500].objective,'Faction reagent targets collapsed')
+  assert(A.quests[2202].en==A.quests[17].en and A.quests[2202].objective~=A.quests[17].objective,'Uldaman faction recipients collapsed')
+  assert(A.quests[782].en==A.quests[793].en and A.quests[782].objective~=A.quests[793].objective,'Broken Alliances stages collapsed')
+  assert(A.quests[261].en==A.quests[1052].en and A.quests[261].objective~=A.quests[1052].objective,'Scarlet Path stages collapsed')
+  assert(A.quests[94841].en==A.quests[94895].en and A.quests[94841]~=A.quests[94895],'Shipping crate IDs collapsed')
+  assert(A.quests[470].complete and A.quests[1274].detail and not A.quests[679].objective and not A.quests[511].progress and not A.quests[92743].detail and not A.quests[92743].objective,'Prior reviewed fields/source holds changed')
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:7December morning source identities,distinct race/branch stages,source absences and unsupported selector holds.')
+end

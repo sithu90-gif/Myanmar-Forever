@@ -1,0 +1,155 @@
+{
+  "status": "author complete; frozen independent review required",
+  "partition": "badlands_routes",
+  "targetVersion": "1.2.34",
+  "questIDs": [
+    17,
+    706,
+    762,
+    778,
+    782,
+    793,
+    795,
+    1139,
+    1419,
+    1420,
+    1559,
+    2202,
+    2203,
+    2258,
+    2500,
+    2501,
+    97821
+  ],
+  "questCount": 17,
+  "slotCount": 85,
+  "sourcedFields": 80,
+  "enabledFields": 79,
+  "formalHeldFields": [
+    {
+      "id": 97821,
+      "field": "complete",
+      "reason": "Conflicting faction-specific same-ID completion. Exact current own quest is Both with Alliance NPC269577 Dorgaron and Horde NPC269647 Mus'hale; primary completion names Dorgaron archaeologist, UA Horde variant describes an injured Tauren with different speech. No supported runtime faction/speaker selector or sanitized live capture resolves this field. Hold the entire field, preserving genuine current-English translation proposal; do not choose one branch or neutralize.",
+      "sourceEnglish": "<Dorgaron leaps to the side as you emerge seemingly from thin air offering the artifact to the archaeologist.>\n\nWhoa! Where did you come from?\n\n<His attention darts toward the artifact and he shifts his posture to appraise it from different angles.>\n\nWhere in the Badlands did you find this? Such an incredible find, and one I will be marking down in the books right away. Why don't you take it with you on your adventures, and someday you can add it to a museum?",
+      "rawDeepLProposal": "သင်သည် လေထဲကနေ ပေါ်လာသလို ထင်ရင်း ရှေးဟောင်းပညာရှင်ထံ အမွေအနှစ်ကို လှူဒါန်းရန် လက်ထဲထိုးပြလိုက်သည်နှင့် Dorgaron သည် ဘေးဘက်သို့ တစ်ချက်ခုန်ကပ်ကာ ကိုယ်နေရာကို ပြောင်း၍ အမျိုးမျိုးသော ထောင့်မှ အကဲခတ်သည်။\n\nဟေ့! ဘယ်ကနေ ပေါ်လာတာလဲ?\n\n<သူ့အာရုံက အရာဝတ္ထုဆီသို့ ချက်ချင်းပြေးကပ်ပြီး၊ အမျိုးမျိုးသော ထောင့်မှ ကြည့်ရှု၍ တန်ဖိုးသုံးသပ်ရန် ကိုယ်နေကိုယ်ထားကို ပြောင်းလဲလိုက်သည်။>\n\nဒီဟာကို ဘက်ဒ်လန်ဒ်စ်ဒေသရဲ့ ဘယ်နေရာမှာ တွေ့ခဲ့တာလဲ။ အံ့ဩဖွယ် ရှာဖွေတွေ့ရှိမှုပါပဲ၊ ချက်ချင်း စာအုပ်ထဲမှာ မှတ်တမ်းတင်မယ်။ မင်း စွန့်စားခန်းတွေမှာ ယူသွားပြီး တစ်နေ့မှာ ပြတိုက်ထဲ ထည့်သွင်းနိုင်မယ်နော်။",
+      "reviewedMyanmarProposal": "<မင်းက လေထဲကနေ ရုတ်တရက်ပေါ်လာသလို ရှေးဟောင်းသုတေသနပညာရှင်ဆီ ရှေးဟောင်းပစ္စည်းကို လှမ်းကမ်းလိုက်တဲ့အခါ Dorgaron (ဒေါဂါရွန်) က ဘေးဘက်ကို ခုန်ရှောင်လိုက်တယ်။>\n\nဟာ! မင်း ဘယ်ကပေါ်လာတာလဲ။\n\n<သူ့အာရုံက ရှေးဟောင်းပစ္စည်းဆီ ချက်ချင်းရောက်သွားပြီး ထောင့်မျိုးစုံကနေ အကဲခတ်ဖို့ ကိုယ်နေဟန်ထား ပြောင်းလိုက်တယ်။>\n\nBadlands (ဘက်ဒ်လန်းဒ်ဇ်) ရဲ့ ဘယ်နေရာမှာ ဒါကိုတွေ့တာလဲ။ အံ့ဩစရာတွေ့ရှိမှုပါပဲ။ ငါ ချက်ချင်း မှတ်တမ်းရေးထားရမယ်။ မင်းစွန့်စားခရီးတွေမှာ ယူသွားပါလား။ တစ်နေ့ကျတော့ ပြတိုက်တစ်ခုဆီ မင်းပေးအပ်နိုင်တာပေါ့။",
+      "rawDeepLRequestFile": "deepl-g3-02-request.json",
+      "rawDeepLResponseFile": "deepl-g3-02-response.json",
+      "rawDeepLIndexFile": "deepl-g3-02-index.json",
+      "requestIndex": 0,
+      "responseIndex": 0,
+      "responseTargetIndex": 0,
+      "evidenceFiles": [
+        "97821-wowhead.html",
+        "269577-npc-wowhead.html",
+        "269647-npc-wowhead.html",
+        "npc-source-reference.json",
+        "source-inspection.json"
+      ],
+      "secondaryEnglishVariant": "unavailable: sixty403; UA text is Ukrainian and was not back-translated or invented",
+      "enabled": false,
+      "nativeMyanmarProofreading": "pending",
+      "currentLiveVerification": "not tested",
+      "englishSHA256": "ace3c6cb15ad4cdd194eb0a8624ede47386ad82e3a7c35794c74caa120f606fc",
+      "rawDeepLSHA256": "45b76547d94701ada11df2219e77cd13b346c4efa3df98eb5a72c0d0a9175ce2",
+      "reviewedMyanmarProposalSHA256": "c87710a4191f8c968e1b76692a69efd4831c475499ff0f773fdc9df95331e3cb",
+      "rawDeepLRequestSHA256": "1be7cfdb577fd904feb9f2c04bf7da8de8477dfbae5e4e15a5865d4765e86771",
+      "rawDeepLResponseSHA256": "fe18cc2483c1703d775ded318a2d542bb42c79d668d3e6ee5fb4f36f68db08a8",
+      "rawDeepLIndexSHA256": "07dce926f3722d678cd9b0ee82eecdd1911b9982b8ddda8f70669b133a33246e"
+    }
+  ],
+  "legitimateUnavailableSlots": [
+    [
+      795,
+      "detail"
+    ],
+    [
+      795,
+      "objective"
+    ],
+    [
+      1559,
+      "detail"
+    ],
+    [
+      1559,
+      "objective"
+    ],
+    [
+      1559,
+      "progress"
+    ]
+  ],
+  "reviewGroups": [
+    [
+      2258,
+      2202,
+      2203,
+      2500,
+      17,
+      2501
+    ],
+    [
+      1419,
+      1420,
+      782,
+      793,
+      795
+    ],
+    [
+      762,
+      1139,
+      778,
+      706,
+      1559,
+      97821
+    ]
+  ],
+  "coveredRoutes": [
+    "Paired Horde Jarkal/Kargath and Alliance Ghak/Thelsamar reagent chains into Uldaman",
+    "Badlands Horde fieldwork/report handoff and Broken Alliances/Seal of the Earth",
+    "Alliance Ambassador/Tablet handoff, neutral Lotwil finale, enchantments/flash recipe, shared Mirage Mirror fields"
+  ],
+  "coverageCaveat": "Connected level49/50 steps included to finish routes; not all-level or all-race coverage. Distinct geographic chapters are not asserted to be one linear chain.",
+  "upstream": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-06T20:37:20.202462+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "metadata": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "independentAssistedReview": "pending different fresh reviewer",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationNativeReview": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "writes": "Only assigned author partition; no product/state/Git/shared evidence edits.",
+  "rootOwnMetadataSHA256": "3cd58455563e0a6be2f57dd4a11eeccd2a201204983ed37a9d3fa67dc32bc7b9",
+  "enabledFieldCounts": {
+    "title": 17,
+    "detail": 15,
+    "objective": 15,
+    "progress": 16,
+    "complete": 16
+  },
+  "actualChecks": [
+    "linguistic_lint.lint PASS",
+    "build_release.validate_fields PASS",
+    "source reparse/hash/paragraph/marker/count PASS",
+    "source-bound identity/semantics with89 meaningful rejected negatives PASS",
+    "actual scoped root verify_workers PASS; terminal write own receipt only"
+  ]
+}

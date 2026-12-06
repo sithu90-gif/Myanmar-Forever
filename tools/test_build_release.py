@@ -127,6 +127,34 @@ class ReviewedRouteExclusionTests(unittest.TestCase):
 
 
 
+    def test_reviewed_alliance_reagents_require_exact_fields_and_keep_other_exclusions(self):
+        import copy,json
+        from lupa.lua51 import LuaRuntime,LuaError
+        source=BASE/'BuildSource/tests.lua';preserved=source.read_bytes()
+        original=self.exclusion_probe()
+        fields=json.loads((BASE.parent/'translations/scheduled-routes-v1.2.34/pack.json').read_text(encoding='utf8'))['drafts']
+        drafts={qid:fields[qid] for qid in ('2500','2501')}
+        def run(code,wrong_title=False,placeholder=False):
+            lua=LuaRuntime(register_eval=False,register_builtins=False)
+            lua.execute("A={quests={[2500]={en='Badlands Reagent Run'},[2501]={en='Badlands Reagent Run II'}}}")
+            if wrong_title:lua.execute("A.quests[2501].en='Wrong route identity'")
+            if placeholder:lua.execute("A.quests[5841]={en='Unreviewed placeholder'}")
+            lua.execute(code)
+        with self.assertRaises(LuaError):run(original)
+        current=reviewed_hold_test_source(original,drafts)
+        run(current)
+        for qid in drafts:
+            for field in ('title','detail','objective','progress','complete'):
+                wrong=copy.deepcopy(drafts);wrong[qid][field]+=' Changed'
+                with self.subTest(qid=qid,field=field),self.assertRaises(AssertionError):reviewed_hold_test_source(original,wrong)
+            with self.assertRaises(AssertionError):reviewed_hold_test_source(original,{qid:{'title':drafts[qid]['title']}})
+        with self.assertRaises(LuaError):run(current,wrong_title=True)
+        with self.assertRaises(LuaError):run(current,placeholder=True)
+        with self.assertRaises(AssertionError):reviewed_hold_test_source('Changed historical exclusion',drafts)
+        self.assertEqual(reviewed_hold_test_source(original,{}),original)
+        self.assertEqual(source.read_bytes(),preserved)
+
+
 class HonorificCapabilityTests(unittest.TestCase):
     def setUp(self):
         import honorific_runtime as h

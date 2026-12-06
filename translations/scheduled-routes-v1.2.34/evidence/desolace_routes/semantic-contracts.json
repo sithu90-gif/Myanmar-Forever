@@ -1,0 +1,457 @@
+{
+  "numeric": [
+    {
+      "id": 261,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Undead Ravagers",
+          "quantity": 30,
+          "span": "Undead Ravagers (အန်ဒက်ဒ် ရဲဗစ်ဂျာဇ်) 30"
+        }
+      ],
+      "meaning": "Exact current objective-table quantity bound to this target, not another item or recipient."
+    },
+    {
+      "id": 5501,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Kodo Bones",
+          "quantity": 10,
+          "span": "Kodo Bones (ကိုးဒိုး ဘုန်းစ်) 10"
+        }
+      ],
+      "meaning": "Exact current objective-table quantity bound to this target, not another item or recipient."
+    },
+    {
+      "id": 6134,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Ghost-o-plasms",
+          "quantity": 8,
+          "span": "Ghost-o-plasms (ဂို့စ်တ် အို ပလက်ဇမ်ဇ်) 8"
+        }
+      ],
+      "meaning": "Exact current objective-table quantity bound to this target, not another item or recipient."
+    }
+  ],
+  "written": [
+    {
+      "id": 5501,
+      "field": "detail",
+      "needles": [
+        "Kodo Bones ဆယ်ခု ယူလာပေးနိုင်ရင်"
+      ],
+      "meaning": "Exactly ten Kodo Bones; conditional exchange."
+    },
+    {
+      "id": 5501,
+      "field": "progress",
+      "needles": [
+        "Kodo Bones (ကိုးဒိုး ဘုန်းစ်) ဆယ်ခုပဲ လိုတော့တယ်"
+      ],
+      "meaning": "Exactly ten more bones, not approximate quantity."
+    },
+    {
+      "id": 6132,
+      "field": "detail",
+      "needles": [
+        "လွန်ခဲ့တဲ့နှစ်မိနစ်တောင် မပြည့်သေးခင်က"
+      ],
+      "meaning": "Not two minutes ago; urgent cookpot threat, no long elapsed time."
+    },
+    {
+      "id": 6134,
+      "field": "detail",
+      "needles": [
+        "အရိုးစုကြီးနှစ်ခုကြားမှာ တစ်ခုကို ချထားရင်"
+      ],
+      "meaning": "Two skeletons; source one pronoun retained without unsupported magnet selector."
+    },
+    {
+      "id": 79229,
+      "field": "detail",
+      "needles": [
+        "humans (ဟျူးမန်ဇ်) နှစ်ယောက်နဲ့ dwarf (ဒွာ့ဖ်) တစ်ယောက်"
+      ],
+      "meaning": "Two humans and one dwarf, distinct unequal written counts."
+    },
+    {
+      "id": 79235,
+      "field": "detail",
+      "needles": [
+        "အခင်းအကျင်းနှစ်ခုလောက်"
+      ],
+      "meaning": "A couple of scenes, approximately two rather than arbitrary many."
+    },
+    {
+      "id": 79236,
+      "field": "objective",
+      "needles": [
+        "Cherry Grog (ချယ်ရီ ဂရော့ဂ်) တစ်ခွက်"
+      ],
+      "meaning": "One Cherry Grog to Tokal for rest of her story."
+    }
+  ],
+  "ordered": [
+    {
+      "id": 261,
+      "field": "objective",
+      "terms": [
+        "Undead Ravagers",
+        "ဖျက်ဆီးပြီး",
+        "Brother Anton"
+      ],
+      "meaning": "Destroy target before returning to Brother Anton."
+    },
+    {
+      "id": 1052,
+      "field": "detail",
+      "terms": [
+        "Eastern Kingdoms",
+        "Raleigh the Devout",
+        "Letter of Commendation",
+        "Scarlet Monastery"
+      ],
+      "meaning": "Travel to Southshore, seek Raleigh, give letter, proposed escort to Monastery."
+    },
+    {
+      "id": 6132,
+      "field": "objective",
+      "terms": [
+        "Melizza Brimbuzzle",
+        "ဘေးကင်းရာ လိုက်ပို့ပြီး",
+        "Hornizz Brimbuzzle"
+      ],
+      "meaning": "Escort Melizza to safety before speaking with Hornizz."
+    },
+    {
+      "id": 6134,
+      "field": "detail",
+      "terms": [
+        "ချထားရင်",
+        "ခပ်ဝေးဝေးခွာနေ",
+        "သရဲတွေကို သတ်ပြီး",
+        "Ghost-o-plasm"
+      ],
+      "meaning": "Place source object, distance yourself, kill ghosts, collect plasm."
+    }
+  ],
+  "actions": [
+    {
+      "id": 6141,
+      "field": "complete",
+      "needles": [
+        "အရှေ့ဘက်က အကူအညီတွေ",
+        "Scarlet Brother"
+      ],
+      "meaning": "Eastward aid rumor and literal current Scarlet Brother identity, not silently UA-normalized."
+    },
+    {
+      "id": 261,
+      "field": "detail",
+      "needles": [
+        "မင်း ငါတို့ဘက်ကဆိုရင်",
+        "ဒါကို လုပ်နိုင်ရင်"
+      ],
+      "meaning": "Conditional allegiance and admission, not unconditional welcome."
+    },
+    {
+      "id": 261,
+      "field": "complete",
+      "needles": [
+        "မင်းမတွန့်ဆုတ်ဘူးဆိုရင်",
+        "ရှိကောင်းရှိနိုင်တယ်"
+      ],
+      "meaning": "Negative condition and perhaps, not guaranteed invitation."
+    },
+    {
+      "id": 1052,
+      "field": "detail",
+      "needles": [
+        "ငါတို့ပိုင်အဖြစ် ကြေညာထားတယ်",
+        "ငါ့တံဆိပ်ပါတဲ့"
+      ],
+      "meaning": "Lay claim rather than certain possession; speaker seal on letter."
+    },
+    {
+      "id": 1053,
+      "field": "detail",
+      "needles": [
+        "ရင်ဖုံးဝတ်ရုံ မဝတ်သူတိုင်း",
+        "ကပ်ရောဂါသင့်နေတယ်ဆိုပြီး",
+        "ရူးသွပ်နေတဲ့ အုပ်စိုးရေးအဖွဲ့"
+      ],
+      "meaning": "Alleged plague torture and deranged regime; not intoxication or proven infection."
+    },
+    {
+      "id": 1053,
+      "field": "progress",
+      "needles": [
+        "မဖယ်ရှားမချင်း ရပ်တန့်မှာ မဟုတ်ဘူး",
+        "ပြန်အသက်သွင်းနိုင်ကောင်းနိုင်မယ်",
+        "အဲဒီအချိန်အထိ"
+      ],
+      "meaning": "Until leaders removed; perhaps rekindled; danger until then."
+    },
+    {
+      "id": 1053,
+      "field": "complete",
+      "needles": [
+        "ဘယ်တော့မှ မပျော်မွေ့ကြပေမယ့်",
+        "အပြစ်မဲ့အသက်များစွာကို ကယ်တင်နိုင်ခဲ့ပြီ"
+      ],
+      "meaning": "No reveling in deaths; innocent lives saved."
+    },
+    {
+      "id": 6132,
+      "field": "detail",
+      "needles": [
+        "ငါ့ကို စားချင်နေကြတယ် ထင်တယ်",
+        "ငါ့ကို ဒီကနေ ထုတ်ပေးရင်"
+      ],
+      "meaning": "Possible eating, conditional sibling reward."
+    },
+    {
+      "id": 6132,
+      "field": "complete",
+      "needles": [
+        "နောက်ဒုက္ခတစ်ခု ထပ်တွေ့နေလောက်ပြီ"
+      ],
+      "meaning": "Already probably another jam remains probable."
+    },
+    {
+      "id": 6134,
+      "field": "complete",
+      "needles": [
+        "centaurs (ဆန်တောဇ်) တွေကို ဒါဘာလဲဆိုတာ ငါယုံအောင် ပြောနိုင်ရင်ပေါ့"
+      ],
+      "meaning": "Fortune contingent on convincing centaurs."
+    },
+    {
+      "id": 79229,
+      "field": "detail",
+      "needles": [
+        "တိရစ္ဆာန်လက်ချက်တော့ မဟုတ်ဘူး",
+        "လက်နက်တွေကြောင့် ရတဲ့ဒဏ်ရာတွေနဲ့လည်း မကိုက်ညီဘူး",
+        "သိကောင်းသိနိုင်တယ်"
+      ],
+      "meaning": "Not animal; not matching centaur weapons; expert supposition."
+    },
+    {
+      "id": 79235,
+      "field": "detail",
+      "needles": [
+        "ကောလာဟလကတော့ Horde",
+        "ဖြစ်နိုင်ပုံရတယ်",
+        "လို့ ကြားရတယ်",
+        "မင်းတွေ့နိုင်တယ်"
+      ],
+      "meaning": "Rumor, likelihood, hearsay, and possibility preserved."
+    },
+    {
+      "id": 79236,
+      "field": "detail",
+      "needles": [
+        "တစ်ဝက်ပဲ မှန်တယ်",
+        "Horde (ဟော်ဒ်) အတွက် လုပ်ခဲ့တာ မဟုတ်ဘူး",
+        "သီးသန့်ငှားရမ်းထားတာ",
+        "ဂရော့ဂ်အရက် ဝယ်တိုက်ရင်"
+      ],
+      "meaning": "Half true, private employment not Horde commission, drink condition."
+    },
+    {
+      "id": 79242,
+      "field": "detail",
+      "needles": [
+        "Horde (ဟော်ဒ်) နဲ့ မဆိုင်ဘူး",
+        "ပစ္စည်းအများစုကိုတောင် ငါတို့ယူထားခွင့်",
+        "သေချင်သေဆိုပြီး ပစ်ထားခဲ့တယ်",
+        "သူဘာရည်ရွယ်တယ်ဆိုတာ ငါမသိဘူး",
+        "လက်စားချေတတ်တဲ့သူ မဟုတ်ဘူး",
+        "ငါမတားဘူး"
+      ],
+      "meaning": "Boss not Horde, most loot, abandonment, unknown motive and refusal to prevent pursuit."
+    },
+    {
+      "id": 79242,
+      "field": "progress",
+      "needles": [
+        "<Illari's Key",
+        "မင်းသော့ဖွင့်လိုက်သည်။>"
+      ],
+      "meaning": "Key unlock stage rather than NPC speech."
+    },
+    {
+      "id": 79242,
+      "field": "complete",
+      "needles": [
+        "<ပစ္စည်းဝှက်ထားရာအတွင်းမှာ",
+        "သေတ္တာငယ်တစ်လုံးနဲ့အတူ အကြွေစေ့အနည်းငယ်",
+        "တွေ့ရသည်။>"
+      ],
+      "meaning": "Small unnamed box plus some coin stage; no named removed reward."
+    },
+    {
+      "id": 94841,
+      "field": "detail",
+      "needles": [
+        "ညာဘက်တွင် မြေပုံ",
+        "ဘယ်ဘက်တွင် အလွန်ကြီးမားသော စာလုံး",
+        "စိတ်ကြိုက် ပြုပြင်ပြောင်းလဲခြင်း မပြုရ",
+        "ကြီးကြပ်မှုမရှိဘဲ လုံးဝ မဖွင့်ရ",
+        "ပျောက်ဆုံးပါက FRIZ FRAZZLESPARK ထံ ပြန်ပို့ပါ"
+      ],
+      "meaning": "Right map, left note, no tampering/no unsupervised opening, conditional return instruction."
+    },
+    {
+      "id": 94841,
+      "field": "complete",
+      "needles": [
+        "တစ်ကိုယ်လုံး အကောင်းပကတိရှိနေတာ",
+        "ရှိမယ်လို့ ငါထင်တယ်",
+        "ဆက်နေကြည့်ပါလား?"
+      ],
+      "meaning": "Physically fully intact, speculative further work and invitation to stay."
+    },
+    {
+      "id": 94895,
+      "field": "detail",
+      "needles": [
+        "ညာဘက်တွင် မြေပုံ",
+        "ဘယ်ဘက်တွင် အလွန်ကြီးမားသော စာလုံး",
+        "စိတ်ကြိုက် ပြုပြင်ပြောင်းလဲခြင်း မပြုရ",
+        "ကြီးကြပ်မှုမရှိဘဲ လုံးဝ မဖွင့်ရ",
+        "ပျောက်ဆုံးပါက FRIZ FRAZZLESPARK ထံ ပြန်ပို့ပါ"
+      ],
+      "meaning": "Right map, left note, no tampering/no unsupervised opening, conditional return instruction."
+    },
+    {
+      "id": 94895,
+      "field": "complete",
+      "needles": [
+        "တစ်ကိုယ်လုံး အကောင်းပကတိရှိနေတာ",
+        "ရှိမယ်လို့ ငါထင်တယ်",
+        "ဆက်နေကြည့်ပါလား?"
+      ],
+      "meaning": "Physically fully intact, speculative further work and invitation to stay."
+    }
+  ],
+  "directions": [
+    {
+      "id": 261,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Valley of Bones",
+          "direction": "တောင်ဘက်",
+          "span": "Desolace (ဒက်ဆိုလေ့စ်) တောင်ဘက်က Valley of Bones (ဗယ်လီ အော့ဗ် ဘုန်းစ်)"
+        }
+      ],
+      "meaning": "Valley of Bones south in Desolace."
+    },
+    {
+      "id": 5501,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Kodo Graveyard",
+          "direction": "တောင်ဘက်",
+          "span": "ဒီကနေ တောင်ဘက်မှာရှိတဲ့ Kodo Graveyard (ကိုးဒိုး ဂရေ့ဗ်ယာ့ဒ်)"
+        }
+      ],
+      "meaning": "Graveyard south of speaker."
+    },
+    {
+      "id": 6132,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Kodo Graveyard",
+          "direction": "အရှေ့ဘက်",
+          "span": "သူက အရှေ့ဘက်၊ Kodo Graveyard (ကိုးဒိုး ဂရေ့ဗ်ယာ့ဒ်) နားက ငါတို့စခန်းမှာ ရှိတယ်"
+        }
+      ],
+      "meaning": "Hornizz camp east beside graveyard."
+    },
+    {
+      "id": 6134,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Valley of Bones",
+          "direction": "အရှေ့တောင်ဘက်",
+          "span": "အရှေ့တောင်ဘက်မှာ centaur (ဆန်တော) သရဲတွေ ခြောက်လှန့်နေတဲ့ Valley of Bones (ဗယ်လီ အော့ဗ် ဘုန်းစ်)"
+        }
+      ],
+      "meaning": "Haunted Valley southeast."
+    },
+    {
+      "id": 94841,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "ကမ်းရိုးတန်း",
+          "direction": "အရှေ့တောင်ဘက်",
+          "span": "အရှေ့တောင်ဘက်ကမ်းရိုးတန်းတစ်နေရာကို အနီရောင်ဝိုင်းကြီးဖြင့် ဝိုင်းထားသည်။"
+        },
+        {
+          "place": "ဘုရားကျောင်း",
+          "direction": "မြောက်ဘက်",
+          "span": "ရေနှင့် အတောင်ပါသတ္တဝါတစ်မျိုးမျိုး ဝန်းရံနေသည့် မသေမသပ်ဆွဲထားသော ဘုရားကျောင်း၏ မြောက်ဘက်တွင် ရှိသည်။"
+        }
+      ],
+      "meaning": "Red circle along southeastern shoreline north of unnamed temple; no named temple invented."
+    },
+    {
+      "id": 94895,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "ကမ်းရိုးတန်း",
+          "direction": "အရှေ့တောင်ဘက်",
+          "span": "အရှေ့တောင်ဘက်ကမ်းရိုးတန်းတစ်နေရာကို အနီရောင်ဝိုင်းကြီးဖြင့် ဝိုင်းထားသည်။"
+        },
+        {
+          "place": "ဘုရားကျောင်း",
+          "direction": "မြောက်ဘက်",
+          "span": "ရေနှင့် အတောင်ပါသတ္တဝါတစ်မျိုးမျိုး ဝန်းရံနေသည့် မသေမသပ်ဆွဲထားသော ဘုရားကျောင်း၏ မြောက်ဘက်တွင် ရှိသည်။"
+        }
+      ],
+      "meaning": "Red circle along southeastern shoreline north of unnamed temple; no named temple invented."
+    }
+  ],
+  "formalHolds": [],
+  "englishSHA256": {
+    "261.objective": "e4d8884310f869fdff346d120c1291b8be08748285502de3a60e1e65424626c7",
+    "5501.objective": "8ef65e70d71dbcb4437aaa0c6fd07374f599910efbcfef9446f2e6f249b54dc3",
+    "6134.objective": "b331072c2ff558e2a5e12ef73e5417201b26ea016741356e944d3d1aef5d0238",
+    "5501.detail": "f73d666cae368dd349245c64a9358184d8745098406a688ae15f34358b6c3896",
+    "5501.progress": "7ac1227bdaff9ff30e2a8b525303c5f22e842eb9dbf1587a87eeac61c2fc30ed",
+    "6132.detail": "4313bdd93fd4e3ee18b1c594e026e666e0ea0a81fcb2427809228c96d6dcc3bc",
+    "6134.detail": "8d438c8f23ec0868ace0470e496c2d353d200210e243ba62e23e7c23840e9d33",
+    "79229.detail": "df0bff5f2f9e3718e89c1ca357fdcaad14651f5bf7a3b7b1ad21b601f8bec23a",
+    "79235.detail": "b78cb5d3c153e326909c9ad530ba2bc7123ab863491d4c78f572c3e2225d8b54",
+    "79236.objective": "d376553017c04b9dd34a63396078102afb1f2e0f26d817d0a41e8729ea6ef4ed",
+    "1052.detail": "f30ce9f0a7df97f9ce82f065a82f6dc7450c8e028e17f8f93c973547428453a3",
+    "6132.objective": "d455794d8f042ab92d9a2e929dca94906ea7c3edc021ce6f177fd613d16336be",
+    "6141.complete": "f6d8fcd50c9e0fa9885466ac31f2d120550829e1db6d2631ca459f4fda0e859d",
+    "261.detail": "a06dcceccc455085d4295a4f544035bb880439e82bc3ad5bd477fe926cb600a2",
+    "261.complete": "1b8d6d8d67eea752ccfbba407b3109449876a976d426b853298ba9dc2d924898",
+    "1053.detail": "9f211beeab5e91d03a1d8bfdceb6eeab84fb95201adf22cc81e9a7b74a89fdd0",
+    "1053.progress": "2867d7f201577106f70da02ee34187d5398cb2fcc600e40875b1e0997722421f",
+    "1053.complete": "e2d1697f3b9e2d3aa168b02f9e875617fa2c361c07307d408bfde09d64475bd9",
+    "6132.complete": "f77a6f63e7cfd10b51da626dfe6bf02ff4bdf68bfe870e48276068d0cc99f8cd",
+    "6134.complete": "ed6e7bee1daa090561b6a3ccf615dafee05c4836380bc705ec65c31c6e736b08",
+    "79236.detail": "d49a279b592ebbfdb490824d5543429d6abd41a79eecafdd5f233bdb930d8047",
+    "79242.detail": "630cedcc9ab6acb0d2689139a778de17c813431d5f88ebc843426ccdbaae8a51",
+    "79242.progress": "e5ada445816a1c3bba1ea8c8c3c0117cc71f4cfba2bb621a02b5542a99ca5871",
+    "79242.complete": "db0eb8c84acb0c45fd7616bb61e9608cf86d5606a845bf54309fcbb988b8072e",
+    "94841.detail": "b4063ca8b5045dc24fde2d029f45148281ca15d267e1785b351ea98a86414d9d",
+    "94841.complete": "c8a64efa656ef17a9f8b41f7f10b7fe408354da21d7aad10611d97f19fb259c6",
+    "94895.detail": "b4063ca8b5045dc24fde2d029f45148281ca15d267e1785b351ea98a86414d9d",
+    "94895.complete": "c8a64efa656ef17a9f8b41f7f10b7fe408354da21d7aad10611d97f19fb259c6"
+  }
+}

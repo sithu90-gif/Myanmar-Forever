@@ -1,0 +1,89 @@
+{
+  "partition": "desolace_routes",
+  "version": "1.2.34",
+  "questCount": 13,
+  "availableEnglishFields": 60,
+  "enabledFields": 60,
+  "unavailableFields": 5,
+  "formalHolds": 0,
+  "reviewGroups": [
+    [
+      6141,
+      261,
+      1052,
+      1053,
+      5501,
+      6132,
+      6134
+    ],
+    [
+      79229,
+      79235,
+      79236,
+      79242,
+      94841,
+      94895
+    ]
+  ],
+  "routes": [
+    "Brother Anton and Scarlet Path to In Name Light",
+    "Independent Bone Collector, Melizza escort, Hornizz Ghost-o-plasm",
+    "Highway Robbery four-step route",
+    "Separate Alliance/Horde Lost Shipping Crate variants"
+  ],
+  "sourcePins": {
+    "upstream": {
+      "repository": "sysrover/UA_Forever",
+      "version": "1.2.1",
+      "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+      "checkedAt": "2026-12-06T20:37:20.202462+00:00",
+      "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+      "publishedAtUTC": "2026-12-04T18:53:00Z",
+      "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+      "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+      "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+    },
+    "metadata": {
+      "version": "1.1.10",
+      "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+      "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+      "questCount": 6098,
+      "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+      "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+      "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+    },
+    "maintainedPronunciationsSHA256": "59be8d10cc911fd503e740ce319f785b0453ed0125401c7c390c406b8453178b"
+  },
+  "sourceCaveats": {
+    "6141": "Alliance introduction to Brother Anton, then 261. Progress unavailable in primary and UA. Current completion explicitly says Scarlet Brother; preserved rather than silently changed to UA Scarlet Crusade. Eastern arrival source kept.",
+    "261": "Alliance current own side=1 and installed race mask contradict UA Both label; metadata resolves eligibility without treating UA label as current live pickup. Distinct same-title combat step: kill30 Undead Ravagers NPC11561 before return to Brother Anton at Nijel Point. Valley south; 6141 prerequisite breadcrumb is record28, not record13.",
+    "1052": "Alliance current own side=1, UA Both label outdated. Separate same-title courier step, prerequisite record13=[261], S22=1053. Provided Letter of Commendation5539 matches S11; deliver to Raleigh3980 at Southshore. English claims strongholds and offers future escort; no guarantee rewritten.",
+    "1053": "Alliance dungeon finale after1052. Four distinct targets NPC3977/3976/3975/3974, Herod also titled Scarlet Champion; English comma omitted only to keep full identifying phrase in one pronunciation. Monastery is source shorthand for zone796 Scarlet Monastery, expanded per field. Crusade shorthand follows full Scarlet Crusade. Preserve alleged plague, denial of reality, innocent torture, perhaps and until condition.",
+    "5501": "Neutral independent regional collection chapter, not linear prerequisite of escort or Scarlet chain.10 Kodo Bones item13703; Kormek Hut/Bibbly11438, caravan Shadowprey, south graveyard. English Goblin preneur title kept, not UA replacement magazine title. Written ten is exact; career high repetition and PE teacher joke retained.",
+    "6132": "Neutral independent escort chapter; Melizza12277 to safety before Hornizz6019 at Kodo Graveyard; installed objective9 confirms safety. Hornizz and Melizza short source references expanded from exact NPC metadata full names. Source sibling age unspecified, neutral sibling wording. East camp; not two minutes; possible eating and recurring trouble remain uncertain.",
+    "6134": "Neutral Hornizz collection chapter. Source reworded flag; actual current full third Magram sale paragraph retained.Provided item15848 x1 matches S11, Ghost-o-plasm15849 x8 objective table. Installed place-crate instruction29 and source linked crate agree on item; source one remains unexpanded as pronoun, not invented one magnet selector. Two Dead Goliaths is current wording, no forced Twin Goliaths alias. Current mapper southeast from47.8,61.8 to63.8,92.6 corroborates route. Kill ghosts, then collect; future fortune conditional on convincing centaurs.",
+    "79229": "Neutral start object417353, end Bibbly11438, S22=79235. Two humans and one dwarf; wounds exclude animal and centaur weaponry. Scavenger supposition not certainty. Independent robbery route, not Scarlet prerequisite.",
+    "79235": "Neutral prerequisite79229, end Tokal215643, S22=79236. Current source marked reworded. Source rumor identifies Horde marauders but does not prove official Horde employment. Booty Bay explicitly present in current English and omitted by UA; retained. A couple approximates two. Apparent flight after Alliance marshal pursues, uncertain boat lead.",
+    "79236": "Neutral Tokal215643, prerequisite79235, S22=79242; item4600 Cherry Grog x1 objective table. Grog in unlinked detail is generic beverage type, translated as grog liquor without inventing Cherry selector there. Half-true rumors and private employment, not Horde mission; conditional drink-for-story.",
+    "79242": "Neutral finale prerequisite79236, Illari215655, end cache object418855; key212347 matches installed21 and HTML link. Current reworded objective explicitly Arathi Highlands coast; source detail Arathi short form retained. No official Horde allegiance. Key unlock progress and small box/coin completion are stage directions, not spoken text. Small box unnamed; no removed Jewel-Encrusted Box reward fabricated.",
+    "94841": "Alliance current side1, crate start object656789, item276067 provided matches S11, end Friz255897. Exclusive set93443/94895/94930 not prerequisite chain. Identical dialogue to94895, separate ID/eligibility. Southeastern shoreline north of unnamed poorly drawn temple; right map/left label, both stage brackets, warnings and return address retained. No named temple invented.",
+    "94895": "Horde current side2 and installed Horde race mask; UA Both label is not current eligibility. Start object658115 distinct from Alliance656789; item276067/S11 and Friz255897 same. Exclusive set93443/94841/94930 not prerequisite. Identical English to94841 separately translated by DeepL and separately reread; fully intact, not MT innocent. No Progress available."
+  },
+  "genuineDeepLTexts": 60,
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationNativeReview": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerVerification": "not tested",
+  "independentReview": "pending fresh different reviewer after freeze",
+  "authorChecks": {
+    "linguisticLint": "PASS",
+    "validateFields": "PASS",
+    "sourceBoundContracts": "PASS",
+    "rejectedMeaningfulNegativeControls": 57,
+    "actualScopedRootValidator": "PASS",
+    "actualScopedRootValidatorReceipt": "author-scoped-validator-receipt.json",
+    "separateEnglishMyanmarReread": "all65 slots completed in groups7+6",
+    "formalHolds": 0
+  },
+  "authorStatus": "complete; ready to freeze for different independent reviewer"
+}

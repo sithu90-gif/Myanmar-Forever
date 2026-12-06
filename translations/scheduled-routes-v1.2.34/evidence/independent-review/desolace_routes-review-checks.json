@@ -1,0 +1,1424 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-06T21:09:24.716994+00:00",
+  "partition": "desolace_routes",
+  "fieldSlots": 65,
+  "sourcedFields": 60,
+  "enabledFields": 60,
+  "unavailableFields": 5,
+  "formalHolds": 0,
+  "frozenFiles": 56,
+  "frozenManifestSHA256": "58e1141ad5e8cdc243316d865e24cfde3ad81fb99a3b946c35ded20f233b1abf",
+  "frozenBefore": {
+    "1052-wowhead.html": "d2d9e9c9783d2288a0e161fb7f497db76fb0723a7e561ec1dfffef797f78ea49",
+    "1053-wowhead.html": "8518f3d21d6661f99f8fddf2637ef76143d4919ce01af1b074f69ea0157737f0",
+    "261-wowhead.html": "b56515a07c47cec573c42100d355fa5e7f8feaaeb46d8249393dc92d5c7ac0b2",
+    "5501-wowhead.html": "86b85fbbaf80fa0b385ea461cc60f90daf51313fd4aac6a906687125b88bf94d",
+    "6132-wowhead.html": "4ae6ea3ed5e8099db08b5b3bb295cffcb4890e50ec3158e784675992d31c79b2",
+    "6134-wowhead.html": "0d6529b53cee8284c137e92534f5ed7721ed0407e8a529cce72a2f7c8c2865a3",
+    "6141-wowhead.html": "8c48e2a8ee3281489ebdb78457599b8450662dcac1346334658cd11eb0f96d08",
+    "79229-wowhead.html": "4f6b7c48866a3fe15c2ed107c350e15d1f1d0bf4845de7f95c520350fa552b81",
+    "79235-wowhead.html": "7c0c523d463daf93b3a21631bba4af484c9f197735016a3a20fd0cbec9470bd0",
+    "79236-wowhead.html": "19f32b895da6af6546a123155fcfc52fa83937e23c0091fde1868ce13121f6a6",
+    "79242-wowhead.html": "f3e8dd96ab4349b977314968f5f8f098073fe74d10bda86f60869768d9b50b8f",
+    "94841-wowhead.html": "5ad78deaffbaffa7c4ce80320cc87d4ce64327341e4f7292e1559bae4d8e2809",
+    "94895-wowhead.html": "b4df5402f2305d3ba77c5f553646ba947e26415688c499f6c1555cc4e6fe37d2",
+    "annotation-exceptions.json": "833533d8b818c7a7ecae0b23f165ea69da5e17631345a6bd2829303a0e5e3893",
+    "author-original-first-author-scoped-validator-receipt.json": "d8bf712761241b3d84d3932f7bc00aba50c1622be747695cbd717244966f2368",
+    "author-original-first-scoped-validator-run.json": "448db9d18e22dde7213e44d7d2f063f6470105f175b5a2145ed7660f5ef3afc0",
+    "author-original-group2-before-reread.json": "69c68a29abbe897580080acc957be8c0c4ad69e6f893a123b339ff5f4513169b",
+    "author-scoped-validator-receipt.json": "484570a1d5a6a69814461e59be05a01af58ba6806716b5e5afb3c612816d4f5a",
+    "author-summary.json": "2334edd8419cda9a2ee668e09781fa2c1f966b810f31acb3289a65a8209845f5",
+    "build_contracts.py": "993d22c3c26819d0334efa5652a0ea8df1eb6e9f0341e5ed70dc1be487c7db21",
+    "check_author_contracts.py": "6e3cac7c4c3558c3c3532e200671d16790d21e25d107e6ac3ae4434575b0c986",
+    "comparison-provenance.json": "74534a39e79f653a29aa6114c697c77025b53c8a56bff98abb431c5e8890a6f0",
+    "contract-negative-cases.json": "e0462f86e97fe681f132a9a03d97cbb66b46c4ec6641af009baddce45101505d",
+    "deepl-g1-1-index.json": "ad6645c1f948d77f6a6d545c781538797066849b3ef4ca69875ce71fb8e4d743",
+    "deepl-g1-1-request.json": "5e117c6061b53243b772a0e4fbeadb148b51cda6ded3ada4eb1e57abda8554a7",
+    "deepl-g1-1-response.json": "c357e216b7b6249678743fcdca050c86cb61928461e89b88354c96d44fce7c41",
+    "deepl-g1-2-index.json": "feaeef54bcff72360980aef545c6172311224138b069f56d86da573044e5819a",
+    "deepl-g1-2-request.json": "b345d200ec7274cb3af3803370670cc573cc7b8909b6de5deef279493da1708f",
+    "deepl-g1-2-response.json": "7cfceead5e9ceb5044546778ddc3f3dda3d2aa8ddd75003ee2693e0c55c6f9a2",
+    "deepl-g2-1-index.json": "1a3c8063272d94983507d6fee1b490e41a1266ef21a7ad77e2ca16a6466d2fae",
+    "deepl-g2-1-request.json": "339f1f7f82c2aa87524d52ef2c692eabcc29dd51a3836825df02007bbb6c367a",
+    "deepl-g2-1-response.json": "8d90302bf008077630d5bcc0b94033802771ac08138b75bb35ab8be02deac87a",
+    "edited.json": "ac3af69559a05dcc61270d208cc99cebb5aac703a3d6d8760f0b2141275df2b4",
+    "english-sources.json": "d8a6550c699702011ce3ac4a4974eca4c43bbc9a13e430fe0e9f5baa0743708f",
+    "fetched.json": "ff28cb0734cc3373154ae73b1230a8b2879db299dc061a29fac349a5523c3778",
+    "finalize_evidence.py": "0516276f98507517624a8801b1ce2f96cff18fb283538655f866e9230de23b13",
+    "finish_and_freeze.py": "1729f40979d63b8ae7f972c634b8b288b2bb5ee418acb69e2455945e17658598",
+    "held-fields.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "identity-contracts.json": "aec0176298148da30d3a36753ae6fae48ec102101f742635d94e77f6d7efb81d",
+    "inspect_sources.py": "eeb6a0c09757749dce13c93f4a856527ce7abe17a61cf7679499625d182a865f",
+    "maintained-identity-screen-dispositions.json": "4cffd3ba2690201d4423f5ae6ee9437260ba2cb90a55fd3b5fa702e0eb39ba1f",
+    "maintained-identity-screen.json": "2977b7dd2badac0e8fe5891b0799fe43c6fc45863b0cbc9edd1088233f8e1521",
+    "own-source-inspection.json": "b99af491e8a1d2db77c210609744ae779d114a14259174fcf314e1c1fa1939e7",
+    "prepare_author.py": "be23b2443ea84f43c53736ced82389748be0f6283be27270bf627e6b5984e06c",
+    "prepare_contract_check.py": "622ec23e0d1472499b3b4c0143b16d3bb4af21368f285c958fe4155a57a14c10",
+    "pronunciation-proposals.json": "e8f9d062723cc13e1eb5d0548dd615cd4780bc01c8cd2d54d0e1f0668402eda8",
+    "pronunciations.json": "1343dbd8cf1d085177576ae251ac35e452d7cabae973738ad7363fe884f14929",
+    "review-audit.json": "086f0e33fee190affaddf05b95b822126de9e1b4ee16e857413e6239c12f3c77",
+    "review-groups.json": "c1cbd188b136eb9d2f57c4319f84a64461dea5871f6df0444c348985e5177be3",
+    "review_corrections.py": "9be6d83b6983fb790131f78e8d2c9d0fe28fcdc005be6a3b375faf1c662662fd",
+    "run_scoped_validator.py": "a6ec1dd13dbc10d5acaef4159e8a6e459b5520cb4e4ef1bbbd5509bca5e64c58",
+    "scoped-validator-run.json": "4712c34b48cb230ba9874c77ff323dd2930b0b5a735c3bad80107ae2a6e8fba5",
+    "semantic-contracts.json": "e85825bac49d9513bec85c83e0e2b1db38da81fc52cb33e8e6a1884308532361",
+    "semantic-notes.json": "2695a36b8e46b5c2cde4b2adf02b1ab67d9b54d9021d6296a53d3385929677a9",
+    "source-boundaries.json": "62a6e372e633837e003bfeaffa6a0f28961157cd8ff83d471516681aca0f1f25",
+    "source-sanity.json": "3701d2db944e5909d5a6c9a07f36db67bcd7371acaa0db954cb79bf50c12ffaa"
+  },
+  "frozenAfter": {
+    "1052-wowhead.html": "d2d9e9c9783d2288a0e161fb7f497db76fb0723a7e561ec1dfffef797f78ea49",
+    "1053-wowhead.html": "8518f3d21d6661f99f8fddf2637ef76143d4919ce01af1b074f69ea0157737f0",
+    "261-wowhead.html": "b56515a07c47cec573c42100d355fa5e7f8feaaeb46d8249393dc92d5c7ac0b2",
+    "5501-wowhead.html": "86b85fbbaf80fa0b385ea461cc60f90daf51313fd4aac6a906687125b88bf94d",
+    "6132-wowhead.html": "4ae6ea3ed5e8099db08b5b3bb295cffcb4890e50ec3158e784675992d31c79b2",
+    "6134-wowhead.html": "0d6529b53cee8284c137e92534f5ed7721ed0407e8a529cce72a2f7c8c2865a3",
+    "6141-wowhead.html": "8c48e2a8ee3281489ebdb78457599b8450662dcac1346334658cd11eb0f96d08",
+    "79229-wowhead.html": "4f6b7c48866a3fe15c2ed107c350e15d1f1d0bf4845de7f95c520350fa552b81",
+    "79235-wowhead.html": "7c0c523d463daf93b3a21631bba4af484c9f197735016a3a20fd0cbec9470bd0",
+    "79236-wowhead.html": "19f32b895da6af6546a123155fcfc52fa83937e23c0091fde1868ce13121f6a6",
+    "79242-wowhead.html": "f3e8dd96ab4349b977314968f5f8f098073fe74d10bda86f60869768d9b50b8f",
+    "94841-wowhead.html": "5ad78deaffbaffa7c4ce80320cc87d4ce64327341e4f7292e1559bae4d8e2809",
+    "94895-wowhead.html": "b4df5402f2305d3ba77c5f553646ba947e26415688c499f6c1555cc4e6fe37d2",
+    "annotation-exceptions.json": "833533d8b818c7a7ecae0b23f165ea69da5e17631345a6bd2829303a0e5e3893",
+    "author-original-first-author-scoped-validator-receipt.json": "d8bf712761241b3d84d3932f7bc00aba50c1622be747695cbd717244966f2368",
+    "author-original-first-scoped-validator-run.json": "448db9d18e22dde7213e44d7d2f063f6470105f175b5a2145ed7660f5ef3afc0",
+    "author-original-group2-before-reread.json": "69c68a29abbe897580080acc957be8c0c4ad69e6f893a123b339ff5f4513169b",
+    "author-scoped-validator-receipt.json": "484570a1d5a6a69814461e59be05a01af58ba6806716b5e5afb3c612816d4f5a",
+    "author-summary.json": "2334edd8419cda9a2ee668e09781fa2c1f966b810f31acb3289a65a8209845f5",
+    "build_contracts.py": "993d22c3c26819d0334efa5652a0ea8df1eb6e9f0341e5ed70dc1be487c7db21",
+    "check_author_contracts.py": "6e3cac7c4c3558c3c3532e200671d16790d21e25d107e6ac3ae4434575b0c986",
+    "comparison-provenance.json": "74534a39e79f653a29aa6114c697c77025b53c8a56bff98abb431c5e8890a6f0",
+    "contract-negative-cases.json": "e0462f86e97fe681f132a9a03d97cbb66b46c4ec6641af009baddce45101505d",
+    "deepl-g1-1-index.json": "ad6645c1f948d77f6a6d545c781538797066849b3ef4ca69875ce71fb8e4d743",
+    "deepl-g1-1-request.json": "5e117c6061b53243b772a0e4fbeadb148b51cda6ded3ada4eb1e57abda8554a7",
+    "deepl-g1-1-response.json": "c357e216b7b6249678743fcdca050c86cb61928461e89b88354c96d44fce7c41",
+    "deepl-g1-2-index.json": "feaeef54bcff72360980aef545c6172311224138b069f56d86da573044e5819a",
+    "deepl-g1-2-request.json": "b345d200ec7274cb3af3803370670cc573cc7b8909b6de5deef279493da1708f",
+    "deepl-g1-2-response.json": "7cfceead5e9ceb5044546778ddc3f3dda3d2aa8ddd75003ee2693e0c55c6f9a2",
+    "deepl-g2-1-index.json": "1a3c8063272d94983507d6fee1b490e41a1266ef21a7ad77e2ca16a6466d2fae",
+    "deepl-g2-1-request.json": "339f1f7f82c2aa87524d52ef2c692eabcc29dd51a3836825df02007bbb6c367a",
+    "deepl-g2-1-response.json": "8d90302bf008077630d5bcc0b94033802771ac08138b75bb35ab8be02deac87a",
+    "edited.json": "ac3af69559a05dcc61270d208cc99cebb5aac703a3d6d8760f0b2141275df2b4",
+    "english-sources.json": "d8a6550c699702011ce3ac4a4974eca4c43bbc9a13e430fe0e9f5baa0743708f",
+    "fetched.json": "ff28cb0734cc3373154ae73b1230a8b2879db299dc061a29fac349a5523c3778",
+    "finalize_evidence.py": "0516276f98507517624a8801b1ce2f96cff18fb283538655f866e9230de23b13",
+    "finish_and_freeze.py": "1729f40979d63b8ae7f972c634b8b288b2bb5ee418acb69e2455945e17658598",
+    "held-fields.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "identity-contracts.json": "aec0176298148da30d3a36753ae6fae48ec102101f742635d94e77f6d7efb81d",
+    "inspect_sources.py": "eeb6a0c09757749dce13c93f4a856527ce7abe17a61cf7679499625d182a865f",
+    "maintained-identity-screen-dispositions.json": "4cffd3ba2690201d4423f5ae6ee9437260ba2cb90a55fd3b5fa702e0eb39ba1f",
+    "maintained-identity-screen.json": "2977b7dd2badac0e8fe5891b0799fe43c6fc45863b0cbc9edd1088233f8e1521",
+    "own-source-inspection.json": "b99af491e8a1d2db77c210609744ae779d114a14259174fcf314e1c1fa1939e7",
+    "prepare_author.py": "be23b2443ea84f43c53736ced82389748be0f6283be27270bf627e6b5984e06c",
+    "prepare_contract_check.py": "622ec23e0d1472499b3b4c0143b16d3bb4af21368f285c958fe4155a57a14c10",
+    "pronunciation-proposals.json": "e8f9d062723cc13e1eb5d0548dd615cd4780bc01c8cd2d54d0e1f0668402eda8",
+    "pronunciations.json": "1343dbd8cf1d085177576ae251ac35e452d7cabae973738ad7363fe884f14929",
+    "review-audit.json": "086f0e33fee190affaddf05b95b822126de9e1b4ee16e857413e6239c12f3c77",
+    "review-groups.json": "c1cbd188b136eb9d2f57c4319f84a64461dea5871f6df0444c348985e5177be3",
+    "review_corrections.py": "9be6d83b6983fb790131f78e8d2c9d0fe28fcdc005be6a3b375faf1c662662fd",
+    "run_scoped_validator.py": "a6ec1dd13dbc10d5acaef4159e8a6e459b5520cb4e4ef1bbbd5509bca5e64c58",
+    "scoped-validator-run.json": "4712c34b48cb230ba9874c77ff323dd2930b0b5a735c3bad80107ae2a6e8fba5",
+    "semantic-contracts.json": "e85825bac49d9513bec85c83e0e2b1db38da81fc52cb33e8e6a1884308532361",
+    "semantic-notes.json": "2695a36b8e46b5c2cde4b2adf02b1ab67d9b54d9021d6296a53d3385929677a9",
+    "source-boundaries.json": "62a6e372e633837e003bfeaffa6a0f28961157cd8ff83d471516681aca0f1f25",
+    "source-sanity.json": "3701d2db944e5909d5a6c9a07f36db67bcd7371acaa0db954cb79bf50c12ffaa"
+  },
+  "validatorSHA256": "df860032080b56e5eeec7a6e030498898c3144df6fd0414f4389926042f7d377",
+  "authorControlsSHA256": "6e3cac7c4c3558c3c3532e200671d16790d21e25d107e6ac3ae4434575b0c986",
+  "redirect": "Only terminal write destination changed in executed validators; every validation expression and branch preserved.",
+  "negativeControls": 57,
+  "sourceReview": [
+    {
+      "id": 6141,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 6141,
+        "level": 39,
+        "name": "Brother Anton",
+        "reqlevel": 34,
+        "side": 1,
+        "xp": 300,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Brother Anton",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Brother Anton",
+        "4": 34,
+        "5": 39,
+        "6": 4294967373,
+        "17": 405,
+        "22": 261,
+        "23": 8,
+        "27": 261,
+        "p": 134
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": false,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Brother Anton"
+      ],
+      "UAfactions": [
+        "Alliance"
+      ],
+      "providedS11": null,
+      "actualTables": [],
+      "slots": {
+        "title": {
+          "englishSHA256": "856ad64725ab0359455439adb741e3b2002903f6d4f7053eb948abb406c77651",
+          "reviewedMyanmarSHA256": "b3726397dbab7229da25e3a7ad69ae98409fc5542652d1c5b758b127b2bb23be",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "c78399447142cf8560ab8d84a7c910943df1a0418c394d3d35e0c9cb69a89bc7",
+          "reviewedMyanmarSHA256": "54ceba0c29df48c19264cd2380b00f2713837c572bd16409248e8f88d25a8596",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "d3ce93ed2a15db4a737006ed0b8ad652b07aa8a361a3a6c45e69880122cd9bd5",
+          "reviewedMyanmarSHA256": "0c8c22d18b1edbcc95dd09c488b23dc486eb4c9e760c993d81048ace17ee9cda",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "reviewedMyanmarSHA256": null,
+          "state": "unavailable"
+        },
+        "complete": {
+          "englishSHA256": "f6d8fcd50c9e0fa9885466ac31f2d120550829e1db6d2631ca459f4fda0e859d",
+          "reviewedMyanmarSHA256": "8dbf6a48f0c5fb19178e0042c164b7dbfcef6215cd92dd5bde15d55778c7631b",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 261,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 261,
+        "level": 39,
+        "money": 4500,
+        "name": "Down the Scarlet Path",
+        "reqlevel": 34,
+        "side": 1,
+        "xp": 3000,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Down the Scarlet Path",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Down the Scarlet Path",
+        "4": 34,
+        "5": 39,
+        "6": 4294967373,
+        "17": 405,
+        "22": 1052,
+        "23": 8,
+        "p": 134218374
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": true,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Down the Scarlet Path"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": null,
+      "actualTables": [
+        {
+          "kind": "npc",
+          "id": 11561,
+          "label": "Undead Ravager",
+          "quantity": 30,
+          "provided": false
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "f25fca917c3ca5bd139e88045a36e29a07c5d267d79abd9769e05654fa26925d",
+          "reviewedMyanmarSHA256": "2fa91f91a57175af9812ef3171b14cdf184b81bc98474392d81e67429e4b59e7",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "a06dcceccc455085d4295a4f544035bb880439e82bc3ad5bd477fe926cb600a2",
+          "reviewedMyanmarSHA256": "ee20ff944c719a178bc64c8871d57cfe86f88dd76260afbdfb4a524bbdba81ab",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "e4d8884310f869fdff346d120c1291b8be08748285502de3a60e1e65424626c7",
+          "reviewedMyanmarSHA256": "942507d4024d8750f5fe6cc349c9015f25be4ef948149a952c9d1394893a968f",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": "e5f43da7a71e69bce933d2633104496ed6a3abd9c6727a51e7407cdf0a72621d",
+          "reviewedMyanmarSHA256": "3c026ac88e6575312d596fa6696cc93b8b46dece9c15ec58cf95330dfb3ecb6e",
+          "state": "enabled"
+        },
+        "complete": {
+          "englishSHA256": "1b8d6d8d67eea752ccfbba407b3109449876a976d426b853298ba9dc2d924898",
+          "reviewedMyanmarSHA256": "4e954c7d888f79f50b42785e9a146a8ef45de223889d1f0f171318851208d8b4",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 1052,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 1052,
+        "level": 40,
+        "name": "Down the Scarlet Path",
+        "reprewards": [
+          [
+            72,
+            50
+          ]
+        ],
+        "reqlevel": 34,
+        "side": 1,
+        "xp": 1550,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Down the Scarlet Path",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Down the Scarlet Path",
+        "4": 34,
+        "5": 40,
+        "6": 4294967373,
+        "11": 5539,
+        "17": 405,
+        "22": 1053,
+        "p": 33558662
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": true,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Down the Scarlet Path"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": 5539,
+      "actualTables": [
+        {
+          "kind": "item",
+          "id": 5539,
+          "label": "Letter of Commendation",
+          "quantity": 1,
+          "provided": true
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "f25fca917c3ca5bd139e88045a36e29a07c5d267d79abd9769e05654fa26925d",
+          "reviewedMyanmarSHA256": "2fa91f91a57175af9812ef3171b14cdf184b81bc98474392d81e67429e4b59e7",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "f30ce9f0a7df97f9ce82f065a82f6dc7450c8e028e17f8f93c973547428453a3",
+          "reviewedMyanmarSHA256": "c016192e10c4f396a5d7954b2a2ab660a90850c352eeebfb5e92cbb4e171fc20",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "2ed4c67353fa74b46219f7fdb5209c5b20f5512730af715d04f2521484439086",
+          "reviewedMyanmarSHA256": "c5f648ea0c177b6682c7a18a60dab9ce383a1a92e884632e4732e796da506c1c",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": "4bbd7fff881697e62676d28c257291ff2da396e4f2623cdb7a4edd88aaecc8c2",
+          "reviewedMyanmarSHA256": "824574e920b11dfb3b6805d8a6b8193197728403bc1ed8b9b4b1a4c0f30f26aa",
+          "state": "enabled"
+        },
+        "complete": {
+          "englishSHA256": "97f4be9013202976e8933c307712b1ffe3f4d8edfc6662e867a869194fa304d2",
+          "reviewedMyanmarSHA256": "6b3e076b0f773119a26587344dec6893e24d077454982b58eacde4cbb3c5645d",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 1053,
+      "ownQuest": {
+        "category": 796,
+        "category2": 2,
+        "id": 1053,
+        "itemchoices": [
+          [
+            6829,
+            1
+          ],
+          [
+            6830,
+            1
+          ],
+          [
+            6831,
+            1
+          ],
+          [
+            11262,
+            1
+          ]
+        ],
+        "level": 40,
+        "name": "In the Name of the Light",
+        "reprewards": [
+          [
+            72,
+            200
+          ]
+        ],
+        "reqlevel": 34,
+        "side": 1,
+        "type": 81,
+        "xp": 4700,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "In the Name of the Light",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "In the Name of the Light",
+        "4": 34,
+        "5": 40,
+        "6": 4294967373,
+        "17": 796,
+        "23": 8,
+        "p": 33559174
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": true,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "In the Name of the Light"
+      ],
+      "UAfactions": [
+        "Alliance"
+      ],
+      "providedS11": null,
+      "actualTables": [
+        {
+          "kind": "npc",
+          "id": 3977,
+          "label": "High Inquisitor Whitemane",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "kind": "npc",
+          "id": 3976,
+          "label": "Scarlet Commander Mograine",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "kind": "npc",
+          "id": 3975,
+          "label": "Herod",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "kind": "npc",
+          "id": 3974,
+          "label": "Houndmaster Loksey",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "7b76f92927a13a698b937b929ed8e1488dd9120cf653fd2b6faca6db18509a24",
+          "reviewedMyanmarSHA256": "f8584ea244b487d45d92e203e9075ecc3bf1d4f15451c0283e5ccdcce21629cc",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "9f211beeab5e91d03a1d8bfdceb6eeab84fb95201adf22cc81e9a7b74a89fdd0",
+          "reviewedMyanmarSHA256": "8db7a3780921a2abcea103e40f8fa07ff4d81e03275e40d4132aa704f17ad72a",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "d9ffd2885e0f5a9940b303e3c0d80d11b45b70e3f45b88c80dae1c254245ba1f",
+          "reviewedMyanmarSHA256": "58157f5df1d2b2dd49e714952b8c482ab95e5655bd051c873a443e361b616d2d",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": "2867d7f201577106f70da02ee34187d5398cb2fcc600e40875b1e0997722421f",
+          "reviewedMyanmarSHA256": "707da4dd9efea445ea662cede1b166e878856011f0e10d7a094aa93a551b8e6f",
+          "state": "enabled"
+        },
+        "complete": {
+          "englishSHA256": "e2d1697f3b9e2d3aa168b02f9e875617fa2c361c07307d408bfde09d64475bd9",
+          "reviewedMyanmarSHA256": "c76473399cdbf18ada9735b4932cf063e1e535373c5f235cee89cf03f4321a41",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 5501,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 5501,
+        "itemrewards": [
+          [
+            15690,
+            1
+          ]
+        ],
+        "level": 39,
+        "name": "Bone Collector",
+        "reprewards": [
+          [
+            470,
+            75
+          ]
+        ],
+        "reqlevel": 33,
+        "side": 3,
+        "xp": 2250,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Bone Collector",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Bone Collector",
+        "4": 33,
+        "5": 39,
+        "17": 405,
+        "23": 8,
+        "p": 33555078
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": true,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Bone Collector"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": null,
+      "actualTables": [
+        {
+          "kind": "item",
+          "id": 13703,
+          "label": "Kodo Bone",
+          "quantity": 10,
+          "provided": false
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "91f09d6ef247833ecdc001d4f260e8a11c4c1a882ae7c65a87c2cf06c70be32d",
+          "reviewedMyanmarSHA256": "abba7aad91e91ec4820a94e650f3956c20752552aeccd143c3898303acbd2285",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "f73d666cae368dd349245c64a9358184d8745098406a688ae15f34358b6c3896",
+          "reviewedMyanmarSHA256": "8e972310b29a9a4dbf3682c08f994d76d1735b812408f0da55e9d31bd9b49fa5",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "8ef65e70d71dbcb4437aaa0c6fd07374f599910efbcfef9446f2e6f249b54dc3",
+          "reviewedMyanmarSHA256": "b7550dd67aeb7ef42bf2f05b54b2a0e5168babd3a1c4220599a3b89470d78b56",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": "7ac1227bdaff9ff30e2a8b525303c5f22e842eb9dbf1587a87eeac61c2fc30ed",
+          "reviewedMyanmarSHA256": "42beeb73a38d45abdcb660df8f8e865c5d2625fecce31be4dc9dd091f48ab5c9",
+          "state": "enabled"
+        },
+        "complete": {
+          "englishSHA256": "ef8429e98ac86063a3e8bd8e73495c6bcabace4429503b92be4cd5565d836b0c",
+          "reviewedMyanmarSHA256": "2b7f3fcfab032cfcd53690205c16213e993206166b9988102243ee84c7baf0eb",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 6132,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 6132,
+        "level": 39,
+        "money": 4500,
+        "name": "Get Me Out of Here!",
+        "reqlevel": 34,
+        "side": 3,
+        "xp": 2250,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Get Me Out of Here!",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Get Me Out of Here!",
+        "4": 34,
+        "5": 39,
+        "17": 405,
+        "23": 2,
+        "24": 2,
+        "p": 390
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": true,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Get Me Out of Here!"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": null,
+      "actualTables": [],
+      "slots": {
+        "title": {
+          "englishSHA256": "6579103f08c896f1e09872249dc2d44a8581118c4eb8abeb5ed18ba1830c8e57",
+          "reviewedMyanmarSHA256": "769271494405af69caea060cace1892fa3d43ec80e9033fb1637771e3df90a78",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "4313bdd93fd4e3ee18b1c594e026e666e0ea0a81fcb2427809228c96d6dcc3bc",
+          "reviewedMyanmarSHA256": "e54668860675ab032ec8ef56ae9792ed28495f14102a4652209e80b95efb9daf",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "d455794d8f042ab92d9a2e929dca94906ea7c3edc021ce6f177fd613d16336be",
+          "reviewedMyanmarSHA256": "57539ce4962980f33720c4a4d4055c987782de337c44bfa792b9a9046013b819",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": "0042875f1e9a0d116a332f3502d1387180f216975080914c728707e5e379a4cb",
+          "reviewedMyanmarSHA256": "12e3e39b795047e2387947fd9e1435b7c425a78d81fd4edf0234c59b7ce6e37c",
+          "state": "enabled"
+        },
+        "complete": {
+          "englishSHA256": "f77a6f63e7cfd10b51da626dfe6bf02ff4bdf68bfe870e48276068d0cc99f8cd",
+          "reviewedMyanmarSHA256": "c8ce0f5307b3b4d11233a1e2303f179380272b899f72cb96cf49b43aaed670b4",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 6134,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 6134,
+        "itemchoices": [
+          [
+            15864,
+            1
+          ],
+          [
+            15865,
+            1
+          ]
+        ],
+        "level": 39,
+        "money": 4500,
+        "name": "Ghost-o-plasm Round Up",
+        "reqlevel": 34,
+        "side": 3,
+        "xp": 2250,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "reworded"
+          ],
+          "lines": [
+            "Description reworded"
+          ],
+          "notShown": [
+            "Description reworded"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Ghost-o-plasm Round Up",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Ghost-o-plasm Round Up",
+        "4": 34,
+        "5": 39,
+        "11": 15848,
+        "17": 405,
+        "p": 268436102
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": true,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Ghost-o-plasm Round Up"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": 15848,
+      "actualTables": [
+        {
+          "kind": "item",
+          "id": 15848,
+          "label": "Crate of Ghost Magnets",
+          "quantity": 1,
+          "provided": true
+        },
+        {
+          "kind": "item",
+          "id": 15849,
+          "label": "Ghost-o-plasm",
+          "quantity": 8,
+          "provided": false
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "dd67041f31b07681977e103dc96a16e5ec37698daf94a9022ed29e062352bd5f",
+          "reviewedMyanmarSHA256": "1219f50a33ec66d2e8700c29d34cbeae0a04646f91c01b64c8ac3a7cd390601c",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "8d438c8f23ec0868ace0470e496c2d353d200210e243ba62e23e7c23840e9d33",
+          "reviewedMyanmarSHA256": "098255f5f5eaf2c5b81db4c7cce1eac70f0d34b016d8f32b40da9b15af08f087",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "b331072c2ff558e2a5e12ef73e5417201b26ea016741356e944d3d1aef5d0238",
+          "reviewedMyanmarSHA256": "5617d0dbd72a33d18dc3a4542e1eb6d20846a9f06f101fc03bf52aca5b0a8006",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": "1595f854db8237cf64090d3b3f279dae4efaadf218c00e9536a0e2a678d660d6",
+          "reviewedMyanmarSHA256": "0e490a9fe2c64bd242aea9059245e2f0c7156c1ec22a538e5dfc872b47c8f1ab",
+          "state": "enabled"
+        },
+        "complete": {
+          "englishSHA256": "ed6e7bee1daa090561b6a3ccf615dafee05c4836380bc705ec65c31c6e736b08",
+          "reviewedMyanmarSHA256": "c11cef02b88f44a107d402d04930322fa7e9d80e480fe67846e550acae9b6f9f",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 79229,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 79229,
+        "level": 40,
+        "money": 2500,
+        "name": "Highway Robbery",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 1550,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed"
+          ],
+          "lines": [
+            "Money 25s instead of none"
+          ],
+          "notShown": [
+            "Money 25s instead of none"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Highway Robbery",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Highway Robbery",
+        "4": 30,
+        "5": 40,
+        "17": 405,
+        "22": 79235,
+        "p": 134
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": false,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Highway Robbery"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": null,
+      "actualTables": [],
+      "slots": {
+        "title": {
+          "englishSHA256": "0c65a0c17bf3d2b71799ca7c4fd36cb2a3c6a9ed202634b11bea8db15bb6cc20",
+          "reviewedMyanmarSHA256": "60b865bb4a9b840d95ec5d606df9be995d9380113bd1e7f58002693d6ce4c142",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "df0bff5f2f9e3718e89c1ca357fdcaad14651f5bf7a3b7b1ad21b601f8bec23a",
+          "reviewedMyanmarSHA256": "570526a72502beca620aa983bc55f50727f3c6bbc536dca1664301c083abcc83",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "8491498c01824169bdd5e1e972017ca665b42f7a47acf2ad98c35a675a6416ac",
+          "reviewedMyanmarSHA256": "290c49aba8a2bb1be5ded562714f14cac76e0b55d660f8d9a44df1b7f1bc4611",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "reviewedMyanmarSHA256": null,
+          "state": "unavailable"
+        },
+        "complete": {
+          "englishSHA256": "b8b8278344c7ad3047e3a8608c3127a04b5eef2c363bc5e0392c0dad7791a80c",
+          "reviewedMyanmarSHA256": "33a2a076a11c0890a2d9e8ceaaed4abb5e7833ad0827d356fdb208fedd829c0c",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 79235,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 79235,
+        "level": 40,
+        "name": "On the Lam",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 1550,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "reworded"
+          ],
+          "lines": [
+            "Description reworded"
+          ],
+          "notShown": [
+            "Description reworded"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "On the Lam",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "On the Lam",
+        "4": 30,
+        "5": 40,
+        "17": 405,
+        "22": 79236,
+        "p": 4230
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": false,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "On the Lam"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": null,
+      "actualTables": [],
+      "slots": {
+        "title": {
+          "englishSHA256": "ba05cf210a725ae4619237a30d0d3e9bc642c0df8aff224e5f776275c225bfe0",
+          "reviewedMyanmarSHA256": "26bb276076f89440b5ea2c8081bd0da66eec1ad70de71ff44fe5f04fbf8b5113",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "b78cb5d3c153e326909c9ad530ba2bc7123ab863491d4c78f572c3e2225d8b54",
+          "reviewedMyanmarSHA256": "8b6c99acfc59466385c2b81ba7b230e02e21b414ef76e852a14785b9cd244364",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "9eb0ad4a02da91374fbe8d7e92172e38c16a6456d8e739e85e4e99bda89b7100",
+          "reviewedMyanmarSHA256": "660df10e7920c102ea47f729edd03dcad59dda48ece7f71fd6567a66ea4c4db3",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "reviewedMyanmarSHA256": null,
+          "state": "unavailable"
+        },
+        "complete": {
+          "englishSHA256": "70edc54778dbf33ceca9615921957ba165a45343127f14829fa8d414f90edd79",
+          "reviewedMyanmarSHA256": "d8e512006b37517f918e5010ca0fd97d782b1f37f26bc51271f31f2d70357ba7",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 79236,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 79236,
+        "level": 40,
+        "name": "Cherry for Your Thoughts?",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 1550,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "reworded"
+          ],
+          "lines": [
+            "Description reworded"
+          ],
+          "notShown": [
+            "Description reworded"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Cherry for Your Thoughts?",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Cherry for Your Thoughts?",
+        "4": 30,
+        "5": 40,
+        "17": 405,
+        "22": 79242,
+        "p": 4742
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": true,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Cherry for Your Thoughts?"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": null,
+      "actualTables": [
+        {
+          "kind": "item",
+          "id": 4600,
+          "label": "Cherry Grog",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "6408478bf5b4890a5de9b32b2af2fd15ccbeca625f941869fabd2a194b68331c",
+          "reviewedMyanmarSHA256": "5ac18df0e0eb29b788e1a4caa229039b2db22579a72e99561fc956310d595ced",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "d49a279b592ebbfdb490824d5543429d6abd41a79eecafdd5f233bdb930d8047",
+          "reviewedMyanmarSHA256": "f9ff504ee3142da8ddcdb60656a85fda0c06d44c623d40bd44f467442d823f72",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "d376553017c04b9dd34a63396078102afb1f2e0f26d817d0a41e8729ea6ef4ed",
+          "reviewedMyanmarSHA256": "48db98185d2bb3d657958d50ad1c74d41113efda2ee9ac6c6cd417361bf4b802",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": "afe167cdc1a33623d5cd4872a1ed29aab078c32ddc5352fabd44f7a704963af6",
+          "reviewedMyanmarSHA256": "46ce04ee75e0001f823965f10c6de62a3db0d834a625c1887d696ee43be16f16",
+          "state": "enabled"
+        },
+        "complete": {
+          "englishSHA256": "b70b0a2f1d0846977481cff79797ef14bbc8e36c715a0173bfe7eaf3e7ef3e78",
+          "reviewedMyanmarSHA256": "b40a5c31f9a975c677c2950d1042bb5557553a005f5638f888b5f189cd6da37c",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 79242,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 79242,
+        "itemchoices": [
+          [
+            277208,
+            1
+          ],
+          [
+            277223,
+            1
+          ],
+          [
+            277235,
+            1
+          ]
+        ],
+        "itemrewards": [
+          [
+            212553,
+            1
+          ]
+        ],
+        "level": 40,
+        "money": 10000,
+        "name": "No Honor Among Thieves",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 3900,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "rewards_changed",
+            "reworded"
+          ],
+          "lines": [
+            "Objective text reworded",
+            "Description reworded",
+            "Experience 3900 instead of 3150",
+            "Money 1g instead of 50s",
+            "Rewards: adds Choice of Determined Band, Choice of Soldier's Visor, Choice of Traveled Gloves",
+            "Rewards: no longer Jewel-Encrusted Box"
+          ],
+          "notShown": [
+            "Description reworded",
+            "Experience 3900 instead of 3150",
+            "Money 1g instead of 50s",
+            "Rewards: adds Choice of Determined Band, Choice of Soldier's Visor, Choice of Traveled Gloves",
+            "Rewards: no longer Jewel-Encrusted Box"
+          ]
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "No Honor Among Thieves",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "No Honor Among Thieves",
+        "4": 30,
+        "5": 40,
+        "17": 405,
+        "p": 269488774
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": true,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "No Honor Among Thieves"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": null,
+      "actualTables": [
+        {
+          "kind": "npc",
+          "id": 215655,
+          "label": "Found Illari Duskfeather",
+          "quantity": 1,
+          "provided": false
+        },
+        {
+          "kind": "item",
+          "id": 212347,
+          "label": "Illari's Key",
+          "quantity": 1,
+          "provided": false
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "fcbba42e327a099ec3de167cc2044518cfa29681785e38256c4f678d99ed5fb4",
+          "reviewedMyanmarSHA256": "e469600b678f72a3a59e4ee85aeb69fa5add5e046e9d6a430e989633cf348aee",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "630cedcc9ab6acb0d2689139a778de17c813431d5f88ebc843426ccdbaae8a51",
+          "reviewedMyanmarSHA256": "9364580a1a41079f527cd70b4b8f02873991806c374af85fe9fde867ff05d80e",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "2bef97c1c440fae217d72edddd1439343fba9b9c1a143e8a9fffa22903c8d90b",
+          "reviewedMyanmarSHA256": "395bcac9067653968f3f9e37e7325b4e831c66ceb9955b116fafa2a7a30180a5",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": "e5ada445816a1c3bba1ea8c8c3c0117cc71f4cfba2bb621a02b5542a99ca5871",
+          "reviewedMyanmarSHA256": "bccce5d49036334ea32e5f402af1949cfbb689cabcf1a524677a9b5092cd2018",
+          "state": "enabled"
+        },
+        "complete": {
+          "englishSHA256": "db0eb8c84acb0c45fd7616bb61e9608cf86d5606a845bf54309fcbb988b8072e",
+          "reviewedMyanmarSHA256": "9ee7ce57cf2f472e67b969d02061e33eee18bc45cdb47ce4294c9168c462b567",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 94841,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 94841,
+        "level": 38,
+        "name": "Lost Shipping Crate",
+        "reprewards": [
+          [
+            2827,
+            10
+          ]
+        ],
+        "reqlevel": 36,
+        "side": 1,
+        "xp": 285,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Lost Shipping Crate",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Lost Shipping Crate",
+        "4": 36,
+        "5": 38,
+        "6": 4294967373,
+        "11": 276067,
+        "17": 405,
+        "p": 33587334
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": false,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Lost Shipping Crate"
+      ],
+      "UAfactions": [
+        "Alliance"
+      ],
+      "providedS11": 276067,
+      "actualTables": [
+        {
+          "kind": "item",
+          "id": 276067,
+          "label": "Lost Shipping Crate",
+          "quantity": 1,
+          "provided": true
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "d9be677de5b8e7b48ec3c7034f2e344659577723c603bf6a1e75d3dc0f6ca82c",
+          "reviewedMyanmarSHA256": "fada69fa14bd6e7bd8fcd7b8caa33045bb5db77029a3b654875918456ab9baa2",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "b4063ca8b5045dc24fde2d029f45148281ca15d267e1785b351ea98a86414d9d",
+          "reviewedMyanmarSHA256": "500db4d805e511f36ceb52af7bc31de1e52375b45760ed05951a430c2504a839",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "f8f5926d0b1f43e0e990b7655a752d99294a50f01f807a72618c4fbdd8a683bd",
+          "reviewedMyanmarSHA256": "f6f34170e97e3938eab870414532e4d0885f2d264c41e2990e28a26aed8bd3ac",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "reviewedMyanmarSHA256": null,
+          "state": "unavailable"
+        },
+        "complete": {
+          "englishSHA256": "c8a64efa656ef17a9f8b41f7f10b7fe408354da21d7aad10611d97f19fb259c6",
+          "reviewedMyanmarSHA256": "4ac961327fe00f9376de5671f13ee8b68c246d840434a296503c786653630d38",
+          "state": "enabled"
+        }
+      }
+    },
+    {
+      "id": 94895,
+      "ownQuest": {
+        "category": 405,
+        "category2": 1,
+        "id": 94895,
+        "level": 38,
+        "name": "Lost Shipping Crate",
+        "reprewards": [
+          [
+            2827,
+            10
+          ]
+        ],
+        "reqlevel": 36,
+        "side": 2,
+        "xp": 285,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "ownGatherer": {
+        "name_enus": "Lost Shipping Crate",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "installedSummary": {
+        "1": "Lost Shipping Crate",
+        "4": 36,
+        "5": 38,
+        "6": 8589934770,
+        "11": 276067,
+        "17": 405,
+        "p": 33587334
+      },
+      "UAStates": [
+        {
+          "title": true,
+          "detail": true,
+          "objective": true,
+          "progress": false,
+          "complete": true
+        }
+      ],
+      "UAEnglishTitles": [
+        "Lost Shipping Crate"
+      ],
+      "UAfactions": [
+        "Both"
+      ],
+      "providedS11": 276067,
+      "actualTables": [
+        {
+          "kind": "item",
+          "id": 276067,
+          "label": "Lost Shipping Crate",
+          "quantity": 1,
+          "provided": true
+        }
+      ],
+      "slots": {
+        "title": {
+          "englishSHA256": "d9be677de5b8e7b48ec3c7034f2e344659577723c603bf6a1e75d3dc0f6ca82c",
+          "reviewedMyanmarSHA256": "fada69fa14bd6e7bd8fcd7b8caa33045bb5db77029a3b654875918456ab9baa2",
+          "state": "enabled"
+        },
+        "detail": {
+          "englishSHA256": "b4063ca8b5045dc24fde2d029f45148281ca15d267e1785b351ea98a86414d9d",
+          "reviewedMyanmarSHA256": "500db4d805e511f36ceb52af7bc31de1e52375b45760ed05951a430c2504a839",
+          "state": "enabled"
+        },
+        "objective": {
+          "englishSHA256": "f8f5926d0b1f43e0e990b7655a752d99294a50f01f807a72618c4fbdd8a683bd",
+          "reviewedMyanmarSHA256": "f6f34170e97e3938eab870414532e4d0885f2d264c41e2990e28a26aed8bd3ac",
+          "state": "enabled"
+        },
+        "progress": {
+          "englishSHA256": null,
+          "reviewedMyanmarSHA256": null,
+          "state": "unavailable"
+        },
+        "complete": {
+          "englishSHA256": "c8a64efa656ef17a9f8b41f7f10b7fe408354da21d7aad10611d97f19fb259c6",
+          "reviewedMyanmarSHA256": "4ac961327fe00f9376de5671f13ee8b68c246d840434a296503c786653630d38",
+          "state": "enabled"
+        }
+      }
+    }
+  ],
+  "freshFetchFilesSHA256": {
+    "1052-wowhead.html": "59b0be5a4e54f1773e40067ebb06f03273f704d27521d900dd48a55423f55afb",
+    "1053-wowhead.html": "8c192b234763f1e95db4ae155f5475e640f71270b0683b33495482d08bb81b80",
+    "261-wowhead.html": "7dcee14f5601c2f4743bfcc1eec094eccb1d8b3786e671fcb47d515b5cd84a3f",
+    "5501-wowhead.html": "e5fc78f6274f47f7c48ffdc0ef1b7b30d3207fdbfbb48548aba9a6afe8fae790",
+    "6132-wowhead.html": "d70cad7835b924cb0765a2c4db938e8f01f53a255668fd96db7e8c5032729c43",
+    "6134-wowhead.html": "443019b3821758f63614a20467e7b072ca8e1c362be7b77c73ae6874d0e4fecc",
+    "6141-wowhead.html": "b4d49b08879b9638a01409fea527bf4d25937b55348ecd01c273e8354511dced",
+    "79229-wowhead.html": "67b25f13a49f503f4b2af60abd0e8dae7c1d2dabc46d5eb28d8add49e706fe85",
+    "79235-wowhead.html": "b992fcc80e4830ffd3c7b30564a93f0fc89b0c10a561c85e220db1d9067ff7e6",
+    "79236-wowhead.html": "86425dbf5dee7694470258fd4d1bfc968b69150a1dddead34b6b37de7f8ac2a4",
+    "79242-wowhead.html": "23b1111050f7e7b580c9ba6e4e8d3c2a7e16d874af287d45a17e5a3814bdcd7a",
+    "94841-wowhead.html": "fda855179c03ed6ca1e85786a9a11aa150def43f3bdab07864a8dfb778dca50e",
+    "94895-wowhead.html": "c5b1b885061c1cd82cfe5112d640dbfbd57e6caee2aa52e2186a606036b6675a",
+    "fetched.json": "d40ba5c41baa244b253ee6639372bae5035f2e3c1ce6dd257145895df6624ce5"
+  },
+  "upstreamPackageSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+  "upstreamCatalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85",
+  "metadataReference": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "rawChainFields": 60,
+  "maintainedPronunciationsSHA256": "59be8d10cc911fd503e740ce319f785b0453ed0125401c7c390c406b8453178b",
+  "frozenRawCRLF": [
+    "fetched.json"
+  ],
+  "rawFormattingDisposition": "Raw repository fetcher output preserved byte-for-byte; valid UTF8 JSON. No enabled text issue. Root will record raw-evidence-formatting disposition.",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationNativeReview": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerVerification": "not tested"
+}

@@ -1,0 +1,38 @@
+{
+  "result": "PASS tests; independent code review pending",
+  "reason": "Historical starter snapshot excludes2500/2501, now current-source eligible and independently translation-reviewed; exact hashes relax only those scope guards in the generated build copy.",
+  "guardedQuestIDs": [
+    2500,
+    2501
+  ],
+  "reviewedFieldSHA256": {
+    "2500": {
+      "title": "8bdbfd5e7e1d5ba4d5fd4b7fbd5858d1f90619881b6013e5133c14b8881f3cda",
+      "detail": "186d4fbdea06b3322eb53402b336f872d88a206f5c8b92368abe711a32945b39",
+      "objective": "9491d6516806c0cc1d272ed872e99c8a8ab60e38985628c97aa97fa38c835266",
+      "progress": "49328c95b101ac7c2557747b40d9cc2d1273fd5af1030cead7a1e28aaa38d22e",
+      "complete": "e8a1f0c323c67684e1d3f39d38069b526e9459394e276034ce0869e3066620e4"
+    },
+    "2501": {
+      "title": "9952d68831b49495b8d71764f6d43ea2e67c21ddf9f7a75919f588215bb72ae4",
+      "detail": "8605e661ed1375bf68108a2568b4bda5900cd4425c36c060e8a7ba23d90747c5",
+      "objective": "54be624935299e4ad19eddb2c02000c147dd6de8c4c6ce000eb1286c4dd82dd2",
+      "progress": "958079beec91801ad9946271ecbd9a227f1141b5aab38d797b9740756f32d02a",
+      "complete": "20eb5e2e27ce6a1bc06099e3337ea73e3a4ea21ae31dae14055606b1e9a57e1e"
+    }
+  },
+  "beforeCodeSHA256": {
+    "tools/build_release.py": "6f7b08b158e300c9febc590797d45c1491ef14a973f02dd287c93a6ae0c02860",
+    "tools/test_build_release.py": "3b45b30d5f8a6cc7fb058777a08c14cb1aff28ccb68e92bff969e8b4265d8f86"
+  },
+  "afterCodeSHA256": {
+    "tools/build_release.py": "d6c0a70ab6d57672e7d254496208d9e976fb69ba0239b69ceeb013fcb3b4a413",
+    "tools/test_build_release.py": "4bf705bd64e58febd69852eae175b3c9f7cd84bec637ed099d1a1bb0f4798620"
+  },
+  "originalStarterSnapshotSHA256": "930cc7f6778d830d98dd2df80b65ae930309902f7777dcf33225b8703d86bdd7",
+  "initialBuildFailureLogSHA256": "20cd8bc56ab205be76c825c27f1efacf28c4b6d0514d134c70c415ebc7f734b8",
+  "pythonTests": 42,
+  "remainingPlaceholderExclusionsPreserved": true,
+  "runtimeSourceOrTranslationsChanged": false,
+  "freshBuildDirectory": "build-v1.2.34-r2"
+}

@@ -1,0 +1,886 @@
+{
+  "basis": "Derived schema normalization only; original independent reports unchanged and pinned",
+  "sourceReportSHA256": {
+    "badlands_routes": "9a0978789e5e640879d52f6dcd76c4578991bfdbd6ff06c9e5642468b5cd8357",
+    "magister_routes": "9c5b74e9a0744b34a782f16eca9a638edac5c7514bde2118b8c222bc1b1bb374",
+    "desolace_routes": "beaa608c4a6681fccedc5932b8e25a1d8bd06d8db705050fbd806b39b6f09fd2"
+  },
+  "partitions": {
+    "badlands_routes": [
+      {
+        "id": 17,
+        "field": "complete",
+        "englishSHA256": "4d35bf722d3ff90ddbc3dc8f9323b701025aa7833786b3da100af132ddee473b",
+        "reviewedMyanmarSHA256": "3dae38cc7d81d7eda3724afbab66700459d2bb66a05326bbb2ddf6b4f5e51df6",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "retain_semantic_translation",
+            "reason": "Discourse marker/praise, not a named well or maintained object identity; natural Myanmar preserves the utterance.",
+            "sourcePhrase": "Well done <name>"
+          }
+        ]
+      },
+      {
+        "id": 762,
+        "field": "detail",
+        "englishSHA256": "9d647cc08cb204a05b2446493068074460a061f69a9685ce85a07e4cf5d644bc",
+        "reviewedMyanmarSHA256": "4ebfc23c1baae96b0d52b24e49681eaed19b28324c012dcc18e1a3d2fec8d24d",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "retain_semantic_translation",
+            "reason": "Ordinary body-part idiom or narrative possession, not a named target/item.",
+            "sourcePhrase": "It is in your hands now."
+          }
+        ]
+      },
+      {
+        "id": 762,
+        "field": "complete",
+        "englishSHA256": "615e36aa9cfa0e79e0e871dec793f9c3dd34afb8ad126ce0d4d2ca916f2005ab",
+        "reviewedMyanmarSHA256": "f3aac05dc5073db826f8bd41639a740f8a752a7bc7ade9b957e7aa399d8fb624",
+        "missingMaintainedEnglishMatches": [
+          "Excavation Site"
+        ],
+        "termDispositions": [
+          {
+            "term": "Excavation Site",
+            "decision": "retain_semantic_translation",
+            "reason": "Unlinked descriptive excavation-site reference within the current Badlands narrative; no proper place name is supplied here.",
+            "sourcePhrase": "help recover the excavation site"
+          }
+        ]
+      },
+      {
+        "id": 782,
+        "field": "detail",
+        "englishSHA256": "e5c385e52c62470d3b3405e4544d6f5a89e06d70c203033909d3ef127d42f055",
+        "reviewedMyanmarSHA256": "fdcc596fc09aeacbd21d1464248de9459ec0598ee9ae6b193422cd476c197880",
+        "missingMaintainedEnglishMatches": [
+          "Alliance"
+        ],
+        "termDispositions": [
+          {
+            "term": "Alliance",
+            "decision": "retain_semantic_translation",
+            "reason": "Lowercase alliance means the Horde's past pact with Deathwing; it does not name the Alliance faction.",
+            "sourcePhrase": "From the Horde's alliance with the dragon Deathwing"
+          }
+        ]
+      },
+      {
+        "id": 793,
+        "field": "complete",
+        "englishSHA256": "3e15ac17c8eaa50264aff7e3be8afe1eabd7b564e6abba42118c7349c4c6d1cb",
+        "reviewedMyanmarSHA256": "c62005aaec7e87ddfa35236c45b0e2958f9ee22a52ed1d95f94fa6fcc9af9f35",
+        "missingMaintainedEnglishMatches": [
+          "Renegade"
+        ],
+        "termDispositions": [
+          {
+            "term": "Renegade",
+            "decision": "retain_semantic_translation",
+            "reason": "Ordinary adjective qualifying already fully annotated Blackrock orcs; it does not name a Renegade mob.",
+            "sourcePhrase": "the renegade Blackrock orcs"
+          }
+        ]
+      },
+      {
+        "id": 1139,
+        "field": "detail",
+        "englishSHA256": "057531ff7d2bd9625dfb4c32d809b79a82bfc252fbc7da2dd5748c8f7aff629b",
+        "reviewedMyanmarSHA256": "1482f0f7d0a72f87a282b4589c39ffbf7ee0eabcce574aa71a0b461dd0cc671a",
+        "missingMaintainedEnglishMatches": [
+          "Stone"
+        ],
+        "termDispositions": [
+          {
+            "term": "Stone",
+            "decision": "retain_semantic_translation",
+            "reason": "Ordinary material/narrative stone shard; Tablet of Will identity is retained where named, and no source Stone proper name is given.",
+            "sourcePhrase": "a stone shard inscribed with magic"
+          }
+        ]
+      },
+      {
+        "id": 1139,
+        "field": "progress",
+        "englishSHA256": "c810adf1358fe4e9d0e0b20e468d4bff84665793bd7a8a36f0fcf4d71ea1f653",
+        "reviewedMyanmarSHA256": "ecef4e1c152cf4e9fe34208f2560d6bc2b6d245b3eb301b48831acc7e7947820",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "retain_semantic_translation",
+            "reason": "Ordinary body-part idiom or narrative possession, not a named target/item.",
+            "sourcePhrase": "With the tablet in the hands of the Dark Irons"
+          }
+        ]
+      },
+      {
+        "id": 1139,
+        "field": "complete",
+        "englishSHA256": "ee46790245ca215b50f1035bde9b4b42861f88a017cdc0c1e4b0039f76f89c51",
+        "reviewedMyanmarSHA256": "f2e75cab566f80ed01a2da23b2f7272e6f0962027eee41c69503b29f9fe65913",
+        "missingMaintainedEnglishMatches": [
+          "Hand",
+          "king",
+          "THE KING",
+          "King",
+          "Stone"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hand",
+            "decision": "retain_semantic_translation",
+            "reason": "Ordinary transfer verb, not a named rank/item.",
+            "sourcePhrase": "as you hand him the stone shard"
+          },
+          {
+            "term": "king",
+            "decision": "retain_semantic_translation",
+            "reason": "Unnamed ruler possessive in the king's mages, not a full source-provided named NPC identity; mages is separately retained and annotated.",
+            "sourcePhrase": "the king's mages"
+          },
+          {
+            "term": "THE KING",
+            "decision": "retain_semantic_translation",
+            "reason": "Case-insensitive duplicate hit on unnamed ruler possessive, not the maintained title/name THE KING.",
+            "sourcePhrase": "the king's mages"
+          },
+          {
+            "term": "King",
+            "decision": "retain_semantic_translation",
+            "reason": "Case-insensitive duplicate hit on unnamed ruler possessive, not a source-provided full NPC name.",
+            "sourcePhrase": "the king's mages"
+          },
+          {
+            "term": "Stone",
+            "decision": "retain_semantic_translation",
+            "reason": "Ordinary material/narrative stone shard; Tablet of Will identity is retained where named, and no source Stone proper name is given.",
+            "sourcePhrase": "the stone shard"
+          }
+        ]
+      },
+      {
+        "id": 1419,
+        "field": "complete",
+        "englishSHA256": "54dc48a303535cfadf1d882b322cb759866973336da543050a0f70e2389f2a7d",
+        "reviewedMyanmarSHA256": "18b9cd2e7611eb611cac4c8446f92b6a3f2e82d4618d0205f4ced7ebe49ee9eb",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "retain_semantic_translation",
+            "reason": "Discourse marker/praise, not a named well or maintained object identity; natural Myanmar preserves the utterance.",
+            "sourcePhrase": "Well done."
+          }
+        ]
+      },
+      {
+        "id": 1559,
+        "field": "complete",
+        "englishSHA256": "78031879c87c866b0eb960789d61ef770b44a69774a24d96cce8088c5ef61910",
+        "reviewedMyanmarSHA256": "79a30b76eb96275b61ab68d2022cb9163562eb9dc326c9b671d840ba5f9c5fae",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "retain_semantic_translation",
+            "reason": "Discourse marker/praise, not a named well or maintained object identity; natural Myanmar preserves the utterance.",
+            "sourcePhrase": "Well, for your help"
+          }
+        ]
+      },
+      {
+        "id": 2202,
+        "field": "complete",
+        "englishSHA256": "aceea493a08d4212208326e8a0a28098a004392a8ada72467ca17b9f67941f35",
+        "reviewedMyanmarSHA256": "3dae38cc7d81d7eda3724afbab66700459d2bb66a05326bbb2ddf6b4f5e51df6",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "retain_semantic_translation",
+            "reason": "Discourse marker/praise, not a named well or maintained object identity; natural Myanmar preserves the utterance.",
+            "sourcePhrase": "Well done <name>"
+          }
+        ]
+      },
+      {
+        "id": 2258,
+        "field": "complete",
+        "englishSHA256": "8b228ca9dffe20035cd75b34b20d8fbaf71313da76300b32529cc2f6aa343ca9",
+        "reviewedMyanmarSHA256": "ecdeb8cfc867bedca91c0163ea0e699b1cdf1575a004aa8e320bec627abeadc4",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "retain_semantic_translation",
+            "reason": "Discourse marker/praise, not a named well or maintained object identity; natural Myanmar preserves the utterance.",
+            "sourcePhrase": "Ah, well done!"
+          }
+        ]
+      },
+      {
+        "id": 2500,
+        "field": "detail",
+        "englishSHA256": "5c690ba6162333035931ac7e774c74e1d67d369de21952b4ad6c4b77f754ccfc",
+        "reviewedMyanmarSHA256": "186d4fbdea06b3322eb53402b336f872d88a206f5c8b92368abe711a32945b39",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "retain_semantic_translation",
+            "reason": "Discourse marker/praise, not a named well or maintained object identity; natural Myanmar preserves the utterance.",
+            "sourcePhrase": "Well, what say ye?"
+          }
+        ]
+      },
+      {
+        "id": 2500,
+        "field": "complete",
+        "englishSHA256": "a52e953521b02f0fb1c435027454a8f73102adfce0d0e69714108d76778dac60",
+        "reviewedMyanmarSHA256": "e8a1f0c323c67684e1d3f39d38069b526e9459394e276034ce0869e3066620e4",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "retain_semantic_translation",
+            "reason": "Discourse marker/praise, not a named well or maintained object identity; natural Myanmar preserves the utterance.",
+            "sourcePhrase": "Ah, well done <name>."
+          }
+        ]
+      },
+      {
+        "id": 97821,
+        "field": "detail",
+        "englishSHA256": "ae759e5caae51d378d89d0056f0d3995d825530fa0495218b23e8b55f18abaab",
+        "reviewedMyanmarSHA256": "28dfb6b7f1a7a9bc8f89e6a42410c19f8ac23a5aa6c5d08afc1e5c57d5bbe619",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "retain_semantic_translation",
+            "reason": "Ordinary body-part idiom or narrative possession, not a named target/item.",
+            "sourcePhrase": "As it was tilted in your hands"
+          }
+        ]
+      }
+    ],
+    "magister_routes": [
+      {
+        "id": 92914,
+        "field": "detail",
+        "englishSHA256": "c714e38d0ab4507cfa147ed6addc9cb807d9849e6d59d5f798d6b166615e5eb6",
+        "reviewedMyanmarSHA256": "af822216548d61324fee7f0f89b0a39d4cf75829a4b70f9f8219ac8075eb0aaa",
+        "missingMaintainedEnglishMatches": [
+          "elementals",
+          "Ancient",
+          "Elementals",
+          "elven"
+        ],
+        "termDispositions": [
+          {
+            "term": "elementals",
+            "decision": "retained whole creature identity",
+            "sourcePhrase": "emaciated mana elementals",
+            "reason": "Mana Elemental (မာနာ အဲလီမန်တယ်လ်) များ retains the source creature kind as a whole, with Myanmar plural following it; no extra plural label is needed."
+          },
+          {
+            "term": "Ancient",
+            "decision": "ordinary age adjective",
+            "sourcePhrase": "Its pedestal, though ancient",
+            "reason": "Describes the age of a pedestal, not an Ancient creature; ရှေးဟောင်း preserves the meaning."
+          },
+          {
+            "term": "Elementals",
+            "decision": "retained whole creature identity",
+            "sourcePhrase": "emaciated mana elementals",
+            "reason": "Case duplicate of the same source plural; the whole Mana Elemental label plus Myanmar plural preserves identity and count sense."
+          },
+          {
+            "term": "elven",
+            "decision": "retained race identity through noun form",
+            "sourcePhrase": "the elven ruins it is built upon",
+            "reason": "Elf (အဲလ်ဖ်) တို့၏ အပျက်အစီးများ preserves the race identity and possessive relationship."
+          }
+        ]
+      },
+      {
+        "id": 92914,
+        "field": "complete",
+        "englishSHA256": "9308ac7680fd8c728d047a67613c50b245b8fdb7c4f1ab080ada8e654fbe7177",
+        "reviewedMyanmarSHA256": "44696ed1d609eb4eb929a47502dd1b94ec9d5055c9390c6c846d5714926e9d14",
+        "missingMaintainedEnglishMatches": [
+          "Temple",
+          "Friendly"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "the crystal within the temple",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          },
+          {
+            "term": "Friendly",
+            "decision": "ordinary disposition adjective",
+            "sourcePhrase": "They are friendly enough, just bitter",
+            "reason": "ဖော်ရွေပါတယ် and နာကြည်း preserve the contrast; source names no formal Friendly entity or reputation tier here."
+          }
+        ]
+      },
+      {
+        "id": 96010,
+        "field": "progress",
+        "englishSHA256": "345aa1b64b7a6c2621f9829e0c96101c8dcc9b92035c4d05ef1aa937191455b8",
+        "reviewedMyanmarSHA256": "6f0aa322d8efa26fbe6072877730d33eafaa4ac513cfc07161470826889b07b2",
+        "missingMaintainedEnglishMatches": [
+          "Kin"
+        ],
+        "termDispositions": [
+          {
+            "term": "Kin",
+            "decision": "ordinary family noun",
+            "sourcePhrase": "me or my fallen kin",
+            "reason": "ကျဆုံးသွားတဲ့ ဆွေမျိုး preserves fallen relatives; this is no named group called Kin."
+          }
+        ]
+      },
+      {
+        "id": 96018,
+        "field": "detail",
+        "englishSHA256": "b2b4152780c6ab4e9898fcc8ff30fd54a4fb0bf97a47b67d1207d02f90c1fff3",
+        "reviewedMyanmarSHA256": "7fc5f8cd8653a1b18643738eaa62af8ff4ccfbe23609fc9b4a3ea6870806f5f6",
+        "missingMaintainedEnglishMatches": [
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "the Mana Sieve found within the temple",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          }
+        ]
+      },
+      {
+        "id": 96018,
+        "field": "complete",
+        "englishSHA256": "1f6067b44ede1934bdff30f2a8fa5f87eaffa0015c8357851d27ce75d3a5cd64",
+        "reviewedMyanmarSHA256": "129c5896fe9d749cfaec2104dcc8313c22b5ed4bbbcfae2cbd7bc4679bb2b341",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary additive adverb",
+            "sourcePhrase": "his gaze briefly followed in that direction as well",
+            "reason": "မျက်လုံးများကလည်း preserves the additive sense of as well; source does not refer to a named well."
+          }
+        ]
+      },
+      {
+        "id": 93016,
+        "field": "complete",
+        "englishSHA256": "fabbbcba5c92a2c88942aa8ddc4fdea56ef8a8138f33f5f9f8fe4a061f665ce6",
+        "reviewedMyanmarSHA256": "0b9386d7381fad55cbc366d16bc6c0fdded70b4348b72fd2e3179e49c10e01b9",
+        "missingMaintainedEnglishMatches": [
+          "Temple",
+          "Hand"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "visit the temple of Shen'dralas again",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          },
+          {
+            "term": "Hand",
+            "decision": "ordinary contrast idiom",
+            "sourcePhrase": "You, on the other hand...",
+            "reason": "မင်းကတော့... preserves the contrast with the speaker; no Hand entity is identified."
+          }
+        ]
+      },
+      {
+        "id": 93394,
+        "field": "objective",
+        "englishSHA256": "2637b8d3ff1979d2137ec1f72c6755d33657a8645b2185b4c038c8072b082be1",
+        "reviewedMyanmarSHA256": "b2b08e6aa32865a572b3b6ad9815a87960493af12984325b36606f870877c19f",
+        "missingMaintainedEnglishMatches": [
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "inside the temple of Shen'dralas",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          }
+        ]
+      },
+      {
+        "id": 93546,
+        "field": "detail",
+        "englishSHA256": "4017d680d35549ecff4921ec101e0eb516e5783ac5cf6e512f09b1e8d4126ba7",
+        "reviewedMyanmarSHA256": "56e24639a22a4f8697f9d45d0c540b6951f41a5efdc00340304f75d82ba0e117",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "ordinary handoff verb",
+            "sourcePhrase": "He hands you a ghostly pickaxe, without a chance to refuse",
+            "reason": "ထိုးပေးလိုက်သည် with ငြင်းခွင့်မပေးဘဲ preserves the unrefusable handoff; Hands is not a source identity."
+          }
+        ]
+      },
+      {
+        "id": 96060,
+        "field": "detail",
+        "englishSHA256": "f6248fc0e0f4f54d19a7c9697ba0387e93d2f7ca678fda8478b3498031568d76",
+        "reviewedMyanmarSHA256": "a21cc00cbda96c6fb37eac7fa4e3f0c82e6acb8eb01cd33e3345121cf3701d93",
+        "missingMaintainedEnglishMatches": [
+          "Well",
+          "Master"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary degree adverb",
+            "sourcePhrase": "As you are quite well aware",
+            "reason": "မင်းကောင်းကောင်းသိတဲ့အတိုင်း retains how well the player knows; no well building/object."
+          },
+          {
+            "term": "Master",
+            "decision": "ordinary expertise descriptor",
+            "sourcePhrase": "I was a master swordsman in life",
+            "reason": "ကျွမ်းကျင်တဲ့ဓားသမား conveys expertise; source gives no titled NPC called Master here."
+          }
+        ]
+      },
+      {
+        "id": 96060,
+        "field": "objective",
+        "englishSHA256": "e52b8f41847031fba991b871a233fe8689dd6c08150498179f75144ebb810b4f",
+        "reviewedMyanmarSHA256": "1cbad7357eba25c08d7ce8434e688ffbe0fb24d3f117eb2f814df705f26d9930",
+        "missingMaintainedEnglishMatches": [
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "return to Vindael at the temple",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          }
+        ]
+      },
+      {
+        "id": 99257,
+        "field": "objective",
+        "englishSHA256": "94d7df7512fb7c3166ee4f4d57a6084f9c8b463e30ab857d4d2b45386b150f7c",
+        "reviewedMyanmarSHA256": "3a0e131f09297d8b9ab001cf9701a0dc728edb1b162b6860e44bf037b4b6a697",
+        "missingMaintainedEnglishMatches": [
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "within the temple of Shen'dralas",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          }
+        ]
+      },
+      {
+        "id": 99257,
+        "field": "progress",
+        "englishSHA256": "4f952f32fb7aa371093e2dde09d5c9e610494ac4516ab660e330dd9412347b9b",
+        "reviewedMyanmarSHA256": "9aaff5142c596f90fc7864b978686f1fd0e18c2248b3987d6a3437c47f94fefb",
+        "missingMaintainedEnglishMatches": [
+          "Temple",
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "those in our temple",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          },
+          {
+            "term": "Well",
+            "decision": "ordinary condition modifier",
+            "sourcePhrase": "as lively and well-nourished as those in our temple",
+            "reason": "အသက်ဝင်ပြီး အားပြည့် preserves lively and energized condition, not a named Well."
+          }
+        ]
+      },
+      {
+        "id": 99258,
+        "field": "detail",
+        "englishSHA256": "ee2597ebfd6c6898cc57696da06d2953a23f47a163d3956ab5c180cb0584533b",
+        "reviewedMyanmarSHA256": "f8142ca4f9a7bf43e9c0777fb31047eda9512a23c52ddd980f74ad379e732d5e",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "ordinary burden idiom",
+            "sourcePhrase": "you'll have a fight on your hands",
+            "reason": "မင်း တိုက်ပွဲဝင်ရလိမ့်မယ် preserves the conditional fight when lucky; no hand entity or item is named."
+          }
+        ]
+      },
+      {
+        "id": 99258,
+        "field": "objective",
+        "englishSHA256": "0f32e5622e0d3029b8cf9b13eda9ff3b0f66d15144977c49899d09128879e7a2",
+        "reviewedMyanmarSHA256": "83a1e28bb1d77c98308c75d5b68dd1f62487bc0135a4a6b335b2e4209d0770db",
+        "missingMaintainedEnglishMatches": [
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "within the temple of Shen'dralas",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          }
+        ]
+      },
+      {
+        "id": 93341,
+        "field": "detail",
+        "englishSHA256": "b25dd58a89022eaeb59816d64287a28264706554c288fdcfb2044efcb25b8402",
+        "reviewedMyanmarSHA256": "bcf1975e8601ff72173b9b6254e74de655e574a44c903e1928f2bfd9d0aa0952",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "ordinary care idiom",
+            "sourcePhrase": "The garden was in great hands",
+            "reason": "အားကိုးရတဲ့လက်တွေထဲ preserves reliable caretaking, with no named Hands organization."
+          }
+        ]
+      },
+      {
+        "id": 93341,
+        "field": "objective",
+        "englishSHA256": "6ffd77082b6a91efdfe1fc741fac64c1ae6c50c24d12a4f0b39cd925adfb9d47",
+        "reviewedMyanmarSHA256": "c654d048fb9e302d4d46ca548314c904ed3fd0b9827d25ea70b5c524eca4aea4",
+        "missingMaintainedEnglishMatches": [
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "Mithera at the nearby temple",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          }
+        ]
+      },
+      {
+        "id": 93362,
+        "field": "detail",
+        "englishSHA256": "454fa45aaa9c073d401379cb72b9a20d1849f400dc1a10bbb8ea5205616f6cdd",
+        "reviewedMyanmarSHA256": "8f08cc4b2f5e3451c7e0ae6bc7bfddcafc1f69f0e36c177889d717d2b4daedb6",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary additive adverb",
+            "sourcePhrase": "go hunting for my necklace as well",
+            "reason": "လည်ဆွဲကိုလည်း retains the additional conditional search; no named Well."
+          }
+        ]
+      },
+      {
+        "id": 93601,
+        "field": "complete",
+        "englishSHA256": "730e343751a48d511669f0fad360411d954ac91a6fac059850eac35fedf1c9f7",
+        "reviewedMyanmarSHA256": "a0b6d16e5b9a433eb6a0fe471f2933c7c9e353f99a90b8b14066a5fd457a5190",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary discourse response",
+            "sourcePhrase": "Well, Big <race> can't have!",
+            "reason": "ဒါဆို retains the response and refusal; no named Well and no race-specific substitution is added."
+          }
+        ]
+      },
+      {
+        "id": 93606,
+        "field": "complete",
+        "englishSHA256": "612696b672622f90396c1a4c0f3c82067a85e21c1a6c5580a7f8a36c3dce0e9a",
+        "reviewedMyanmarSHA256": "7c1753943fd1a832a7d03bc277ee0e2f86005d6a7d375f135ff285a5e5997459",
+        "missingMaintainedEnglishMatches": [
+          "Ran",
+          "Keep"
+        ],
+        "termDispositions": [
+          {
+            "term": "Ran",
+            "decision": "ordinary depletion verb phrase",
+            "sourcePhrase": "This trinket ran out of power weeks ago",
+            "reason": "စွမ်းအားကုန်တာ အပတ်တွေကြာပြီ preserves depletion and duration; source does not name NPC Ran."
+          },
+          {
+            "term": "Keep",
+            "decision": "ordinary player-directed action",
+            "sourcePhrase": "Keep the flowers.",
+            "reason": "ပန်းတွေ မင်းယူထား explicitly leaves the flowers with the player. Keep is not a fortification name."
+          }
+        ]
+      },
+      {
+        "id": 93609,
+        "field": "objective",
+        "englishSHA256": "1fddbabce86fa993e10f50dc7533b137a6aefccb5fe732b757d763a15d60c071",
+        "reviewedMyanmarSHA256": "3fd54a9b06b70316e19c051f367104febdda60352113ce578a975aa4ab63aedf",
+        "missingMaintainedEnglishMatches": [
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "descriptive building noun",
+            "sourcePhrase": "at the temple of Shen'dralas",
+            "reason": "The source refers descriptively to the local temple rather than supplying a formal building name. ဘုရားကျောင်း preserves that building; explicit named place/NPC identities in this field are retained separately."
+          }
+        ]
+      },
+      {
+        "id": 93125,
+        "field": "complete",
+        "englishSHA256": "5fa6092f6f8e5655766a6d55c09d328f7882eaf27107160a6241bbb5ce202e90",
+        "reviewedMyanmarSHA256": "a7738d563b89fe255828071c31f1b2be2c5a07b8e9085a5b85d398be6ddc1c03",
+        "missingMaintainedEnglishMatches": [
+          "Clan",
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary kinship noun",
+            "sourcePhrase": "Our clan's true numbers are higher than we thought",
+            "reason": "ငါတို့မျိုးနွယ်စု refers to the already retained Gelkis in the same field; no separate formal Clan identity is omitted."
+          },
+          {
+            "term": "Well",
+            "decision": "ordinary wellbeing phrase",
+            "sourcePhrase": "he is alive and well",
+            "reason": "အသက်ရှင်လျက် ကျန်းကျန်းမာမာ retains life and wellbeing; source does not refer to a water well."
+          }
+        ]
+      }
+    ],
+    "desolace_routes": [
+      {
+        "id": 261,
+        "field": "detail",
+        "englishSHA256": "a06dcceccc455085d4295a4f544035bb880439e82bc3ad5bd477fe926cb600a2",
+        "reviewedMyanmarSHA256": "ee20ff944c719a178bc64c8871d57cfe86f88dd76260afbdfb4a524bbdba81ab",
+        "missingMaintainedEnglishMatches": [
+          "Shadow"
+        ],
+        "termDispositions": [
+          {
+            "term": "Shadow",
+            "decision": "ordinary-narrative",
+            "reason": "The world is dragged into metaphorical darkness; no named Shadow school, target or location is identified. Myanmar အမှောင် preserves this meaning.",
+            "sourcePhrase": "drags our world into shadow"
+          }
+        ]
+      },
+      {
+        "id": 6132,
+        "field": "progress",
+        "englishSHA256": "0042875f1e9a0d116a332f3502d1387180f216975080914c728707e5e379a4cb",
+        "reviewedMyanmarSHA256": "12e3e39b795047e2387947fd9e1435b7c425a78d81fd4edf0234c59b7ce6e37c",
+        "missingMaintainedEnglishMatches": [
+          "sister"
+        ],
+        "termDispositions": [
+          {
+            "term": "sister",
+            "decision": "ordinary-kinship",
+            "reason": "This states the NPC sibling relationship, without age or clerical rank. Myanmar ညီအစ်မ and the fully annotated Melizza Brimbuzzle preserve it.",
+            "sourcePhrase": "my sister Melizza"
+          }
+        ]
+      },
+      {
+        "id": 6132,
+        "field": "complete",
+        "englishSHA256": "f77a6f63e7cfd10b51da626dfe6bf02ff4bdf68bfe870e48276068d0cc99f8cd",
+        "reviewedMyanmarSHA256": "c8ce0f5307b3b4d11233a1e2303f179380272b899f72cb96cf49b43aaed670b4",
+        "missingMaintainedEnglishMatches": [
+          "sister"
+        ],
+        "termDispositions": [
+          {
+            "term": "sister",
+            "decision": "ordinary-kinship",
+            "reason": "This states the NPC sibling relationship, without age or clerical rank. Myanmar ညီအစ်မ and the fully annotated Melizza Brimbuzzle preserve it.",
+            "sourcePhrase": "My sister Melizza"
+          }
+        ]
+      },
+      {
+        "id": 6134,
+        "field": "detail",
+        "englishSHA256": "8d438c8f23ec0868ace0470e496c2d353d200210e243ba62e23e7c23840e9d33",
+        "reviewedMyanmarSHA256": "098255f5f5eaf2c5b81db4c7cce1eac70f0d34b016d8f32b40da9b15af08f087",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "discourse-marker",
+            "reason": "English well is a conversational transition, not a physical named well. The surrounding Myanmar sentence or ကဲ carries that transition.",
+            "sourcePhrase": "Well think how scary it is to the centaur!"
+          }
+        ]
+      },
+      {
+        "id": 6134,
+        "field": "complete",
+        "englishSHA256": "ed6e7bee1daa090561b6a3ccf615dafee05c4836380bc705ec65c31c6e736b08",
+        "reviewedMyanmarSHA256": "c11cef02b88f44a107d402d04930322fa7e9d80e480fe67846e550acae9b6f9f",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "discourse-marker",
+            "reason": "English well is a conversational transition, not a physical named well. The surrounding Myanmar sentence or ကဲ carries that transition.",
+            "sourcePhrase": "Well, thanks a lot for all the trouble"
+          }
+        ]
+      },
+      {
+        "id": 6141,
+        "field": "complete",
+        "englishSHA256": "f6d8fcd50c9e0fa9885466ac31f2d120550829e1db6d2631ca459f4fda0e859d",
+        "reviewedMyanmarSHA256": "8dbf6a48f0c5fb19178e0042c164b7dbfcef6215cd92dd5bde15d55778c7631b",
+        "missingMaintainedEnglishMatches": [
+          "Crusade"
+        ],
+        "termDispositions": [
+          {
+            "term": "Crusade",
+            "decision": "ordinary-narrative",
+            "reason": "Lowercase crusade is the Scarlet Brother's campaign in this current source sentence. Scarlet Brother is retained with full pronunciation; translating campaign as စစ်ဆင်ရေး does not change it to the UA Scarlet Crusade identity.",
+            "sourcePhrase": "help the Scarlet Brother in its crusade"
+          }
+        ]
+      },
+      {
+        "id": 79242,
+        "field": "detail",
+        "englishSHA256": "630cedcc9ab6acb0d2689139a778de17c813431d5f88ebc843426ccdbaae8a51",
+        "reviewedMyanmarSHA256": "9364580a1a41079f527cd70b4b8f02873991806c374af85fe9fde867ff05d80e",
+        "missingMaintainedEnglishMatches": [
+          "Keep"
+        ],
+        "termDispositions": [
+          {
+            "term": "Keep",
+            "decision": "ordinary-verb",
+            "reason": "Keep means permission to retain loot, not a named fortified building. Myanmar ယူထားခွင့် preserves the action.",
+            "sourcePhrase": "let us keep most of the loot"
+          }
+        ]
+      },
+      {
+        "id": 94841,
+        "field": "detail",
+        "englishSHA256": "b4063ca8b5045dc24fde2d029f45148281ca15d267e1785b351ea98a86414d9d",
+        "reviewedMyanmarSHA256": "500db4d805e511f36ceb52af7bc31de1e52375b45760ed05951a430c2504a839",
+        "missingMaintainedEnglishMatches": [
+          "Circle",
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Circle",
+            "decision": "ordinary-shape",
+            "reason": "The red drawn map marking is an ordinary geometric circle, rendered အနီရောင်ဝိုင်းကြီး; no named Circle organization is identified.",
+            "sourcePhrase": "a large red circle"
+          },
+          {
+            "term": "Temple",
+            "decision": "unnamed-building-description",
+            "reason": "The source intentionally leaves this temple unnamed. Semantic ဘုရားကျောင်း preserves the map clue without guessing a named temple.",
+            "sourcePhrase": "a poorly drawn temple"
+          }
+        ]
+      },
+      {
+        "id": 94895,
+        "field": "detail",
+        "englishSHA256": "b4063ca8b5045dc24fde2d029f45148281ca15d267e1785b351ea98a86414d9d",
+        "reviewedMyanmarSHA256": "500db4d805e511f36ceb52af7bc31de1e52375b45760ed05951a430c2504a839",
+        "missingMaintainedEnglishMatches": [
+          "Circle",
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Circle",
+            "decision": "ordinary-shape",
+            "reason": "The red drawn map marking is an ordinary geometric circle, rendered အနီရောင်ဝိုင်းကြီး; no named Circle organization is identified.",
+            "sourcePhrase": "a large red circle"
+          },
+          {
+            "term": "Temple",
+            "decision": "unnamed-building-description",
+            "reason": "The source intentionally leaves this temple unnamed. Semantic ဘုရားကျောင်း preserves the map clue without guessing a named temple.",
+            "sourcePhrase": "a poorly drawn temple"
+          }
+        ]
+      }
+    ]
+  }
+}

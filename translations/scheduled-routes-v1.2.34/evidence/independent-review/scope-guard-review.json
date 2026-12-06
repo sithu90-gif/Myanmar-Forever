@@ -1,0 +1,237 @@
+{
+  "result": "PASS",
+  "reviewer": "Fresh independent code reviewer for the narrow 2500/2501 build-scope fix",
+  "checkedAtUTC": "2026-12-06T21:32:37.563776+00:00",
+  "scope": "Build assertion adapter and one regression test only; no translation edits or publication.",
+  "findings": [],
+  "codeSHA256": {
+    "tools/build_release.py": "d6c0a70ab6d57672e7d254496208d9e976fb69ba0239b69ceeb013fcb3b4a413",
+    "tools/test_build_release.py": "4bf705bd64e58febd69852eae175b3c9f7cd84bec637ed099d1a1bb0f4798620"
+  },
+  "sourceReview": {
+    "semanticDiff": "Only two route identities and ten exact field SHA-256 guards added; one regression method added.",
+    "rawCodeNewlines": "Both Python files are LF; existing semantic code matches HEAD after removing only this narrow change.",
+    "forgeGuardUnchanged": true,
+    "historicalExcludedIDsUnchanged": [
+      5841,
+      7673,
+      7674,
+      7675,
+      7676,
+      467,
+      466,
+      86776,
+      256,
+      2500,
+      2501,
+      3182
+    ],
+    "remainingExclusionsWithOnlyReagentRoutes": [
+      5841,
+      7673,
+      7674,
+      7675,
+      7676,
+      467,
+      466,
+      86776,
+      256,
+      3182
+    ],
+    "allOtherCodeUnchanged": true,
+    "generatedBuildCopyOnly": "build() rejects output inside BASE/translations, copies BASE into fresh output, and adapts only addon/BuildSource/tests.lua.",
+    "noBroadBypass": true,
+    "fieldProof": [
+      {
+        "id": 2500,
+        "field": "title",
+        "englishSHA256": "1c4d58c6eda622b1e3798e1d20239980ca93cc042d265d2bf3d26ef60fb22728",
+        "myanmarSHA256": "8bdbfd5e7e1d5ba4d5fd4b7fbd5858d1f90619881b6013e5133c14b8881f3cda"
+      },
+      {
+        "id": 2500,
+        "field": "detail",
+        "englishSHA256": "5c690ba6162333035931ac7e774c74e1d67d369de21952b4ad6c4b77f754ccfc",
+        "myanmarSHA256": "186d4fbdea06b3322eb53402b336f872d88a206f5c8b92368abe711a32945b39"
+      },
+      {
+        "id": 2500,
+        "field": "objective",
+        "englishSHA256": "cedb62d9a68ccee2b75d1ec24bc317fe294b672dc67750d3682d19ffd291f4e8",
+        "myanmarSHA256": "9491d6516806c0cc1d272ed872e99c8a8ab60e38985628c97aa97fa38c835266"
+      },
+      {
+        "id": 2500,
+        "field": "progress",
+        "englishSHA256": "8ad8567bbd8c55de654fc223d87073b2455bc3c1d57077ea9be1accc8e4db0a7",
+        "myanmarSHA256": "49328c95b101ac7c2557747b40d9cc2d1273fd5af1030cead7a1e28aaa38d22e"
+      },
+      {
+        "id": 2500,
+        "field": "complete",
+        "englishSHA256": "a52e953521b02f0fb1c435027454a8f73102adfce0d0e69714108d76778dac60",
+        "myanmarSHA256": "e8a1f0c323c67684e1d3f39d38069b526e9459394e276034ce0869e3066620e4"
+      },
+      {
+        "id": 2501,
+        "field": "title",
+        "englishSHA256": "4cb386862bea07b5e021468d6d738d41fac8ec171bf57b2ef27d4a6c74fdfc49",
+        "myanmarSHA256": "9952d68831b49495b8d71764f6d43ea2e67c21ddf9f7a75919f588215bb72ae4"
+      },
+      {
+        "id": 2501,
+        "field": "detail",
+        "englishSHA256": "df7555fe6c8b59b9388f00b4444b2738e0d74aa420e6b18de69335165b02c10b",
+        "myanmarSHA256": "8605e661ed1375bf68108a2568b4bda5900cd4425c36c060e8a7ba23d90747c5"
+      },
+      {
+        "id": 2501,
+        "field": "objective",
+        "englishSHA256": "0c4d1c5a225b28109161b9e32f7dc33d2a27fea758423193c99ec94038aa2632",
+        "myanmarSHA256": "54be624935299e4ad19eddb2c02000c147dd6de8c4c6ce000eb1286c4dd82dd2"
+      },
+      {
+        "id": 2501,
+        "field": "progress",
+        "englishSHA256": "8c21cce837525b584049a07d5afee19d566face5860eafd612bdc6aeab92eb22",
+        "myanmarSHA256": "958079beec91801ad9946271ecbd9a227f1141b5aab38d797b9740756f32d02a"
+      },
+      {
+        "id": 2501,
+        "field": "complete",
+        "englishSHA256": "b897c6e892a0f5d180b66b05102238a9a7bac9d8b97cbc700509fbb689d042ea",
+        "myanmarSHA256": "20eb5e2e27ce6a1bc06099e3337ea73e3a4ea21ae31dae14055606b1e9a57e1e"
+      }
+    ],
+    "currentOwnIDMetadata": {
+      "2500": {
+        "name": "Badlands Reagent Run",
+        "side": 1,
+        "htmlSHA256": "4ac43b8f9dccab2b77ee5bf0e2c31e50d3fa3d1a71b186636fa845d8d1aecc6e",
+        "availableFields": [
+          "title",
+          "objective",
+          "progress",
+          "complete",
+          "detail"
+        ]
+      },
+      "2501": {
+        "name": "Badlands Reagent Run II",
+        "side": 1,
+        "htmlSHA256": "1ec97cbd5a3d048f2042789cef1373e1d41c58bc1f446ae4fedb9cd541d25728",
+        "availableFields": [
+          "title",
+          "objective",
+          "progress",
+          "complete",
+          "detail"
+        ]
+      }
+    },
+    "chainGroup": [
+      2258,
+      2202,
+      2203,
+      2500,
+      17,
+      2501
+    ],
+    "sourceCaveat": "2501 UA Both metadata differs from current own-ID Alliance side1; current English Ghak/Thelsamar dialogue controls."
+  },
+  "tests": {
+    "actualCommand": "python -B -X utf8 -m unittest discover -s tools -p test_build_release.py -v",
+    "actualResult": "24 tests PASS, including all ReviewedRouteExclusionTests and the new regression.",
+    "logFile": "scope-guard-review-python-tests.log",
+    "logSHA256": "46ddfcfe504effc72cf0d3e0cdf8492e99b0ce971564459f007404944bf16c33",
+    "additionalNegativeControlsRejected": [
+      "2500/progress/altered",
+      "2500/progress/null",
+      "2500/progress/deleted",
+      "2500/detail/altered",
+      "2500/detail/null",
+      "2500/detail/deleted",
+      "2500/title/altered",
+      "2500/title/null",
+      "2500/title/deleted",
+      "2500/objective/altered",
+      "2500/objective/null",
+      "2500/objective/deleted",
+      "2500/complete/altered",
+      "2500/complete/null",
+      "2500/complete/deleted",
+      "2500/title-only",
+      "2501/progress/altered",
+      "2501/progress/null",
+      "2501/progress/deleted",
+      "2501/detail/altered",
+      "2501/detail/null",
+      "2501/detail/deleted",
+      "2501/title/altered",
+      "2501/title/null",
+      "2501/title/deleted",
+      "2501/objective/altered",
+      "2501/objective/null",
+      "2501/objective/deleted",
+      "2501/complete/altered",
+      "2501/complete/null",
+      "2501/complete/deleted",
+      "2501/title-only",
+      "changed-historical-anchor",
+      "duplicate-historical-anchor",
+      "2500/wrong-English-title",
+      "2501/wrong-English-title",
+      "5841/remaining-exclusion",
+      "7673/remaining-exclusion",
+      "7674/remaining-exclusion",
+      "7675/remaining-exclusion",
+      "7676/remaining-exclusion",
+      "467/remaining-exclusion",
+      "466/remaining-exclusion",
+      "86776/remaining-exclusion",
+      "256/remaining-exclusion",
+      "3182/remaining-exclusion"
+    ],
+    "additionalNegativeControlCount": 46,
+    "unmodifiedSnapshotSHA256": "930cc7f6778d830d98dd2df80b65ae930309902f7777dcf33225b8703d86bdd7"
+  },
+  "preservation": {
+    "BASEFilesByteIdenticalToPreviousWorktree": 176,
+    "originalStarterSnapshotUnchanged": true,
+    "allFrozenAuthorFilesVerified": 207,
+    "allCandidateFilesVerified": 15,
+    "protectedFilesUnchangedDuringReview": 414,
+    "integratedBuildInputHashesUnchanged": true,
+    "all83PriorLuaGroupsSourcePrefixPreserved": true,
+    "twoNewLuaGroupsAppended": true,
+    "plannedLuaGroupCount": 85,
+    "priorValidationSHA256": "ca03bc1d59c848c0e59bcf92254f9a81d8f0c59f01da1041b917a7a52e85ce7b",
+    "r2FullBuildStatus": "Not executed by this reviewer; root must run and validate the fresh r2 build before publishing."
+  },
+  "evidenceSHA256": {
+    "scope-guard-fix.json": "cff91df4932879cf9d0b242c37bfda1b6a6deddec423c41c7a35bc23c3af7f11",
+    "selection.json": "c1e41cf1a5b266960b3c76287240866d3bb136306122584e76f8ed99730f2347",
+    "frozen-author-manifests.json": "35b20645593f8d3ef3e8833814ee8acaa8f1f48d15146f7ed1e170790fc3c862",
+    "badlands_routes/frozen-artifact-hashes.json": "6379013933004d3fc94953aec5868f5dce5da152952fbc20c5a5d998e452169e",
+    "independent-review/badlands_routes.json": "9a0978789e5e640879d52f6dcd76c4578991bfdbd6ff06c9e5642468b5cd8357",
+    "independent-review/badlands_routes-correction-review.json": "f1308fa861679dac07e7efdb1263a6c7bf982bfa89fac9cb9424bffc6552d58b",
+    "current-primary-own-id-metadata.json": "3cd58455563e0a6be2f57dd4a11eeccd2a201204983ed37a9d3fa67dc32bc7b9",
+    "upstream-reference.json": "d9a005f1d45cfa66a3f3367dd90e81badff361171018b8ef93590c65d1e6ed96",
+    "pre-publication-api-pins.json": "8f2cf7906fdc01e17bfe2c882e6d80367022d04d126070303374902476bb0659",
+    "build-input-freeze.json": "fa4a26e56908c208536b1e5ef321ed3e8b7d931ac5101cce30149436f8ed359b",
+    "new-routing-test-source.json": "c9731345e2d1edab52480129d4aa31d9f921063519793ac1e6fbd2ab55affeca",
+    "helper": "498513c5aa7a4430a7658f10f15f3ab853898b799bd0f7c55bc999b7e86937bc"
+  },
+  "upstreamPinsReviewed": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-06T20:37:20.202462+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "claimLimit": "Independent code/evidence review and listed automated controls; no native proofreading, live client verification, or completed r2 release claim."
+}

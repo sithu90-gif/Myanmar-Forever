@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "validatorFile": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-12-07\\verify_workers.py",
+  "validatorSHA256": "df860032080b56e5eeec7a6e030498898c3144df6fd0414f4389926042f7d377",
+  "scopedPartition": "desolace_routes",
+  "onlyCodeSubstitution": {
+    "old": "(W/filename if len(groups)==3 else W/groups[0]/filename).write_text(",
+    "new": "(W/groups[0]/'author-scoped-validator-receipt.json').write_text("
+  },
+  "logic": "All shared validation and provenance logic executed unchanged. Only terminal report destination redirected to owned receipt.",
+  "receiptFile": "author-scoped-validator-receipt.json",
+  "receiptSHA256": "d8bf712761241b3d84d3932f7bc00aba50c1622be747695cbd717244966f2368",
+  "checkedAtUTC": "2026-12-06T21:01:28.259655+00:00"
+}
