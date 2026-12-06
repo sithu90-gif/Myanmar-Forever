@@ -1,0 +1,48 @@
+{
+  "acceptedDocumentaryCorrections": [],
+  "result": "PASS",
+  "questIDs": 50,
+  "exactOwnIDMetadata": "All50 exact g_quests[id] and Gatherer type5[id] records extracted, hashed and compared; no neighboring-record inference.",
+  "sourcePins": "upstream-reference.json",
+  "sourceCaveatEvidence": {
+    "riding_routes": "evidence/riding_routes/author-summary.json",
+    "badlands_routes": "evidence/badlands_routes/author-summary.json",
+    "magram_routes": "evidence/magram_routes/author-summary.json"
+  },
+  "deferredEarlyCandidates": {
+    "policy": "Exact own-ID eligibility before genuine drafts. All saved gaps checked first; other vendor variants are separate IDs not silently counted.",
+    "pendingCurrentEnglishSources": [
+      {
+        "id": 636,
+        "reason": "Both sources freshHTTP403; no draft, not obsolete.",
+        "fetchEvidence": "pre-draft-source-eligibility.json"
+      }
+    ],
+    "deferredParallelVariants": [
+      97171,
+      97446,
+      98166,
+      99326,
+      81570
+    ],
+    "unselectedBadlandsCandidates": [
+      782,
+      1419,
+      1420,
+      2258,
+      97821
+    ],
+    "excludedSourceCandidates": [
+      {
+        "id": 1374,
+        "reason": "Prior explicitcurrentunavailablebanner; no blanketexclusion."
+      },
+      {
+        "id": 81730,
+        "reason": "Prior explicitcurrentunavailablemissionbanner; othermissionsneedownproof."
+      }
+    ]
+  },
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}

@@ -2,6 +2,12 @@
 
 Myanmar quest and story translations for **World of Warcraft: Forever**.
 
+## Version 1.2.33
+
+Adds **50 quests / 237 fields** across all-race riding, Badlands and Magram routes. Total: **2,486 quest IDs / 11,371 enabled fields**. [Download 1.2.33](dist/MyanmarForever_v1.2.33.zip) / [Release notes](releases/1.2.33-NOTES.md) / [Validation](docs/validation/v1.2.33-2026-12-06.json) / [Review](docs/validation/v1.2.33-review.md)
+
+Official UA_Forever 1.2.1, current English and refreshed QuestieDB 1.1.10 were checked. Source and independent translation reviews passed; native proofreading, new pronunciation approval and current live/controller testing remain pending.
+
 ## Version 1.2.32
 
 Adds **50 quests / 220 fields** across Badlands, class and Valley of Bones routes. Total: **2,436 quest IDs / 11,134 enabled fields**. [Download 1.2.32](dist/MyanmarForever_v1.2.32.zip) / [Release notes](releases/1.2.32-NOTES.md) / [Validation](docs/validation/v1.2.32-2026-12-06.json) / [Review](docs/validation/v1.2.32-review.md)
@@ -258,12 +264,12 @@ Capture does not translate or upload quests automatically. SavedVariables can co
 Install the pinned dependencies in `requirements-dev.txt`, then run:
 
 ```powershell
-python tools/build_release.py --manifest releases/1.2.32.json --output ../outputs/MyanmarForever-1.2.32
+python tools/build_release.py --manifest releases/1.2.33.json --output ../outputs/MyanmarForever-1.2.33
 ```
 
 Choose a new output directory. The command composes the versioned translation packs, checks source/review hashes, rebuilds the font and catalog, and runs Lua state-routing, capture and identity tests. It creates the install ZIP and a validation report.
 
-`releases/1.2.32.json` lists the exact packs. Build that manifest or install its ZIP. The directory `Myanmar_Forever_NorthshireTest/` is the byte-preserved **0.6.2 release snapshot** used as the build base. New source, English evidence and per-field reviews are under `translations/`.
+`releases/1.2.33.json` lists the exact packs. Build that manifest or install its ZIP. The directory `Myanmar_Forever_NorthshireTest/` is the byte-preserved **0.6.2 release snapshot** used as the build base. New source, English evidence and per-field reviews are under `translations/`.
 
 The [earlier CurseForge 0.6.2 package](https://www.curseforge.com/wow/addons/myanmar-forever/files/9451929) and [0.6.3 candidate notes](docs/UNDEAD-STARTER-REVIEW.md) remain available as history. The 0.1 ZIP is also historical; its internal test version does not describe version 1.
 

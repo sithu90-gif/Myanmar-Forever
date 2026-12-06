@@ -1,0 +1,525 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-06T06:57:58.400237+00:00",
+  "quests": 18,
+  "fields": 90,
+  "identityContracts": 18,
+  "writtenContracts": 9,
+  "actionContracts": 35,
+  "orderedContracts": 19,
+  "relativeDirectionBindings": 2,
+  "numericDigitContracts": 0,
+  "numericReason": "No digits or unequal numeric target quantities occur in canonical 90 English fields. Objective-table counts of one are separately audited, not inserted into dialogue.",
+  "negativeCases": [
+    {
+      "case": "Wrong source identity 97074",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97018",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97170",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97188",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97194",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97200",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97203",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97204",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97205",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95511",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97017",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97045",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97046",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 96994",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 96989",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 96997",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 96982",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 96996",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 95511.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 97017.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 97045.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 97046.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 96994.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 96989.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 96997.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 96982.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written meaning 96996.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97074.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97018.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97170.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97188.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97194.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97200.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97203.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97204.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97205.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 95511.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97017.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97045.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97046.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96994.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96989.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96997.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96982.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96996.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97170.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97188.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97194.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97200.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97203.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97204.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97205.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96994.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96989.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96989.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96997.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96997.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97046.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 96996.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97205.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97188.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong actions meaning 97045.complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97074.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97018.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97170.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97188.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97194.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97200.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97203.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97204.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97205.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 95511.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97017.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97045.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97046.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 96994.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 96989.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 96997.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 96982.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 96996.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swapped source stages 97046.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong relative place binding 97017",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong relative place binding 97045",
+      "result": "rejected"
+    },
+    {
+      "case": "Wolf changed to bear with no digit changes",
+      "result": "rejected"
+    },
+    {
+      "case": "Raptor changed to bird with no digit changes",
+      "result": "rejected"
+    },
+    {
+      "case": "Undead target made living",
+      "result": "rejected"
+    },
+    {
+      "case": "Fleeing negation reversed",
+      "result": "rejected"
+    },
+    {
+      "case": "Rest-food negation reversed",
+      "result": "rejected"
+    },
+    {
+      "case": "Galestrider fleeing negation reversed",
+      "result": "rejected"
+    },
+    {
+      "case": "Possible both made certain",
+      "result": "rejected"
+    },
+    {
+      "case": "Running preference forbidden",
+      "result": "rejected"
+    },
+    {
+      "case": "Reciprocal choice removed",
+      "result": "rejected"
+    },
+    {
+      "case": "Brother changed to father",
+      "result": "rejected"
+    }
+  ],
+  "finalFieldHashes": {
+    "95511": {
+      "title": "7ea160a47bcee9cef058a9a420953814bbba77f9a15d648acd56882513619782",
+      "detail": "0545fd10aa975949fe45379ae64fd29f81712bfb55b7940d93aacb63e8ae5571",
+      "objective": "13ab67e881c7093dbf23599277ae1bd047154c8faf098ac3701c747967891135",
+      "progress": "bc322c7d1c6661a13e959d0d68ad86c2b2fd38fc881e2c657447b847d251d643",
+      "complete": "3b2e930796d1224972716bc221eb9ab91740d071b724f37e1176f784d8c6441b"
+    },
+    "97017": {
+      "title": "5f3c565e984731eb7b73386bb2d04d48c0e633772ca6d404692ff511a5c0f1aa",
+      "detail": "0ab4e7da74f97dd1223943f9faf31b8de220bff753b35854ea688700027c7364",
+      "objective": "81125929160707859b0e171efec4c1e1b0c98fff1bd98efddaf9699dc31e7700",
+      "progress": "4d5c58091e024f98f4e5c9123f11621b3fad0ed381d4062b69f8f72f8709ab69",
+      "complete": "1b7dac8d015dad13a94293fc0823a758b5a532bd8a531bf09356b2e3c3d494f5"
+    },
+    "97018": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "2ed409f3f671497b6f29e0e2ee6cb8a23b52a39b9466e4566227cdb22a319df4",
+      "objective": "3c5daf1768204ebf65374260e1b17baae3653fcae76df9b2743fb751769af4c1",
+      "progress": "265bbb4883be19cb9642eb9519ea3249f59f3bc381740081af43508aa3aac597",
+      "complete": "f93d34450fdf4e2238dbd6433643278dc4360cf97c148bafa353667c2c81deba"
+    },
+    "97074": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "98fa64e7f67d0f8c0f7b2441e3e475382c29c6a6ce86fee8bf46aaa3642df9df",
+      "objective": "8167b59899c2068fbdd4910124fcd075270510eae0b12df20df454ce864d8bcc",
+      "progress": "44b54dfbc4f3adbae4d61601431c7d0f476e005d00d49a54734cda85a6545f7c",
+      "complete": "c1e83c6b4c8ee268596e41e558bf77a4768aec943902c88284891ddf830f84a4"
+    },
+    "97045": {
+      "title": "88ef19a641200db404cd60f6ecf4d912eb96ddda2cea92902049e0403ae6df4a",
+      "detail": "25d78620d99d3a62aede284f362df323de86d7b9316df6a3a52c59ed3e820fe1",
+      "objective": "46e8d7d2668cb474102a38d1668eabb144c232230c238694dc4603e5a101e22d",
+      "progress": "b7a2d823c32669d5b6ee16fd9dc163a89f9618d5615d658540f7b9a5d122b48d",
+      "complete": "29ca691c106024d40eb0fe84f0097a474a89e99d98e91fb00c2c59b1f875f14a"
+    },
+    "97046": {
+      "title": "98513c3fe401eb93657257dd3d09bb91b42497cd54d304405a11eca0616d37a0",
+      "detail": "323338754eadab2a92f62cf5c3f0cc5c98be562b6f4d3f032d47f036ede797d8",
+      "objective": "bb6c5d88368f4e50de3acb3207e4766c804fc09e8c4c52f36b723b075c730a5e",
+      "progress": "2a02f2cd8c46068d137b4e27af2d0d3de859672432c608650749261b9935e48d",
+      "complete": "7ad2208256237c508c9f714f6ceaa3eecf88e2a196689f3fd2aee53fbb41b19b"
+    },
+    "97170": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "b2719ce8cecf38b93d72183104976aef72966afe0b6738899c1f6fbbdeecbbf7",
+      "objective": "a9e71b6a46f06653f72c49432d4e3d3ac7ba72933c0dc7f737c4333135e6f9ce",
+      "progress": "90acba8dfff4e1d314a32d6faf8972734a3a1c5d431e86933f21bf5b05e39716",
+      "complete": "3fe11c6dce994ead88f8f5946bb736256b5a4f4764fcc17c4022d9317f7306fd"
+    },
+    "97188": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "95d2c5606af46924026b11090ed41dfc3504b0b9578e3050fd93bfd79d25250e",
+      "objective": "035dbcfbe201d3a278dae977bbd84072578626224aa3a6af7b9617d472ffd74d",
+      "progress": "677166013a64443e48f91a07395e4e823354950fb5a91ec7ec8bef303d6e1d43",
+      "complete": "99b74237af6ab18265c384086740acbabae99396771ad21db01647e0ff5e9d64"
+    },
+    "96989": {
+      "title": "e02525640345fc524b02ab36e50f2e313f5e0f24d6b46f9115a94409b674fec5",
+      "detail": "fab2e74815199260ba145d9d1ce87747fdc91ba760c022ce5fd97607ec82749d",
+      "objective": "52af73219ed54fa8b75771cf0850e72ddbb5bb5a2257890dc1142bab67c7d0b6",
+      "progress": "8fa479bd8a771b1a41d773111d92c9d16c3b278fce878a4d446b3941bc4c4dfb",
+      "complete": "d171cca4f2894cc0e82b87dda92888f3e143015b6fcc6f950e348bfc11467fea"
+    },
+    "96994": {
+      "title": "634e09c2ee74574d3b83ca7d6d3522c7f68d99dea3ffb604bf593c3521ec78bb",
+      "detail": "d8c082c8882f64c0363d79cf93883db6c6efeca251dbe82a9ff8b2aaf5d7dff8",
+      "objective": "81c606141c028ed9d82835ea3ff2abe76831d50161d59f3d48e3c3516c4aecc0",
+      "progress": "4b120ab3367fa2fb725e1e913ea182c870d08643cb1d37628897cfb32c228656",
+      "complete": "786a4173a650c85b30a1e1a12045f095c73fc654719f26015f295d889e32d4a4"
+    },
+    "97194": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "33e41734c267ad4cf5cfeca14f51fd729eba3fcc01e1f01c4b6170827a11a146",
+      "objective": "34e31182dbfc6bff8fbc1d178dc28c73eb92eaae413c441af148c1717134d341",
+      "progress": "3f5371e62fef9266281df7ed005e1cf01aa5de4065e780cb34ed83c37a9cd965",
+      "complete": "c23e9a9d703ceb7a2e904a558a6ca8139bc4f5d733e51eaed121d5acd1b32685"
+    },
+    "97200": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "0683f9217c8bbd46b9ce1accc1b22d6a1f4120da49a0397237f9a1cebc8c2860",
+      "objective": "a4aed06f92e26c598c7e38de2ca492307949f7f39b4cf8ea77a9eaeb6c1c6e05",
+      "progress": "b3711e127863d59fce0805406ca037c4c58c58c49be4e533395fe03126a34feb",
+      "complete": "74b4c182cf7285a74d83e0a79ddb80e16ac05e015126eb7814a284384c5bbb64"
+    },
+    "96982": {
+      "title": "5a4cde430aceb6df489ab3311f5dfbd406cd8f252dc44ace3cda137e9b15f9fc",
+      "detail": "5c080eb802f10f09801f74202e61f82ed333cce68bc6b0b763a8665d4bc10983",
+      "objective": "2dfaa09c352f2f77e24bce3842b5fab9cd23241e1549d477f3d14f740164aea5",
+      "progress": "1ac52ac356db6353bf28268d3f8700dd1c6cc66daf8c3179042d52eff0f245a1",
+      "complete": "b0df8ed21420bdaf4caf0b97bd255aea34c4653e2a5679160623c15281c677e1"
+    },
+    "96997": {
+      "title": "fd1edbd9eb63af7b4387f2aec98430749dc438bf2a1d4efd0f6e48a8b743f638",
+      "detail": "2d7efe493d5c675ee041df5f8ddc5d6759921a86d3e0b8899a65be665a3a5555",
+      "objective": "ce065d22df3bc0b9f275862c13b03fbc76f8eaeeda9014971473bba4e3115157",
+      "progress": "3da5bcefee20ca1010d6d13409b369ce3c62e25f763dc2bf80108782d5dfe2ae",
+      "complete": "0a54972d4beda95e30c68faed6995bd7b1725d631e5d01832125585a879f98e9"
+    },
+    "97203": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "e7ed764b4de726a8e2c7818b1591e0411c3d4bffcf1f63177f65aab16d92621d",
+      "objective": "8d4fa48caa460aa3edbcf2d174a979a52195aebf32a18e12e177d49d637c1c1a",
+      "progress": "818092b79095156325afff2777afcbd51516ffd960c430615bbccab3e7227ffe",
+      "complete": "70b1312534cc71705284ccdcdc074a4eb8692ef9efb2ee5d3d1d618cdd0cdca2"
+    },
+    "97204": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "8cb63d5ce53c8dde6f26df407950f60171dab817444aedec9156ddb6f58235df",
+      "objective": "6c7c47373fc4a1053d9edba038e3f0bb2e1ace1271512a7707bd0137022f2d05",
+      "progress": "1cbb478ab27c0517804b23ada91ebd08d8a9bd8ae1e35dcfa131ae0e132d841c",
+      "complete": "0197f2e53b8f4065cc9d12261d8248d32c432b7fda037645da2960021a316e6c"
+    },
+    "96996": {
+      "title": "d827ed6718dc0c0f40f035a1d66cbd5be6e330f7af6f160f7a01ff4ab40ef72f",
+      "detail": "92b92e97c4ccc0b6f89d8b125a34319fbc5a1b301e2c5304bc124a28fd8c05c8",
+      "objective": "d7eb5517abd96d67a2a5dc2a159945427d5e8bfd412ca1b83efe8edfa3eb8757",
+      "progress": "65afc34001ac3c0688e95f8c1047216cad4a9f0ea549d699f95819e1935f8ebb",
+      "complete": "0a557ed460dcf001396c67ca130677f3c1012d469fde617d28012d7e093e3dc3"
+    },
+    "97205": {
+      "title": "6646ff6578c31cc25d651bf82d91d0f4632315b9d7283a3d72ac73b8348d86fd",
+      "detail": "f40c1e5549dcd59e9e3a86352ac3978aaec290c6eeb2abed09614cb88e043fe9",
+      "objective": "1db90c01af476271faca130e7052e8f78cbbd7a10333523b886d8c1ef325ea04",
+      "progress": "301816ad97941f18a7588c341f56a3a78491f1fc8d912e50074c012d2abb150a",
+      "complete": "2fdc9662506a04f5fc2dbd7e48bd712c4494a3ccfa23bdee3aa1fd1f4ca9ea17"
+    }
+  },
+  "checks": [
+    "Actual linguistic_lint.lint",
+    "Actual build_release.validate_fields",
+    "Exact current primary reparse and HTML SHA",
+    "Source-bound English identity checks",
+    "Paragraph and source stage bracket checks",
+    "Meaningful bad targets, first ordinal, conditions, order, relative geography, negations and reciprocity controls"
+  ],
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}

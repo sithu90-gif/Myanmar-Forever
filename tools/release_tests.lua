@@ -2278,3 +2278,44 @@ if A.quests[304] and A.quests[95771] and A.quests[93034] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:6December morning source identities,distinct class/faction stages,source absences and unsupported selector holds.')
 end
+
+-- 6December afternoon: new exact-ID/state and distinct race/branch steps.
+if A.quests[97074] and A.quests[716] and A.quests[92743] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({95511,97017,97018,97074,97045,97046,97170,97188,96989,96994,97194,97200,96982,96997,97203,97204,96996,97205,716,734,777,703,708,738,739,718,732,733,722,723,724,725,726,97617,97663,78823,78830,92743,92841,92844,92846,92847,92873,92893,92894,93066,93072,93129,93188,93196}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'6DecemberAfternoon new identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'6DecemberAfternoon exactID/state:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'6DecemberAfternoon exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','6DecemberAfternoon null fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown() and MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','6DecemberAfternoon wrongtitle accepted:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:6DecemberAfternoon50 records,150 dialogue states and50 wrong-title controls.')
+end
+if A.quests[97074] and A.quests[716] and A.quests[92743] then
+  for _,c in ipairs({{97074,"objective",{"Jartsam","Apprentice Riding"}},{97018,"objective",{"Ultham Ironhorn","Apprentice Riding"}},{97170,"objective",{"Randal Hunter","Apprentice Riding"}},{97188,"objective",{"Binjy Featherwhistle","Apprentice Riding"}},{97194,"objective",{"Kildar","Apprentice Riding"}},{97200,"objective",{"Xar'ti","Apprentice Riding"}},{97203,"objective",{"Velma Warnam","Apprentice Riding"}},{97204,"objective",{"Kar Stormsinger","Apprentice Riding"}},{97205,"objective",{"Genn Fairweather","Apprentice Riding"}},{95511,"progress",{"Darnassus"}},{97017,"detail",{"Azeroth"}},{97045,"detail",{"Lordaeron"}},{97046,"title",{"Mechanostrider"}},{96994,"detail",{"Orc"}},{96989,"progress",{"Darkspear"}},{96997,"progress",{"Lordaeron"}},{96982,"title",{"Kodo"}},{96996,"progress",{"Zephras","Skywall"}},{716,"objective",{"Patterned Bronze Bracers","Lucien Tosselwrench","Badlands"}},{734,"objective",{"Lucien Tosselwrench","Badlands"}},{777,"objective",{"Cog #5","Lotwil Veriatus"}},{703,"objective",{"Buzzard Wings","Rigglefuzz"}},{708,"objective",{"Corroded Black Box","Hall of Arms","Ironforge"}},{738,"objective",{"Agmond"}},{739,"objective",{"Murdaloc","Stonevault Bonesnappers","Prospector Ironband","Loch Modan"}},{718,"objective",{"Supply Crate","Sigrun Ironhew"}},{732,"objective",{"Sign of the Earth","Garek"}},{733,"objective",{"Scrap Metal","Sigrun Ironhew"}},{722,"objective",{"Hammertoe's Amulet","Uldaman"}},{723,"objective",{"Hammertoe's Amulet","Prospector Ryedol","Badlands"}},{724,"objective",{"Hammertoe's Amulet","Historian Karnik","Ironforge"}},{725,"objective",{"Advisor Belgrum"}},{726,"objective",{"Historian Karnik"}},{97617,"objective",{"Unstudied Artifacts","Explorers' League Mining Helmet","Pristine Mattock","Dorgaron","Loch Modan","Badlands"}},{97663,"objective",{"Mus'hale's Stolen Supplies","Dustbowl","Mus'hale","Kargath"}},{78823,"objective",{"Primitive Drawing","Hemet Nesingwary","Stranglethorn Vale"}},{78830,"objective",{"Crimson Trophy Quill","Gharrik","Hemet Nesingwary","Stranglethorn Vale"}},{92743,"complete",{"Khan","Warug","Magram"}},{92841,"objective",{"Magram","Orgrul","Valley of Bones","Magram Village"}},{92844,"objective",{"Magram","Gently Cursed Bones","Orgrul","Magram Village","Desolace"}},{92846,"objective",{"Magram","Outcast Necromancers","Valley of Bones"}},{92847,"objective",{"Magram","Petrified Bark","Imbued Tears","Orgrul"}},{92873,"objective",{"Magram Clan","Well Cursed Bones","Orgrul"}},{92893,"objective",{"Magram Clan","Gelkis Captives","Valley of Bones","Orgrul"}},{92894,"objective",{"Magram Clan","Enhanced Necromancy Staff","Valley of Bones","Orgrul"}},{93066,"objective",{"Magram","quilboar","Bristleback Retreat","Hagiak","Magram Front","Valley of Bones","Desolace"}},{93072,"objective",{"Magram clan","Outcast Scouts","Outcast Marauders","Outcast Necromancers","Hagiak","Magram Front"}},{93129,"objective",{"Magram","Stolen Supplies","Hagiak","Magram Front"}},{93188,"objective",{"Magram","Orgrul","Valley of Bones"}},{93196,"objective",{"Magram","necromancy","Khan Jehn","Magram Village"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'6DecemberAfternoon source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'6DecemberAfternoon source identity lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{734,"progress"},{708,"progress"},{708,"complete"},{738,"progress"},{739,"progress"},{726,"progress"},{92841,"progress"},{92893,"progress"},{93072,"progress"},{93188,"progress"},{93196,"progress"}}) do assert(not A.quests[r[1]][r[2]],'6DecemberAfternoon invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({{92743,"detail"},{92743,"objective"}}) do assert(not A.quests[r[1]][r[2]],'6DecemberAfternoon unsupported field enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[97074].en==A.quests[97170].en and A.quests[97170].en==A.quests[97205].en and A.quests[97074].objective~=A.quests[97170].objective and A.quests[97170].objective~=A.quests[97205].objective,'Learning to Ride race trainer targets collapsed')
+  assert(A.quests[734].en==A.quests[777].en and A.quests[734].objective~=A.quests[777].objective,'Elements finale stages collapsed')
+  assert(A.quests[723].en==A.quests[724].en and A.quests[723].objective~=A.quests[724].objective,'Prospect of Faith stages collapsed')
+  assert(A.quests[725].en==A.quests[726].en and A.quests[725].objective~=A.quests[726].objective,'Passing Word handoffs collapsed')
+  assert(A.quests[78823].en==A.quests[78830].en and A.quests[78823].objective~=A.quests[78830].objective,'Terror stages collapsed')
+  assert(A.quests[93196].en==A.quests[93128].en and A.quests[93196].objective~=A.quests[93128].objective,'Magram ritual and Gelkis kill branches collapsed')
+  assert(A.quests[470].complete and A.quests[1274].detail and not A.quests[679].objective and not A.quests[511].progress and not A.quests[1661].detail and not A.quests[4486].detail and not A.quests[4487].detail and not A.quests[736].detail,'Reviewed fills/previous source holds changed')
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:6December afternoon source identities,distinct race/branch stages,source absences and unsupported selector holds.')
+end

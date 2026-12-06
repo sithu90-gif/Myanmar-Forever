@@ -1,0 +1,528 @@
+{
+  "numeric": [
+    {
+      "id": 92844,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Gently Cursed Bones",
+          "quantity": 426,
+          "span": "Gently Cursed Bones (ဂျင့်တ်လီ ကာစ်တ် ဘုန်းစ်) 426"
+        }
+      ],
+      "meaning": "Every actual source count bound to its own target; task-table and installed identifiers agree."
+    },
+    {
+      "id": 92847,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Petrified Bark",
+          "quantity": 3,
+          "span": "Petrified Bark (ပက်ထရီဖိုက်ဒ် ဘာ့ခ်) 3"
+        },
+        {
+          "term": "Imbued Tears",
+          "quantity": 3,
+          "span": "Imbued Tears (အင်ဗျူးဒ် တီးယားစ်) 3"
+        }
+      ],
+      "meaning": "Every actual source count bound to its own target; task-table and installed identifiers agree."
+    },
+    {
+      "id": 92873,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Well Cursed Bones",
+          "quantity": 426,
+          "span": "Well Cursed Bones (ဝဲလ် ကာစ်တ် ဘုန်းစ်) 426"
+        }
+      ],
+      "meaning": "Every actual source count bound to its own target; task-table and installed identifiers agree."
+    },
+    {
+      "id": 92893,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Gelkis Captives",
+          "quantity": 5,
+          "span": "Gelkis Captives (ဂဲလ်ကစ်စ် ကက်ပ်တစ်ဗ်ဇ်) 5"
+        }
+      ],
+      "meaning": "Every actual source count bound to its own target; task-table and installed identifiers agree."
+    },
+    {
+      "id": 93072,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Outcast Scouts",
+          "quantity": 2,
+          "span": "Outcast Scouts (အောက်တ်ကတ်စ်တ် စကောက်တ်စ်) 2"
+        },
+        {
+          "term": "Outcast Marauders",
+          "quantity": 6,
+          "span": "Outcast Marauders (အောက်တ်ကတ်စ်တ် မရော်ဒါဇ်) 6"
+        },
+        {
+          "term": "Outcast Necromancers",
+          "quantity": 8,
+          "span": "Outcast Necromancers (အောက်တ်ကတ်စ်တ် နက်ခရိုမန်ဆာဇ်) 8"
+        }
+      ],
+      "meaning": "Every actual source count bound to its own target; task-table and installed identifiers agree."
+    },
+    {
+      "id": 93129,
+      "field": "objective",
+      "bindings": [
+        {
+          "term": "Stolen Supplies",
+          "quantity": 6,
+          "span": "Stolen Supplies (စတိုးလန် ဆပ်ပလိုင်းဇ်) 6"
+        }
+      ],
+      "meaning": "Every actual source count bound to its own target; task-table and installed identifiers agree."
+    }
+  ],
+  "written": [
+    {
+      "id": 92873,
+      "field": "detail",
+      "needles": [
+        "အရိုးစုနှစ်ခုအတွက် လုံလောက်ခဲ့တယ်"
+      ],
+      "meaning": "Two workable skeletons, not one or three."
+    },
+    {
+      "id": 92847,
+      "field": "complete",
+      "needles": [
+        "သုံးခုပဲလား",
+        "တစ်ချောင်းကို ငါယူမယ်",
+        "ဒုတိယတစ်ချောင်း",
+        "တတိယတစ်ချောင်းက မင်းအတွက်"
+      ],
+      "meaning": "Three staves allocated self, Necrokhan, player; written quantities preserved."
+    }
+  ],
+  "ordered": [
+    {
+      "id": 92847,
+      "field": "complete",
+      "terms": [
+        "တစ်ချောင်းကို ငါယူမယ်",
+        "ဒုတိယတစ်ချောင်း",
+        "တတိယတစ်ချောင်းက မင်းအတွက်"
+      ],
+      "meaning": "Source distribution sequence self then Necrokhan then player."
+    },
+    {
+      "id": 92873,
+      "field": "complete",
+      "terms": [
+        "လက်နက်တွေ ဖန်တီးတတ်ကြောင်း",
+        "အစေခံတွေ ဆင့်ခေါ်တတ်ကြောင်း",
+        "မင်းအာဏာကို အတည်ပြတတ်ကြောင်း"
+      ],
+      "meaning": "Create armaments, summon servants, assert dominance against defiance."
+    },
+    {
+      "id": 92893,
+      "field": "detail",
+      "terms": [
+        "အကျဉ်းသားတွေကို ရှာပြီးတော့",
+        "သူတို့အသက်ကို ငြိမ်းပစ်လိုက်"
+      ],
+      "meaning": "Find prisoners then kill, no rescue branch."
+    },
+    {
+      "id": 93066,
+      "field": "objective",
+      "terms": [
+        "quilboar",
+        "သတ်ပါ။ ပြီးမှ",
+        "Hagiak"
+      ],
+      "meaning": "Kill quilboar at Retreat before reporting to Hagiak across the valley."
+    }
+  ],
+  "actions": [
+    {
+      "id": 92841,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို မြှင့်တင်ပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 92844,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 92846,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 92847,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 92873,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 92893,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 92894,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 93066,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 93072,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 93129,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 93188,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 93196,
+      "field": "objective",
+      "needles": [
+        "သင့်ဂုဏ်သတင်းကို ထိန်းသိမ်းပြီး"
+      ],
+      "meaning": "Source reputation prerequisite remains;92841 improve distinct from maintain."
+    },
+    {
+      "id": 92841,
+      "field": "detail",
+      "needles": [
+        "မင်းသိဖို့ထိုက်တန်တယ်လို့ သူထင်ရင်",
+        "သူမထင်ရင်တော့"
+      ],
+      "meaning": "Knowing discovery depends on Orgrul deeming player worthy, alternative crown joke retained."
+    },
+    {
+      "id": 92846,
+      "field": "progress",
+      "needles": [
+        "ငါတို့ဘက်ကတစ်ကောင်ကို မင်းသတ်မိရင်",
+        "ကြည်ကြည်ဖြူဖြူ မြင်မှာမဟုတ်ဘူး"
+      ],
+      "forbidden": [
+        "မင်းတို့ဘက်ကတစ်ကောင်"
+      ],
+      "meaning": "OUR side is protected, not player/enemy side; conditional adverse standing."
+    },
+    {
+      "id": 92873,
+      "field": "detail",
+      "needles": [
+        "သက်သေပြနိုင်မှ ပြန်လာခဲ့"
+      ],
+      "meaning": "Return only when ability to use staff proved."
+    },
+    {
+      "id": 92873,
+      "field": "progress",
+      "needles": [
+        "ပြန်အသက်မသွင်းနိုင်ရင်",
+        "အသုံးဝင်တော့မှာ မဟုတ်ဘူး"
+      ],
+      "meaning": "Inability to raise dead ends usefulness, negative condition retained."
+    },
+    {
+      "id": 92893,
+      "field": "detail",
+      "needles": [
+        "မျှော်လင့်ချက်လေး တစ်ခဏတောင် မပေးနဲ့"
+      ],
+      "meaning": "Do not give even brief hope of freedom."
+    },
+    {
+      "id": 92893,
+      "field": "complete",
+      "needles": [
+        "ထဲမှာ ကျန်နေတဲ့ Magram",
+        "သူတို့အလောင်းတွေက ပိုတန်ဖိုးရှိတယ်",
+        "နောက်နေ့မနက်ရောက်ရင်",
+        "အဲဒီနောက် ငါတို့ပြန်အသက်သွင်းဖို့"
+      ],
+      "meaning": "Bodies valuable to Magram remaining in valley; worms eat by next morning then skeletons can be raised."
+    },
+    {
+      "id": 92894,
+      "field": "objective",
+      "needles": [
+        "အပြည့်အဝ အသက်သွင်းပါ",
+        "စစ်တပ်အင်အား တိုးလာပြီးမှ"
+      ],
+      "meaning": "Fully raise emerging undead and return after army growth."
+    },
+    {
+      "id": 92894,
+      "field": "progress",
+      "needles": [
+        "တစ်စိတ်တစ်ပိုင်းထွက်နေတဲ့",
+        "အလုပ်မဖြစ်ရင်လည်း ဆက်ကြိုးစား"
+      ],
+      "meaning": "Partially emerged bones and continue even if unsuccessful."
+    },
+    {
+      "id": 92894,
+      "field": "complete",
+      "needles": [
+        "ကျရှုံးတာတော့ လုံးဝမဟုတ်ဘူး",
+        "တောင်ဝှေးကို ငါယူထားမယ်"
+      ],
+      "meaning": "Experiment explicitly not failure; Orgrul takes staff back."
+    },
+    {
+      "id": 93066,
+      "field": "progress",
+      "needles": [
+        "ကင်းထောက်တွေ မတွေ့ခဲ့ရင်",
+        "သွေးပေကျံနေတဲ့ လှံရှည်"
+      ],
+      "meaning": "Counterfactual scout recognition saves player from pike."
+    },
+    {
+      "id": 93129,
+      "field": "detail",
+      "needles": [
+        "အမြတ်ပါမရနိုင်စရာ အကြောင်း ငါမမြင်ဘူး"
+      ],
+      "meaning": "No reason they could not profit, avoiding raw MT inversion."
+    },
+    {
+      "id": 93129,
+      "field": "progress",
+      "needles": [
+        "အသက်ရှင်ကျန်သူတွေကို ငတ်မွတ်စေလိုက်",
+        "ဘယ်တော့မှ မဖြစ်လာစေရဘူး"
+      ],
+      "meaning": "Starve survivors and never allow enemy staging ground again."
+    },
+    {
+      "id": 93129,
+      "field": "complete",
+      "needles": [
+        "ရှင်သန်နိုင်မယ့်အချိန်ကို ငါတို့ သိသိသာသာ လျှော့ချ"
+      ],
+      "meaning": "Enemy survival time is shortened, not extended."
+    },
+    {
+      "id": 93188,
+      "field": "detail",
+      "needles": [
+        "နောက်ထပ်စစ်သည်တပ်ဖွဲ့တစ်ဖွဲ့ တိုက်ပွဲထဲဝင်လာတဲ့အခါ",
+        "နောက်အခြေချရာအဖြစ် ယူဖို့ ရည်မှန်းထားတယ်"
+      ],
+      "meaning": "Next settlement remains future and conditional on reinforcements."
+    },
+    {
+      "id": 93188,
+      "field": "complete",
+      "needles": [
+        "လအနည်းငယ်စောပြီးသာ ဒီလိုဖြစ်ခဲ့ရင်",
+        "ကွပ်မျက်ဖို့ ငါတောင်းဆိုခဲ့မှာ"
+      ],
+      "meaning": "Earlier execution demand is counterfactual, not current instruction."
+    },
+    {
+      "id": 93196,
+      "field": "objective",
+      "needles": [
+        "ကို ပြန်အသက်သွင်းဖို့",
+        "မှော်အခမ်းအနား ပြုလုပ်ပါ"
+      ],
+      "forbidden": [
+        "သတ်ပါ",
+        "ခေါင်းဖြတ်"
+      ],
+      "meaning": "Magram resurrection ritual, never Gelkis slay/head branch."
+    },
+    {
+      "id": 93196,
+      "field": "complete",
+      "needles": [
+        "မျိုးနွယ်စုဆိုရင်တော့ သူတို့ကို အသေခံဖို့ လွှတ်လိုက်မှာ",
+        "အပြင်လူမဟုတ်တော့ဘူး",
+        "မင်းက Magram ပဲ"
+      ],
+      "meaning": "Hypothetical send-to-die contrasted with final acceptance into Magram."
+    }
+  ],
+  "directions": [
+    {
+      "id": 92841,
+      "field": "objective",
+      "bindings": [
+        {
+          "place": "Magram Village",
+          "direction": "တောင်ဘက်",
+          "span": "Magram Village (မက်ဂရမ် ဗီလစ်ဂျ်) ရဲ့ တောင်ဘက်၊ Valley of Bones (ဗယ်လီ အော့ဗ် ဘုန်းစ်) အနီးမှာ Orgrul (အော်ဂရုလ်)"
+        }
+      ],
+      "meaning": "Orgrul near Valley south of Magram Village."
+    },
+    {
+      "id": 92844,
+      "field": "objective",
+      "bindings": [
+        {
+          "place": "Magram Village",
+          "direction": "တောင်ဘက်",
+          "span": "Magram Village (မက်ဂရမ် ဗီလစ်ဂျ်) ရဲ့ တောင်ဘက်မှာရှိတဲ့ Orgrul (အော်ဂရုလ်)"
+        }
+      ],
+      "meaning": "Deliver bones to Orgrul south of village."
+    },
+    {
+      "id": 93066,
+      "field": "objective",
+      "bindings": [
+        {
+          "place": "Valley of Bones",
+          "direction": "ဟိုဘက်ခြမ်း",
+          "span": "Valley of Bones (ဗယ်လီ အော့ဗ် ဘုန်းစ်) ရဲ့ ဟိုဘက်ခြမ်းက Magram Front (မက်ဂရမ် ဖရွန့်တ်)"
+        }
+      ],
+      "meaning": "Front on other side of Valley of Bones."
+    },
+    {
+      "id": 93072,
+      "field": "detail",
+      "bindings": [
+        {
+          "place": "Gelkis",
+          "direction": "အနောက်တောင်ဘက်",
+          "span": "အနောက်တောင်ဘက်မှာ ဒုတိယ centaur (ဆန်တော) ရွာတစ်ရွာ ရှိတယ်။ အဲဒါက Gelkis (ဂဲလ်ကစ်စ်) တွေအပိုင်"
+        }
+      ],
+      "meaning": "Second village southwest belongs Gelkis."
+    },
+    {
+      "id": 93188,
+      "field": "objective",
+      "bindings": [
+        {
+          "place": "Valley of Bones",
+          "direction": "မြောက်ဘက်",
+          "span": "Valley of Bones (ဗယ်လီ အော့ဗ် ဘုန်းစ်) ရဲ့ မြောက်ဘက်ဝင်ပေါက်အနီးရှိ Orgrul (အော်ဂရုလ်)"
+        }
+      ],
+      "meaning": "Return at northern entrance, not southern entrance."
+    },
+    {
+      "id": 93196,
+      "field": "objective",
+      "bindings": [
+        {
+          "place": "Magram Village",
+          "direction": "အလယ်ဗဟို",
+          "span": "Magram Village (မက်ဂရမ် ဗီလစ်ဂျ်) ရဲ့ အလယ်ဗဟိုကန်မှာရှိတဲ့ တဲတစ်လုံးထဲမှာ"
+        }
+      ],
+      "meaning": "Ritual in a tent at central lake, not outside or at another lake."
+    }
+  ],
+  "formalHolds": [
+    [
+      92743,
+      "detail"
+    ],
+    [
+      92743,
+      "objective"
+    ]
+  ],
+  "englishSHA256": {
+    "92844.objective": "20a1473e215b97d03a9b8c2c70892011581eacfa25e13879cfc1934cd217c898",
+    "92847.objective": "d408588df259b15cae879c5115071705982723820234ea5ed4620c77dc5db19a",
+    "92873.objective": "9c5007f72e3c0bc455b883f857dc2090029af7ec3f5362625d69104fb552a1c1",
+    "92893.objective": "e25d16e8bd88cd4a426d73e3f24abbc02b0669861dac0ded38363d5125794391",
+    "93072.objective": "d8a78a9ab348f3b9f056a6aa4c55364c239960936109afbc675b99ae491effad",
+    "93129.objective": "2ad148b5aa874f38c5a70368aefc71ac58fc1cd8440ff71bbb8fe0483a795707",
+    "92873.detail": "9ae0208da2a6c803633e04acdaac340349288e6cba5420940d8471f599793f16",
+    "92847.complete": "d22b0a492664af8b57f44fa14a47005d68d77579feda95a08e99ea0e2fff1c77",
+    "92873.complete": "c31a70997b97e80f795ae80710521ec3bf5f69f30a6eb37d955b5600652325a6",
+    "92893.detail": "3b08cbb995f50f4ce017e1b12cf196a89e349067ac161718afce83598798fafb",
+    "93066.objective": "f82c9657c77697ea83d1ffbb0cd38dd0575d85c449c193009a4712f9b1fb7868",
+    "92841.objective": "37920bd1ec3d87cf872be7b05a383f49f9eef6fd03c5ba6660f3ce42d0f5a42d",
+    "92846.objective": "9cee622531a95c3e430c8537502601fdac6184d0cffb282475f3e8ed486aafe2",
+    "92894.objective": "5c282f21a68daef76a3b6c6234bf64b6a70d7d8940c781d2b90df498a474a6f3",
+    "93188.objective": "78d9a86882c7ad10b36810c34abe6e97f316bc90da791bd7f13c5ea42868c76e",
+    "93196.objective": "f1a1415520bf105940be994591ada524c36017f910a4bb2ba3b261f4275c6035",
+    "92841.detail": "be442f8d23324f08c5c39e2c33822937ae092ba3f2b37670851111e5c0c0fde9",
+    "92846.progress": "35cc48ec8ff4622f3ec5ae0ce9de5fae0c95624faaa63f04748febaec6b0012f",
+    "92873.progress": "5897f298985f58553331207c29fecdade2a90d340f55a8fb8ab937b437c96eb7",
+    "92893.complete": "9c09ea5a499cc819257f3cb87a537bcc9041fa0790ecd5b091a07e73eb45f0c2",
+    "92894.progress": "b4eb600ce92f7979c5742481a8e81921746c38b8f5683fa11f583e5a14495cbb",
+    "92894.complete": "8a68a31088ac9d053c4ede968ad99ec83966bb71c576ce9b2e9310b8d555a1dc",
+    "93066.progress": "4128a740198493630fbd30b618306b5b6247902bf08f2917c9c3f255ac1bc8fc",
+    "93129.detail": "c7619f70c13ac91dd6e6654526721a08be3a7a381342c5b8d75a3fd35d4148cf",
+    "93129.progress": "05d6c7a3a2400b0e0f79051cd78ebe64cabe893242dcd4857acbf871d602f44d",
+    "93129.complete": "ca9fde8e44a9809e90d639e69a4a5f743e0d27c14ad0421682672ca08c97d56a",
+    "93188.detail": "167928c5074ee9fde444bd588dd4641df2be248d025ce66b5e86224fdd834253",
+    "93188.complete": "72e580d2d4f5a1b9c93cef7736b5e4843ee0e9175cc62fdd73f173811db62b9a",
+    "93196.complete": "df3b0791f04bb68a69fa6872827edfaa2da6ba156e7c18846e4064ff27da12c8",
+    "93072.detail": "206aaa1a9d5f4f6eec41a82cfc636efb3af945dc7ed05460597e86a7afcdf7ef",
+    "92743.detail": "56636ad3cbd6b195d5a7cc60521bf6e9a3b343eb7938c94aa2beaaadecfe3ef5",
+    "92743.objective": "0ebde5f516f72dba169be0e13f55e6bf9cfaadef57a01f905cf1a07912eca1fd"
+  }
+}

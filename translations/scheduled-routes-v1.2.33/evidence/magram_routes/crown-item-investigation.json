@@ -1,0 +1,21 @@
+{
+  "254392": {
+    "url": "https://www.wowhead.com/forever/item%3D254392/conquerors-helm",
+    "title": "Conqueror's Helm",
+    "data": [
+      "new Listview({\n    template: 'object',\n    id: 'contained-in-object',\n    name: WH.TERMS.containedin,\n    tabs: 'tabsRelated',\n    parent: 'lkljbjkb574',\n    hiddenCols: ['type'],\n    extraCols: ['count', 'percent', 'popularity'],\n    sort: ['-percent', 'name'],\n    computeDataFunc: Listview.funcBox.initLootTable,\n        data: [{\"displayName\":\"Conqueror's Helm\",\"id\":580100,\"location\":[3],\"name\":\"Conqueror's Helm\",\"type\":3,\"envChange\":{\"status\":\"new\",\"labels\":[],\"lines\":[]},\"count\":251,\"outof\":251,\"pctstack\":\"\",\"itemSeasonPhaseData\":{\"0\":{\"0\":{\"0\":{\"count\":251,\"outof\":251}}}}}],\n});",
+      "new Listview({\n    template: 'quest',\n    id: 'objective-of',\n    name: WH.TERMS.objectiveof,\n    tabs: 'tabsRelated',\n    parent: 'lkljbjkb574',\n    data: [{\"category\":405,\"category2\":1,\"id\":92743,\"level\":40,\"name\":\"A Conqueror's Crown\",\"reprewards\":[[93,1000]],\"reqlevel\":30,\"side\":3,\"xp\":3150,\"envChange\":{\"status\":\"new\",\"labels\":[],\"lines\":[]}}],\n});"
+    ],
+    "sourceHTMLFile": "254392-item-wowhead.html",
+    "sourceHTMLSHA256": "8ecbad7d2a07ee0e333a0ad0610c82e74c2d642fb4d99b70932abc4efa02e6aa"
+  },
+  "21329": {
+    "url": "https://www.wowhead.com/forever/item%3D21329/conquerors-crown",
+    "title": "Conqueror's Crown",
+    "data": [
+      "new Listview({\n    template: 'quest',\n    id: 'reward-from-q',\n    name: WH.TERMS.rewardfrom,\n    tabs: 'tabsRelated',\n    parent: 'lkljbjkb574',\n    extraCols: ['popularity'],\n    sort: ['popularity'],\n    data: [{\"category\":3428,\"category2\":3,\"classs\":1,\"id\":8561,\"itemrewards\":[[21329,1]],\"level\":60,\"name\":\"Conqueror's Crown\",\"reprewards\":[[910,200]],\"reqclass\":1,\"reqlevel\":60,\"side\":3,\"type\":62,\"wflags\":1,\"xp\":9950,\"envChange\":{\"status\":\"unchanged\",\"labels\":[],\"lines\":[]},\"popularity\":116}],\n});"
+    ],
+    "sourceHTMLFile": "21329-item-wowhead.html",
+    "sourceHTMLSHA256": "ce542af43efeb2a6e1219385bc21f0217507a3cf0c7bd91a8373ad9f2db3c9cc"
+  }
+}

@@ -1,0 +1,5123 @@
+{
+  "97074": {
+    "id": 97074,
+    "sourceHTMLSHA256": "e2cc84b93eec6d868c596e042359a7eb416ea683debb2e1461e509bfc1fe7620",
+    "ownQuest": {
+      "category": 1657,
+      "category2": 1,
+      "id": 97074,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 8,
+      "reprewards": [
+        [
+          47,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 8,
+      "side": 1,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 8
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 8,
+      "17": 1657,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4753
+        ]
+      ],
+      "3": [
+        [
+          4730
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Jartsam."
+      ],
+      "10": [
+        [
+          [
+            4753,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97018,
+        97170,
+        97188,
+        97194,
+        97200,
+        97203,
+        97204,
+        97205
+      ],
+      "26": [
+        [
+          47,
+          25
+        ],
+        [
+          54,
+          6.25
+        ],
+        [
+          69,
+          6.25
+        ],
+        [
+          72,
+          6.25
+        ],
+        [
+          469,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 8,
+        "17": 1657,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Привіт, {клас:к}! Схоже, у тебе вже досить досвіду в пригодах, щоб я навчив тебе їздити на шаблезубі. Звісно, за плату.\n\nКоли завершиш моє навчання, Леланай дасть тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить монет, і я навчу тебе всього, що знаю про їзду на шаблезубах.",
+        "objective": "Опануйте верхову їзду рівня учня в Яртсама.",
+        "progress": "Навчившись їздити на шаблезубі, ти зможеш мандрувати зі своєю їздовою твариною по всьому світу!\n\nЗапевняю: це значно швидше, ніж усюди бігати пішки.",
+        "complete": "Вітаю, {клас:к}! Рада бачити, що твоє навчання в Яртсама завершено. Добре, що він послав тебе до мене!",
+        "en": "Learning to Ride",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 4753,
+        "label": "Jartsam"
+      },
+      {
+        "type": "npc",
+        "id": 4730,
+        "label": "Lelanai"
+      },
+      {
+        "type": "npc",
+        "id": 4753,
+        "label": "Jartsam"
+      },
+      {
+        "type": "faction",
+        "id": 47,
+        "label": "Ironforge"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1657": {
+            "zone": "Darnassus",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Jartsam",
+                  "coord": [
+                    38.4,
+                    15.8
+                  ],
+                  "coords": [
+                    [
+                      38.4,
+                      15.4
+                    ],
+                    [
+                      38.4,
+                      15.8
+                    ],
+                    [
+                      38.4,
+                      17
+                    ],
+                    [
+                      38.6,
+                      15.4
+                    ],
+                    [
+                      38.6,
+                      16
+                    ],
+                    [
+                      38.6,
+                      17
+                    ]
+                  ],
+                  "id": 4753,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Lelanai",
+                  "coord": [
+                    38.2,
+                    15.6
+                  ],
+                  "coords": [
+                    [
+                      38.2,
+                      15.4
+                    ],
+                    [
+                      38.2,
+                      15.6
+                    ],
+                    [
+                      38.2,
+                      16.6
+                    ],
+                    [
+                      38.6,
+                      15.4
+                    ],
+                    [
+                      38.6,
+                      15.6
+                    ]
+                  ],
+                  "id": 4730,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1657,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Jartsam.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionHello, <class>! It would seem you are now seasoned enough as an adventurer for me to teach you how to ride a saber, for a fee of course.\n\nLelanai will provide you with a free mount once ye have trained with me, and after you will be able to purchase any additional mounts ye would like. There are many creatures out in the world, and each requires their own riding skill, but you will have to find trainers for each.\n\nSpeak to me when you have enough coin, and I will teach you all I know about riding sabers.ProgressOnce you learn how to ride a saber, you will be able to go on journeys with your mount all over the world!\n\nIt's certainly faster than running everywhere, I assure you.\n\nCompletionGreetings, <class>! I'm happy to see you've completed your training with Jartsam. I'm glad he sent you my way!\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Ironforge\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97074))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "95511": {
+    "id": 95511,
+    "sourceHTMLSHA256": "b67250bedba5ed584210657a5107d30accb6aa3c3174769d88c661e20b9e1855",
+    "ownQuest": {
+      "category": 1657,
+      "category2": 1,
+      "id": 95511,
+      "itemchoices": [
+        [
+          8629,
+          1
+        ],
+        [
+          8631,
+          1
+        ],
+        [
+          8632,
+          1
+        ],
+        [
+          274706,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Your First Feline Friend",
+      "race": 8,
+      "reprewards": [
+        [
+          69,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 8,
+      "side": 1,
+      "xp": 1550,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Your First Feline Friend",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 8
+    },
+    "installedSummary": {
+      "1": "Your First Feline Friend",
+      "4": 40,
+      "5": 40,
+      "6": 8,
+      "17": 1657,
+      "30": 33388,
+      "p": 33591942
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4730
+        ]
+      ],
+      "3": [
+        [
+          4730
+        ]
+      ],
+      "8": [
+        "Inspect the riding sabers to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            261529,
+            null,
+            17
+          ],
+          [
+            261578,
+            null,
+            17
+          ],
+          [
+            261579,
+            null,
+            17
+          ],
+          [
+            265472,
+            null,
+            17
+          ]
+        ]
+      ],
+      "13": [
+        97074
+      ],
+      "16": [
+        96982,
+        96989,
+        96994,
+        96996,
+        96997,
+        97017,
+        97045,
+        97046,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          47,
+          6.25
+        ],
+        [
+          54,
+          6.25
+        ],
+        [
+          69,
+          25
+        ],
+        [
+          72,
+          6.25
+        ],
+        [
+          469,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Your First Feline Friend",
+        "4": 40,
+        "5": 40,
+        "6": 8,
+        "17": 1657,
+        "30": 33388,
+        "p": 33591942
+      }
+    },
+    "UAEnglishTitles": [
+      "Your First Feline Friend"
+    ],
+    "UAVariants": [
+      {
+        "title": "Твій перший шаблезубий друг",
+        "detail": "Вітаю, друже! Бачу, сьогодні справді великий день: ти встановиш зв'язок зі своїм першим шаблезубом.\n\nМожливо, ти вже знаєш, що ці шаблезуби надзвичайно розумні й безмежно віддані вершнику, з яким поєдналися. Шляхетнішого й надійнішого супутника не знайти. Тож тобі належить зробити важливий вибір. Ви з шаблезубом разом мандруватимете світом, тому обирай мудро! Та не бійся: хоч би який вибір ти зробив, він буде правильним.\n\nІди, оглянь шаблезубів і повертайся, коли визначишся.",
+        "objective": "Огляньте верхових шаблезубів, щоб вибрати свого першого скакуна.",
+        "progress": "Ти вже визначився? Ці шаблезуби найкращої породи, яку виводять у Дарнасі впродовж багатьох поколінь.\n\nВідданішого супутника не знайти.",
+        "complete": "Чудово, {ім'я:к}. Із твоїх очей бачу, що вибір уже зроблено.\n\nЯк же приємно подарувати тобі одного з наших шаблезубів. Мушу сказати, твій обранець, здається, вже до тебе прив'язався. Сподіваюся, ти добре дбатимеш про нього, а він — про тебе.\n\nХай благословення Елуни супроводжує вас обох у цьому світі.",
+        "en": "Your First Feline Friend",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveTables": [
+      "Inspect the Striped Frostsaber (1)\n Inspect the Striped Nightsaber (1)\n Inspect the Spotted Frostsaber (1)\n Inspect the Striped Dawnsaber (1)",
+      "Reins of the Striped Nightsaber\nReins of the Striped Frostsaber\nReins of the Spotted Frostsaber\nReins of the Striped Dawnsaber"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 261529,
+        "label": "Inspect the Striped Frostsaber"
+      },
+      {
+        "type": "npc",
+        "id": 261578,
+        "label": "Inspect the Striped Nightsaber"
+      },
+      {
+        "type": "npc",
+        "id": 261579,
+        "label": "Inspect the Spotted Frostsaber"
+      },
+      {
+        "type": "npc",
+        "id": 265472,
+        "label": "Inspect the Striped Dawnsaber"
+      },
+      {
+        "type": "zone",
+        "id": 1657,
+        "label": "Darnassus"
+      },
+      {
+        "type": "item",
+        "id": 8629,
+        "label": "Reins of the Striped Nightsaber"
+      },
+      {
+        "type": "item",
+        "id": 8631,
+        "label": "Reins of the Striped Frostsaber"
+      },
+      {
+        "type": "item",
+        "id": 8632,
+        "label": "Reins of the Spotted Frostsaber"
+      },
+      {
+        "type": "item",
+        "id": 274706,
+        "label": "Reins of the Striped Dawnsaber"
+      },
+      {
+        "type": "faction",
+        "id": 69,
+        "label": "Darnassus"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1657": {
+            "zone": "Darnassus",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Lelanai",
+                  "coord": [
+                    38.2,
+                    15.6
+                  ],
+                  "coords": [
+                    [
+                      38.2,
+                      15.4
+                    ],
+                    [
+                      38.2,
+                      15.6
+                    ],
+                    [
+                      38.2,
+                      16.6
+                    ],
+                    [
+                      38.6,
+                      15.4
+                    ],
+                    [
+                      38.6,
+                      15.6
+                    ]
+                  ],
+                  "id": 4730,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Lelanai",
+                  "coord": [
+                    38.2,
+                    15.6
+                  ],
+                  "coords": [
+                    [
+                      38.2,
+                      15.4
+                    ],
+                    [
+                      38.2,
+                      15.6
+                    ],
+                    [
+                      38.2,
+                      16.6
+                    ],
+                    [
+                      38.6,
+                      15.4
+                    ],
+                    [
+                      38.6,
+                      15.6
+                    ]
+                  ],
+                  "id": 4730,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Riding Striped Frostsaber",
+                  "coord": [
+                    38.6,
+                    15.6
+                  ],
+                  "coords": [
+                    [
+                      38.4,
+                      15.4
+                    ],
+                    [
+                      38.4,
+                      15.6
+                    ],
+                    [
+                      38.6,
+                      15.4
+                    ],
+                    [
+                      38.6,
+                      15.6
+                    ]
+                  ],
+                  "objective": 261529,
+                  "id": 261529,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Riding Striped Nightsaber",
+                  "coord": [
+                    38.8,
+                    15.6
+                  ],
+                  "coords": [
+                    [
+                      38,
+                      15.6
+                    ],
+                    [
+                      38.4,
+                      15.4
+                    ],
+                    [
+                      38.6,
+                      15.4
+                    ],
+                    [
+                      38.8,
+                      15.6
+                    ],
+                    [
+                      38.8,
+                      16.6
+                    ]
+                  ],
+                  "objective": 261578,
+                  "id": 261578,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Riding Spotted Frostsaber",
+                  "coord": [
+                    38.8,
+                    15.8
+                  ],
+                  "coords": [
+                    [
+                      38.4,
+                      15.4
+                    ],
+                    [
+                      38.6,
+                      16.6
+                    ],
+                    [
+                      38.8,
+                      15.4
+                    ],
+                    [
+                      38.8,
+                      15.8
+                    ]
+                  ],
+                  "objective": 261579,
+                  "id": 261579,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Riding Striped Dawnsaber",
+                  "coord": [
+                    38.8,
+                    15.6
+                  ],
+                  "coords": [
+                    [
+                      38.2,
+                      15.4
+                    ],
+                    [
+                      38.4,
+                      15.6
+                    ],
+                    [
+                      38.8,
+                      15.4
+                    ],
+                    [
+                      38.8,
+                      15.6
+                    ],
+                    [
+                      39,
+                      16.8
+                    ]
+                  ],
+                  "objective": 265472,
+                  "id": 265472,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1657,
+            5
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Your First Feline FriendInspect the riding sabers to choose your first mount.\n Inspect the Striped Frostsaber (1)\n Inspect the Striped Nightsaber (1)\n Inspect the Spotted Frostsaber (1)\n Inspect the Striped Dawnsaber (1)\n\n\n\n\n\n\n\nDescriptionGreetings, friend! I see today is a big day indeed; today you will bond with your first saber.\n\nAs you may or may not know these sabers are fiercely intelligent and extremely loyal to their bonded rider. You won't find a more noble and steadfast companion. As such, you have an important choice to make. You and your saber will traverse the world together, so choose wisely! Fear not, whatever choice you make will be the correct one.\n\nGo, examine the sabers and return to me when you have made your choice.ProgressHave you made your choice? These sabers are of the highest quality and have been bred in Darnassus for generations.\n\nYou will not find a more loyal companion.\n\nCompletionExcellent, <name>. I can see in your eyes that you have made a choice.\n\nI am so happy to be able to provide you with one of our sabers. I must say the one you have picked seems fond of you already. I hope you will take good care of it, and it of you.\n\nMay you both go into the world with Elune's blessing.\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nReins of the Striped Nightsaber\nReins of the Striped Frostsaber\nReins of the Spotted Frostsaber\nReins of the Striped Dawnsaber\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\nOpen in Experience Calculator25 reputation with Darnassus\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(95511))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97018": {
+    "id": 97018,
+    "sourceHTMLSHA256": "fd1c243de26877b54bbcf2974f77b1e3462d04f34dc6840762c56a2dba36b998",
+    "ownQuest": {
+      "category": 1,
+      "category2": 0,
+      "id": 97018,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 4,
+      "reprewards": [
+        [
+          47,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 4,
+      "side": 1,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 4
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 4,
+      "17": 1,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4772
+        ]
+      ],
+      "3": [
+        [
+          1261
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Ultham Ironhorn."
+      ],
+      "10": [
+        [
+          [
+            4772,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97074,
+        97170,
+        97188,
+        97194,
+        97200,
+        97203,
+        97204,
+        97205
+      ],
+      "26": [
+        [
+          47,
+          25
+        ],
+        [
+          54,
+          6.25
+        ],
+        [
+          69,
+          6.25
+        ],
+        [
+          72,
+          6.25
+        ],
+        [
+          469,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 4,
+        "17": 1,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Привіт, {клас:к}! Схоже, у тебе вже досить досвіду в пригодах, щоб я навчив тебе їздити на барані. Звісно, за плату.\n\nКоли завершиш моє навчання, Верон дасть тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить монет, і я навчу тебе всього, що знаю про їзду на баранах.",
+        "objective": "Опануйте верхову їзду рівня учня в Ультама Залізорога.",
+        "progress": "Коли навчишся їздити верхи на барані, то зможеш мандрувати з ним усім світом! Це, безперечно, швидше, ніж усюди бігати.",
+        "complete": "Агов, {клас:к}! Радий бачити, що твоє навчання в старого Ультама завершено. Добре, що він послав тебе до мене!",
+        "en": "Learning to Ride",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 4772,
+        "label": "Ultham Ironhorn"
+      },
+      {
+        "type": "faction",
+        "id": 47,
+        "label": "Ironforge"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1": {
+            "zone": "Dun Morogh",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Ultham Ironhorn",
+                  "coord": [
+                    63.8,
+                    50.2
+                  ],
+                  "coords": [
+                    [
+                      63.8,
+                      50.2
+                    ]
+                  ],
+                  "id": 4772,
+                  "reactalliance": 1,
+                  "reacthorde": -1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Veron Amberstill",
+                  "coord": [
+                    63.4,
+                    50.6
+                  ],
+                  "coords": [
+                    [
+                      63.4,
+                      50.4
+                    ],
+                    [
+                      63.4,
+                      50.6
+                    ],
+                    [
+                      63.6,
+                      50.4
+                    ],
+                    [
+                      63.6,
+                      50.6
+                    ]
+                  ],
+                  "id": 1261,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Ultham Ironhorn.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionHello, <class>! It would seem yer now seasoned enough as an adventurer for me ta teach ye how to ride a ram, for a fee o'course.\n\nVeron will provide ye with a free mount once ye have trained with me, and after you'll be able to purchase any additional mounts ye would like. There are many creatures out in the world, and each requires their own riding skill, but ye will have to find trainers for each.\n\nSpeak ta me when you have enough coin, and I'll teach ye all I know about riding rams.ProgressOnce ya learn how to ride a ram, you'll be able to go on journeys with your mount all over the world! It's certainly faster than running everywhere.\n\nCompletionHo there, <class>! I'm happy to see you've completed your training with ol' Ultham. I'm glad he sent you my way!\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Ironforge\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97018))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97017": {
+    "id": 97017,
+    "sourceHTMLSHA256": "747a9e3a08c62b7aede1980ceb0de77d92911489c9231250cb48ef4c0548831e",
+    "ownQuest": {
+      "category": 1,
+      "category2": 0,
+      "id": 97017,
+      "itemchoices": [
+        [
+          5872,
+          1
+        ],
+        [
+          5864,
+          1
+        ],
+        [
+          5873,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Your First Riding Ram",
+      "race": 4,
+      "reprewards": [
+        [
+          47,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 4,
+      "side": 1,
+      "xp": 1550,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Your First Riding Ram",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 4
+    },
+    "installedSummary": {
+      "1": "Your First Riding Ram",
+      "4": 40,
+      "5": 40,
+      "6": 4,
+      "17": 1,
+      "30": 33388,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          1261
+        ]
+      ],
+      "3": [
+        [
+          1261
+        ]
+      ],
+      "8": [
+        "Inspect the riding rams to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            267474,
+            null,
+            17
+          ],
+          [
+            267473,
+            null,
+            17
+          ],
+          [
+            267475,
+            null,
+            17
+          ]
+        ]
+      ],
+      "16": [
+        95511,
+        96982,
+        96989,
+        96994,
+        96996,
+        96997,
+        97045,
+        97046,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          47,
+          25
+        ],
+        [
+          54,
+          6.25
+        ],
+        [
+          69,
+          6.25
+        ],
+        [
+          72,
+          6.25
+        ],
+        [
+          469,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Your First Riding Ram",
+        "4": 40,
+        "5": 40,
+        "6": 4,
+        "17": 1,
+        "30": 33388,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Your First Riding Ram"
+    ],
+    "UAVariants": [
+      {
+        "title": "Ваш перший їздовий баран",
+        "detail": "А, бачу, сьогодні в тебе великий день. По свого першого барана {стать:прийшов:прийшла}, еге ж?\n\nЦі барани — найвитриваліші й найміцніші в усьому Азероті. Вони люто боронять свого вершника. Так, надійнішого супутника для подорожей годі й шукати.\n\nТож на тебе чекає важливий вибір. Ви з твоїм бараном разом мандруватимете світом, тому обирай мудро! Та не хвилюйся, {стать:хлопче:дівчино}: хоч який вибір зробиш, він буде правильним.\n\nІди подивися на баранів і повертайся, коли визначишся.",
+        "objective": "Огляньте їздових баранів, щоб вибрати свою першу їздову тварину.",
+        "progress": "Уже назад? То ти вже {стать:визначився:визначилася}?\n\nЦі барани бувають упертими, але по цей бік гір кращого звіра не знайти. Їх майже ніщо не лякає!\n\nВитривалішого супутника годі й шукати.",
+        "complete": "А, цей стане тобі чудовим супутником і добре послужить, {ім'я:к}.\n\nПишаюся, що саме я можу вирядити тебе й твого барана в дорогу. Як на мене, обраний тобою баран уже тебе вподобав. Сподіваюся, ти добре дбатимеш про нього, а він — про тебе.\n\nНе забувай часом навідуватися! Залюбки послухаю про ваші спільні пригоди.",
+        "en": "Your First Riding Ram",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveTables": [
+      "White Ram (1)\n Brown Ram (1)\n Gray Ram (1)",
+      "Brown Ram\nGray Ram\nWhite Ram"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 267474,
+        "label": "White Ram"
+      },
+      {
+        "type": "npc",
+        "id": 267473,
+        "label": "Brown Ram"
+      },
+      {
+        "type": "npc",
+        "id": 267475,
+        "label": "Gray Ram"
+      },
+      {
+        "type": "item",
+        "id": 5872,
+        "label": "Brown Ram"
+      },
+      {
+        "type": "item",
+        "id": 5864,
+        "label": "Gray Ram"
+      },
+      {
+        "type": "item",
+        "id": 5873,
+        "label": "White Ram"
+      },
+      {
+        "type": "faction",
+        "id": 47,
+        "label": "Ironforge"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1": {
+            "zone": "Dun Morogh",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Veron Amberstill",
+                  "coord": [
+                    63.4,
+                    50.6
+                  ],
+                  "coords": [
+                    [
+                      63.4,
+                      50.4
+                    ],
+                    [
+                      63.4,
+                      50.6
+                    ],
+                    [
+                      63.6,
+                      50.4
+                    ],
+                    [
+                      63.6,
+                      50.6
+                    ]
+                  ],
+                  "id": 1261,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Veron Amberstill",
+                  "coord": [
+                    63.4,
+                    50.6
+                  ],
+                  "coords": [
+                    [
+                      63.4,
+                      50.4
+                    ],
+                    [
+                      63.4,
+                      50.6
+                    ],
+                    [
+                      63.6,
+                      50.4
+                    ],
+                    [
+                      63.6,
+                      50.6
+                    ]
+                  ],
+                  "id": 1261,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Brown Ram",
+                  "coord": [
+                    64,
+                    50.2
+                  ],
+                  "coords": [
+                    [
+                      64,
+                      50.2
+                    ]
+                  ],
+                  "objective": 267473,
+                  "id": 267473,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "White Ram",
+                  "coord": [
+                    64.2,
+                    50.2
+                  ],
+                  "coords": [
+                    [
+                      64.2,
+                      50.2
+                    ]
+                  ],
+                  "objective": 267474,
+                  "id": 267474,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Gray Ram",
+                  "coord": [
+                    64,
+                    50.4
+                  ],
+                  "coords": [
+                    [
+                      64,
+                      50.4
+                    ],
+                    [
+                      64,
+                      50.6
+                    ]
+                  ],
+                  "objective": 267475,
+                  "id": 267475,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1,
+            4
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Your First Riding RamInspect the riding rams to choose your first mount.\n White Ram (1)\n Brown Ram (1)\n Gray Ram (1)\n\n\n\n\n\n\n\nDescriptionAh, it's a big day fer ya I see; here for yer first ram are ye?\n\nThese rams are the most steadfast and sturdy in all of Azeroth. They're fiercely protective of their rider. Aye, you'll have a hard time finding a more stalwart companion for yer journeys.\n\nSo, you have an important choice to make. You and yer ram will traverse the world together so choose wisely! Not to worry lad, whatever choice you make will be the right one.\n\nGo see the rams and return to me when you've made yer choice.ProgressBack already are ye? Have you made your choice then?\n\nThese rams can be stubborn, but there ain't a finer beast this side of the mountains. Almost nothin' fazes them!\n\nYe won't find a more sturdy companion.\n\nCompletionAh, that one is a great companion and will do ye well, <name>.\n\nI'm proud to be the one able to send you and your ram on yer way. Seems to me that the ram ye picked seems fond of you already. I hope you'll take good care of it, and it of you.\n\nDon't forget to drop by sometime! I'd love to hear about yer adventures together.\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nBrown Ram\nGray Ram\nWhite Ram\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\nOpen in Experience Calculator25 reputation with Ironforge\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97017))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97170": {
+    "id": 97170,
+    "sourceHTMLSHA256": "0f98145bb61b86dd0d903c4b2337156a092229dda6a27e8c0e67b2f9bc96ff1b",
+    "ownQuest": {
+      "category": 12,
+      "category2": 0,
+      "id": 97170,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 1,
+      "reprewards": [
+        [
+          72,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 1,
+      "side": 1,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 1
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 1,
+      "17": 12,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4732
+        ]
+      ],
+      "3": [
+        [
+          384
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Randal Hunter."
+      ],
+      "10": [
+        [
+          [
+            4732,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97018,
+        97074,
+        97188,
+        97194,
+        97200,
+        97203,
+        97204,
+        97205
+      ],
+      "26": [
+        [
+          72,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 1,
+        "17": 12,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Привіт, {клас:к}! Схоже, у тебе вже досить досвіду в пригодах, щоб я навчив тебе їздити на коні. Звісно, за плату.\n\nКоли завершиш моє навчання, Каті дасть тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить монет, і я навчу тебе всього, що знаю про їзду на конях.",
+        "objective": "Опануйте верхову їзду рівня учня в Рендала Ловця.",
+        "progress": "Коли навчишся їздити верхи на коні, то зможеш мандрувати з ним усім світом.\n\nЦе, безперечно, швидше, ніж усюди бігати. Хоча я не заважатиму, якщо тобі більше до вподоби біг.",
+        "complete": "Привіт, {клас:к}! Рада бачити, що твоє навчання в Рендала завершено. Добре, що він послав тебе до мене!",
+        "en": "Learning to Ride",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 4732,
+        "label": "Randal Hunter"
+      },
+      {
+        "type": "faction",
+        "id": 72,
+        "label": "Stormwind"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "12": {
+            "zone": "Elwynn Forest",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Randal Hunter",
+                  "coord": [
+                    84.2,
+                    65
+                  ],
+                  "coords": [
+                    [
+                      84.2,
+                      65
+                    ]
+                  ],
+                  "id": 4732,
+                  "reactalliance": 1,
+                  "reacthorde": -1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Katie Hunter",
+                  "coord": [
+                    84,
+                    65.4
+                  ],
+                  "coords": [
+                    [
+                      84,
+                      65.4
+                    ],
+                    [
+                      84,
+                      65.6
+                    ]
+                  ],
+                  "id": 384,
+                  "reactalliance": 1,
+                  "reacthorde": -1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            12,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Randal Hunter.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionHello, <class>! It would seem you are now seasoned enough as an adventurer for me to teach you how to ride a horse, for a fee of course.\n\nKatie will provide you with a free mount once ye have trained with me, and after you will be able to purchase any additional mounts you would like. There are many creatures out in the world, and each requires their own riding skill, but you will have to find trainers for each.\n\nSpeak to me when you have enough coin, and I will teach you all I know about riding horses.ProgressOnce you learn how to ride a horse, you'll be able to go on journeys with your mount all over the world.\n\nIt's certainly faster than running everywhere. Though, I won't stop you if that is your preference.\n\nCompletionHello, <class>! I'm happy to see you've completed your training with Randal. I'm glad he sent you my way!\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Stormwind\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97170))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97045": {
+    "id": 97045,
+    "sourceHTMLSHA256": "0e93556693593a8ee9db1f0f33c50129c779a75012e7e59f2e344f171edf7ae4",
+    "ownQuest": {
+      "category": 12,
+      "category2": 0,
+      "id": 97045,
+      "itemchoices": [
+        [
+          5656,
+          1
+        ],
+        [
+          5655,
+          1
+        ],
+        [
+          2414,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Your First Horse",
+      "race": 1,
+      "reprewards": [
+        [
+          72,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 1,
+      "side": 1,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Your First Horse",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 1
+    },
+    "installedSummary": {
+      "1": "Your First Horse",
+      "4": 40,
+      "5": 40,
+      "6": 1,
+      "17": 12,
+      "30": 33388,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          384
+        ]
+      ],
+      "3": [
+        [
+          384
+        ]
+      ],
+      "8": [
+        "Inspect the riding horses to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            267678,
+            null,
+            17
+          ],
+          [
+            267674,
+            null,
+            17
+          ],
+          [
+            267677,
+            null,
+            17
+          ]
+        ]
+      ],
+      "16": [
+        95511,
+        96982,
+        96989,
+        96994,
+        96996,
+        96997,
+        97017,
+        97046,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          72,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Your First Horse",
+        "4": 40,
+        "5": 40,
+        "6": 1,
+        "17": 12,
+        "30": 33388,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Your First Horse"
+    ],
+    "UAVariants": [
+      {
+        "title": "Ваш перший кінь",
+        "detail": "Вітаю! Хочеш оглянути наших коней?\n\nЦі скакуни — нащадки як давніх лордеронських порід, так і наших місцевих коней. Надійнішого супутника для подорожей ти не знайдеш.\n\nВибрати одного може бути складно: усі вони чудові й навчені зберігати спокій навіть у небезпеці. Не забувай, ви з твоїм конем разом мандруватимете світом. Певен, хоч який вибір зробиш, він підійде тобі якнайкраще.\n\nІди оглянь коней і повернися до мене, коли визначишся.",
+        "objective": "Огляньте їздових коней, щоб вибрати свою першу їздову тварину.",
+        "progress": null,
+        "complete": "Чудово, {ім'я:к}! Бачу, вибір уже зроблено, та ще й який гарний.\n\nПишаюся, що можу дати тобі одного з наших коней. Мушу сказати, схоже, твій обранець уже вподобав тебе! Сподіваюся, ти добре дбатимеш про нього, а він — про тебе.\n\nПовертайся, якщо знадобляться нові підкови! Для тебе вони безплатні.",
+        "en": "Your First Horse",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveTables": [
+      "Pinto Horse (1)\n Brown Horse (1)\n Chestnut Mare (1)",
+      "Brown Horse Bridle\nChestnut Mare Bridle\nPinto Bridle"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 267678,
+        "label": "Pinto Horse"
+      },
+      {
+        "type": "npc",
+        "id": 267674,
+        "label": "Brown Horse"
+      },
+      {
+        "type": "npc",
+        "id": 267677,
+        "label": "Chestnut Mare"
+      },
+      {
+        "type": "item",
+        "id": 5656,
+        "label": "Brown Horse Bridle"
+      },
+      {
+        "type": "item",
+        "id": 5655,
+        "label": "Chestnut Mare Bridle"
+      },
+      {
+        "type": "item",
+        "id": 2414,
+        "label": "Pinto Bridle"
+      },
+      {
+        "type": "faction",
+        "id": 72,
+        "label": "Stormwind"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "12": {
+            "zone": "Elwynn Forest",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Katie Hunter",
+                  "coord": [
+                    84,
+                    65.4
+                  ],
+                  "coords": [
+                    [
+                      84,
+                      65.4
+                    ],
+                    [
+                      84,
+                      65.6
+                    ]
+                  ],
+                  "id": 384,
+                  "reactalliance": 1,
+                  "reacthorde": -1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Katie Hunter",
+                  "coord": [
+                    84,
+                    65.4
+                  ],
+                  "coords": [
+                    [
+                      84,
+                      65.4
+                    ],
+                    [
+                      84,
+                      65.6
+                    ]
+                  ],
+                  "id": 384,
+                  "reactalliance": 1,
+                  "reacthorde": -1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Brown Horse",
+                  "coord": [
+                    84.2,
+                    64.6
+                  ],
+                  "coords": [
+                    [
+                      84.2,
+                      64.4
+                    ],
+                    [
+                      84.2,
+                      64.6
+                    ]
+                  ],
+                  "objective": 267674,
+                  "id": 267674,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Chestnut Mare",
+                  "coord": [
+                    84.8,
+                    64.8
+                  ],
+                  "coords": [
+                    [
+                      84.4,
+                      65
+                    ],
+                    [
+                      84.8,
+                      64.8
+                    ]
+                  ],
+                  "objective": 267677,
+                  "id": 267677,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Pinto",
+                  "coord": [
+                    84,
+                    64.8
+                  ],
+                  "coords": [
+                    [
+                      84,
+                      64.8
+                    ]
+                  ],
+                  "objective": 267678,
+                  "id": 267678,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            12,
+            4
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Your First HorseInspect the riding horses to choose your first mount.\n Pinto Horse (1)\n Brown Horse (1)\n Chestnut Mare (1)\n\n\n\n\n\n\n\nDescriptionGreetings! Are you here to examine our horses?\n\nThese steeds are descendants from both the historical Lordaeron stock and our own local horses. You won't find a more steadfast companion for your journeys.\n\nChoosing one may be difficult as they are all excellent and trained to be steady even when in danger. Don't forget, you and your horse will traverse the world together. I'm sure whatever choice you make will suit you best.\n\nGo examine the horses and return to me when you have made your choice.ProgressYou've returned! Have you made your choice? These horses are some of the finest this side of the Eastern Kingdoms.\n\nYou won't find a more courageous steed.\n\nCompletionExcellent, <name>! I can see you've made a choice, and what a fine pick it is.\n\nI'm proud to be able to provide you with one of our horses. I must say the one you have picked seems fond of you already! I hope you will take good care of it, and it of you.\n\nCome back if you ever need new horseshoes! They're on the house.\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nBrown Horse Bridle\nChestnut Mare Bridle\nPinto Bridle\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Stormwind\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97045))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97188": {
+    "id": 97188,
+    "sourceHTMLSHA256": "971604e6a8cf3e9ea0c6d35179d2fd212c51c8e2a015f53596ad30e6a0500b4a",
+    "ownQuest": {
+      "category": 1,
+      "category2": 0,
+      "id": 97188,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 64,
+      "reprewards": [
+        [
+          54,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 64,
+      "side": 1,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 64
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 64,
+      "17": 1,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          7954
+        ]
+      ],
+      "3": [
+        [
+          7955
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Binjy Featherwhistle."
+      ],
+      "10": [
+        [
+          [
+            7954,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97018,
+        97074,
+        97170,
+        97194,
+        97200,
+        97203,
+        97204,
+        97205
+      ],
+      "26": [
+        [
+          47,
+          6.25
+        ],
+        [
+          54,
+          25
+        ],
+        [
+          69,
+          6.25
+        ],
+        [
+          72,
+          6.25
+        ],
+        [
+          469,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 64,
+        "17": 1,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Вітаю, {клас:к}! У тебе вже досить досвіду в пригодах, щоб я навчив тебе керувати механобігом. Звісно, за плату.\n\nКоли завершиш моє навчання, Міллі дасть тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить золота, і я навчу тебе їздити на механобігах!",
+        "objective": "Опануйте верхову їзду рівня учня в Бінджі Перосвиста.",
+        "progress": "Коли навчишся керувати механобігом, то зможеш мандрувати з ним усім світом!\n\nЦе, безперечно, швидше, ніж усюди бігати. Хоча я не заважатиму, якщо тобі більше до вподоби біг.",
+        "complete": "Привіт, {клас:к}! Рада бачити, що твоє навчання в мого брата Бінджі завершено. Добре, що він послав тебе до мене!",
+        "en": "Learning to Ride",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 7954,
+        "label": "Binjy Featherwhistle"
+      },
+      {
+        "type": "faction",
+        "id": 54,
+        "label": "Gnomeregan Exiles"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1": {
+            "zone": "Dun Morogh",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Binjy Featherwhistle",
+                  "coord": [
+                    49.2,
+                    48
+                  ],
+                  "coords": [
+                    [
+                      49.2,
+                      48
+                    ]
+                  ],
+                  "id": 7954,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Milli Featherwhistle",
+                  "coord": [
+                    49.2,
+                    48
+                  ],
+                  "coords": [
+                    [
+                      49.2,
+                      48
+                    ]
+                  ],
+                  "id": 7955,
+                  "reactalliance": 1,
+                  "reacthorde": -1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Binjy Featherwhistle.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionGreetings, <class>! You are now seasoned enough as an adventurer for me to teach you how to pilot a mechanostrider, for a fee of course.\n\nMilli will provide you with a free mount once you have trained with me, and after you will be able to purchase any additional mounts you would like. There are many creatures out in the world, and each requires their own riding skill, but you will have to find trainers for each.\n\nSpeak to me when you have enough gold, and I will teach you about riding mechanostriders!ProgressOnce you learn how to pilot a mechanostrider, you'll be able to go on journeys with your mount all over the world!\n\nIt's certainly faster than running everywhere. Though, I won't stop you if that is your preference.\n\nCompletionHello, <class>! I'm happy to see you've completed your training with my brother Binjy. I'm glad he sent you my way!\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Gnomeregan Exiles\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97188))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97046": {
+    "id": 97046,
+    "sourceHTMLSHA256": "d40bb14fd76247ca95d654c2b1ab8194d4ef681f79a8887edf1ff3e8c5b70c71",
+    "ownQuest": {
+      "category": 1,
+      "category2": 0,
+      "id": 97046,
+      "itemchoices": [
+        [
+          8563,
+          1
+        ],
+        [
+          8595,
+          1
+        ],
+        [
+          13321,
+          1
+        ],
+        [
+          13322,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Your First Mechanostrider",
+      "race": 64,
+      "reprewards": [
+        [
+          54,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 64,
+      "side": 1,
+      "xp": 1550,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Your First Mechanostrider",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 64
+    },
+    "installedSummary": {
+      "1": "Your First Mechanostrider",
+      "4": 40,
+      "5": 40,
+      "6": 64,
+      "17": 1,
+      "30": 33388,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          7955
+        ]
+      ],
+      "3": [
+        [
+          7955
+        ]
+      ],
+      "8": [
+        "Inspect the riding mechanostriders to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            267688,
+            null,
+            17
+          ],
+          [
+            267684,
+            null,
+            17
+          ],
+          [
+            267687,
+            null,
+            17
+          ],
+          [
+            267683,
+            null,
+            17
+          ]
+        ]
+      ],
+      "16": [
+        95511,
+        96982,
+        96989,
+        96994,
+        96996,
+        96997,
+        97017,
+        97045,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          47,
+          6.25
+        ],
+        [
+          54,
+          25
+        ],
+        [
+          69,
+          6.25
+        ],
+        [
+          72,
+          6.25
+        ],
+        [
+          469,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Your First Mechanostrider",
+        "4": 40,
+        "5": 40,
+        "6": 64,
+        "17": 1,
+        "30": 33388,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Your First Mechanostrider"
+    ],
+    "UAVariants": [
+      {
+        "title": "Ваш перший механобіг",
+        "detail": "Мої вітання! Бачу, сьогодні справді великий день: ти синхронізуєш свої біометричні дані з протоколом розпізнавання вершника свого першого механобіга! Цей протокол допоможе йому відрізняти тебе від інших можливих вершників.\n\nТож на тебе чекає важливий вибір. Ви з твоїм механобігом разом мандруватимете світом, тому обирай мудро! Не бійся: хоч який вибір зробиш, він буде правильним.\n\nІди оглянь механобігів і повернися до мене, коли визначишся.",
+        "objective": "Огляньте їздових механобігів, щоб вибрати свою першу їздову тварину.",
+        "progress": null,
+        "complete": "Чудово, {ім'я:к}, просто чудово! Твій вибір прекрасний.\n\nБіометричні дані вже налаштовано, а механобігу, схоже, не терпиться запустити свої системні процеси. Сподіваюся, ви обоє дбатимете одне про одного там, у безмежному світі!\n\nПовертайся, якщо знадобиться налагодження!",
+        "en": "Your First Mechanostrider",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveTables": [
+      "Unpainted Mechanostrider (1)\n Green Mechanostrider (1)\n Blue Mechanostrider (1)\n Red Mechanostrider (1)",
+      "Red Mechanostrider\nBlue Mechanostrider\nGreen Mechanostrider\nUnpainted Mechanostrider"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 267688,
+        "label": "Unpainted Mechanostrider"
+      },
+      {
+        "type": "npc",
+        "id": 267684,
+        "label": "Green Mechanostrider"
+      },
+      {
+        "type": "npc",
+        "id": 267687,
+        "label": "Blue Mechanostrider"
+      },
+      {
+        "type": "npc",
+        "id": 267683,
+        "label": "Red Mechanostrider"
+      },
+      {
+        "type": "item",
+        "id": 8563,
+        "label": "Red Mechanostrider"
+      },
+      {
+        "type": "item",
+        "id": 8595,
+        "label": "Blue Mechanostrider"
+      },
+      {
+        "type": "item",
+        "id": 13321,
+        "label": "Green Mechanostrider"
+      },
+      {
+        "type": "item",
+        "id": 13322,
+        "label": "Unpainted Mechanostrider"
+      },
+      {
+        "type": "faction",
+        "id": 54,
+        "label": "Gnomeregan Exiles"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1": {
+            "zone": "Dun Morogh",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Milli Featherwhistle",
+                  "coord": [
+                    49.2,
+                    48
+                  ],
+                  "coords": [
+                    [
+                      49.2,
+                      48
+                    ]
+                  ],
+                  "id": 7955,
+                  "reactalliance": 1,
+                  "reacthorde": -1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Milli Featherwhistle",
+                  "coord": [
+                    49.2,
+                    48
+                  ],
+                  "coords": [
+                    [
+                      49.2,
+                      48
+                    ]
+                  ],
+                  "id": 7955,
+                  "reactalliance": 1,
+                  "reacthorde": -1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Red Mechanostrider",
+                  "coord": [
+                    49.2,
+                    48.2
+                  ],
+                  "coords": [
+                    [
+                      49.2,
+                      48.2
+                    ]
+                  ],
+                  "objective": 267683,
+                  "id": 267683,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Green Mechanostrider",
+                  "coord": [
+                    49,
+                    48.2
+                  ],
+                  "coords": [
+                    [
+                      49,
+                      48.2
+                    ]
+                  ],
+                  "objective": 267684,
+                  "id": 267684,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Blue Mechanostrider",
+                  "coord": [
+                    49,
+                    48
+                  ],
+                  "coords": [
+                    [
+                      49,
+                      48
+                    ]
+                  ],
+                  "objective": 267687,
+                  "id": 267687,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Unpainted Mechanostrider",
+                  "coord": [
+                    49,
+                    48
+                  ],
+                  "coords": [
+                    [
+                      49,
+                      48
+                    ]
+                  ],
+                  "objective": 267688,
+                  "id": 267688,
+                  "reactalliance": 1,
+                  "reacthorde": 0
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1,
+            5
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Your First MechanostriderInspect the riding mechanostriders to choose your first mount.\n Unpainted Mechanostrider (1)\n Green Mechanostrider (1)\n Blue Mechanostrider (1)\n Red Mechanostrider (1)\n\n\n\n\n\n\n\nDescriptionSalutations! I see today is a big day indeed; today you will synchronize your biometrics to the rider detection protocol of your first mechanostrider! This protocol will help the strider distinguish you from other possible riders.\n\nAs such, you have an important choice to make. You and your strider will traverse the world together so choose wisely! Fear not, whatever choice you make will be the correct one.\n\nGo examine the mechanostriders and return to me when you have made your choice.ProgressHave you made your choice? These mechanostriders are of the highest quality and have been handcrafted by the finest engineers in Gnomeregan! Er, Ironforge I suppose.\n\nThey are far more reliable than any beast. They don't have sentience, but they do have individual quirks, mostly due to the difference in their construction by different engineers. Still, it's largely a color preference.\n\nCompletionExcellent, <name>, most excellent indeed! You have made a great choice.\n\nThe biometrics are all set up and the mechanostrider seems excited to get its system processes started. I hope you both will take care of one another out there in the vast world!\n\nCome back if you ever need a tune-up!\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nRed Mechanostrider\nBlue Mechanostrider\nGreen Mechanostrider\nUnpainted Mechanostrider\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\nOpen in Experience Calculator25 reputation with Gnomeregan Exiles\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97046))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97194": {
+    "id": 97194,
+    "sourceHTMLSHA256": "e23b275c5c2ab5d1dba7a7f72e3435bf23c5168daa9d225a0aaf200e79140cf7",
+    "ownQuest": {
+      "category": 1637,
+      "category2": 1,
+      "id": 97194,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 34,
+      "reprewards": [
+        [
+          76,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 34,
+      "side": 2,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 34
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 2,
+      "17": 1637,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4752
+        ]
+      ],
+      "3": [
+        [
+          3362
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Kildar."
+      ],
+      "10": [
+        [
+          [
+            4752,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97018,
+        97074,
+        97170,
+        97188,
+        97200,
+        97203,
+        97204,
+        97205
+      ],
+      "26": [
+        [
+          67,
+          6.25
+        ],
+        [
+          68,
+          6.25
+        ],
+        [
+          76,
+          25
+        ],
+        [
+          81,
+          6.25
+        ],
+        [
+          530,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 2,
+        "17": 1637,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Мок’ра, {клас:к}. У тебе вже досить досвіду в пригодах, щоб я навчив тебе їздити на одному з наших вовків. Звісно, за плату.\n\nКоли завершиш моє навчання, Оґунаро дасть тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить золота, і я навчу тебе їздити на вовках.",
+        "objective": "Опануйте верхову їзду рівня учня в Кілдара.",
+        "progress": "Коли навчишся їздити верхи на вовкові, то зможеш мандрувати з ним усім світом.\n\nЦе, безперечно, швидше, ніж усюди бігати. Хоча я не заважатиму, якщо тобі більше до вподоби біг.",
+        "complete": "Тром’ка, {клас:к}. Радий бачити, що твоє навчання в Кілдара завершено.\n\nВін майстерно поводиться з цими вовками й допомагає зрозуміти зв’язок між вовком і вершником. Їзда на одному з цих прекрасних створінь — справа не для слабкодухих.",
+        "en": "Learning to Ride",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 4752,
+        "label": "Kildar"
+      },
+      {
+        "type": "npc",
+        "id": 4752,
+        "label": "Kildar"
+      },
+      {
+        "type": "faction",
+        "id": 76,
+        "label": "Orgrimmar"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1637": {
+            "zone": "Orgrimmar",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Kildar",
+                  "coord": [
+                    69.2,
+                    13.2
+                  ],
+                  "coords": [
+                    [
+                      69,
+                      13.8
+                    ],
+                    [
+                      69.2,
+                      13.2
+                    ],
+                    [
+                      69.4,
+                      12.4
+                    ],
+                    [
+                      69.6,
+                      12.8
+                    ]
+                  ],
+                  "id": 4752,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Ogunaro Wolfrunner",
+                  "coord": [
+                    69.2,
+                    12.6
+                  ],
+                  "coords": [
+                    [
+                      69.2,
+                      12.6
+                    ],
+                    [
+                      69.4,
+                      12.4
+                    ]
+                  ],
+                  "id": 3362,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1637,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Kildar.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionMok'ra, <class>. You are now seasoned enough as an adventurer for me to teach you how to ride one of our wolves, for a fee of course.\n\nOgunaro will provide you with a free mount once you have trained with me, and after you will be able to purchase any additional mounts you would like. There are many creatures out in the world, and each requires their own riding skill, but you will have to find trainers for each.\n\nSpeak to me when you have enough gold, and I will teach you about wolf riding.ProgressOnce you learn how to ride a wolf you'll be able to go on journeys with your mount all over the world.\n\nIt's certainly faster than running everywhere. Though, I won't stop you if that is your preference.\n\nCompletionThrom'ka, <class>. I'm happy to see you've completed your training with Kildar.\n\nHe is masterful at handling these wolves and helping one learn the bond between wolf and rider. Riding one of these beautiful creatures isn't for the faint of heart.\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Orgrimmar\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97194))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "96994": {
+    "id": 96994,
+    "sourceHTMLSHA256": "ed0dbf792a3a3021ccdf555e5f4116f565e26e4910e863d63c3715686a66b50b",
+    "ownQuest": {
+      "category": 1637,
+      "category2": 1,
+      "id": 96994,
+      "itemchoices": [
+        [
+          5668,
+          1
+        ],
+        [
+          5665,
+          1
+        ],
+        [
+          1132,
+          1
+        ],
+        [
+          1041,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Your First Riding Wolf",
+      "race": 34,
+      "reprewards": [
+        [
+          76,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 34,
+      "side": 2,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Your First Riding Wolf",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 34
+    },
+    "installedSummary": {
+      "1": "Your First Riding Wolf",
+      "4": 40,
+      "5": 40,
+      "6": 2,
+      "17": 1637,
+      "30": 33388,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          3362
+        ]
+      ],
+      "3": [
+        [
+          3362
+        ]
+      ],
+      "8": [
+        "Inspect the riding wolves to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            267299,
+            null,
+            17
+          ],
+          [
+            267300,
+            null,
+            17
+          ],
+          [
+            267301,
+            null,
+            17
+          ],
+          [
+            267302,
+            null,
+            17
+          ]
+        ]
+      ],
+      "16": [
+        95511,
+        96982,
+        96989,
+        96996,
+        96997,
+        97017,
+        97045,
+        97046,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          67,
+          6.25
+        ],
+        [
+          68,
+          6.25
+        ],
+        [
+          76,
+          25
+        ],
+        [
+          81,
+          6.25
+        ],
+        [
+          530,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Your First Riding Wolf",
+        "4": 40,
+        "5": 40,
+        "6": 2,
+        "17": 1637,
+        "30": 33388,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Your First Riding Wolf"
+    ],
+    "UAVariants": [
+      {
+        "title": "Ваш перший їздовий вовк",
+        "detail": "Лок’тар, {клас:к}. Шукаєш свого першого вовка? Добре.\n\nНемає міцнішого зв’язку, ніж між орком і його вовком. Вовк — це не просто їздова тварина, а супутник і друг на все життя.\n\nЦей зв’язок не обирають через марнославство. Ні, між кожним орком і вовком виникає щось особливе, що виходить далеко за межі звичайної купівлі.\n\nВони обиратимуть тебе так само, як ти їх. Зрозумієш, коли зустрінеш їх.\n\nІди знайди вовка, до якого лежить душа. Повертайся до мене, коли знатимеш відповідь.",
+        "objective": "Огляньте їздових вовків, щоб вибрати свою першу їздову тварину.",
+        "progress": "Уже {стать:оглянув:оглянула} вовків? Зв’язок між {раса:о} й вовком давніший за сам час. Наш зв’язок єднає покоління, а тепер і світи.\n\nЯ навіть чув, що деякі вершники дізнаються ім’я свого вовка тієї миті, коли між ними виникає зв’язок.\n\nЛютішого й відданішого супутника ти не знайдеш.",
+        "complete": "<Оґунаро задоволено хмикає.>\n\nСхоже, ти {стать:знайшов:знайшла} свого супутника. Радий бачити, що й він нарешті знайшов свого вершника.\n\nДобре дбай про нього, {клас:к}, і він подбає про тебе у відповідь. Ніколи не забувай про вашу дружбу.\n\nБажаю вам обом успіху в пригодах. Уперед, до перемоги!",
+        "en": "Your First Riding Wolf",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Brown Riding Wolf (1)\n Dire Riding Wolf (1)\n Timber Riding Wolf (1)\n Black Riding Wolf (1)",
+      "Horn of the Brown Wolf\nHorn of the Dire Wolf\nHorn of the Timber Wolf\nHorn of the Black Wolf"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 267299,
+        "label": "Brown Riding Wolf"
+      },
+      {
+        "type": "npc",
+        "id": 267300,
+        "label": "Dire Riding Wolf"
+      },
+      {
+        "type": "npc",
+        "id": 267301,
+        "label": "Timber Riding Wolf"
+      },
+      {
+        "type": "npc",
+        "id": 267302,
+        "label": "Black Riding Wolf"
+      },
+      {
+        "type": "item",
+        "id": 5668,
+        "label": "Horn of the Brown Wolf"
+      },
+      {
+        "type": "item",
+        "id": 5665,
+        "label": "Horn of the Dire Wolf"
+      },
+      {
+        "type": "item",
+        "id": 1132,
+        "label": "Horn of the Timber Wolf"
+      },
+      {
+        "type": "item",
+        "id": 1041,
+        "label": "Horn of the Black Wolf"
+      },
+      {
+        "type": "faction",
+        "id": 76,
+        "label": "Orgrimmar"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "1637": {
+            "zone": "Orgrimmar",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Ogunaro Wolfrunner",
+                  "coord": [
+                    69.2,
+                    12.6
+                  ],
+                  "coords": [
+                    [
+                      69.2,
+                      12.6
+                    ],
+                    [
+                      69.4,
+                      12.4
+                    ]
+                  ],
+                  "id": 3362,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Ogunaro Wolfrunner",
+                  "coord": [
+                    69.2,
+                    12.6
+                  ],
+                  "coords": [
+                    [
+                      69.2,
+                      12.6
+                    ],
+                    [
+                      69.4,
+                      12.4
+                    ]
+                  ],
+                  "id": 3362,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Brown Riding Wolf",
+                  "coord": [
+                    69.6,
+                    12.2
+                  ],
+                  "coords": [
+                    [
+                      69.4,
+                      12.4
+                    ],
+                    [
+                      69.4,
+                      12.6
+                    ],
+                    [
+                      69.6,
+                      12.2
+                    ],
+                    [
+                      69.6,
+                      12.6
+                    ]
+                  ],
+                  "objective": 267299,
+                  "id": 267299,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Dire Riding Wolf",
+                  "coord": [
+                    69.6,
+                    12.2
+                  ],
+                  "coords": [
+                    [
+                      69.4,
+                      12
+                    ],
+                    [
+                      69.4,
+                      12.6
+                    ],
+                    [
+                      69.6,
+                      12.2
+                    ]
+                  ],
+                  "objective": 267300,
+                  "id": 267300,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Timber Riding Wolf",
+                  "coord": [
+                    69.4,
+                    12.6
+                  ],
+                  "coords": [
+                    [
+                      69.4,
+                      12.4
+                    ],
+                    [
+                      69.4,
+                      12.6
+                    ],
+                    [
+                      69.6,
+                      12.4
+                    ],
+                    [
+                      69.6,
+                      12.6
+                    ]
+                  ],
+                  "objective": 267301,
+                  "id": 267301,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Black Riding Wolf",
+                  "coord": [
+                    69.4,
+                    11.8
+                  ],
+                  "coords": [
+                    [
+                      69.2,
+                      12.6
+                    ],
+                    [
+                      69.4,
+                      11.8
+                    ],
+                    [
+                      69.6,
+                      11.8
+                    ]
+                  ],
+                  "objective": 267302,
+                  "id": 267302,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            1637,
+            5
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Your First Riding WolfInspect the riding wolves to choose your first mount.\n Brown Riding Wolf (1)\n Dire Riding Wolf (1)\n Timber Riding Wolf (1)\n Black Riding Wolf (1)\n\n\n\n\n\n\n\nDescriptionLok'tar, <class>. Come to bond with your first wolf? Good.\n\nThere is no stronger bond than that of an orc and their wolf. They are no mere mount, but are a lifelong companion and friend.\n\nOurs is not a bond chosen by vanity. No, each orc and wolf forms a special bond that goes beyond a mere purchase.\n\nThey will choose you as much as you will choose them. You will understand when you meet them.\n\nGo and find which wolf speaks to you. Return to me when you have your answer.ProgressHave you inspected the wolves? The bond between <race> and wolf is one older than time. Ours is a bond that transcends generations and now even worlds.\n\nI have even heard tale that some riders know their wolf's name upon bonding.\n\nYou will not find a more fierce and loyal companion.\n\nCompletion<Ogunaro gives you a satisfied grunt.>\n\nIt seems you have found your companion. I am happy to see they have finally found their rider.\n\nTake good care of them, <class>, and in return they will take care of you. Never forget your friendship.\n\nI wish both of you well in your adventures. Go forth to victory!\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nHorn of the Brown Wolf\nHorn of the Dire Wolf\nHorn of the Timber Wolf\nHorn of the Black Wolf\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Orgrimmar\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(96994))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97200": {
+    "id": 97200,
+    "sourceHTMLSHA256": "67fe5f738a92effcb07a0440372acc3faa72340106ff67495f91c3bd021072fa",
+    "ownQuest": {
+      "category": 1637,
+      "category2": 1,
+      "id": 97200,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 128,
+      "reprewards": [
+        [
+          530,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 128,
+      "side": 2,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 128
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 128,
+      "17": 1637,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          7953
+        ]
+      ],
+      "3": [
+        [
+          7952
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Xar'ti."
+      ],
+      "10": [
+        [
+          [
+            7953,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97018,
+        97074,
+        97170,
+        97188,
+        97194,
+        97203,
+        97204,
+        97205
+      ],
+      "26": [
+        [
+          67,
+          6.25
+        ],
+        [
+          68,
+          6.25
+        ],
+        [
+          76,
+          6.25
+        ],
+        [
+          81,
+          6.25
+        ],
+        [
+          530,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 128,
+        "17": 1637,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Гей, вітаю, {клас:к}! У тебе вже досить досвіду в пригодах, щоб я навчила тебе їздити на одному з наших рапторів. Звісно, за плату.\n\nКоли завершиш моє навчання, Зйолнір дасть тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить золота, і я навчу тебе їздити на рапторах.",
+        "objective": "Опануйте верхову їзду рівня учня в Зар’Ті.",
+        "progress": null,
+        "complete": "Нехай духи будуть із тобою, {клас:к}. Радий бачити, що твоє навчання в Зар’Ті завершено.\n\nВона майстерно поводиться з цими рапторами й допомагає зрозуміти зв’язок між раптором і вершником. Їзда на одному з цих прекрасних створінь — справа не для слабкодухих.",
+        "en": "Learning to Ride",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 7953,
+        "label": "Xar'ti"
+      },
+      {
+        "type": "npc",
+        "id": 7952,
+        "label": "Zjolnir"
+      },
+      {
+        "type": "npc",
+        "id": 7953,
+        "label": "Xar'Ti"
+      },
+      {
+        "type": "faction",
+        "id": 530,
+        "label": "Darkspear Trolls"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "14": {
+            "zone": "Durotar",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Xar'Ti",
+                  "coord": [
+                    55.2,
+                    75.4
+                  ],
+                  "coords": [
+                    [
+                      55.2,
+                      75.4
+                    ],
+                    [
+                      55.2,
+                      75.6
+                    ]
+                  ],
+                  "id": 7953,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Zjolnir",
+                  "coord": [
+                    55.2,
+                    75.6
+                  ],
+                  "coords": [
+                    [
+                      55.2,
+                      75.4
+                    ],
+                    [
+                      55.2,
+                      75.6
+                    ]
+                  ],
+                  "id": 7952,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            14,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Xar'ti.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionEy, welcome <class>! Ya now be seasoned enough as an adventurer for me to teach you how to ride one of our raptors, for a fee of course.\n\nZjolnir will provide ya with a free mount once you have trained with me, and after you will be able to purchase any additional mounts ya would like. There are many creatures out in the world, and each requires their own riding skill, but ya will have to find trainers for each.\n\nSpeak to me when ya have enough gold, and I will teach ya about raptor riding.ProgressOnce ya be learnin' to ride a raptor, you'll be able to go on journeys with your mount all over the world!\n\nThere ain't be anything more liberating than feelin' the ground rush by while on the back of one of these creatures.\n\nIt's certainly faster than running everywhere. Though, I won't be stoppin' ya if that is your preference.\n\nCompletionSpirits be with ya, <class>. I'm happy to see you've completed your training with Xar'Ti.\n\nShe is masterful at handling these raptors and helping one learn the bond between raptor and rider. Riding one of these beautiful creatures ain't be for the faint of heart.\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Darkspear Trolls\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97200))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "96989": {
+    "id": 96989,
+    "sourceHTMLSHA256": "42041cf96b679d3eca46b4287ea39361a9954f58c248e180455f552615a396b0",
+    "ownQuest": {
+      "category": 14,
+      "category2": 1,
+      "id": 96989,
+      "itemchoices": [
+        [
+          8588,
+          1
+        ],
+        [
+          8591,
+          1
+        ],
+        [
+          8592,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Your First Riding Raptor",
+      "race": 128,
+      "reprewards": [
+        [
+          530,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 128,
+      "side": 2,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Your First Riding Raptor",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 128
+    },
+    "installedSummary": {
+      "1": "Your First Riding Raptor",
+      "4": 40,
+      "5": 40,
+      "6": 128,
+      "17": 14,
+      "30": 33388,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          7952
+        ]
+      ],
+      "3": [
+        [
+          7952
+        ]
+      ],
+      "8": [
+        "Inspect the riding raptors to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            267291,
+            null,
+            17
+          ],
+          [
+            267297,
+            null,
+            17
+          ],
+          [
+            267298,
+            null,
+            17
+          ]
+        ]
+      ],
+      "16": [
+        95511,
+        96982,
+        96994,
+        96996,
+        96997,
+        97017,
+        97045,
+        97046,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          67,
+          6.25
+        ],
+        [
+          68,
+          6.25
+        ],
+        [
+          76,
+          6.25
+        ],
+        [
+          81,
+          6.25
+        ],
+        [
+          530,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Your First Riding Raptor",
+        "4": 40,
+        "5": 40,
+        "6": 128,
+        "17": 14,
+        "30": 33388,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Your First Riding Raptor"
+    ],
+    "UAVariants": [
+      {
+        "title": "Ваш перший їздовий раптор",
+        "detail": "Гей, мон! Бачу, сьогодні в тебе великий день. Думаєш, уже час узяти поводи одного з цих лютих створінь, га?\n\nБільшість недооцінює розум і лють цих звірів. Коли між вами виникне зв’язок, кращого, швидшого чи смертоноснішого супутника тобі вже не знайти.\n\nТож на тебе чекає важливий вибір. Ви з раптором разом мандруватимете світом, і він теж має обрати тебе.\n\nІди придивися до них і повертайся, коли визначишся.",
+        "objective": "Огляньте їздових рапторів, щоб вибрати свою першу їздову тварину.",
+        "progress": "То ти вже {стать:визначився:визначилася}? Ми, тролі, полюємо з рапторами від початку часів. Немає глибшого зв’язку, ніж між тролем і його раптором.\n\nЇзда на цих прекрасних хижаках — одне з найдивовижніших умінь, яке може опанувати троль Темного Списа. Багато хто намагається їх приборкати чи з ними потоваришувати, але натомість багато хто гине.\n\nТа коли зв’язок уже встановлено, вірнішого й смертоноснішого супутника годі й шукати.",
+        "complete": "А, добре. Бачу у твоїх очах, що вибір уже зроблено. І вибір чудовий.\n\nСхоже, твій обранець уже вподобав тебе, хоча я й не здивований. Сподіваюся, ви добре дбатимете одне про одного там, у великому світі.\n\nНехай благословення Ґонка буде з вами обома.",
+        "en": "Your First Riding Raptor",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Emerald Riding Raptor (1)\n Turquoise Riding Raptor (1)\n Violet Riding Raptor (1)",
+      "Whistle of the Emerald Raptor\nWhistle of the Turquoise Raptor\nWhistle of the Violet Raptor"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 267291,
+        "label": "Emerald Riding Raptor"
+      },
+      {
+        "type": "npc",
+        "id": 267297,
+        "label": "Turquoise Riding Raptor"
+      },
+      {
+        "type": "npc",
+        "id": 267298,
+        "label": "Violet Riding Raptor"
+      },
+      {
+        "type": "item",
+        "id": 8588,
+        "label": "Whistle of the Emerald Raptor"
+      },
+      {
+        "type": "item",
+        "id": 8591,
+        "label": "Whistle of the Turquoise Raptor"
+      },
+      {
+        "type": "item",
+        "id": 8592,
+        "label": "Whistle of the Violet Raptor"
+      },
+      {
+        "type": "faction",
+        "id": 530,
+        "label": "Darkspear Trolls"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "14": {
+            "zone": "Durotar",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Zjolnir",
+                  "coord": [
+                    55.2,
+                    75.6
+                  ],
+                  "coords": [
+                    [
+                      55.2,
+                      75.4
+                    ],
+                    [
+                      55.2,
+                      75.6
+                    ]
+                  ],
+                  "id": 7952,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Zjolnir",
+                  "coord": [
+                    55.2,
+                    75.6
+                  ],
+                  "coords": [
+                    [
+                      55.2,
+                      75.4
+                    ],
+                    [
+                      55.2,
+                      75.6
+                    ]
+                  ],
+                  "id": 7952,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Emerald Riding Raptor",
+                  "coord": [
+                    55.2,
+                    75.6
+                  ],
+                  "coords": [
+                    [
+                      55.2,
+                      75.4
+                    ],
+                    [
+                      55.2,
+                      75.6
+                    ]
+                  ],
+                  "objective": 267291,
+                  "id": 267291,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Turquoise Riding Raptor",
+                  "coord": [
+                    55.2,
+                    75.4
+                  ],
+                  "coords": [
+                    [
+                      55.2,
+                      75.4
+                    ]
+                  ],
+                  "objective": 267297,
+                  "id": 267297,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Violet Riding Raptor",
+                  "coord": [
+                    55,
+                    75.6
+                  ],
+                  "coords": [
+                    [
+                      55,
+                      75.6
+                    ],
+                    [
+                      55.2,
+                      75.4
+                    ]
+                  ],
+                  "objective": 267298,
+                  "id": 267298,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            14,
+            4
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Your First Riding RaptorInspect the riding raptors to choose your first mount.\n Emerald Riding Raptor (1)\n Turquoise Riding Raptor (1)\n Violet Riding Raptor (1)\n\n\n\n\n\n\n\nDescriptionEy mon! Today be a big day for ya, I see. Ya think you're ready to take de reins of one of these fierce creatures, huh?\n\nMost be underestimatin' how intelligent and savage these beasts be. Ya won't be findin' a better, faster or more lethal companion once ya be bonded with it.\n\nSo, you be havin' an important choice to make. Ya raptor and you will be traversin' the world together, and the raptor will also be needin' to choose ya in return.\n\nGo an' take a look and return to me when ya made ya choice.ProgressHave ya made ya choice? We trolls have been huntin' with raptors since the dawn of time. There is no bond deeper than that between a <race> and their raptor.\n\nRiding these beautiful predators be one of the most impressive things any Darkspear could be hoping to master. Many be trying to subdue or befriend them, but many be losing their lives instead.\n\nOnce bonded though, ya be hard pressed to find a more loyal and lethal companion.\n\nCompletionAh, good. I be seein' in your eyes that you have made a choice. A fine one at that.\n\nDe one you have picked seems fond of you already, though I am not surprised. I hope you two be taking good care of each other out there in de world.\n\nBlessings of Gonk go wit ya both.\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nWhistle of the Emerald Raptor\nWhistle of the Turquoise Raptor\nWhistle of the Violet Raptor\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Darkspear Trolls\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(96989))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97203": {
+    "id": 97203,
+    "sourceHTMLSHA256": "a05ab05a9460cd6d49caa5b2c60f79b4e9fe1efbdc9d9f171ea42aa63d44a8b9",
+    "ownQuest": {
+      "category": 85,
+      "category2": 0,
+      "id": 97203,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 16,
+      "reprewards": [
+        [
+          68,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 16,
+      "side": 2,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 16
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 16,
+      "17": 85,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4773
+        ]
+      ],
+      "3": [
+        [
+          4731
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Velma Warnam."
+      ],
+      "10": [
+        [
+          [
+            4773,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97018,
+        97074,
+        97170,
+        97188,
+        97194,
+        97200,
+        97204,
+        97205
+      ],
+      "26": [
+        [
+          67,
+          6.25
+        ],
+        [
+          68,
+          25
+        ],
+        [
+          76,
+          6.25
+        ],
+        [
+          81,
+          6.25
+        ],
+        [
+          530,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 16,
+        "17": 85,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Вітаю, {клас:к}. Схоже, у тебе вже досить досвіду в пригодах, щоб я навчила тебе їздити на коні-скелеті. За плату.\n\nКоли завершиш моє навчання, Захарія дасть тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить монет, і я навчу тебе їздити на конях-скелетах.",
+        "objective": "Опануйте верхову їзду рівня учня у Велми Варнам.",
+        "progress": "Коли навчишся їздити верхи на скелетному коні, то зможеш мандрувати з ним усім світом.\n\nЦе, безперечно, швидше, ніж усюди бігати. Хоча я не заважатиму, якщо тобі більше до вподоби біг.",
+        "complete": "А, привіт, {клас:к}. Радий бачити, що твоє навчання у Велми завершено.\n\nВона вміє поводитися з цими істотами так, як мало хто інший. Якщо ти {стать:навчався:навчалася} в неї, жоден із наших скакунів тут, у Бріллі, не завдасть тобі клопоту.",
+        "en": "Learning to Ride",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 4773,
+        "label": "Velma Warnam"
+      },
+      {
+        "type": "faction",
+        "id": 68,
+        "label": "Undercity"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "85": {
+            "zone": "Tirisfal Glades",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Velma Warnam",
+                  "coord": [
+                    60,
+                    52.4
+                  ],
+                  "coords": [
+                    [
+                      60,
+                      52.4
+                    ],
+                    [
+                      60,
+                      52.6
+                    ]
+                  ],
+                  "id": 4773,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Zachariah Post",
+                  "coord": [
+                    59.8,
+                    52.6
+                  ],
+                  "coords": [
+                    [
+                      59.8,
+                      52.6
+                    ],
+                    [
+                      60,
+                      52.4
+                    ]
+                  ],
+                  "id": 4731,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            85,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Velma Warnam.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionGreetings, <class>. It would seem you are now seasoned enough as an adventurer for me to teach you how to ride a skeletal steed, for a fee.\n\nZachariah will provide you with a free mount once you have trained with me, and after you will be able to purchase any additional mounts you desire. There are many creatures out in the world, and each requires their own riding skill, but you will have to find trainers for each.\n\nSpeak to me when you have enough coin, and I will teach you about skeletal horses.ProgressOnce you learn how to ride a skeletal horse, you'll be able to go on journeys with your mount all over the world.\n\nIt's certainly faster than running everywhere. Though, I won't stop you if that is your preference.\n\nCompletionAh hello, <class>. I'm pleased to see you've completed your training with Velma.\n\nShe has a way with these creatures that few others do. If you have trained with her you will have no issues with any of our steeds here in Brill.\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Undercity\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97203))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "96997": {
+    "id": 96997,
+    "sourceHTMLSHA256": "ad4e94cd890ed0ccd7e56a0d958d87081e33853013f535355eb4151de8d7c80a",
+    "ownQuest": {
+      "category": 85,
+      "category2": 0,
+      "id": 96997,
+      "itemchoices": [
+        [
+          13332,
+          1
+        ],
+        [
+          13331,
+          1
+        ],
+        [
+          13333,
+          1
+        ],
+        [
+          276063,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "A Steed in Death as They Were in Life",
+      "race": 16,
+      "reprewards": [
+        [
+          68,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 16,
+      "side": 2,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "A Steed in Death as They Were in Life",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 16
+    },
+    "installedSummary": {
+      "1": "A Steed in Death as They Were in Life",
+      "4": 40,
+      "5": 40,
+      "6": 16,
+      "17": 85,
+      "30": 33388,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          4731
+        ]
+      ],
+      "3": [
+        [
+          4731
+        ]
+      ],
+      "8": [
+        "Inspect the undead riding horses to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            267357,
+            null,
+            17
+          ],
+          [
+            267364,
+            null,
+            17
+          ],
+          [
+            267358,
+            null,
+            17
+          ],
+          [
+            267354,
+            null,
+            17
+          ]
+        ]
+      ],
+      "16": [
+        95511,
+        96982,
+        96989,
+        96994,
+        96996,
+        97017,
+        97045,
+        97046,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          67,
+          6.25
+        ],
+        [
+          68,
+          25
+        ],
+        [
+          76,
+          6.25
+        ],
+        [
+          81,
+          6.25
+        ],
+        [
+          530,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "A Steed in Death as They Were in Life",
+        "4": 40,
+        "5": 40,
+        "6": 16,
+        "17": 85,
+        "30": 33388,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "A Steed in Death as They Were in Life"
+    ],
+    "UAVariants": [
+      {
+        "title": "Скакун у смерті, як і за життя",
+        "detail": "Вітаю, {клас:к}. Гадаю, можу здогадатися, що привело тебе сьогодні до моїх стаєнь.\n\nЯкщо шукаєш їздову тварину, то ти за адресою. Та попереджаю: їзда на немертвому скакуні — справа не для слабкодухих.\n\nТож на тебе чекає важливий вибір. Ви з твоїм немертвим скакуном разом мандруватимете світом, у добрі й лихі часи. Не бійся: хоч який вибір зробиш, він буде правильним.\n\nІди оглянь немертвих коней і повернися до мене, коли визначишся.",
+        "objective": "Огляньте немертвих їздових коней, щоб вибрати свою першу їздову тварину.",
+        "progress": "Уже {стать:визначився:визначилася}? Колись ці коні були одними з найкращих у всьому Лордероні. Тепер вони служать нам у смерті, як служили за життя.\n\nСправжнього життя в них уже немає, хоча власна вдача в кожного залишилася — як у тебе чи в мене.\n\nНі, лишилася тільки луна життя, а отже, перед небезпекою вони не втечуть, а вірно залишатимуться поруч до своєї остаточної смерті.\n\nЦе гідні супутники для таких, як ми.",
+        "complete": "Чудово, {клас:к}. Бачу, вибір уже зроблено.\n\nБагато істот помруть і зотліють, а цьому нечестивому скакуну не потрібні зупинки ані для відпочинку, ані для їжі. Та все одно дбай про нього у великому світі, і, сподіваюся, він подбає про тебе у відповідь.\n\nХоч він і мертвий, ваш зв’язок цілком справжній. Навіть у нежитті кожен із нас має знайти свою мету.\n\nБажаю тобі успіху в пригодах. Нехай Темна Пані береже вас обох.",
+        "en": "A Steed in Death as They Were in Life",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Red Skeletal Horse (1)\n Brown Skeletal Horse (1)\n Blue Skeletal Horse (1)\n Black Skeletal Horse (1)",
+      "Blue Skeletal Horse\nRed Skeletal Horse\nBrown Skeletal Horse\nBlack Skeletal Horse"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 267357,
+        "label": "Red Skeletal Horse"
+      },
+      {
+        "type": "npc",
+        "id": 267364,
+        "label": "Brown Skeletal Horse"
+      },
+      {
+        "type": "npc",
+        "id": 267358,
+        "label": "Blue Skeletal Horse"
+      },
+      {
+        "type": "npc",
+        "id": 267354,
+        "label": "Black Skeletal Horse"
+      },
+      {
+        "type": "item",
+        "id": 13332,
+        "label": "Blue Skeletal Horse"
+      },
+      {
+        "type": "item",
+        "id": 13331,
+        "label": "Red Skeletal Horse"
+      },
+      {
+        "type": "item",
+        "id": 13333,
+        "label": "Brown Skeletal Horse"
+      },
+      {
+        "type": "item",
+        "id": 276063,
+        "label": "Black Skeletal Horse"
+      },
+      {
+        "type": "faction",
+        "id": 68,
+        "label": "Undercity"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "85": {
+            "zone": "Tirisfal Glades",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Zachariah Post",
+                  "coord": [
+                    59.8,
+                    52.6
+                  ],
+                  "coords": [
+                    [
+                      59.8,
+                      52.6
+                    ],
+                    [
+                      60,
+                      52.4
+                    ]
+                  ],
+                  "id": 4731,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Zachariah Post",
+                  "coord": [
+                    59.8,
+                    52.6
+                  ],
+                  "coords": [
+                    [
+                      59.8,
+                      52.6
+                    ],
+                    [
+                      60,
+                      52.4
+                    ]
+                  ],
+                  "id": 4731,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Black Skeletal Horse",
+                  "coord": [
+                    60,
+                    52.4
+                  ],
+                  "coords": [
+                    [
+                      59.8,
+                      52.6
+                    ],
+                    [
+                      60,
+                      52.4
+                    ]
+                  ],
+                  "objective": 267354,
+                  "id": 267354,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Red Skeletal Horse",
+                  "coord": [
+                    59.8,
+                    52.6
+                  ],
+                  "coords": [
+                    [
+                      59.8,
+                      52.6
+                    ],
+                    [
+                      60,
+                      52.4
+                    ]
+                  ],
+                  "objective": 267357,
+                  "id": 267357,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Blue Skeletal Horse",
+                  "coord": [
+                    59.8,
+                    52.6
+                  ],
+                  "coords": [
+                    [
+                      59.8,
+                      52.6
+                    ]
+                  ],
+                  "objective": 267358,
+                  "id": 267358,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Brown Skeletal Horse",
+                  "coord": [
+                    59.8,
+                    52.6
+                  ],
+                  "coords": [
+                    [
+                      59.8,
+                      52.4
+                    ],
+                    [
+                      59.8,
+                      52.6
+                    ]
+                  ],
+                  "objective": 267364,
+                  "id": 267364,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            85,
+            5
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "A Steed in Death as They Were in LifeInspect the undead riding horses to choose your first mount.\n Red Skeletal Horse (1)\n Brown Skeletal Horse (1)\n Blue Skeletal Horse (1)\n Black Skeletal Horse (1)\n\n\n\n\n\n\n\nDescriptionGreetings, <class>. I imagine I can guess what has brought you to my stables today.\n\nIf you are looking for a mount, you have come to the right place. Be warned though, riding an undead steed is not for the faint of heart.\n\nAs such, you have an important choice to make. You and your undead steed will travel the world together for good or ill. Fear not, whatever choice you make will be the correct one.\n\nGo examine the undead horses and return to me when you have made your choice.ProgressHave you made your choice? These were once some of the finest horses in all of Lordaeron. Now they serve us in death as they did in life.\n\nThere is no true life in them any longer, though they do still have their own personalities much like you and I.\n\nNo, only an echo of life remains, which means they will not flee in the face of harm but will faithfully stay at your side until their true death.\n\nThey are fitting companions for ones such as ourselves.\n\nCompletionExcellent, <class>. I can see you have made a choice.\n\nWhile many creatures will die and wither, this unholy steed does not need to stop for rest nor food. Even so, do take care of it out there in the world, and hopefully it will take care of you in turn.\n\nThough it is dead, the bond you share is real enough. Even in undeath we must all find our purpose.\n\nI wish you well on your adventures. Dark Lady watch over you both.\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nBlue Skeletal Horse\nRed Skeletal Horse\nBrown Skeletal Horse\nBlack Skeletal Horse\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Undercity\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(96997))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97204": {
+    "id": 97204,
+    "sourceHTMLSHA256": "b0295b1626f5a3fb2badb38f5b3a38a6e4fcddac4f7be77c4ad5931fd7df8324",
+    "ownQuest": {
+      "category": 215,
+      "category2": 1,
+      "id": 97204,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 32,
+      "reprewards": [
+        [
+          68,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 32,
+      "side": 2,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 32
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 32,
+      "17": 215,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          3690
+        ]
+      ],
+      "3": [
+        [
+          3685
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Kar Stormsinger."
+      ],
+      "10": [
+        [
+          [
+            3690,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97018,
+        97074,
+        97170,
+        97188,
+        97194,
+        97200,
+        97203,
+        97205
+      ],
+      "26": [
+        [
+          67,
+          6.25
+        ],
+        [
+          68,
+          25
+        ],
+        [
+          76,
+          6.25
+        ],
+        [
+          81,
+          6.25
+        ],
+        [
+          530,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 32,
+        "17": 215,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Вітаю, {клас:к}. Схоже, у тебе вже досить досвіду в пригодах, щоб я навчив тебе їздити на кодо. Звісно, за плату.\n\nКоли завершиш моє навчання, Гарб дасть тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить монет, і я навчу тебе їздити на шляхетному кодо.",
+        "objective": "Опануйте верхову їзду рівня учня в Кара Буреспіва.",
+        "progress": "Коли навчишся їздити верхи на кодо, то зможеш мандрувати з ним усім світом.\n\nЦе, безперечно, швидше, ніж усюди бігати. Хоча я не заважатиму, якщо тобі більше до вподоби біг.",
+        "complete": "А, привіт, {клас:к}. Радий бачити, що твоє навчання в Кара завершено.\n\nНавчившись у нього, ти вирушиш у дорогу під проводом Матері-Землі. Мало хто вміє поводитися з цими кодо так, як він. Це найкращий учитель верхової їзди в усьому Мулґорі.",
+        "en": "Learning to Ride",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 3690,
+        "label": "Kar Stormsinger"
+      },
+      {
+        "type": "zone",
+        "id": 215,
+        "label": "Mulgore"
+      },
+      {
+        "type": "faction",
+        "id": 68,
+        "label": "Undercity"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "215": {
+            "zone": "Mulgore",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Kar Stormsinger",
+                  "coord": [
+                    47.6,
+                    58.4
+                  ],
+                  "coords": [
+                    [
+                      46.8,
+                      61.8
+                    ],
+                    [
+                      47.4,
+                      58.4
+                    ],
+                    [
+                      47.6,
+                      58.4
+                    ],
+                    [
+                      47.6,
+                      58.6
+                    ]
+                  ],
+                  "id": 3690,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Harb Clawhoof",
+                  "coord": [
+                    47.4,
+                    58.4
+                  ],
+                  "coords": [
+                    [
+                      46.6,
+                      62
+                    ],
+                    [
+                      47.4,
+                      58.4
+                    ],
+                    [
+                      47.4,
+                      58.6
+                    ],
+                    [
+                      47.6,
+                      58.4
+                    ],
+                    [
+                      47.6,
+                      58.6
+                    ]
+                  ],
+                  "id": 3685,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            215,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Kar Stormsinger.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionGreetings, <class>. It would seem you are now seasoned enough as an adventurer for me to teach you how to ride a kodo, for a fee of course.\n\nHarb will provide you with a free mount once ye have trained with me, and after you will be able to purchase any additional mounts you would like. There are many creatures out in the world, and each requires their own riding skill, but you will have to find trainers for each.\n\nSpeak to me when you have enough coin, and I will teach you about riding the noble kodo.ProgressOnce you learn how to ride a kodo, you'll be able to go on journeys with your mount all over the world.\n\nIt's certainly faster than running everywhere. Though, I won't stop you if that is your preference.\n\nCompletionAh hello, <class>. I'm happy to see you've completed your training with Kar.\n\nIf you have trained with him you will go with the Earthmother's guidance. He has a way with these kodo that few others do. He is the best riding teacher in all of Mulgore.\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Undercity\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97204))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "96982": {
+    "id": 96982,
+    "sourceHTMLSHA256": "5070968b37a152c1dea11e1c7b5acac49f33d9bbede91c34aaf19f91e56209c5",
+    "ownQuest": {
+      "category": 215,
+      "category2": 1,
+      "id": 96982,
+      "itemchoices": [
+        [
+          275993,
+          1
+        ],
+        [
+          15290,
+          1
+        ],
+        [
+          15277,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Your First Riding Kodo",
+      "race": 34,
+      "reprewards": [
+        [
+          81,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 34,
+      "side": 2,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Your First Riding Kodo",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 34
+    },
+    "installedSummary": {
+      "1": "Your First Riding Kodo",
+      "4": 40,
+      "5": 40,
+      "6": 32,
+      "17": 215,
+      "30": 33388,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          3685
+        ]
+      ],
+      "3": [
+        [
+          3685
+        ]
+      ],
+      "8": [
+        "Inspect the riding kodos to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            267226,
+            null,
+            17
+          ],
+          [
+            267227,
+            null,
+            17
+          ],
+          [
+            267216,
+            null,
+            17
+          ]
+        ]
+      ],
+      "16": [
+        95511,
+        96989,
+        96994,
+        96996,
+        96997,
+        97017,
+        97045,
+        97046,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          67,
+          6.25
+        ],
+        [
+          68,
+          6.25
+        ],
+        [
+          76,
+          6.25
+        ],
+        [
+          81,
+          25
+        ],
+        [
+          530,
+          6.25
+        ]
+      ],
+      "S": {
+        "1": "Your First Riding Kodo",
+        "4": 40,
+        "5": 40,
+        "6": 32,
+        "17": 215,
+        "30": 33388,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Your First Riding Kodo"
+    ],
+    "UAVariants": [
+      {
+        "title": "Ваш перший їздовий кодо",
+        "detail": "А, я чекав на тебе, {клас:к}. Схоже, сьогодні вітри привели тебе до мене. Ти шукаєш кодо, чи не так?\n\nКодо — шляхетний звір, якого нелегко розгнівати, і надійнішого супутника годі й шукати.\n\nСьогодні на тебе чекає важливий вибір. Ви з твоїм кодо разом мандруватимете світом, тож знайди того, до кого лежить душа. Не бійся: хоч який вибір зробиш, він буде правильним.\n\nІди оглянь кодо й повернися до мене, коли визначишся.",
+        "objective": "Огляньте їздових кодо, щоб вибрати свою першу їздову тварину.",
+        "progress": "Уже {стать:визначився:визначилася}? Ці кодо поколіннями возили наших предків рівнинами. Вони витривалі й могутні звірі.\n\nДля своїх мандрів ти не знайдеш відданішої та шляхетнішої їздової тварини.",
+        "complete": "Чудово, {ім'я:к}. Бачу у твоїх очах, що вибір уже зроблено.\n\nЯ радий дати тобі одного з наших чудових кодо. Мушу сказати, схоже, твій обранець уже вподобав тебе. Сподіваюся, ти добре дбатимеш про нього, а він — про тебе.\n\nНехай Мати-Земля веде вас обох.",
+        "en": "Your First Riding Kodo",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Grey Riding Kodo (1)\n Brown Riding Kodo (1)\n White Riding Kodo (1)",
+      "White Kodo\nBrown Kodo\nGray Kodo"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 267226,
+        "label": "Grey Riding Kodo"
+      },
+      {
+        "type": "npc",
+        "id": 267227,
+        "label": "Brown Riding Kodo"
+      },
+      {
+        "type": "npc",
+        "id": 267216,
+        "label": "White Riding Kodo"
+      },
+      {
+        "type": "item",
+        "id": 275993,
+        "label": "White Kodo"
+      },
+      {
+        "type": "item",
+        "id": 15290,
+        "label": "Brown Kodo"
+      },
+      {
+        "type": "item",
+        "id": 15277,
+        "label": "Gray Kodo"
+      },
+      {
+        "type": "faction",
+        "id": 81,
+        "label": "Thunder Bluff"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "215": {
+            "zone": "Mulgore",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Harb Clawhoof",
+                  "coord": [
+                    47.4,
+                    58.4
+                  ],
+                  "coords": [
+                    [
+                      46.6,
+                      62
+                    ],
+                    [
+                      47.4,
+                      58.4
+                    ],
+                    [
+                      47.4,
+                      58.6
+                    ],
+                    [
+                      47.6,
+                      58.4
+                    ],
+                    [
+                      47.6,
+                      58.6
+                    ]
+                  ],
+                  "id": 3685,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Harb Clawhoof",
+                  "coord": [
+                    47.4,
+                    58.4
+                  ],
+                  "coords": [
+                    [
+                      46.6,
+                      62
+                    ],
+                    [
+                      47.4,
+                      58.4
+                    ],
+                    [
+                      47.4,
+                      58.6
+                    ],
+                    [
+                      47.6,
+                      58.4
+                    ],
+                    [
+                      47.6,
+                      58.6
+                    ]
+                  ],
+                  "id": 3685,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "White Riding Kodo",
+                  "coord": [
+                    46.8,
+                    62
+                  ],
+                  "coords": [
+                    [
+                      46.8,
+                      62
+                    ]
+                  ],
+                  "objective": 267216,
+                  "id": 267216,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Grey Riding Kodo",
+                  "coord": [
+                    46.8,
+                    62
+                  ],
+                  "coords": [
+                    [
+                      46.8,
+                      62
+                    ]
+                  ],
+                  "objective": 267226,
+                  "id": 267226,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Brown Riding Kodo",
+                  "coord": [
+                    46.8,
+                    62
+                  ],
+                  "coords": [
+                    [
+                      46.8,
+                      62
+                    ]
+                  ],
+                  "objective": 267227,
+                  "id": 267227,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            215,
+            4
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Your First Riding KodoInspect the riding kodos to choose your first mount.\n Grey Riding Kodo (1)\n Brown Riding Kodo (1)\n White Riding Kodo (1)\n\n\n\n\n\n\n\nDescriptionAh, I've been expecting you, <class>. It would seem the winds have brought you to me this day. You have come seeking a kodo, correct?\n\nThe kodo is a noble beast that is slow to anger, and you would be hard pressed to find a more dependable companion.\n\nToday you have an important choice to make. You and your kodo will travel the world together, so find which one speaks to you. Fear not, whatever choice you make will be the right one.\n\nGo examine the kodos and return to me when you have made your choice.ProgressHave you made your choice? These kodos have carried our ancestors across the plains for generations. They are a steadfast and mighty beast.\n\nYou will not find a more loyal and noble mount for your travels.\n\nCompletionExcellent, <name>. I can see in your eyes that you have made a choice.\n\nI am happy to be able to provide you with one of our fine kodo. I must say the one you have picked seems fond of you already. I hope you will take good care of it, and it of you.\n\nMay the Earthmother guide you both.\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nWhite Kodo\nBrown Kodo\nGray Kodo\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\n25 reputation with Thunder Bluff\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(96982))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "97205": {
+    "id": 97205,
+    "sourceHTMLSHA256": "acf5046172510e0e88b61e621ab106379b94cebc4b564d08ea93aab883b4d61b",
+    "ownQuest": {
+      "category": 16593,
+      "category2": -2,
+      "id": 97205,
+      "level": 40,
+      "name": "Learning to Ride",
+      "race": 4294967296,
+      "reqlevel": 40,
+      "reqrace": 4294967296,
+      "side": 3,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Learning to Ride",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 4294967296
+    },
+    "installedSummary": {
+      "1": "Learning to Ride",
+      "4": 40,
+      "5": 40,
+      "6": 12884901888,
+      "17": 16593,
+      "p": 33414
+    },
+    "installedRecord": {
+      "2": [
+        [
+          265756
+        ]
+      ],
+      "3": [
+        [
+          265756
+        ]
+      ],
+      "8": [
+        "Learn the Apprentice Riding skill from Genn Fairweather."
+      ],
+      "10": [
+        [
+          [
+            265756,
+            null,
+            5
+          ]
+        ]
+      ],
+      "16": [
+        97018,
+        97074,
+        97170,
+        97188,
+        97194,
+        97200,
+        97203,
+        97204
+      ],
+      "S": {
+        "1": "Learning to Ride",
+        "4": 40,
+        "5": 40,
+        "6": 12884901888,
+        "17": 16593,
+        "p": 33414
+      }
+    },
+    "UAEnglishTitles": [
+      "Learning to Ride"
+    ],
+    "UAVariants": [
+      {
+        "title": "Навчання верхової їзди",
+        "detail": "Привіт, {клас:к}! Схоже, у тебе вже досить досвіду в пригодах, щоб я навчив тебе їздити на вітроході. Звісно, за плату.\n\nКоли завершиш моє навчання, я дам тобі безплатну їздову тварину, а згодом зможеш купувати й інших, яких забажаєш. У світі багато різних створінь, і для кожного потрібне власне вміння верхової їзди, але відповідних тренерів доведеться шукати окремо.\n\nПоговори зі мною, коли назбираєш досить монет, і я навчу тебе їздити на вітроходах.",
+        "objective": "Опануйте верхову їзду рівня учня в Ґенна Яснопогода.",
+        "progress": null,
+        "complete": "Чудово! Ти {стать:блискуче впорався:блискуче впоралася}. Щоб навчитися їздити на одному з цих вітроходів, часто потрібні терпіння й тверда рука.\n\nВони не полохливі від природи, але хто знає, із чим вам доведеться зіткнутися там, у великому світі? Так, краще бути {стать:готовим:готовою}!",
+        "en": "Learning to Ride",
+        "faction": "Both"
+      }
+    ],
+    "objectiveTables": [
+      "Learn: Apprentice Riding (1)"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 265756,
+        "label": "Genn Fairweather"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "16593": {
+            "zone": "Zephras Isle",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Genn Fairweather",
+                  "coord": [
+                    53.8,
+                    81.2
+                  ],
+                  "coords": [
+                    [
+                      53.8,
+                      81.2
+                    ]
+                  ],
+                  "id": 265756,
+                  "reactalliance": 1,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Genn Fairweather",
+                  "coord": [
+                    53.8,
+                    81.2
+                  ],
+                  "coords": [
+                    [
+                      53.8,
+                      81.2
+                    ]
+                  ],
+                  "id": 265756,
+                  "reactalliance": 1,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            16593,
+            1
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Learning to RideLearn the Apprentice Riding skill from Genn Fairweather.\n Learn: Apprentice Riding (1)\n\n\n\n\n\n\n\nDescriptionHello, <class>! It would seem you are now seasoned enough as an adventurer for me to teach you how to ride a galestrider, for a fee of course.\n\nI will provide you with a free mount once ye have trained with me, and after you will be able to purchase any additional mounts you would like. There are many creatures out in the world, and each requires their own riding skill, but you will have to find trainers for each.\n\nSpeak to me when you have enough coin, and I will teach you about riding galestriders.ProgressOnce you learn how to ride a galestrider, you'll be able to go on journeys with your mount all over the world.\n\nIt's certainly faster than running everywhere. Though, I won't stop you if that is your preference.\n\nCompletionMarvelous! You have done a fantastic job. Learning how to ride one of these striders often takes patience and a steady hand.\n\nThey do not flee by nature, but who knows what things you and your mount will face out there in the greater world? Yes, it is best to be prepared!\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(97205))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  },
+  "96996": {
+    "id": 96996,
+    "sourceHTMLSHA256": "e9942312eef20a8f924cce20f31150162818589cc807acbb5960f30d9cd43daf",
+    "ownQuest": {
+      "category": 16593,
+      "category2": -2,
+      "id": 96996,
+      "itemchoices": [
+        [
+          269681,
+          1
+        ],
+        [
+          274930,
+          1
+        ],
+        [
+          269683,
+          1
+        ]
+      ],
+      "level": 40,
+      "name": "Your First Riding Galestrider",
+      "race": 4294967296,
+      "reprewards": [
+        [
+          2779,
+          25
+        ],
+        [
+          2778,
+          25
+        ]
+      ],
+      "reqlevel": 40,
+      "reqrace": 4294967296,
+      "side": 3,
+      "xp": 3150,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownGatherer": {
+      "name_enus": "Your First Riding Galestrider",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 4294967296
+    },
+    "installedSummary": {
+      "1": "Your First Riding Galestrider",
+      "4": 40,
+      "5": 40,
+      "6": 12884901888,
+      "17": 16593,
+      "30": 33388,
+      "p": 33587846
+    },
+    "installedRecord": {
+      "2": [
+        [
+          265756
+        ]
+      ],
+      "3": [
+        [
+          265756
+        ]
+      ],
+      "8": [
+        "Inspect the riding striders to choose your first mount."
+      ],
+      "10": [
+        [
+          [
+            267304,
+            null,
+            17
+          ],
+          [
+            267305,
+            null,
+            17
+          ],
+          [
+            267306,
+            null,
+            17
+          ]
+        ]
+      ],
+      "16": [
+        95511,
+        96982,
+        96989,
+        96994,
+        96997,
+        97017,
+        97045,
+        97046,
+        97171,
+        97446,
+        98166,
+        99326
+      ],
+      "26": [
+        [
+          2778,
+          25
+        ],
+        [
+          2779,
+          25
+        ]
+      ],
+      "S": {
+        "1": "Your First Riding Galestrider",
+        "4": 40,
+        "5": 40,
+        "6": 12884901888,
+        "17": 16593,
+        "30": 33388,
+        "p": 33587846
+      }
+    },
+    "UAEnglishTitles": [
+      "Your First Riding Galestrider"
+    ],
+    "UAVariants": [
+      {
+        "title": "Ваш перший їздовий вітрохід",
+        "detail": "Тепер, коли твоє навчання завершено, схоже, вітри бажають, щоб ти {стать:знайшов:знайшла} свого першого вітрохода.\n\nНаші предки поколіннями їздили на цих вітроходах. Попри їхню тонку й тендітну подобу, це витривалі та люті їздові тварини.\n\nВи з вітроходом разом мандруватимете світом, тож на тебе чекає важливий вибір. Не бійся: хоч який вибір зробиш, він буде правильним.\n\nІди оглянь вітроходів і повернися до мене, коли визначишся.",
+        "objective": "Огляньте їздових вітроходів, щоб вибрати свою першу їздову тварину.",
+        "progress": "Уже {стать:визначився:визначилася}? Кажуть, цих вітроходів благословили самі вітри. Утім, гадаю, як і більшість істот Зефрасу, вони пристосувалися до нашої стихійної домівки, увібравши стихії Небесної Стіни.\n\nА втім, хто знає — можливо, і те, й інше! Хай там як, коли я їду на своєму, то відчуваю тісніший зв’язок із вітрами.",
+        "complete": "Чудово, {ім'я:к}. Бачу у твоїх очах, що вибір уже зроблено.\n\nМушу сказати, схоже, твій обранець уже вподобав тебе. Приємно буде мати поруч згадку про дім, коли пригоди заведуть тебе далеко від Зефрасу. Сподіваюся, ти добре дбатимеш про нього, а він — про тебе.\n\nНехай вітри ведуть вас обох!",
+        "en": "Your First Riding Galestrider",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveTables": [
+      "Empyrean Galestrider (1)\n Stormy Galestrider (1)\n Umber Galestrider (1)",
+      "Empyrean Galestrider\nUmber Galestrider\nStormy Galestrider"
+    ],
+    "narrativeLinks": [
+      {
+        "type": "npc",
+        "id": 267304,
+        "label": "Empyrean Galestrider"
+      },
+      {
+        "type": "npc",
+        "id": 267305,
+        "label": "Stormy Galestrider"
+      },
+      {
+        "type": "npc",
+        "id": 267306,
+        "label": "Umber Galestrider"
+      },
+      {
+        "type": "item",
+        "id": 269681,
+        "label": "Empyrean Galestrider"
+      },
+      {
+        "type": "item",
+        "id": 274930,
+        "label": "Umber Galestrider"
+      },
+      {
+        "type": "item",
+        "id": 269683,
+        "label": "Stormy Galestrider"
+      },
+      {
+        "type": "faction",
+        "id": 2779,
+        "label": "High Order"
+      },
+      {
+        "type": "faction",
+        "id": 2778,
+        "label": "Windshapers"
+      }
+    ],
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "16593": {
+            "zone": "Zephras Isle",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Genn Fairweather",
+                  "coord": [
+                    53.8,
+                    81.2
+                  ],
+                  "coords": [
+                    [
+                      53.8,
+                      81.2
+                    ]
+                  ],
+                  "id": 265756,
+                  "reactalliance": 1,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Genn Fairweather",
+                  "coord": [
+                    53.8,
+                    81.2
+                  ],
+                  "coords": [
+                    [
+                      53.8,
+                      81.2
+                    ]
+                  ],
+                  "id": 265756,
+                  "reactalliance": 1,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Empyrean Galestrider",
+                  "coord": [
+                    53.6,
+                    81.2
+                  ],
+                  "coords": [
+                    [
+                      53.6,
+                      81.2
+                    ]
+                  ],
+                  "objective": 267304,
+                  "id": 267304,
+                  "reactalliance": 1,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Stormy Galestrider",
+                  "coord": [
+                    53.6,
+                    81.2
+                  ],
+                  "coords": [
+                    [
+                      53.6,
+                      81.2
+                    ]
+                  ],
+                  "objective": 267305,
+                  "id": 267305,
+                  "reactalliance": 1,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "requirement",
+                  "name": "Umber Galestrider",
+                  "coord": [
+                    53.6,
+                    81.2
+                  ],
+                  "coords": [
+                    [
+                      53.6,
+                      81.2
+                    ]
+                  ],
+                  "objective": 267306,
+                  "id": 267306,
+                  "reactalliance": 1,
+                  "reacthorde": 1
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            16593,
+            4
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "availableFields": [
+      "title",
+      "objective",
+      "progress",
+      "complete",
+      "detail"
+    ],
+    "sourceNarrative": "Your First Riding GalestriderInspect the riding striders to choose your first mount.\n Empyrean Galestrider (1)\n Stormy Galestrider (1)\n Umber Galestrider (1)\n\n\n\n\n\n\n\nDescriptionNow that you have completed your training, it would seem the winds wish you to bond with your first strider.\n\nThese galestriders have been ridden by our ancestors for generations. Despite their wispy and slender appearance, they are steadfast and fierce mounts.\n\nYou and your strider will traverse the world together, so you have an important choice to make. Fear not, whatever choice you make will be the right one.\n\nGo examine the striders and return to me when you have made your choice.ProgressHave you made your choice? These striders are said to have been blessed by the very winds themselves. However, I believe, like most creatures on Zephras, they have adapted to our elemental home by being infused with the elements within Skywall.\n\nBut who is to say, perhaps it is both! Either way, I feel more connected to the winds when I ride mine.\n\nCompletionExcellent, <name>. I can see in your eyes that you have made a choice.\n\nI must say the one you have picked seems fond of you already, and it will be nice to have a reminder of home with you as your adventures take you far from Zephras. I hope you will take good care of it, and it of you.\n\nWinds guide you both!\n\nRewardsYou will be able to choose one of these rewards:\n\n\n\n\nEmpyrean Galestrider\nUmber Galestrider\nStormy Galestrider\n\n\n\n\nGainsUpon completion of this quest you will gain:\n\n\nOpen in Experience Calculator25 reputation with High Order25 reputation with Windshapers\n\n    \n        See if you've already completed this by typing:\n\n        /run print(C_QuestLog.IsQuestFlaggedCompleted(96996))\n    \n    \n        \n        \n            \n                Stuck on a Quest Chain?See What's Blocking It.Stuck on a Quest Chain?See What's Blocking It.\n                \n                    \n                        Open Quest Unstuck"
+  }
+}

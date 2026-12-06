@@ -1,0 +1,126 @@
+{
+  "partition": "badlands_routes",
+  "targetVersion": "1.2.33",
+  "questIDs": [
+    716,
+    734,
+    777,
+    703,
+    708,
+    738,
+    739,
+    718,
+    732,
+    733,
+    722,
+    723,
+    724,
+    725,
+    726,
+    97617,
+    97663,
+    78823,
+    78830
+  ],
+  "questCount": 19,
+  "sourceAvailableFields": 89,
+  "enabledFields": 89,
+  "unavailableSlots": 6,
+  "formalHeldFields": 0,
+  "groups": [
+    [
+      716,
+      734,
+      777,
+      703,
+      708,
+      738,
+      739
+    ],
+    [
+      718,
+      732,
+      733,
+      722,
+      723,
+      724,
+      725
+    ],
+    [
+      726,
+      97617,
+      97663,
+      78823,
+      78830
+    ]
+  ],
+  "routes": [
+    "Elements finale handoffs716/734/777; separate Badlands fieldwork703/708 and Agmond738/739 chapter",
+    "Mirages718 with732/733 fieldwork, and Amulet722 into faith handoffs723/724/725",
+    "Faith return726, modernAlliance97617/Horde97663 supplies, Terror78823->78830 pair"
+  ],
+  "routeClaim": "Geographical connected chapters, not one fabricated chain; no complete levelband/all-race claim.",
+  "review": "Each group genuinely DeepL translated every available field, editorially refined, then separately fully read against English; affected final interpretations reread and actual checks repeated.",
+  "genuineDeepL": {
+    "requestBatches": 4,
+    "translatedInputs": 89,
+    "sourceLanguage": "unset auto-detect",
+    "targetLanguages": [
+      "MY"
+    ],
+    "maxTextsPerBatch": 50,
+    "allBatchCharacterCounts": [
+      3441,
+      4195,
+      1522,
+      3966
+    ],
+    "freePlanCloudGlossary": "pro_required; no cloud glossary applied; local maintained5964term editorials used; literalcontext ignored by Free as returned."
+  },
+  "checks": {
+    "linguisticLint": "PASS",
+    "validateFields": "PASS",
+    "paragraphStagePlaceholderDigits": "PASS",
+    "identityContracts": 19,
+    "sourceBoundNegativeControlsRejected": 76,
+    "providedTables": "PASS,6 with S11; Drawing notProvided/Quill separatefromCage",
+    "actualScopedSharedValidator": "PASS, author-root-validator-receipt.json",
+    "screenRows": 22,
+    "screenTermDispositions": 30
+  },
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-06T06:35:49.783522+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "metadataPins": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "sourceCaveats": [
+    "60.tools all403; exactcurrentWowhead only, no invented fallback.",
+    "739UA-onlyProgress not currentprimary; slot null.",
+    "718/732 and otherclassicUA Both labels are secondary; currentownAlliance and installedmask govern metadata.",
+    "78823/78830 historicalHunterrestriction removed in currentexactownmetadata; not Hunter-only.",
+    "Provided/Rewards tablelabels not appended to dialogue. Unlinked ordinary cage/note/rubbings references translated semantically; structuredlabels retained in evidence.",
+    "No current live pickup/state/capture or native proof claimed."
+  ],
+  "pronunciationTerms": 65,
+  "newPronunciationProposals": 39,
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "independentAssistedReview": "pending different reviewer after freeze",
+  "scope": "Only assigned Badlands evidence folder written; no product/shared state/Git writes."
+}
