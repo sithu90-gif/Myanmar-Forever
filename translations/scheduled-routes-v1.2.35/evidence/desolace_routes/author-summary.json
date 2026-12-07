@@ -1,0 +1,137 @@
+{
+  "status": "Author source review/editorial refinement/separate all-field bilingual reread completed; awaiting fresh independent review.",
+  "partition": "desolace_routes",
+  "targetVersion": "1.2.35",
+  "questIDs": [
+    93568,
+    93574,
+    93224,
+    93225,
+    93226,
+    93227,
+    94872,
+    94873,
+    92811,
+    92812,
+    1389,
+    93464,
+    93465,
+    93678,
+    93679,
+    93684,
+    93685,
+    93686
+  ],
+  "questCount": 18,
+  "allSlots": 90,
+  "availableSourceFields": 81,
+  "enabledFields": 81,
+  "unavailableSourceSlots": 9,
+  "newEnglishBackedHeldFields": 0,
+  "inheritedHolds": "105 preserved by root; no existing field overrides authored",
+  "reviewGroups": [
+    [
+      93568,
+      93574,
+      93224,
+      93225,
+      93226,
+      93227,
+      94872,
+      94873,
+      92811,
+      92812
+    ],
+    [
+      1389,
+      93464,
+      93465,
+      93678,
+      93679,
+      93684,
+      93685,
+      93686
+    ]
+  ],
+  "routes": [
+    "Forlorn Woods two item-drop recovery stories",
+    "Alliance and Horde Carved Centaur Totems and mutually exclusive Magram/Gelkis friendship choices",
+    "Conditional clan-specific repeatable Economic Warfare turn-ins (quest60/req1 metadata)",
+    "Whole eight-record Draenethyst story: Magtoor→Azore→Gimashi notes→Magtoor→Onku vision→Kum'isha; early35–40 and gated55 chapter"
+  ],
+  "coverageLimitations": [
+    "Geographic/thematic grouping is not a fabricated single linear chain.",
+    "All8 Draenethyst story records covered; level45-required/55 chapter conditional, not full level-band coverage.",
+    "Economic Warfare metadata60/req1 and faction/reputation prerequisites recorded; no all-level60 or live pickup claim.",
+    "93574 current sideNone/reqrace0 vs UA Alliance/Dwarf,93225 primaryHorde vs UA Both,93686 primaryAlliance vs UA Both recorded per-ID; current live eligibility untested."
+  ],
+  "sourcePins": {
+    "upstream": {
+      "repository": "sysrover/UA_Forever",
+      "version": "1.2.1",
+      "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+      "checkedAt": "2026-12-07T06:36:20.588144+00:00",
+      "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+      "publishedAtUTC": "2026-12-04T18:53:00Z",
+      "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+      "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+      "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+    },
+    "metadata": {
+      "version": "1.1.10",
+      "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+      "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+      "questCount": 6098,
+      "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+      "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+      "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+    },
+    "currentOwnIDMetadataSHA256": "05dedd5428f6365c1c061318f96ca17bbaa88c2d633d4ac02b78d6718dd5bc6b"
+  },
+  "genuineDeepLFields": 81,
+  "genuineDeepLCalls": 5,
+  "cloudGlossary": "None: Free plan requires Pro; maintained local6159-term catalog applied editorially.",
+  "sourcePrimary": "Current exact own-ID Wowhead Forever pages, all18 active, exact parser boundaries inspected.",
+  "secondary": "60.tools HTTP403 all18; no fallback or backtranslation used.",
+  "EnglishSourceReview": "completed assisted",
+  "MyanmarSemanticReview": "separate full reread completed assisted",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationApproval": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "allOwnedOutputOnly": true,
+  "actualAuthorChecks": {
+    "scopedUnchangedRootValidator": "PASS,81 source/enabled fields",
+    "rootValidatorSHA256": "8db5e495c27da891f6ebe8d0317962345cec0eb793918b443cfedefd734af7d3",
+    "ownedContracts": "PASS,18 identity/3 numeric/1 written/14 action/3 ordered/6 direction contracts",
+    "meaningfulNegativeCasesRejected": 45,
+    "maintainedBaseOverrides": [],
+    "canonicalEnglishTermsAndAll90SlotHashes": "PASS",
+    "sourcePrimaryReparseAll18": "PASS",
+    "providedItemTablesMatchInstalledS11": [
+      [
+        93226,
+        257685
+      ],
+      [
+        93227,
+        257685
+      ],
+      [
+        94872,
+        257685
+      ],
+      [
+        94873,
+        257685
+      ],
+      [
+        93678,
+        260518
+      ]
+    ],
+    "LFHelpersJSONAndTrailingWhitespace": "PASS, raw fetched.json and HTML preserved",
+    "sourceReviewAndBilingualReview": "completed assisted; separate reviewer still required"
+  },
+  "crossPartitionPronunciationAlignment": "Seven affected fields fully reread after aligning new Fallow Sanctuary, Magtoor, Harborage terms; native approval pending."
+}

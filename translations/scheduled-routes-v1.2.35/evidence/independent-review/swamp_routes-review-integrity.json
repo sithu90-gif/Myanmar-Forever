@@ -1,0 +1,2349 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-07T07:17:06.882968+00:00",
+  "partition": "swamp_routes",
+  "questIDs": 24,
+  "fieldSlots": 120,
+  "sourceFields": 114,
+  "absentFields": [
+    "1418.progress",
+    "1422.progress",
+    "1427.progress",
+    "1444.progress",
+    "93429.progress",
+    "93585.progress"
+  ],
+  "paragraphComparisons": 114,
+  "currentFinalHashAliasesChecked": 360,
+  "rawCalls": [
+    {
+      "request": "deepl-g1-1-request.json",
+      "fieldCount": 31,
+      "inputSHA256": "ac525b6a62d1a13d25bc8bd613fcbedb1612ac70a410972fbed9fbfab9b34d26",
+      "responseSHA256": "df0ab76abc79307e328848f18e40fe4681650349ccf2b9901ceb264e8ebfbd5c",
+      "indexSHA256": "ea20c93afef37398d2dc5bd980ae1f585b58b03340f843afee9218098526f618",
+      "envelopeKeys": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "request": "deepl-g1-2-request.json",
+      "fieldCount": 8,
+      "inputSHA256": "e9ccf70221f62f1a9938613ee4f175b7772c506eef90a063837c3629397698ae",
+      "responseSHA256": "b83df5960ab91fcb94d330c20e903db3f2ff40fadde6cb891370ce73683f6cfc",
+      "indexSHA256": "e18336670936e3ab2229413d06ac35988e9059b39081c9dea54bd8e2bfc69658",
+      "envelopeKeys": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "request": "deepl-g2-1-request.json",
+      "fieldCount": 22,
+      "inputSHA256": "c57090e60c04825270c6c7c75b9223d71d7bfda0452f5def12125f4f4a7f5fa9",
+      "responseSHA256": "363ddd1f081151f58ee64a69f9ec3f50ef311dc45bd2c9cd1aee51aef117cbe6",
+      "indexSHA256": "b190443b4f576e57b5899271bb3895f167e7b6e00ec6daee6d3f41036917a04d",
+      "envelopeKeys": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "request": "deepl-g2-2-request.json",
+      "fieldCount": 16,
+      "inputSHA256": "4ba5083ec207de9ef8799dd37bb3b9ffeb11e3da3f06848162e9e2d1caddbc31",
+      "responseSHA256": "5f861ad084c4fb753ecd4fdbaae019e61c050e10719fa5ad84d6bae3f43bee21",
+      "indexSHA256": "4a3f0da54cbc87cf5df11de5e6fc7f3656a911115836028a66d6cb744ddd7ace",
+      "envelopeKeys": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "request": "deepl-g3-1-request.json",
+      "fieldCount": 24,
+      "inputSHA256": "9084c324802afc363fd1dbcefe29da09ffb94efe7886b4be66426b6251b08df7",
+      "responseSHA256": "a84fb9d3029aa515b2cbe0543946ab27aaab0d3e946a375518b2e0dffa543db5",
+      "indexSHA256": "f7d1b9d2001287b93b64d062f96abb133218c3f5700eeeca671fb987539fe593",
+      "envelopeKeys": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "ignoredParameters": [
+        "context"
+      ]
+    },
+    {
+      "request": "deepl-g3-2-request.json",
+      "fieldCount": 13,
+      "inputSHA256": "48ba1081f03549f62ca5fb15d0ca5945775d28c102993493e1ffc485870de9e6",
+      "responseSHA256": "5f76ce7b537a9a36a5c2c7897ea4adbc9bff7a30bd5e997fa850bb946eff6ff6",
+      "indexSHA256": "497723493832b240c1de308ca4dda2f4aee02e01fcf3bbdad841b9fda6485537",
+      "envelopeKeys": [
+        "content",
+        "structuredContent",
+        "isError"
+      ],
+      "ignoredParameters": [
+        "context"
+      ]
+    }
+  ],
+  "uaStateCount": 115,
+  "upstream": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-07T06:36:20.588144+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "metadataReference": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "checkedRootEvidenceSHA256": {
+    "selection.json": "2e61764a8d5331125eb7d0b3abcfe05580991e99132d6b24d9d394cf2f0d4e94",
+    "current-primary-own-id-metadata.json": "05dedd5428f6365c1c061318f96ca17bbaa88c2d633d4ac02b78d6718dd5bc6b",
+    "metadata.json": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "installed-records.json": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "metadata-reference.json": "3bda6333015adca442aaf0fef206bf6a934bf8115870e98151d276b21619717a",
+    "maintained-pronunciations.json": "0d22c1e66312ff21c73bc0c8e76201a7618e0841d3ccbbc569dcac8417db6bee",
+    "maintained-identity-screen.json": "82da8f0ecb85b69a9af59abe7bc65dc6459ef2a0ef780cc1ee2f1ba9d37f3b10",
+    "upstream-reference.json": "b9750b6dfb3537efe1d0ae9b674c02c3ae38743e88b8754379945bea37ddbeb5",
+    "upstream-source-review.json": "c338211c2b72d1470c5b9f6d8e75e720ba2f7c21d246e14e55a320494e83655a",
+    "fresh-release.json": "15aecb0e0d4a5d832f67b4a615d0a4b0d6efef7b9f08ab04fa828fd8bcadbc94",
+    "fresh-remote-pins.json": "5b2f1d694b7b439dcf19619d3e7c2144c58e9e59f7f7807453239a67a9fc5031"
+  },
+  "ownSourceRecords": [
+    {
+      "id": 1418,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1418,
+        "level": 35,
+        "name": "Neeka Bloodscar",
+        "reprewards": [
+          [
+            76,
+            50
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 1350,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Neeka Bloodscar",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Neeka Bloodscar",
+        "4": 30,
+        "5": 35,
+        "6": 8589934770,
+        "17": 8,
+        "22": 1420,
+        "23": 8,
+        "27": 1420,
+        "p": 33554566
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Speak with Neeka Bloodscar."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": null,
+      "sourceTables": [],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Neeka Bloodscar"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          false
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "5343b8ca64236311ad81502a3379caee3dc033e643fd496ba7188c37bc4cf3ba",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1418-neeka-bloodscar",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1396,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1396,
+        "level": 37,
+        "name": "Encroaching Wildlife",
+        "reprewards": [
+          [
+            72,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 2850,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Encroaching Wildlife",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Encroaching Wildlife",
+        "4": 30,
+        "5": 37,
+        "6": 4294967373,
+        "17": 8,
+        "22": 1421,
+        "23": 8,
+        "p": 33555078
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Kill 8 Young Sawtooth Crocolisks, 10 Sorrow Spinners and 10 Swamp Jaguars then return to Watcher Biggs in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": [
+        [
+          [
+            1084,
+            null,
+            0
+          ],
+          [
+            858,
+            null,
+            0
+          ],
+          [
+            767,
+            null,
+            0
+          ]
+        ]
+      ],
+      "sourceTables": [
+        "Young Sawtooth Crocolisk  slain  ( 8 )   \n            Sorrow Spinner  slain  ( 10 )   \n            Swamp Jaguar  slain  ( 10 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Encroaching Wildlife"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "922b18699505ecf62ab014e2c5effe84acd461a01c92c46807f360c232685baf",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1396-encroaching-wildlife",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1421,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1421,
+        "level": 35,
+        "name": "The Lost Caravan",
+        "reprewards": [
+          [
+            72,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 2750,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "The Lost Caravan",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "The Lost Caravan",
+        "4": 30,
+        "5": 35,
+        "6": 4294967373,
+        "17": 8,
+        "22": 1398,
+        "23": 8,
+        "p": 33559174
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1396
+      ],
+      "installedObjective8": [
+        "Find the Caravan Chest in the Fallow Sanctuary, obtain the Wizards' Reagents and bring to Watcher Biggs."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            6170,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Wizards' Reagents   ( 1 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "The Lost Caravan"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "cd74c89d5324e0adaf0fdac4c077b114cb2132e8592808f8f30c4cf37f36b108",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1421-the-lost-caravan",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1398,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1398,
+        "level": 42,
+        "name": "Driftwood",
+        "reprewards": [
+          [
+            72,
+            100
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 3450,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Driftwood",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Driftwood",
+        "4": 30,
+        "5": 42,
+        "6": 4294967373,
+        "17": 8,
+        "22": 1425,
+        "23": 8,
+        "p": 33559174
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1421
+      ],
+      "installedObjective8": [
+        "Bring 8 pieces of Sundried Driftwood to Watcher Biggs in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            6146,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Sundried Driftwood   ( 8 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Driftwood"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "a5bfd568e48c3ae47f84f490900e7c9dd623abfc0b8de0d254ad673090b7ca46",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1398-driftwood",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 94929,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 94929,
+        "level": 38,
+        "name": "Deliver the Second Shipment",
+        "reprewards": [
+          [
+            2826,
+            10
+          ]
+        ],
+        "reqlevel": 36,
+        "side": 1,
+        "xp": 285,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Deliver the Second Shipment",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Deliver the Second Shipment",
+        "4": 36,
+        "5": 38,
+        "6": 4294967373,
+        "11": 266891,
+        "17": 8,
+        "p": 33558662
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1398
+      ],
+      "installedObjective8": [
+        "Bring the Shipment to Demar Brant at Farholde Keep in the Riverglades."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": null,
+      "sourceTables": [
+        "Shipment to Farholde Keep  (Provided)  ( 1 )"
+      ],
+      "S11": 266891,
+      "allUAEnglishAliases": [
+        "Deliver the Second Shipment"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "ea1653486b9a2f2836785eb69e51b3bfcf046dbea05f8539473343ef5c20bb1f",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/94929-deliver-the-second-shipment",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1423,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1423,
+        "itemrewards": [
+          [
+            6827,
+            1
+          ]
+        ],
+        "level": 40,
+        "name": "The Lost Supplies",
+        "reprewards": [
+          [
+            72,
+            25
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 1,
+        "wflags": 1,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "The Lost Supplies",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "The Lost Supplies",
+        "4": 30,
+        "5": 40,
+        "6": 4294967373,
+        "11": 6172,
+        "17": 8,
+        "24": 1,
+        "p": 33554566
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Bring the Lost Supplies to Quartermaster Lungertz."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": null,
+      "sourceTables": [
+        "Lost Supplies  (Provided)  ( 1 )"
+      ],
+      "S11": 6172,
+      "allUAEnglishAliases": [
+        "The Lost Supplies"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "00d7e08f05be098b5362101a7617fee126ea050cc6abc5092530cf154cdfe6bb",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1423-the-lost-supplies",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1393,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1393,
+        "itemrewards": [
+          [
+            6828,
+            1
+          ]
+        ],
+        "level": 38,
+        "money": 8500,
+        "name": "Galen's Escape",
+        "reprewards": [
+          [
+            469,
+            50
+          ],
+          [
+            67,
+            50
+          ]
+        ],
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2850,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Galen's Escape",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Galen's Escape",
+        "4": 30,
+        "5": 38,
+        "17": 8,
+        "23": 2,
+        "24": 2,
+        "p": 33554822
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Escort Galen out of danger, then find his camp in the Swamp of Sorrows and open his strongbox."
+      ],
+      "installedStage9": [
+        "Escort Galen out of the Fallow Sanctuary.",
+        {
+          "8": [
+            [
+              53.08,
+              29.55
+            ]
+          ]
+        }
+      ],
+      "installedObjectiveBindings10": null,
+      "sourceTables": [
+        "Escort Galen out of the Fallow Sanctuary.   ( 1 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Galen's Escape"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "4eadfcb85a90fc9f22ea3ad9d65ee5407e20c1da26dc4d4d6d77fae79da9cc09",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1393-galens-escape",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1392,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1392,
+        "level": 39,
+        "name": "Noboru the Cudgel",
+        "reqlevel": 29,
+        "side": 3,
+        "xp": 2250,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Noboru the Cudgel",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Noboru the Cudgel",
+        "4": 29,
+        "5": 39,
+        "11": 6196,
+        "17": 8,
+        "p": 134
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Bring Noboru's Cudgel to the leader of The Harborage in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": null,
+      "sourceTables": [
+        "Noboru's Cudgel  (Provided)  ( 1 )"
+      ],
+      "S11": 6196,
+      "allUAEnglishAliases": [
+        "Noboru the Cudgel"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "055730f0d2f31246b1e9513a74006ed54fd190b7f7686d10bbd6a926fed3a03a",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1392-noboru-the-cudgel",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 698,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 698,
+        "level": 40,
+        "name": "Lack of Surplus",
+        "reprewards": [
+          [
+            76,
+            100
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 2,
+        "xp": 3150,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Lack of Surplus",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Lack of Surplus",
+        "4": 35,
+        "5": 40,
+        "6": 8589934770,
+        "17": 8,
+        "22": 699,
+        "23": 8,
+        "p": 33555078
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Bring 8 Unprepared Sawtooth Flanks to Tok'Kar in Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            6169,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Unprepared Sawtooth Flank   ( 8 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Lack of Surplus"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "bafb3ed4c75458c28331661f1a75375d3d82598b4a392dc63b61050a698b9e97",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/698-lack-of-surplus",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 699,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 699,
+        "level": 42,
+        "name": "Lack of Surplus",
+        "reprewards": [
+          [
+            76,
+            100
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 2,
+        "xp": 3450,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Lack of Surplus",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Lack of Surplus",
+        "4": 35,
+        "5": 42,
+        "6": 8589934770,
+        "17": 8,
+        "22": 1422,
+        "23": 8,
+        "p": 33559174
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        698
+      ],
+      "installedObjective8": [
+        "Bring 6 Sawtooth Snapper Claws to Tok'Kar in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            6168,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Sawtooth Snapper Claw   ( 6 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Lack of Surplus"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "f678cfacef7261c7c6a770df87dd0dc0c6c9e941b9aee6f131c690963209985d",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/699-lack-of-surplus",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1422,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1422,
+        "level": 45,
+        "name": "Threat From the Sea",
+        "reqlevel": 35,
+        "side": 2,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Threat From the Sea",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Threat From the Sea",
+        "4": 35,
+        "5": 45,
+        "6": 8589934770,
+        "17": 8,
+        "22": 1426,
+        "23": 8,
+        "p": 4230
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        699
+      ],
+      "installedObjective8": [
+        "Speak to Katar in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": null,
+      "sourceTables": [],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Threat From the Sea"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          false
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "728f11016cf190473e109f6202ae631c144eebb84a39eeaa5511c89501d03976",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1422-threat-from-the-sea",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1426,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1426,
+        "level": 43,
+        "name": "Threat From the Sea",
+        "reprewards": [
+          [
+            76,
+            150
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 2,
+        "xp": 4450,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Threat From the Sea",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Threat From the Sea",
+        "4": 35,
+        "5": 43,
+        "6": 8589934770,
+        "17": 8,
+        "22": 1427,
+        "23": 8,
+        "p": 33559174
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1422
+      ],
+      "installedObjective8": [
+        "Kill 10 Marsh Murlocs, 10 Marsh Inkspewer, and 10 Marsh Flesheater, then return to Katar in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": [
+        [
+          [
+            747,
+            null,
+            0
+          ],
+          [
+            750,
+            null,
+            0
+          ],
+          [
+            751,
+            null,
+            0
+          ]
+        ]
+      ],
+      "sourceTables": [
+        "Marsh Murloc  slain  ( 10 )   \n            Marsh Inkspewer  slain  ( 10 )   \n            Marsh Flesheater  slain  ( 10 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Threat From the Sea"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "1869477b3cef89f8ad8fa8a8b963adeeac89daa4461289eba605dc33d5198abb",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1426-threat-from-the-sea",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1427,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1427,
+        "itemchoices": [
+          [
+            9680,
+            1
+          ],
+          [
+            9678,
+            1
+          ],
+          [
+            9679,
+            1
+          ]
+        ],
+        "level": 43,
+        "name": "Threat From the Sea",
+        "reprewards": [
+          [
+            76,
+            100
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 2,
+        "xp": 3600,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Threat From the Sea",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Threat From the Sea",
+        "4": 35,
+        "5": 43,
+        "6": 8589934770,
+        "17": 8,
+        "22": 1428,
+        "23": 8,
+        "p": 33558662
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1426
+      ],
+      "installedObjective8": [
+        "Speak with Tok'Kar in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": null,
+      "sourceTables": [],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Threat From the Sea"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          false
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "926e9d057614ab72ac3d4b81e9bc0492d5d3cd6c7637e2e352719c463ff681a9",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1427-threat-from-the-sea",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1428,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1428,
+        "level": 45,
+        "name": "Continued Threat",
+        "reprewards": [
+          [
+            76,
+            100
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 2,
+        "xp": 3900,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Continued Threat",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Continued Threat",
+        "4": 35,
+        "5": 45,
+        "6": 8589934770,
+        "17": 8,
+        "23": 8,
+        "p": 33559174
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1427
+      ],
+      "installedObjective8": [
+        "Kill 10 Marsh Inkspewers, 10 Marsh Flesheaters, and 10 Marsh Oracles, then return to Katar in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": [
+        [
+          [
+            750,
+            null,
+            0
+          ],
+          [
+            751,
+            null,
+            0
+          ],
+          [
+            752,
+            null,
+            0
+          ]
+        ]
+      ],
+      "sourceTables": [
+        "Marsh Inkspewer  slain  ( 10 )   \n            Marsh Flesheater  slain  ( 10 )   \n            Marsh Oracle  slain  ( 10 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Continued Threat"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "1cfb43a1114498f48dcd41a911bd1710ce2899e779c78d9fb19c92f70c18a8c1",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1428-continued-threat",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1430,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1430,
+        "itemrewards": [
+          [
+            9681,
+            10
+          ],
+          [
+            9682,
+            1
+          ]
+        ],
+        "level": 44,
+        "name": "Fresh Meat",
+        "reprewards": [
+          [
+            76,
+            100
+          ]
+        ],
+        "reqlevel": 35,
+        "side": 2,
+        "xp": 3750,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Fresh Meat",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Fresh Meat",
+        "4": 35,
+        "5": 44,
+        "6": 8589934770,
+        "17": 8,
+        "23": 8,
+        "p": 33555078
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Bring 10 Monstrous Crawler Legs to Dar in the Swamp of Sorrows."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            6184,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Monstrous Crawler Leg   ( 10 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Fresh Meat"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "02e2120c48cc4a7de0eaebd0e0e100336bbba7f4a5284c09fc8e90d5854e021b",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1430-fresh-meat",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 93176,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 93176,
+        "itemrewards": [
+          [
+            280456,
+            1
+          ]
+        ],
+        "level": 35,
+        "money": 3500,
+        "name": "My Little Friends",
+        "reqlevel": 25,
+        "side": 3,
+        "xp": 2750,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "My Little Friends",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "My Little Friends",
+        "4": 25,
+        "5": 35,
+        "11": 213565,
+        "17": 8,
+        "p": 1049222
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Use the items contained in the Entomology Starter Kit to find and catch an Arbor Tarantula, Hay Weevil Specimen, and a Flesh Picker."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            213566,
+            null,
+            17
+          ],
+          [
+            213568,
+            null,
+            17
+          ],
+          [
+            213567,
+            null,
+            17
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Arbor Tarantula Specimen   ( 1 )   \n     Hay Weevil Specimen   ( 1 )   \n     Flesh Picker Specimen   ( 1 )",
+        "Entomology Starter Kit   ( 1 )"
+      ],
+      "S11": 213565,
+      "allUAEnglishAliases": [
+        "My Little Friends"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "715e8470ed9af0b08dbc15ee59772c59e7078e792091024ae6eba7071686e150",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/93176-my-little-friends",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1424,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1424,
+        "level": 43,
+        "money": 12000,
+        "name": "Pool of Tears",
+        "reprewards": [
+          [
+            76,
+            150
+          ]
+        ],
+        "reqlevel": 38,
+        "side": 2,
+        "type": 1,
+        "xp": 4450,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Pool of Tears",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Pool of Tears",
+        "4": 38,
+        "5": 43,
+        "6": 8589934770,
+        "17": 8,
+        "22": 1429,
+        "23": 8,
+        "p": 33555078
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Fel'zerul in Stonard wants you to gather 10 Atal'ai Artifacts."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            6175,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Atal'ai Artifact   ( 10 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Pool of Tears"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "a5b8938afecb52916a681c1fc430010c202e4520e19657495d014cdcbb65cc21",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1424-pool-of-tears",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1429,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 1429,
+        "level": 44,
+        "name": "The Atal'ai Exile",
+        "reqlevel": 38,
+        "side": 2,
+        "xp": 3750,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "The Atal'ai Exile",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "The Atal'ai Exile",
+        "4": 38,
+        "5": 44,
+        "6": 8589934770,
+        "11": 6193,
+        "17": 8,
+        "22": 1444,
+        "p": 4230
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1424
+      ],
+      "installedObjective8": [
+        "Bring the Bundle of Atal'ai Artifacts to the Atal'ai Exile in the Hinterlands."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": null,
+      "sourceTables": [
+        "Bundle of Atal'ai Artifacts  (Provided)  ( 1 )"
+      ],
+      "S11": 6193,
+      "allUAEnglishAliases": [
+        "The Atal'ai Exile"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "8b95482ff2bd7b68a67dcbab90f3f2e0871d4416b1fbbd3c29080c39697438fc",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1429-the-atalai-exile",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1444,
+      "currentOwnID": {
+        "category": 47,
+        "category2": 0,
+        "id": 1444,
+        "level": 44,
+        "name": "Return to Fel'Zerul",
+        "reprewards": [
+          [
+            76,
+            150
+          ]
+        ],
+        "reqlevel": 38,
+        "side": 2,
+        "xp": 3750,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Return to Fel'Zerul",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Return to Fel'Zerul",
+        "4": 38,
+        "5": 44,
+        "6": 8589934770,
+        "17": 47,
+        "22": 1445,
+        "23": 8,
+        "p": 33558662
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1429
+      ],
+      "installedObjective8": [
+        "Return to Fel'Zerul in Stonard."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": null,
+      "sourceTables": [],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Return to Fel'Zerul"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          false
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "12da07fa0fc40453759a592648105948ca6c9a35a4b50fb8d506d20dced11607",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1444-return-to-felzerul",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 1445,
+      "currentOwnID": {
+        "category": 1477,
+        "category2": 2,
+        "id": 1445,
+        "itemrewards": [
+          [
+            1490,
+            1
+          ]
+        ],
+        "level": 50,
+        "name": "The Temple of Atal'Hakkar",
+        "reprewards": [
+          [
+            76,
+            150
+          ]
+        ],
+        "reqlevel": 38,
+        "side": 2,
+        "type": 81,
+        "xp": 5900,
+        "envChange": {
+          "status": "unchanged",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "The Temple of Atal'Hakkar",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "The Temple of Atal'Hakkar",
+        "4": 38,
+        "5": 50,
+        "6": 8589934770,
+        "17": 1417,
+        "23": 8,
+        "p": 33559174
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": [
+        1444
+      ],
+      "installedObjective8": [
+        "Collect 20 Fetishes of Hakkar and bring them to Fel'Zerul in Stonard."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            6181,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Fetish of Hakkar   ( 20 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "The Temple of Atal'Hakkar"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "16ede716120eb35e3465c4da28eb0c3e87b9a4e178899015f49f126874de1bcb",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/1445-the-temple-of-atalhakkar",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 93429,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 93429,
+        "level": 35,
+        "money": 1800,
+        "name": "Blood of My Blood",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2750,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Blood of My Blood",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Blood of My Blood",
+        "4": 30,
+        "5": 35,
+        "17": 8,
+        "p": 646
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Slay 10 Lost Ones in the Fallow Sanctuary."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "5": [
+          [
+            [
+              759,
+              760,
+              761,
+              762,
+              763,
+              1106
+            ],
+            759,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Lost One slain    (10)  \n\n \n            Lost One Hunter   ( 1 )   \n            Lost One Seer   ( 1 )   \n            Lost One   ( 1 )",
+        "Lost One Muckdweller   ( 1 )   \n            Lost One Riftseeker   ( 1 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Blood of My Blood"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "230926bbb90ec9ef6a5d5f2daf40cfdc2136191b5fb8047b55c1ac4b1fc9057b",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/93429-blood-of-my-blood",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 93430,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 93430,
+        "level": 35,
+        "name": "Taking the Bait Back",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 2050,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Taking the Bait Back",
+        "icon": "quest-start",
+        "_side": 3,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Taking the Bait Back",
+        "4": 30,
+        "5": 35,
+        "17": 8,
+        "p": 646
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Find the Lost One Fisherman who stole Pelluk's lure, and take it back."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            258530,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Lucky Lure   ( 1 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Taking the Bait Back"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "8a8d2c836379b08081a042ca17e52af7f31bcd8cf93597bb519c8c6fccef005b",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/93430-taking-the-bait-back",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 93585,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 93585,
+        "level": 34,
+        "name": "This Light of Mine",
+        "reqlevel": 30,
+        "side": 1,
+        "xp": 2700,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "This Light of Mine",
+        "icon": "quest-start",
+        "_side": 1,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "This Light of Mine",
+        "4": 30,
+        "5": 34,
+        "6": 4294967373,
+        "17": 8,
+        "p": 390
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Escort Father Tuttle to The Harborage."
+      ],
+      "installedStage9": [
+        "Confront Lorthuna",
+        {
+          "8": [
+            [
+              26,
+              31.5
+            ]
+          ]
+        }
+      ],
+      "installedObjectiveBindings10": null,
+      "sourceTables": [
+        "Escort Father Tuttle to The Harborage   ( 1 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "This Light of Mine"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          false
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "2adbca3a35b6fa3b7df62a9d8bb11f1ce31e0632764c8640cd8279d584799761",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/93585-this-light-of-mine",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    },
+    {
+      "id": 93663,
+      "currentOwnID": {
+        "category": 8,
+        "category2": 0,
+        "id": 93663,
+        "level": 35,
+        "name": "Lost in Transit",
+        "reqlevel": 30,
+        "side": 2,
+        "xp": 1350,
+        "envChange": {
+          "status": "new",
+          "labels": [],
+          "lines": []
+        }
+      },
+      "type5Gatherer": {
+        "name_enus": "Lost in Transit",
+        "icon": "quest-start",
+        "_side": 2,
+        "reqclass": 0,
+        "reqrace": 0
+      },
+      "metadataS": {
+        "1": "Lost in Transit",
+        "4": 30,
+        "5": 35,
+        "6": 8589934770,
+        "17": 8,
+        "p": 646
+      },
+      "prerequisiteGroup12": null,
+      "prerequisiteSingle13": null,
+      "installedObjective8": [
+        "Find the missing courier, and ensure Dar's shipment is delivered to the Harborage."
+      ],
+      "installedStage9": null,
+      "installedObjectiveBindings10": {
+        "3": [
+          [
+            260452,
+            null,
+            0
+          ]
+        ]
+      },
+      "sourceTables": [
+        "Courier's Shipment   ( 1 )"
+      ],
+      "S11": null,
+      "allUAEnglishAliases": [
+        "Lost in Transit"
+      ],
+      "allUAFieldAvailability": {
+        "title": [
+          true
+        ],
+        "objective": [
+          true
+        ],
+        "progress": [
+          true
+        ],
+        "complete": [
+          true
+        ],
+        "detail": [
+          true
+        ]
+      },
+      "primaryHTMLSHA256": "b954467bd0fea8fc998671c493aad7b6c2fa558754155595f8b557094ae0f04a",
+      "secondaryStates": {
+        "url": "https://www.60.tools/quests/93663-lost-in-transit",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    }
+  ],
+  "frozenBefore": {
+    "result": "PASS",
+    "ownedArtifacts": 74,
+    "manifestSHA256": "b776f1835932d9e2c2c308969e81f30ddfb50dcf7b58439119d8e32a9a9b7e58",
+    "allSHA256": {
+      "1392-wowhead.html": "055730f0d2f31246b1e9513a74006ed54fd190b7f7686d10bbd6a926fed3a03a",
+      "1393-wowhead.html": "4eadfcb85a90fc9f22ea3ad9d65ee5407e20c1da26dc4d4d6d77fae79da9cc09",
+      "1396-wowhead.html": "922b18699505ecf62ab014e2c5effe84acd461a01c92c46807f360c232685baf",
+      "1398-wowhead.html": "a5bfd568e48c3ae47f84f490900e7c9dd623abfc0b8de0d254ad673090b7ca46",
+      "1418-wowhead.html": "5343b8ca64236311ad81502a3379caee3dc033e643fd496ba7188c37bc4cf3ba",
+      "1421-wowhead.html": "cd74c89d5324e0adaf0fdac4c077b114cb2132e8592808f8f30c4cf37f36b108",
+      "1422-wowhead.html": "728f11016cf190473e109f6202ae631c144eebb84a39eeaa5511c89501d03976",
+      "1423-wowhead.html": "00d7e08f05be098b5362101a7617fee126ea050cc6abc5092530cf154cdfe6bb",
+      "1424-wowhead.html": "a5b8938afecb52916a681c1fc430010c202e4520e19657495d014cdcbb65cc21",
+      "1426-wowhead.html": "1869477b3cef89f8ad8fa8a8b963adeeac89daa4461289eba605dc33d5198abb",
+      "1427-wowhead.html": "926e9d057614ab72ac3d4b81e9bc0492d5d3cd6c7637e2e352719c463ff681a9",
+      "1428-wowhead.html": "1cfb43a1114498f48dcd41a911bd1710ce2899e779c78d9fb19c92f70c18a8c1",
+      "1429-wowhead.html": "8b95482ff2bd7b68a67dcbab90f3f2e0871d4416b1fbbd3c29080c39697438fc",
+      "1430-wowhead.html": "02e2120c48cc4a7de0eaebd0e0e100336bbba7f4a5284c09fc8e90d5854e021b",
+      "1444-wowhead.html": "12da07fa0fc40453759a592648105948ca6c9a35a4b50fb8d506d20dced11607",
+      "1445-wowhead.html": "16ede716120eb35e3465c4da28eb0c3e87b9a4e178899015f49f126874de1bcb",
+      "698-wowhead.html": "bafb3ed4c75458c28331661f1a75375d3d82598b4a392dc63b61050a698b9e97",
+      "699-wowhead.html": "f678cfacef7261c7c6a770df87dd0dc0c6c9e941b9aee6f131c690963209985d",
+      "93176-wowhead.html": "715e8470ed9af0b08dbc15ee59772c59e7078e792091024ae6eba7071686e150",
+      "93429-wowhead.html": "230926bbb90ec9ef6a5d5f2daf40cfdc2136191b5fb8047b55c1ac4b1fc9057b",
+      "93430-wowhead.html": "8a8d2c836379b08081a042ca17e52af7f31bcd8cf93597bb519c8c6fccef005b",
+      "93585-wowhead.html": "2adbca3a35b6fa3b7df62a9d8bb11f1ce31e0632764c8640cd8279d584799761",
+      "93663-wowhead.html": "b954467bd0fea8fc998671c493aad7b6c2fa558754155595f8b557094ae0f04a",
+      "94929-wowhead.html": "ea1653486b9a2f2836785eb69e51b3bfcf046dbea05f8539473343ef5c20bb1f",
+      "actual-root-validator-receipt.json": "4f55c39919d9101a8fc5474647a4aea7ed9a72823b1fc61fc1dac2510ba5f282",
+      "annotation-exceptions.json": "cf54d7b0336cf9e328e8fc551891237a0fb0c581ff6d8cba942e922af433dc59",
+      "author-checks.json": "45b7948547a00f06743814bb393cf65cdc2ece9a17569a7c9b5f1dff5b59c795",
+      "author-summary.json": "06fd5218b40f32f3cf844bc696ecaf9ead9554c9b42af69a2ae9a173e0570947",
+      "author-support.py": "614d95825e48f9a67a970348b225d632385b1449048b488e61cbb7c946615d3b",
+      "check-owned-contracts.py": "f673540da2ec00de9f5ef5af1f5613e0f472b848a39113ff802f957225950e33",
+      "comparison-provenance.json": "2726b0e2e6a7a43bf5d505fad68cdd0929d5ca382ba9a59c43ef2235bd12605d",
+      "deepl-g1-1-index.json": "ea20c93afef37398d2dc5bd980ae1f585b58b03340f843afee9218098526f618",
+      "deepl-g1-1-request.json": "ac525b6a62d1a13d25bc8bd613fcbedb1612ac70a410972fbed9fbfab9b34d26",
+      "deepl-g1-1-response.json": "df0ab76abc79307e328848f18e40fe4681650349ccf2b9901ceb264e8ebfbd5c",
+      "deepl-g1-2-index.json": "e18336670936e3ab2229413d06ac35988e9059b39081c9dea54bd8e2bfc69658",
+      "deepl-g1-2-request.json": "e9ccf70221f62f1a9938613ee4f175b7772c506eef90a063837c3629397698ae",
+      "deepl-g1-2-response.json": "b83df5960ab91fcb94d330c20e903db3f2ff40fadde6cb891370ce73683f6cfc",
+      "deepl-g2-1-index.json": "b190443b4f576e57b5899271bb3895f167e7b6e00ec6daee6d3f41036917a04d",
+      "deepl-g2-1-request.json": "c57090e60c04825270c6c7c75b9223d71d7bfda0452f5def12125f4f4a7f5fa9",
+      "deepl-g2-1-response.json": "363ddd1f081151f58ee64a69f9ec3f50ef311dc45bd2c9cd1aee51aef117cbe6",
+      "deepl-g2-2-index.json": "4a3f0da54cbc87cf5df11de5e6fc7f3656a911115836028a66d6cb744ddd7ace",
+      "deepl-g2-2-request.json": "4ba5083ec207de9ef8799dd37bb3b9ffeb11e3da3f06848162e9e2d1caddbc31",
+      "deepl-g2-2-response.json": "5f861ad084c4fb753ecd4fdbaae019e61c050e10719fa5ad84d6bae3f43bee21",
+      "deepl-g3-1-index.json": "f7d1b9d2001287b93b64d062f96abb133218c3f5700eeeca671fb987539fe593",
+      "deepl-g3-1-request.json": "9084c324802afc363fd1dbcefe29da09ffb94efe7886b4be66426b6251b08df7",
+      "deepl-g3-1-response.json": "a84fb9d3029aa515b2cbe0543946ab27aaab0d3e946a375518b2e0dffa543db5",
+      "deepl-g3-2-index.json": "497723493832b240c1de308ca4dda2f4aee02e01fcf3bbdad841b9fda6485537",
+      "deepl-g3-2-request.json": "48ba1081f03549f62ca5fb15d0ca5945775d28c102993493e1ffc485870de9e6",
+      "deepl-g3-2-response.json": "5f76ce7b537a9a36a5c2c7897ea4adbc9bff7a30bd5e997fa850bb946eff6ff6",
+      "edited.json": "5ef5a256a58c147fa93d2105e06b69371e170146a26ddae658d58dffdc667196",
+      "english-sources.json": "b96344c760f33a8f9f75872e4e55c7ef636bfd079853faeabf2c945f18ffe0b3",
+      "fetched.json": "00089803d9805629f73eefeef6cdffba7c496ecd9b46bbf5e997b0625218cef8",
+      "final-evidence.py": "9fa6e16354da3ba527dd43a9d80a25fccead300919553539a36231156f8a3a21",
+      "final-validation-run.json": "1e598774938ea159de96c7301e152243a432c84c944ce5e3e73610d08646f96e",
+      "freeze-owned.py": "bb2c15a0c07a07f0f285cef651baf4885ce32f27b31245e28dc97df316a34a0e",
+      "group1-editorial.json": "490b7f6179bfb0674d41763c3d96e70470afc63957673774e80b0476ade3aff1",
+      "group2-editorial.json": "69091e55d0776d1a789540654ae29bf7c6226d7fa8f39cd60475f0bb6c31cc47",
+      "group3-editorial.json": "2fb658ec56c29b5507d031361f7c8995b75f9ac5806da3b3c2e2c58266a8f54b",
+      "held-fields.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "identity-contracts.json": "76ff8e0a007458048bc3eb4c334053ea638d0b7f2cadb81795d441b832a441c4",
+      "maintained-identity-screen.json": "08d0e7e9374d9a9f8abcf6c4a286db5e84bb8f943968f479195521aed8e399be",
+      "maintained-source-matches.json": "d0f3bab0d3b3914fca2064fca41f04bec618eb056367e8c06291706d435fc3ed",
+      "pronunciation-proposals.json": "0e7350646a94873e46a8f44d2879d0845025622e931a27bdf876d878638d2e93",
+      "pronunciations.json": "8d1a5ab38137b1f71690e74ce58c98d04a8de55a38d319b6a46e99d856d164fe",
+      "review-audit.json": "9dc308ed47eef280913584be2ce5b49d4ba694c0a642341f365a06553ba6f397",
+      "review-groups.json": "f1271a9fef58a23a53c7634d1edf7345a98ec0a4eb70c158d0c6dbc5441ff8a1",
+      "run-actual-root-validator.py": "f4b6908dec71a5e8e7e098102b10ba0aa80b651d3240590518d97c9f15e568d1",
+      "semantic-check-receipt.json": "f04dc588d15d5469b7953d1450720d748d7347028acc67a63c803efa0628964c",
+      "semantic-contracts.json": "f5b17524d69ab4e2720087f6d218c0c75bfa3114a27523475ebe9d248dce3e70",
+      "semantic-notes.json": "4e481ca2331127cbdd7f66d00296e9fc39151bce1f4839e371c47ced835a6f89",
+      "source-boundaries.json": "3073e3f4eb9e25f1ff7e64ba898b8e4330542355a58393f1c27b1173d756c9bb",
+      "source-facts.json": "342f46ad8d2c25ed1b6baa4d23998b0d49b7817ed36051e3dd0553c9fdbcc588",
+      "source-pins.json": "6f103fea1217dfe56cae9be990d58e412f8c81dab5a72a836376f9d884479698",
+      "source-sanity.json": "95b913d05d607e7f8510b25ce4c0a0c6e6aea615aee6e6bf1a3703f3b8476e51"
+    }
+  },
+  "frozenAfter": {
+    "result": "PASS",
+    "ownedArtifacts": 74,
+    "manifestSHA256": "b776f1835932d9e2c2c308969e81f30ddfb50dcf7b58439119d8e32a9a9b7e58",
+    "allSHA256": {
+      "1392-wowhead.html": "055730f0d2f31246b1e9513a74006ed54fd190b7f7686d10bbd6a926fed3a03a",
+      "1393-wowhead.html": "4eadfcb85a90fc9f22ea3ad9d65ee5407e20c1da26dc4d4d6d77fae79da9cc09",
+      "1396-wowhead.html": "922b18699505ecf62ab014e2c5effe84acd461a01c92c46807f360c232685baf",
+      "1398-wowhead.html": "a5bfd568e48c3ae47f84f490900e7c9dd623abfc0b8de0d254ad673090b7ca46",
+      "1418-wowhead.html": "5343b8ca64236311ad81502a3379caee3dc033e643fd496ba7188c37bc4cf3ba",
+      "1421-wowhead.html": "cd74c89d5324e0adaf0fdac4c077b114cb2132e8592808f8f30c4cf37f36b108",
+      "1422-wowhead.html": "728f11016cf190473e109f6202ae631c144eebb84a39eeaa5511c89501d03976",
+      "1423-wowhead.html": "00d7e08f05be098b5362101a7617fee126ea050cc6abc5092530cf154cdfe6bb",
+      "1424-wowhead.html": "a5b8938afecb52916a681c1fc430010c202e4520e19657495d014cdcbb65cc21",
+      "1426-wowhead.html": "1869477b3cef89f8ad8fa8a8b963adeeac89daa4461289eba605dc33d5198abb",
+      "1427-wowhead.html": "926e9d057614ab72ac3d4b81e9bc0492d5d3cd6c7637e2e352719c463ff681a9",
+      "1428-wowhead.html": "1cfb43a1114498f48dcd41a911bd1710ce2899e779c78d9fb19c92f70c18a8c1",
+      "1429-wowhead.html": "8b95482ff2bd7b68a67dcbab90f3f2e0871d4416b1fbbd3c29080c39697438fc",
+      "1430-wowhead.html": "02e2120c48cc4a7de0eaebd0e0e100336bbba7f4a5284c09fc8e90d5854e021b",
+      "1444-wowhead.html": "12da07fa0fc40453759a592648105948ca6c9a35a4b50fb8d506d20dced11607",
+      "1445-wowhead.html": "16ede716120eb35e3465c4da28eb0c3e87b9a4e178899015f49f126874de1bcb",
+      "698-wowhead.html": "bafb3ed4c75458c28331661f1a75375d3d82598b4a392dc63b61050a698b9e97",
+      "699-wowhead.html": "f678cfacef7261c7c6a770df87dd0dc0c6c9e941b9aee6f131c690963209985d",
+      "93176-wowhead.html": "715e8470ed9af0b08dbc15ee59772c59e7078e792091024ae6eba7071686e150",
+      "93429-wowhead.html": "230926bbb90ec9ef6a5d5f2daf40cfdc2136191b5fb8047b55c1ac4b1fc9057b",
+      "93430-wowhead.html": "8a8d2c836379b08081a042ca17e52af7f31bcd8cf93597bb519c8c6fccef005b",
+      "93585-wowhead.html": "2adbca3a35b6fa3b7df62a9d8bb11f1ce31e0632764c8640cd8279d584799761",
+      "93663-wowhead.html": "b954467bd0fea8fc998671c493aad7b6c2fa558754155595f8b557094ae0f04a",
+      "94929-wowhead.html": "ea1653486b9a2f2836785eb69e51b3bfcf046dbea05f8539473343ef5c20bb1f",
+      "actual-root-validator-receipt.json": "4f55c39919d9101a8fc5474647a4aea7ed9a72823b1fc61fc1dac2510ba5f282",
+      "annotation-exceptions.json": "cf54d7b0336cf9e328e8fc551891237a0fb0c581ff6d8cba942e922af433dc59",
+      "author-checks.json": "45b7948547a00f06743814bb393cf65cdc2ece9a17569a7c9b5f1dff5b59c795",
+      "author-summary.json": "06fd5218b40f32f3cf844bc696ecaf9ead9554c9b42af69a2ae9a173e0570947",
+      "author-support.py": "614d95825e48f9a67a970348b225d632385b1449048b488e61cbb7c946615d3b",
+      "check-owned-contracts.py": "f673540da2ec00de9f5ef5af1f5613e0f472b848a39113ff802f957225950e33",
+      "comparison-provenance.json": "2726b0e2e6a7a43bf5d505fad68cdd0929d5ca382ba9a59c43ef2235bd12605d",
+      "deepl-g1-1-index.json": "ea20c93afef37398d2dc5bd980ae1f585b58b03340f843afee9218098526f618",
+      "deepl-g1-1-request.json": "ac525b6a62d1a13d25bc8bd613fcbedb1612ac70a410972fbed9fbfab9b34d26",
+      "deepl-g1-1-response.json": "df0ab76abc79307e328848f18e40fe4681650349ccf2b9901ceb264e8ebfbd5c",
+      "deepl-g1-2-index.json": "e18336670936e3ab2229413d06ac35988e9059b39081c9dea54bd8e2bfc69658",
+      "deepl-g1-2-request.json": "e9ccf70221f62f1a9938613ee4f175b7772c506eef90a063837c3629397698ae",
+      "deepl-g1-2-response.json": "b83df5960ab91fcb94d330c20e903db3f2ff40fadde6cb891370ce73683f6cfc",
+      "deepl-g2-1-index.json": "b190443b4f576e57b5899271bb3895f167e7b6e00ec6daee6d3f41036917a04d",
+      "deepl-g2-1-request.json": "c57090e60c04825270c6c7c75b9223d71d7bfda0452f5def12125f4f4a7f5fa9",
+      "deepl-g2-1-response.json": "363ddd1f081151f58ee64a69f9ec3f50ef311dc45bd2c9cd1aee51aef117cbe6",
+      "deepl-g2-2-index.json": "4a3f0da54cbc87cf5df11de5e6fc7f3656a911115836028a66d6cb744ddd7ace",
+      "deepl-g2-2-request.json": "4ba5083ec207de9ef8799dd37bb3b9ffeb11e3da3f06848162e9e2d1caddbc31",
+      "deepl-g2-2-response.json": "5f861ad084c4fb753ecd4fdbaae019e61c050e10719fa5ad84d6bae3f43bee21",
+      "deepl-g3-1-index.json": "f7d1b9d2001287b93b64d062f96abb133218c3f5700eeeca671fb987539fe593",
+      "deepl-g3-1-request.json": "9084c324802afc363fd1dbcefe29da09ffb94efe7886b4be66426b6251b08df7",
+      "deepl-g3-1-response.json": "a84fb9d3029aa515b2cbe0543946ab27aaab0d3e946a375518b2e0dffa543db5",
+      "deepl-g3-2-index.json": "497723493832b240c1de308ca4dda2f4aee02e01fcf3bbdad841b9fda6485537",
+      "deepl-g3-2-request.json": "48ba1081f03549f62ca5fb15d0ca5945775d28c102993493e1ffc485870de9e6",
+      "deepl-g3-2-response.json": "5f76ce7b537a9a36a5c2c7897ea4adbc9bff7a30bd5e997fa850bb946eff6ff6",
+      "edited.json": "5ef5a256a58c147fa93d2105e06b69371e170146a26ddae658d58dffdc667196",
+      "english-sources.json": "b96344c760f33a8f9f75872e4e55c7ef636bfd079853faeabf2c945f18ffe0b3",
+      "fetched.json": "00089803d9805629f73eefeef6cdffba7c496ecd9b46bbf5e997b0625218cef8",
+      "final-evidence.py": "9fa6e16354da3ba527dd43a9d80a25fccead300919553539a36231156f8a3a21",
+      "final-validation-run.json": "1e598774938ea159de96c7301e152243a432c84c944ce5e3e73610d08646f96e",
+      "freeze-owned.py": "bb2c15a0c07a07f0f285cef651baf4885ce32f27b31245e28dc97df316a34a0e",
+      "group1-editorial.json": "490b7f6179bfb0674d41763c3d96e70470afc63957673774e80b0476ade3aff1",
+      "group2-editorial.json": "69091e55d0776d1a789540654ae29bf7c6226d7fa8f39cd60475f0bb6c31cc47",
+      "group3-editorial.json": "2fb658ec56c29b5507d031361f7c8995b75f9ac5806da3b3c2e2c58266a8f54b",
+      "held-fields.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "identity-contracts.json": "76ff8e0a007458048bc3eb4c334053ea638d0b7f2cadb81795d441b832a441c4",
+      "maintained-identity-screen.json": "08d0e7e9374d9a9f8abcf6c4a286db5e84bb8f943968f479195521aed8e399be",
+      "maintained-source-matches.json": "d0f3bab0d3b3914fca2064fca41f04bec618eb056367e8c06291706d435fc3ed",
+      "pronunciation-proposals.json": "0e7350646a94873e46a8f44d2879d0845025622e931a27bdf876d878638d2e93",
+      "pronunciations.json": "8d1a5ab38137b1f71690e74ce58c98d04a8de55a38d319b6a46e99d856d164fe",
+      "review-audit.json": "9dc308ed47eef280913584be2ce5b49d4ba694c0a642341f365a06553ba6f397",
+      "review-groups.json": "f1271a9fef58a23a53c7634d1edf7345a98ec0a4eb70c158d0c6dbc5441ff8a1",
+      "run-actual-root-validator.py": "f4b6908dec71a5e8e7e098102b10ba0aa80b651d3240590518d97c9f15e568d1",
+      "semantic-check-receipt.json": "f04dc588d15d5469b7953d1450720d748d7347028acc67a63c803efa0628964c",
+      "semantic-contracts.json": "f5b17524d69ab4e2720087f6d218c0c75bfa3114a27523475ebe9d248dce3e70",
+      "semantic-notes.json": "4e481ca2331127cbdd7f66d00296e9fc39151bce1f4839e371c47ced835a6f89",
+      "source-boundaries.json": "3073e3f4eb9e25f1ff7e64ba898b8e4330542355a58393f1c27b1173d756c9bb",
+      "source-facts.json": "342f46ad8d2c25ed1b6baa4d23998b0d49b7817ed36051e3dd0553c9fdbcc588",
+      "source-pins.json": "6f103fea1217dfe56cae9be990d58e412f8c81dab5a72a836376f9d884479698",
+      "source-sanity.json": "95b913d05d607e7f8510b25ce4c0a0c6e6aea615aee6e6bf1a3703f3b8476e51"
+    }
+  },
+  "validatorReceiptSHA256": "3edda2d6f5245126b5f19f221fc3c5d4ec5ea50b1e54c8df2e3faddbafbf91b2",
+  "semanticReceiptSHA256": "dfa0b38099f795a90cce108165bb08ca00c787b28f6ca92048e656b710ca2cef",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciations": "pending native review",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested"
+}

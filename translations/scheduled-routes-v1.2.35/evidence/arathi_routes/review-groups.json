@@ -1,0 +1,78 @@
+{
+  "partition": "arathi_routes",
+  "groups": [
+    {
+      "group": 1,
+      "questIDs": [
+        92707,
+        92872,
+        92867,
+        95143,
+        95315,
+        79624,
+        79677,
+        79678
+      ],
+      "status": "author source review, editorial corrections, separate full English/Myanmar reread and validation PASS; pending fresh independent review",
+      "readSlots": 40,
+      "sourcedFields": 36,
+      "enabledFields": 36,
+      "sourceAbsentFields": 4,
+      "formalHolds": 0,
+      "upstreamSourcePin": {
+        "repository": "sysrover/UA_Forever",
+        "version": "1.2.1",
+        "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+        "checkedAt": "2026-12-07T06:36:20.588144+00:00",
+        "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+        "publishedAtUTC": "2026-12-04T18:53:00Z",
+        "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+        "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+        "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+      },
+      "installedMetadataPin": {
+        "version": "1.1.10",
+        "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+        "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+        "questCount": 6098,
+        "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+        "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+        "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+      },
+      "sourceReview": "Own-ID/Gatherer, active status, all English and UA variants, current HTML tables and provided S11, masks, prerequisites, source boundaries",
+      "separateReread": "All40 slots actually reread in fresh3+3+2 reads; seven semantic precision edits and final Demar pronunciation alignment affected-field rereads",
+      "checks": {
+        "localReceipt": "arathi-check-receipt.json",
+        "localResult": "PASS",
+        "rootInitialReceipt": "arathi-root-validation-initial.json",
+        "rootInitialResult": "PASS",
+        "rootFinalReceipt": "arathi-root-validation.json",
+        "rootValidatorSourceSHA256": "8db5e495c27da891f6ebe8d0317962345cec0eb793918b443cfedefd734af7d3",
+        "onlyRootValidatorCodeChange": "Exact terminal report WRITE redirected into owned receipt; all validation logic unchanged.",
+        "negativeCasesRejected": 31
+      },
+      "negativeCases": 31,
+      "artifactsSHA256": {
+        "edited.json": "b4dbd755e11dc8615b0d3722b8d4a593d98211eaf8e6d5e86311e6b52f4b0e72",
+        "english-sources.json": "83958bc86f8f199320f14d1fb3ec72772361896247e5a26f1f1065bfa748776a",
+        "review-audit.json": "122ac74e94ed8c0340c51eda6e449fc5ad4195cfb084154950232ca3a6f38520",
+        "comparison-provenance.json": "28715da241c2add063b5178dcb92c06d8338bcf856470e897bb60a691b56415b",
+        "pronunciations.json": "3921ad55a7472c46d98c53fed3b7d3ea6048d9acd51993c871c6b3a4a2cdf1c4",
+        "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+        "held-fields.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "identity-contracts.json": "c270ca8ad1c93e487f92601c98765591b84214474a078dc00fdef97e38f16891",
+        "semantic-contracts.json": "aa3c1db2f9ce49d115b1093f5629bf3340f214cfe76da1751a2006c80a37feb2",
+        "source-boundaries.json": "4dbb11368f0851ec83cf52e7c85ec779006c0c9f7c5d22636435a8ae214727ce",
+        "semantic-notes.json": "d57dd200f7544543e6537470ed20dc747559705ec514df45ca0373c728fdb531",
+        "source-sanity.json": "3c4a56a8d7be591297929437a175d50d39f296c4f492aab741450938882763fa",
+        "maintained-identity-screen.json": "ce0f633a581d8398b3b616a941d289c7842a76dbcf096f164a2a8ac314668fa9",
+        "arathi-check-receipt.json": "e707c7704d09805e4ee667024e8b09c2789b6b7e8dee80cc6d8a5ed653b610a6",
+        "author-summary.json": "76e46ed78348bf410961cf9f5b38a2529264dbd223b7981b441bbf953199780d"
+      },
+      "independentAssistedReview": "pending different fresh reviewer",
+      "nativeMyanmarProofreading": "pending",
+      "currentLiveVerification": "not tested",
+      "checkpointAtUTC": "2026-12-07T07:04:15.680571+00:00"
+    }
+  ]
+}

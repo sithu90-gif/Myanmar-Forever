@@ -1,0 +1,69 @@
+{
+  "version": "1.2.35",
+  "result": "PASS",
+  "kind": "scheduled_afternoon",
+  "localDate": "2026-12-07",
+  "newQuestIDs": 50,
+  "newQuestFields": 231,
+  "filledExistingFields": 0,
+  "newEnabledFieldsTotal": 231,
+  "availableNewRecordSourceFields": 231,
+  "unavailableNewSourceSlots": 19,
+  "newHeldFields": [],
+  "questIDs": 2586,
+  "translatedFields": 11834,
+  "dialogueStates": 6785,
+  "activeHeldUniqueFields": 105,
+  "pythonTests": 42,
+  "luaRegressionGroups": 87,
+  "newDialogueRoutingCases": 150,
+  "newWrongTitleControls": 50,
+  "sourceBoundNegativeControls": 156,
+  "reviewedGroups": 6,
+  "priorRecords": 2536,
+  "priorFieldSlots": 12680,
+  "unchangedPriorFieldSlots": 12680,
+  "priorRowsAliasesPreserved": true,
+  "sourceAndIndependentTranslationReview": "PASS; required guarded corrections and affected review repeated",
+  "postBuildSavedCaptureAudit": {
+    "result": "PASS",
+    "checkedAtUTC": "2026-12-07T07:26:13.706139+00:00",
+    "catalogVersion": "1.2.35",
+    "capturedStates": 478,
+    "capturedQuestIDs": 229,
+    "statusCounts": {
+      "translated": 478
+    },
+    "remainingSavedGaps": [],
+    "sourceFiles": [
+      {
+        "sha256": "a1fec5c443dc6a7a361fd04e4fdb3b73195719f83a82d265d4be49798647911f",
+        "savedAtUTC": "2026-12-04T16:22:36.338438+00:00"
+      }
+    ],
+    "method": "Private restricted Lua read and title/state classification against composed catalog. Only canonical static titles, IDs, state names, presence status and hashes exported; no raw account/character/substituted dialogue.",
+    "currentLivePlaytest": "not performed",
+    "nativeMyanmarProofreading": "pending"
+  },
+  "upstreamReference": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-07T06:36:20.588144+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationApproval": "pending",
+  "currentLiveClient": "not tested",
+  "controllerHardware": "not tested",
+  "MissingDiplomatBroaderReaderIssue": "Reader-window visibility still requires current live evidence; opening repair retained unchanged.",
+  "zip": {
+    "name": "MyanmarForever_v1.2.35.zip",
+    "bytes": 1563461,
+    "sha256": "899177927814eff1e840c8923c60bdedd97b0334d48723a2ff931896c3db850e"
+  }
+}

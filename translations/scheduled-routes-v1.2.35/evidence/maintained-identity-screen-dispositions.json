@@ -1,0 +1,1058 @@
+{
+  "result": "PASS",
+  "sourceAwareFieldFlags": 48,
+  "partitionCounts": {
+    "swamp_routes": 19,
+    "desolace_routes": 18,
+    "arathi_routes": 11
+  },
+  "dispositions": {
+    "swamp_routes": [
+      {
+        "id": 1392,
+        "field": "detail",
+        "englishSHA256": "49b3b7a69ba0799af68e957e5f57ac4ed41950f425933e9687b4d1b592468c06",
+        "reviewedMyanmarSHA256": "db2c0ada5ee3f6db2428687575802744d435582bbaefa797304bfab463ee4fab",
+        "missingMaintainedEnglishMatches": [
+          "Hands",
+          "Symbol"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "An ordinary agency idiom for the brutality inflicted by the lost ones; no item, place, NPC or rank called Hands.",
+            "sourcePhrase": "at the hands of the lost ones"
+          },
+          {
+            "term": "Symbol",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "A narrative metaphor describing what the cudgel represents; no named Symbol item or spell.",
+            "sourcePhrase": "his cudgel is a symbol of the brutality"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "db2c0ada5ee3f6db2428687575802744d435582bbaefa797304bfab463ee4fab",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1398,
+        "field": "complete",
+        "englishSHA256": "f0654edf242c74bb0c020b12797a103bdc46b871e0dcf1bdd70c99bc223e4de6",
+        "reviewedMyanmarSHA256": "acf930d561a7cea7a3679657e9b48a11b7e07d9c50121769851bc7fca1deafcc",
+        "missingMaintainedEnglishMatches": [
+          "Light"
+        ],
+        "termDispositions": [
+          {
+            "term": "Light",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The adjective describes low weight of the recovered wood, independently of the Holy Light.",
+            "sourcePhrase": "This wood is light, but tough."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "acf930d561a7cea7a3679657e9b48a11b7e07d9c50121769851bc7fca1deafcc",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1418,
+        "field": "complete",
+        "englishSHA256": "239059adf6a5956b587bc6370e232358e898c532b577ed8009b5f41a1ba2d275",
+        "reviewedMyanmarSHA256": "f17730045ec0fe0782b9bd81ba89b5ae13c145aad3f2079cfcf1d71fdc1c5e5f",
+        "missingMaintainedEnglishMatches": [
+          "Outrunner",
+          "Mission"
+        ],
+        "termDispositions": [
+          {
+            "term": "Outrunner",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "An indefinite unnamed messenger role; the actual named identities Helgrum the Swift and Stonard are separately preserved.",
+            "sourcePhrase": "I sent an outrunner to Stonard not three days past."
+          },
+          {
+            "term": "Mission",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The ordinary assignment of delivering the report, not a named Mission identity.",
+            "sourcePhrase": "Did he fail his mission?"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "f17730045ec0fe0782b9bd81ba89b5ae13c145aad3f2079cfcf1d71fdc1c5e5f",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 94929,
+        "field": "detail",
+        "englishSHA256": "8701a2e9984070051ff9a56eaf7a60bc3182073bda52108a1e78af6a954550e9",
+        "reviewedMyanmarSHA256": "85d51ac795eb0617a7b9d347155c9f0c94705ff51ba8d213c443a04d897018c9",
+        "missingMaintainedEnglishMatches": [
+          "Keep"
+        ],
+        "termDispositions": [
+          {
+            "term": "Keep",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The indefinite building type is a fortified keep. Named Riverglades and Farholde are retained and annotated in this field.",
+            "sourcePhrase": "An old acquaintance resides in a keep within the Riverglades."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "85d51ac795eb0617a7b9d347155c9f0c94705ff51ba8d213c443a04d897018c9",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 698,
+        "field": "detail",
+        "englishSHA256": "3e84cddd0be7820dd9f6a7448daf8d36a4bbd887c2c19bdf60ceff13fc97de2e",
+        "reviewedMyanmarSHA256": "399413e9c266c7a9a2e763837b729167889ca5275a80add4e33654afddee3a23",
+        "missingMaintainedEnglishMatches": [
+          "Cooking",
+          "cooking"
+        ],
+        "termDispositions": [
+          {
+            "term": "Cooking",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "An everyday food-preparation action for soldiers, with no profession-screen Cooking label.",
+            "sourcePhrase": "between shifts of guard duty and cooking for his soldiers"
+          },
+          {
+            "term": "cooking",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The act of preparing sawtooth meat, with the sawtooth identity retained; no separate profession identity.",
+            "sourcePhrase": "They do enjoy cooking up some sawtooth meat when they can"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "399413e9c266c7a9a2e763837b729167889ca5275a80add4e33654afddee3a23",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 699,
+        "field": "complete",
+        "englishSHA256": "8d5c5fd1cce466963a137fc806960d24c5f4253be3599213a555b834724d8fdb",
+        "reviewedMyanmarSHA256": "3e08ec5e93a48fc8e8df55eee87b9c730227fa7e6f0a4079e3d31156e77331b8",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "A health idiom about the returning player, not a water well or named Well.",
+            "sourcePhrase": "alive and well"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "3e08ec5e93a48fc8e8df55eee87b9c730227fa7e6f0a4079e3d31156e77331b8",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1422,
+        "field": "detail",
+        "englishSHA256": "81b71bb9f3e7c4f42d39b44b6108588c9175afac0ac947d3965d4abc491aa812",
+        "reviewedMyanmarSHA256": "3b97b52224d6fc8d5f291338c6374fd09af63b7c8981fe7020bb42fbc9838778",
+        "missingMaintainedEnglishMatches": [
+          "Keep"
+        ],
+        "termDispositions": [
+          {
+            "term": "Keep",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "A verb about mental and weapon readiness, unrelated to a keep building.",
+            "sourcePhrase": "keep your wits and weapons prepared"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "3b97b52224d6fc8d5f291338c6374fd09af63b7c8981fe7020bb42fbc9838778",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1426,
+        "field": "detail",
+        "englishSHA256": "776503dc109ad6ed1f447f1d11e80d3bbc18afcbb5671590f2fb158b0344afdb",
+        "reviewedMyanmarSHA256": "a0f2089d940e0e83f411acf41d1a5484e4e7a93678ca05da0b4a2bc64301e0ed",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The ordinary agency idiom for Horde followers killing fish-men. Horde itself is retained and annotated.",
+            "sourcePhrase": "at the hands of any who do the Horde's will"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "a0f2089d940e0e83f411acf41d1a5484e4e7a93678ca05da0b4a2bc64301e0ed",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1427,
+        "field": "detail",
+        "englishSHA256": "3ab07c2b9138f5589ddcc329a60bd4735f3986704d5d2d3a54fd60b317b507ee",
+        "reviewedMyanmarSHA256": "17ccf5677c28ca346c761554c5bbacc17230a0187ff2f9edf9691957e96c02bb",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "Advice about testing a weapon when ready; no named Well.",
+            "sourcePhrase": "You would do well to test its strength"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "17ccf5677c28ca346c761554c5bbacc17230a0187ff2f9edf9691957e96c02bb",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1428,
+        "field": "complete",
+        "englishSHA256": "29bc26eab798a7e94876e88cb7bb47567ae878042aca51ae891ab77ec3de8cbd",
+        "reviewedMyanmarSHA256": "0142559a0cf628cc23e2010113afff5f93aa0eb01d78d8c9413c85a853420945",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "Praise for the player’s deeds; no structure or entity named Well.",
+            "sourcePhrase": "Well done, <class>."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "0142559a0cf628cc23e2010113afff5f93aa0eb01d78d8c9413c85a853420945",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1424,
+        "field": "detail",
+        "englishSHA256": "2da27d04721a425a72d3493f5b4fb49e8991b4a6938bfed2dafa8b5dad8cd569",
+        "reviewedMyanmarSHA256": "36d96f423b4817914f2d3d9e96986b60717f7098a82aec4f08e7f0577f7ee234",
+        "missingMaintainedEnglishMatches": [
+          "protectors"
+        ],
+        "termDispositions": [
+          {
+            "term": "protectors",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The dragons’ claimed protective role, not a named Protectors faction or NPC identity. Azeroth is retained and annotated.",
+            "sourcePhrase": "claiming to be protectors of Azeroth"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "36d96f423b4817914f2d3d9e96986b60717f7098a82aec4f08e7f0577f7ee234",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1445,
+        "field": "detail",
+        "englishSHA256": "b4b22637cc2e405fff5c4f247688e2f61708c21d5a4a2604b909fd9af74cd696",
+        "reviewedMyanmarSHA256": "2ca128259967fb3a3d8d9d86a6fa1ba358e9b3f6130f4df2f7b1816c12d1169b",
+        "missingMaintainedEnglishMatches": [
+          "Grant"
+        ],
+        "termDispositions": [
+          {
+            "term": "Grant",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "A verb meaning bestow immortality, not an NPC named Grant; the conditional belief and Atal'ai identity remain.",
+            "sourcePhrase": "the god will grant the Atal'ai tribe immortality"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "2ca128259967fb3a3d8d9d86a6fa1ba358e9b3f6130f4df2f7b1816c12d1169b",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 1445,
+        "field": "complete",
+        "englishSHA256": "93a818d1d831d641b80882407f911c5f9b866b63000485aa67a71b95cf351d1a",
+        "reviewedMyanmarSHA256": "62525ec7c1414e30cfd3e8a223b582c0fb6a99794453f6f532702f3a975ef618",
+        "missingMaintainedEnglishMatches": [
+          "Champion"
+        ],
+        "termDispositions": [
+          {
+            "term": "Champion",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "A descriptive compliment, not a formal named rank being awarded; Horde is independently retained and annotated.",
+            "sourcePhrase": "a great champion of the Horde"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "62525ec7c1414e30cfd3e8a223b582c0fb6a99794453f6f532702f3a975ef618",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 93429,
+        "field": "detail",
+        "englishSHA256": "0cb53c0a825c208c4576990be4b13366e648da45520ce6aa9a825ca4c112cc43",
+        "reviewedMyanmarSHA256": "a023832968dc4a7b9b774c6d0e1eb04d7652fcf12edfebcaf907a8da85ab0900",
+        "missingMaintainedEnglishMatches": [
+          "redemption",
+          "Kin"
+        ],
+        "termDispositions": [
+          {
+            "term": "redemption",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The ordinary possibility of moral or spiritual rescue, denied by the speaker; no named Redemption spell.",
+            "sourcePhrase": "There can be no redemption or salvation for them."
+          },
+          {
+            "term": "Kin",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "A family relationship between the speaker’s people and the Lost Ones, not an entity called Kin.",
+            "sourcePhrase": "Although they are our kin"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "a023832968dc4a7b9b774c6d0e1eb04d7652fcf12edfebcaf907a8da85ab0900",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 93429,
+        "field": "complete",
+        "englishSHA256": "3f69f3f9a71bffff931005badc67708fbe2cff9ad018b0a95c538267568904bf",
+        "reviewedMyanmarSHA256": "d6560c54281ded10db10e71fde8e90b3358a9cdb072ffbf82d0e274ba3228bd7",
+        "missingMaintainedEnglishMatches": [
+          "Hands",
+          "Kin"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The idiom means avoiding personally shedding their kin’s blood, not a named Hands item.",
+            "sourcePhrase": "keeping the blood of our kin from our hands"
+          },
+          {
+            "term": "Kin",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "The speaker’s family relationship, not an NPC or faction called Kin.",
+            "sourcePhrase": "the blood of our kin"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "d6560c54281ded10db10e71fde8e90b3358a9cdb072ffbf82d0e274ba3228bd7",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 93430,
+        "field": "detail",
+        "englishSHA256": "cd763cc015ccf8f1fc9e1de6aa1b36d9db4f305bdf0ec2556b2780e1d83f21f3",
+        "reviewedMyanmarSHA256": "d416afc5564bd10f982ec8ac0946dd4e8e9b49fb74bb01dc3f4502dd8b6a5334",
+        "missingMaintainedEnglishMatches": [
+          "Well",
+          "Fishing",
+          "Ran"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "A discourse opener, not a named well structure.",
+            "sourcePhrase": "Well, our supply of fish depends on that lure"
+          },
+          {
+            "term": "Fishing",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "An ordinary fishing action during the theft, not the profession’s displayed identity.",
+            "sourcePhrase": "I was just out fishing this morning"
+          },
+          {
+            "term": "Ran",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "Past-tense flight after cutting the line, not an NPC named Ran.",
+            "sourcePhrase": "ran off with it"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "d416afc5564bd10f982ec8ac0946dd4e8e9b49fb74bb01dc3f4502dd8b6a5334",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 93430,
+        "field": "progress",
+        "englishSHA256": "0c748cea54d340724c2bedc23619c647b44e5217b54da1f1e4ca0e22ef4b1fda",
+        "reviewedMyanmarSHA256": "a9c2e892d30765d96ea01c2f084474df5aa190fa7ed9cb845c5d985a65d6c725",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "Emphasis on the possibility of starvation, not an object or place called Well.",
+            "sourcePhrase": "We may well starve out here."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "a9c2e892d30765d96ea01c2f084474df5aa190fa7ed9cb845c5d985a65d6c725",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 93585,
+        "field": "detail",
+        "englishSHA256": "ed399a263f072b1783f4dad177a214fc64bb1c1f6dcdbf25a624c82710d09001",
+        "reviewedMyanmarSHA256": "a1a37fe73b17c6ba199c5e40ca33cecded0a0c27670ac42784661d75b99f9f37",
+        "missingMaintainedEnglishMatches": [
+          "Kin"
+        ],
+        "termDispositions": [
+          {
+            "term": "Kin",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "An ordinary relationship to the already retained draenei race, not an entity called Kin.",
+            "sourcePhrase": "the draenei's more savage kin"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "a1a37fe73b17c6ba199c5e40ca33cecded0a0c27670ac42784661d75b99f9f37",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      },
+      {
+        "id": 93663,
+        "field": "progress",
+        "englishSHA256": "39a7492d1c5d3d91193bd3a33d1e4b64a62ba5399167bf514e7192b35d4461b5",
+        "reviewedMyanmarSHA256": "922e6762a1214511445d1003e7b0c77ca49936409c27bf565f168265d184e0d0",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "SEMANTIC_TRANSLATION_VALID",
+            "reason": "A conversational transition asking to inspect the delivery, not a named Well.",
+            "sourcePhrase": "Well, let me see it then."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "922e6762a1214511445d1003e7b0c77ca49936409c27bf565f168265d184e0d0",
+        "finalIndependentReview": "independent-review/swamp_routes-correction-review.json"
+      }
+    ],
+    "desolace_routes": [
+      {
+        "id": 93568,
+        "field": "progress",
+        "englishSHA256": "039b7038c861507c01765371df1e5b619c53060d96e724450656ea77542ba1f6",
+        "reviewedMyanmarSHA256": "132e16a96e1d3d6f0ea194d3dedd0227a26d950f0bd07d54035100436644af42",
+        "missingMaintainedEnglishMatches": [
+          "Hand"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hand",
+            "decision": "ordinary_anatomical_noun",
+            "reason": "The metal tag is held in Liranne's other hand; this is a body part, with no named Hand identity or linked artifact. The stage action is fully retained.",
+            "sourcePhrase": "her other hand"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "132e16a96e1d3d6f0ea194d3dedd0227a26d950f0bd07d54035100436644af42",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93568,
+        "field": "complete",
+        "englishSHA256": "01524c96930fd7072df24750cdc6de8edb3b977c77b29cafb15cd24ffda15242",
+        "reviewedMyanmarSHA256": "4378cd1352ba351c7cfebfb2ee3aaab50cbd153b1ada2950bc4225089b78f669",
+        "missingMaintainedEnglishMatches": [
+          "Temple"
+        ],
+        "termDispositions": [
+          {
+            "term": "Temple",
+            "decision": "unnamed_building",
+            "reason": "The cat follows the speaker back to an unspecified temple. No named temple or formal building identity is supplied or linked in this field; the Myanmar retains the temple semantically.",
+            "sourcePhrase": "She followed me back to the temple"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "4378cd1352ba351c7cfebfb2ee3aaab50cbd153b1ada2950bc4225089b78f669",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93224,
+        "field": "detail",
+        "englishSHA256": "b241221d6b96e437876969d69df0851e9fd88454187af748b762aea80cd0d9e4",
+        "reviewedMyanmarSHA256": "70652b15e82f0c0815f14b25eaadb669c53bc0b8413ec83db8294af1dc22669a",
+        "missingMaintainedEnglishMatches": [
+          "Clan",
+          "centaurs"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "The source discusses both centaur clans and outsiders to their clan without naming a faction in this field. The common noun is translated; centaur is retained and independently annotated here.",
+            "sourcePhrase": "both of the centaur clans"
+          },
+          {
+            "term": "centaurs",
+            "decision": "same_field_inflected_reference",
+            "reason": "The negative plural non-centaurs follows an already retained, annotated centaur identity in this field. The Myanmar preserves the non-centaur contrast and uses centaur again; a separate plural label would repeat the same identity.",
+            "sourcePhrase": "non-centaurs"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "70652b15e82f0c0815f14b25eaadb669c53bc0b8413ec83db8294af1dc22669a",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93224,
+        "field": "objective",
+        "englishSHA256": "03153b30b48a059ec45f3342eb9bc3f527c2dc92ed5ad5c5fe0e604f84744288",
+        "reviewedMyanmarSHA256": "ced1ada89b34256559c5987c3cafd525f68fc6690b05bda34ae5c9c00b995793",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "Any clan is deliberately unrestricted and does not identify a named faction. The translated any-clan instruction and exact five Carved Centaur Totems target remain intact.",
+            "sourcePhrase": "centaur of any clan"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ced1ada89b34256559c5987c3cafd525f68fc6690b05bda34ae5c9c00b995793",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93224,
+        "field": "complete",
+        "englishSHA256": "da01359dac3ed29570621a098b402c6d5aa7c58e345ed3f2f155874ea594a34b",
+        "reviewedMyanmarSHA256": "71b1a00730c8ee57869123ccf1194287a07a998ec46989fd723d5ef6b02d7054",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "The player is still to choose the clan we side with; no particular clan is named in this field. The choice is preserved rather than assigning a faction.",
+            "sourcePhrase": "the clan we side with"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "71b1a00730c8ee57869123ccf1194287a07a998ec46989fd723d5ef6b02d7054",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93225,
+        "field": "detail",
+        "englishSHA256": "344ff58127e9c40d0f7b2c6ca79b0c0104a9dbf8c55d4ef40d316a9d6ecdf23e",
+        "reviewedMyanmarSHA256": "e50f1d0adb7df91c96663a777e70e9a79c5940ecb99719c7eb6cd678bb287397",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "Different clans and seemingly every clan describe the observed traders. Gelkis and Magram are separately retained and annotated when actually named later in this same field.",
+            "sourcePhrase": "centaur from different clans"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "e50f1d0adb7df91c96663a777e70e9a79c5940ecb99719c7eb6cd678bb287397",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93225,
+        "field": "objective",
+        "englishSHA256": "bd21a983293e2f7802b1b691d01d39dde44deef4dae8a1e4cc196ff836e3d3ee",
+        "reviewedMyanmarSHA256": "35d4e74dc469e7a8a38650f6770a7be31255f03fd8076a3976cd06e0e41d2d6b",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "Any clan is an unrestricted source of the totems, not a named faction. Myanmar preserves any clan, five totems and the specific Gurda Wildmane/Ghost Walker Post return.",
+            "sourcePhrase": "centaur of any clan"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "35d4e74dc469e7a8a38650f6770a7be31255f03fd8076a3976cd06e0e41d2d6b",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93226,
+        "field": "detail",
+        "englishSHA256": "038033557e47cc6a5a9890610a78ee40cc7840ae86252e0001874171f73a2317",
+        "reviewedMyanmarSHA256": "4ff7ae5bd612b39bb41e2bc19e5b0f19c2db96b0c456bf09737b229d59b22aaf",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "Dominant clan and both warring clans are descriptions; the actual Magram and Gelkis identities are retained with whole annotations in the same field.",
+            "sourcePhrase": "the dominant clan"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "4ff7ae5bd612b39bb41e2bc19e5b0f19c2db96b0c456bf09737b229d59b22aaf",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93226,
+        "field": "complete",
+        "englishSHA256": "37e1f51255f0f156d1909c114f42b1f1c9c04861d8b60d370bdec7b9a65ad694",
+        "reviewedMyanmarSHA256": "cdb96f842b5b49ce0165ea44bedcada7a080d2176f8272c9ab3deef5c716dd8b",
+        "missingMaintainedEnglishMatches": [
+          "Clan",
+          "Hand"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_possessive_group_noun",
+            "reason": "Our clan is Gorhak's unnamed possessive reference in this sentence. The source uses no formal clan name here; the Myanmar retains our clan and the separately named Magram Village.",
+            "sourcePhrase": "our clan"
+          },
+          {
+            "term": "Hand",
+            "decision": "ordinary_anatomical_noun",
+            "reason": "A single swipe of his hand is an ordinary physical stage action, not a named Hand item, faction or location. Myanmar preserves the single hand motion and taking the bag.",
+            "sourcePhrase": "a single swipe of his hand"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "cdb96f842b5b49ce0165ea44bedcada7a080d2176f8272c9ab3deef5c716dd8b",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93227,
+        "field": "complete",
+        "englishSHA256": "ebb611cf0145b5a7dc5c25968690953e9686710bf9c56a82a6b5f785b0a95aea",
+        "reviewedMyanmarSHA256": "b302977a5782c0e71ace83984b2d36bf4304406d613309af1756446487849ab5",
+        "missingMaintainedEnglishMatches": [
+          "Totem",
+          "totem"
+        ],
+        "termDispositions": [
+          {
+            "term": "Totem",
+            "decision": "ordinary_crafted_object",
+            "reason": "A clearly fake totem is an unnamed individual carving within the sack. It is not the named Totem Tote bag, a spell named Totem, or an exact item label in this dialogue; the fake-object observation and pretending not to see it are preserved.",
+            "sourcePhrase": "a clearly fake totem"
+          },
+          {
+            "term": "totem",
+            "decision": "ordinary_crafted_object",
+            "reason": "The lowercase source totem is the same unnamed obviously fake carving. Its meaning is retained without inventing an identifying proper label for it.",
+            "sourcePhrase": "a clearly fake totem"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "b302977a5782c0e71ace83984b2d36bf4304406d613309af1756446487849ab5",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 94872,
+        "field": "detail",
+        "englishSHA256": "bdf1e6cc3a8c9246ea99073acc08c4da16e9fb7b06477d6826270f09cff3c62e",
+        "reviewedMyanmarSHA256": "d616518a5ffe605e8ac4c81a1952f3786f2c6bc52206c05d74ff084f9f6b4e33",
+        "missingMaintainedEnglishMatches": [
+          "Clan",
+          "Magram Clan"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "The lowercase clan in the second paragraph describes the already introduced Magram. Its common group meaning is translated, and the actual Magram identity is retained.",
+            "sourcePhrase": "an unchecked Magram clan"
+          },
+          {
+            "term": "Magram Clan",
+            "decision": "same_field_named_core_with_descriptor",
+            "reason": "The source first introduces the fierce Magram and later says an unchecked Magram clan with lowercase clan. The Myanmar independently annotates Magram at first occurrence in this field, then repeats Magram with the translated group descriptor. This preserves the named core and descriptor; it is not a new formal Magram Clan title requiring another whole label.",
+            "sourcePhrase": "an unchecked Magram clan"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "d616518a5ffe605e8ac4c81a1952f3786f2c6bc52206c05d74ff084f9f6b4e33",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 94872,
+        "field": "complete",
+        "englishSHA256": "37e1f51255f0f156d1909c114f42b1f1c9c04861d8b60d370bdec7b9a65ad694",
+        "reviewedMyanmarSHA256": "cdb96f842b5b49ce0165ea44bedcada7a080d2176f8272c9ab3deef5c716dd8b",
+        "missingMaintainedEnglishMatches": [
+          "Clan",
+          "Hand"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_possessive_group_noun",
+            "reason": "Our clan is a possessive common group reference. The concrete Gorhak and Magram Village identities are retained in this displayed field.",
+            "sourcePhrase": "our clan"
+          },
+          {
+            "term": "Hand",
+            "decision": "ordinary_anatomical_noun",
+            "reason": "The hand is part of a single swipe stage action; there is no named Hand identity. The one motion and bag-taking action are retained.",
+            "sourcePhrase": "a single swipe of his hand"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "cdb96f842b5b49ce0165ea44bedcada7a080d2176f8272c9ab3deef5c716dd8b",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 94873,
+        "field": "detail",
+        "englishSHA256": "59918a56ba463764552fe3411385644f5062e22a45805495c9b82e8abf0003b8",
+        "reviewedMyanmarSHA256": "a9e6f06c5655aea3f68327599dacae103aadb8ade863c43174803d92dd8049ca",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "Either dominant centaur clan and the isolated clan are common descriptions; named Gelkis and Magram and Gelkis Village are independently retained and annotated in this field.",
+            "sourcePhrase": "Either dominant centaur clan"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "a9e6f06c5655aea3f68327599dacae103aadb8ade863c43174803d92dd8049ca",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 94873,
+        "field": "complete",
+        "englishSHA256": "db187ab0854a68f643ad193472f580bc2e91c557c472e9e19f6eac2efe1f7842",
+        "reviewedMyanmarSHA256": "b302977a5782c0e71ace83984b2d36bf4304406d613309af1756446487849ab5",
+        "missingMaintainedEnglishMatches": [
+          "Totem",
+          "totem"
+        ],
+        "termDispositions": [
+          {
+            "term": "Totem",
+            "decision": "ordinary_crafted_object",
+            "reason": "The clearly fake totem is an unnamed carving, not the named Totem Tote container or a formal Totem spell/item identity. The reaction and pretended ignorance remain.",
+            "sourcePhrase": "a clearly fake totem"
+          },
+          {
+            "term": "totem",
+            "decision": "ordinary_crafted_object",
+            "reason": "The lowercase totem is the same generic individual fake carving. The source-supported object meaning is retained without creating a proper name.",
+            "sourcePhrase": "a clearly fake totem"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "b302977a5782c0e71ace83984b2d36bf4304406d613309af1756446487849ab5",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 92812,
+        "field": "progress",
+        "englishSHA256": "e2d2b57277c8718e68af86ef0f60829cdca0ebb8c6f5baa3fe1956a2c39eb45b",
+        "reviewedMyanmarSHA256": "ee8d68f9b3b73abe01b4dad634c6878e81cf6d5ff35b0f69c5f77f17069ac1ab",
+        "missingMaintainedEnglishMatches": [
+          "Clan"
+        ],
+        "termDispositions": [
+          {
+            "term": "Clan",
+            "decision": "ordinary_group_noun",
+            "reason": "All centaur clans and individual or clan's accomplishments are general group references. Desolace, centaur, Gelkis and Khan are retained and annotated here when actually named.",
+            "sourcePhrase": "all of the centaur clans"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ee8d68f9b3b73abe01b4dad634c6878e81cf6d5ff35b0f69c5f77f17069ac1ab",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93464,
+        "field": "detail",
+        "englishSHA256": "3c35a43a9c1c20b6513ec601cae6e69cc56b8c7d6acebdc3fa8032dc8b3ee72f",
+        "reviewedMyanmarSHA256": "3f63c65a44521d88cbddb8c851143d1abb45229898d1214f510deaec382a955a",
+        "missingMaintainedEnglishMatches": [
+          "Hands"
+        ],
+        "termDispositions": [
+          {
+            "term": "Hands",
+            "decision": "ordinary_idiom",
+            "reason": "Fall into the wrong hands is an ownership/misuse idiom, not a named Hands identity. The Myanmar preserves the warning against reaching unsuitable people.",
+            "sourcePhrase": "the wrong hands"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "3f63c65a44521d88cbddb8c851143d1abb45229898d1214f510deaec382a955a",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93465,
+        "field": "progress",
+        "englishSHA256": "a86e38e6541ccdaa1167e4d416e7c9278502bd2e35fd5278901ef30a3c42b0d5",
+        "reviewedMyanmarSHA256": "83d69552a50afea78ad52503715c16b271da30b3e3f41f3ee77636b91c3ba885",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary_adverb",
+            "reason": "Well modifies aligned in the speaker's explanation of mutual interests. It is not a named well, item or place; the Myanmar conveys that the interests align closely.",
+            "sourcePhrase": "rather well aligned"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "83d69552a50afea78ad52503715c16b271da30b3e3f41f3ee77636b91c3ba885",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      },
+      {
+        "id": 93685,
+        "field": "detail",
+        "englishSHA256": "0e5bf419150f6c3bffcddf5eb7a44a7e5720e4c81edc17ace23821c349e80182",
+        "reviewedMyanmarSHA256": "e7a90b1202733009342b43691d07216729597c9bf054c4076b3e607688ae81f7",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary_discourse_phrase",
+            "reason": "Very well is the speaker's assent before addressing the player, not a named well or identity. Myanmar preserves the assent and the second race marker.",
+            "sourcePhrase": "Very well, <race>"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "e7a90b1202733009342b43691d07216729597c9bf054c4076b3e607688ae81f7",
+        "finalIndependentReview": "independent-review/desolace_routes-correction-review.json"
+      }
+    ],
+    "arathi_routes": [
+      {
+        "id": 92707,
+        "field": "title",
+        "englishSHA256": "71d4dca85c88a8e82796c7f00b9c1dec2ba97c35c6cbbbef82f9b53506596286",
+        "reviewedMyanmarSHA256": "835a85553b8c5858c7bbe901fafc90513fa16d36a751a5daf1c39ba7881fb357",
+        "missingMaintainedEnglishMatches": [
+          "Den"
+        ],
+        "termDispositions": [
+          {
+            "term": "Den",
+            "decision": "ordinary descriptive noun",
+            "reason": "The den in this ordinary quest title is a shelter, not a source-given named Den; the semantic Myanmar title preserves the setting.",
+            "sourcePhrase": "The Giant in the Den"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "835a85553b8c5858c7bbe901fafc90513fa16d36a751a5daf1c39ba7881fb357",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 92707,
+        "field": "complete",
+        "englishSHA256": "831f432ef9ad16d59ecf71ddc881f308fcc40afd1577286c71ed8c294e46c96b",
+        "reviewedMyanmarSHA256": "e90fbac38432d83a1a24d7aa9c7806db15303c204668771cbebfb8fb6f2de910",
+        "missingMaintainedEnglishMatches": [
+          "Well",
+          "Brutes"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary adverb",
+            "reason": "Well describes how instincts will serve the player; it is not an identified Well object or place.",
+            "sourcePhrase": "Those will serve you well here."
+          },
+          {
+            "term": "Brutes",
+            "decision": "ordinary descriptive reference",
+            "reason": "Lowercase brutes refers back to the Witherbark goliaths already identified by clan in this field; no named Brutes creature identity is supplied. See narrow possessive/descriptive source decision in the quest review.",
+            "sourcePhrase": "We have crossed blades with the brutes before, and will again."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "e90fbac38432d83a1a24d7aa9c7806db15303c204668771cbebfb8fb6f2de910",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 92872,
+        "field": "detail",
+        "englishSHA256": "97c93d213a757ba33037d3150d3ed228680841f0cddb4846eb74625006f19e37",
+        "reviewedMyanmarSHA256": "708209434de16c4c5f9875b0e8391e8ac665261026e1c4f002902bc3fb18018a",
+        "missingMaintainedEnglishMatches": [
+          "Satchel"
+        ],
+        "termDispositions": [
+          {
+            "term": "Satchel",
+            "decision": "source alias already identified",
+            "reason": "Small satchel is the actual provided Pouch of Tomb Dust item278543; the field already retains that full English item plus whole pronunciation. No unrelated Satchel label is needed.",
+            "sourcePhrase": "Take this small satchel."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "708209434de16c4c5f9875b0e8391e8ac665261026e1c4f002902bc3fb18018a",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 92872,
+        "field": "progress",
+        "englishSHA256": "46a3861d5d9ab07e19a02ea2e633bce808720a7c77ab1ad1510bd1b5a27e870c",
+        "reviewedMyanmarSHA256": "648124b372278d30b3673bf77e2850305d9ab0012bfd5c985317ae941fc63871",
+        "missingMaintainedEnglishMatches": [
+          "Light"
+        ],
+        "termDispositions": [
+          {
+            "term": "Light",
+            "decision": "ordinary abstract noun",
+            "reason": "Light is abstract ritual imagery linked to the sunlit world and new life, without a spell/faction/item link; semantic Myanmar is appropriate.",
+            "sourcePhrase": "Releasing it back into the light"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "648124b372278d30b3673bf77e2850305d9ab0012bfd5c985317ae941fc63871",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 92872,
+        "field": "complete",
+        "englishSHA256": "8d04bf13c4f8d8125d66739ff9164540a8a7c0d6b98750d3f09e53c7a1ab494d",
+        "reviewedMyanmarSHA256": "41c296d357d92aae8d785354c99d748b7632b12a82e4117b8c4faeedf44af9d4",
+        "missingMaintainedEnglishMatches": [
+          "Satchel"
+        ],
+        "termDispositions": [
+          {
+            "term": "Satchel",
+            "decision": "source alias already identified",
+            "reason": "Small satchel refers to provided Pouch of Tomb Dust item278543; the full item English and pronunciation are independently present in this completion field.",
+            "sourcePhrase": "when you cast that small satchel into the sea"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "41c296d357d92aae8d785354c99d748b7632b12a82e4117b8c4faeedf44af9d4",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 92867,
+        "field": "title",
+        "englishSHA256": "312541a25c69b149163b6eaab618530287625d0868e829c72ee7fc46bdf9de94",
+        "reviewedMyanmarSHA256": "11fb58735a893c6b38141267d545c135ddbc84ed191a169edf9cf29fd9f41054",
+        "missingMaintainedEnglishMatches": [
+          "Keep"
+        ],
+        "termDispositions": [
+          {
+            "term": "Keep",
+            "decision": "ordinary verb",
+            "reason": "Keep is a verb in Ground to Keep, not the named Stromgarde Keep building. The objective independently retains the actual full building name.",
+            "sourcePhrase": "Ground to Keep"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "11fb58735a893c6b38141267d545c135ddbc84ed191a169edf9cf29fd9f41054",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 95143,
+        "field": "detail",
+        "englishSHA256": "6fa97a3d9a971d1b0e2f68d2e5cd25302e5b00a268b9cd151749131c81524e81",
+        "reviewedMyanmarSHA256": "b5ab32fc80d9cd3dd9222204348caddfcd413ece740ded222dc298695799fe00",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary adverb",
+            "reason": "Well modifies how the player handles themself; no named Well is referenced.",
+            "sourcePhrase": "You handle yourself well out here."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "b5ab32fc80d9cd3dd9222204348caddfcd413ece740ded222dc298695799fe00",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 95315,
+        "field": "detail",
+        "englishSHA256": "eb5c6817e3a2ef3be286f8bf4c5dedd37cc42495a7c7c4d4d41103ef0f6f2b9a",
+        "reviewedMyanmarSHA256": "ff517a561917873641b1f42501c2764a73d3afe48b645a698a8324535d8606bf",
+        "missingMaintainedEnglishMatches": [
+          "Well"
+        ],
+        "termDispositions": [
+          {
+            "term": "Well",
+            "decision": "ordinary degree adverb",
+            "reason": "Well modifies beyond to stress distance south past Wetlands; it is not a named Well. Wetlands itself is retained with pronunciation.",
+            "sourcePhrase": "well beyond the Wetlands"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "ff517a561917873641b1f42501c2764a73d3afe48b645a698a8324535d8606bf",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 79624,
+        "field": "detail",
+        "englishSHA256": "c61ebb587d52f7b7b34e1c297df51dfae9168256fb70e4c13bc72b73507d837c",
+        "reviewedMyanmarSHA256": "8fb600822435e59331dec93e076d929365ac617c185206f9bdb6e2efffecce3f",
+        "missingMaintainedEnglishMatches": [
+          "ogres",
+          "Ogres"
+        ],
+        "termDispositions": [
+          {
+            "term": "ogres",
+            "decision": "canonical species identity retained",
+            "reason": "Plural Ogres refers to Ogre species and culinary tendency. This field already introduces Ogre with whole maintained pronunciation, then uses Ogre plus Myanmar plural grammar. No separate plural English label is necessary.",
+            "sourcePhrase": "Ogres aren't usually culinary types"
+          },
+          {
+            "term": "Ogres",
+            "decision": "canonical species identity retained",
+            "reason": "The exact singular species/language identity Ogre is present with whole maintained pronunciation in this same field; source plurality and conditional exception are preserved.",
+            "sourcePhrase": "Ogres aren't usually culinary types"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "8fb600822435e59331dec93e076d929365ac617c185206f9bdb6e2efffecce3f",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 79677,
+        "field": "detail",
+        "englishSHA256": "df2d91887d3507f62bb71cc190d4f479c97eb3b3877ab5a0c762f1b068f45747",
+        "reviewedMyanmarSHA256": "2a348d008394c2a5ae09c76548bbc517f35a952a4c240d40528547489583e556",
+        "missingMaintainedEnglishMatches": [
+          "ogres",
+          "Ogres"
+        ],
+        "termDispositions": [
+          {
+            "term": "ogres",
+            "decision": "canonical species identity retained",
+            "reason": "Other ogres is rendered using Ogre with its whole maintained pronunciation followed by Myanmar plural grammar; source species and comparison with Skonk remain explicit.",
+            "sourcePhrase": "Other ogres laugh at Skonk because Skonk smaller than them."
+          },
+          {
+            "term": "Ogres",
+            "decision": "canonical species identity retained",
+            "reason": "Case-insensitive screen matches source lowercase ogres; this field already introduces canonical Ogre plus whole pronunciation. Plural grammar is present.",
+            "sourcePhrase": "Other ogres laugh at Skonk because Skonk smaller than them."
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "2a348d008394c2a5ae09c76548bbc517f35a952a4c240d40528547489583e556",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      },
+      {
+        "id": 79677,
+        "field": "complete",
+        "englishSHA256": "38985053e62d965babe2844b50670b315427adf94edab382c0ffe8668ebd885d",
+        "reviewedMyanmarSHA256": "e5490b549d63d18c11f6c117acc66c9cb01136344209700013cbbeaca4a6670f",
+        "missingMaintainedEnglishMatches": [
+          "Cooking",
+          "cooking"
+        ],
+        "termDispositions": [
+          {
+            "term": "Cooking",
+            "decision": "ordinary active verb",
+            "reason": "Cooking in We really cooking now is a source active verb and joke about progress; no named profession label or new skill instruction is asserted. Myanmar preserves present joint cooking.",
+            "sourcePhrase": "We really cooking now!"
+          },
+          {
+            "term": "cooking",
+            "decision": "ordinary active verb",
+            "reason": "The source is active culinary action in dialogue, not a displayed Cooking profession identity. Preserve semantic wording and <race> buddy.",
+            "sourcePhrase": "We really cooking now!"
+          }
+        ],
+        "finalCandidateMyanmarSHA256": "e5490b549d63d18c11f6c117acc66c9cb01136344209700013cbbeaca4a6670f",
+        "finalIndependentReview": "independent-review/arathi_routes-correction-review.json"
+      }
+    ]
+  },
+  "requiredCandidateChanges": [
+    {
+      "id": 1426,
+      "field": "complete",
+      "englishSHA256": "a53e4a669379e5b834ed15e4945ded94684a659faee81e44707e71c05acfb31d",
+      "authorMyanmarSHA256": "a783bb319a71672fd3f96235689304b01f76b3f7331539246443ea28af92b9c0",
+      "finalMyanmarSHA256": "2f81ff93327cc7b3f80807481165f0223521b781cea7f99c7558c0cd64acd7f3"
+    }
+  ],
+  "claim": "Source-aware independent dispositions; sound generic, shortened and anaphoric wording retained."
+}

@@ -1,0 +1,349 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-07T07:08:02.274522+00:00",
+  "questIDs": 8,
+  "reviewedSlots": 40,
+  "sourcedFields": 36,
+  "enabledFields": 36,
+  "sourceAbsentFields": 4,
+  "formalHolds": 0,
+  "identityContracts": 8,
+  "writtenContracts": 5,
+  "actionContracts": 13,
+  "orderedContracts": 5,
+  "directionBindings": 5,
+  "sourceObjectiveProvidedTables": {
+    "92707": [
+      [
+        "Goliath's Wristguards",
+        1
+      ]
+    ],
+    "92872": [
+      [
+        "Pouch of Tomb Dust thrown into the sea behind Stromgarde",
+        1
+      ],
+      [
+        "Pouch of Tomb Dust",
+        1
+      ]
+    ],
+    "92867": [
+      [
+        "Boulderfist Mauler",
+        5
+      ],
+      [
+        "Syndicate Conjuror",
+        3
+      ],
+      [
+        "Syndicate Prowler",
+        6
+      ],
+      [
+        "Witherbark Berserker",
+        3
+      ]
+    ],
+    "95143": [],
+    "95315": [
+      [
+        "Captain Nials' Correspondence",
+        1
+      ]
+    ],
+    "79624": [
+      [
+        "Illegible Recipe",
+        1
+      ]
+    ],
+    "79677": [
+      [
+        "Hybrid Haunch",
+        1
+      ],
+      [
+        "Smuggler's Spice Blend",
+        1
+      ],
+      [
+        "Skonk's List",
+        1
+      ]
+    ],
+    "79678": []
+  },
+  "negativeCases": [
+    {
+      "case": "Wrong current quest target 92707",
+      "id": 92707,
+      "field": "objective",
+      "old": "Goliath's Wristguards",
+      "wrong": "Skonk",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong current quest target 92872",
+      "id": 92872,
+      "field": "objective",
+      "old": "Pouch of Tomb Dust",
+      "wrong": "Skonk",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong current quest target 92867",
+      "id": 92867,
+      "field": "objective",
+      "old": "Boulderfist",
+      "wrong": "Skonk",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong current quest target 95143",
+      "id": 95143,
+      "field": "objective",
+      "old": "Tan'jani",
+      "wrong": "Skonk",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong current quest target 95315",
+      "id": 95315,
+      "field": "objective",
+      "old": "Captain Nials' Correspondence",
+      "wrong": "Skonk",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong current quest target 79624",
+      "id": 79624,
+      "field": "objective",
+      "old": "ogre",
+      "wrong": "Skonk",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong current quest target 79677",
+      "id": 79677,
+      "field": "objective",
+      "old": "Skonk",
+      "wrong": "Drum Fel",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong current quest target 79678",
+      "id": 79678,
+      "field": "objective",
+      "old": "Skonk",
+      "wrong": "Drum Fel",
+      "result": "rejected"
+    },
+    {
+      "case": "Three underground levels changed to two",
+      "id": 92872,
+      "field": "detail",
+      "old": "သုံးထပ်",
+      "wrong": "နှစ်ထပ်",
+      "result": "rejected"
+    },
+    {
+      "case": "Two messages changed to three",
+      "id": 95143,
+      "field": "detail",
+      "old": "သတင်းနှစ်ခု",
+      "wrong": "သတင်းသုံးခု",
+      "result": "rejected"
+    },
+    {
+      "case": "One wristguard changed to two",
+      "id": 92707,
+      "field": "detail",
+      "old": "လက်ကောက်ကာတစ်ခုအတွင်းသို့",
+      "wrong": "လက်ကောက်ကာနှစ်ခုအတွင်းသို့",
+      "result": "rejected"
+    },
+    {
+      "case": "First customer changed to second",
+      "id": 79624,
+      "field": "progress",
+      "old": "ပထမဆုံး ဖောက်သည်",
+      "wrong": "ဒုတိယ ဖောက်သည်",
+      "result": "rejected"
+    },
+    {
+      "case": "Recipe guess changed to certainty",
+      "id": 79624,
+      "field": "detail",
+      "old": "ခန့်မှန်းရသည်",
+      "wrong": "သေချာသိရသည်",
+      "result": "rejected"
+    },
+    {
+      "case": "Known Ogre condition inverted",
+      "id": 79624,
+      "field": "detail",
+      "old": "သင်သိလျှင်တော့",
+      "wrong": "သင်မသိလျှင်လည်း",
+      "result": "rejected"
+    },
+    {
+      "case": "Leaves post before work done",
+      "id": 95143,
+      "field": "complete",
+      "old": "အလုပ်မပြီးမချင်း",
+      "wrong": "အလုပ်မစခင်",
+      "result": "rejected"
+    },
+    {
+      "case": "Taste readiness condition inverted",
+      "id": 79678,
+      "field": "detail",
+      "old": "အဆင်သင့်ဖြစ်ရင်",
+      "wrong": "အဆင်သင့်မဖြစ်ခင်",
+      "result": "rejected"
+    },
+    {
+      "case": "Physical list changed to mental note",
+      "id": 79677,
+      "field": "detail",
+      "old": "ဒီစာရင်း Skonk's List",
+      "wrong": "မှတ်သားစရာအကြောင်း",
+      "result": "rejected"
+    },
+    {
+      "case": "Loch Modan direction reversed",
+      "id": 95143,
+      "field": "detail",
+      "old": "Loch Modan (လော့ခ် မိုဒန်) တောင်ဘက်",
+      "wrong": "Loch Modan (လော့ခ် မိုဒန်) မြောက်ဘက်",
+      "result": "rejected"
+    },
+    {
+      "case": "Farholde coast changed southwest",
+      "id": 95315,
+      "field": "objective",
+      "old": "အရှေ့တောင်ဘက်",
+      "wrong": "အနောက်တောင်ဘက်",
+      "result": "rejected"
+    },
+    {
+      "case": "Behind keep changed in front",
+      "id": 92872,
+      "field": "detail",
+      "old": "နောက်ဘက်ရှိ ကမ်းပါး",
+      "wrong": "ရှေ့ဘက်ရှိ ကမ်းပါး",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap actual stage actions 92872.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap actual stage actions 92872.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap actual stage actions 79677.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap actual stage actions 79677.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap actual stage actions 79678.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable absent 92867.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable absent 95143.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable absent 95315.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable absent 79678.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Swap5 Maulers and6 Prowlers keeping same total17 targets",
+      "result": "rejected by exact target table contract"
+    },
+    {
+      "case": "Restore retired Balmy Brew with unchanged ingredient count",
+      "result": "rejected by exact current item table contract"
+    }
+  ],
+  "sourceReparse": "PASS",
+  "paragraphAndMarkerChecks": "PASS",
+  "linguisticLint": "PASS",
+  "buildReleaseValidateFields": "PASS",
+  "rootOwnIDMetadataComparison": "PASS",
+  "allFinalEditedSHA256": {
+    "92707": {
+      "title": "835a85553b8c5858c7bbe901fafc90513fa16d36a751a5daf1c39ba7881fb357",
+      "detail": "f5ce0af1534b28931e31247858508fbe79f41efd04c24857f020165f7f26168f",
+      "objective": "88caefa25fe2bb16e542aec08bf2c740b817a9fd708f6e07693d2a5df1a66a61",
+      "progress": "306b7d3f899077d6803ddb4dd325b04960bb232b5561b6f8067baf0c5c8a2c1f",
+      "complete": "e90fbac38432d83a1a24d7aa9c7806db15303c204668771cbebfb8fb6f2de910"
+    },
+    "92872": {
+      "title": "3e45113fb6dcfb09b02048917a5c66b637424c115112144d8abf359b52f977ea",
+      "detail": "708209434de16c4c5f9875b0e8391e8ac665261026e1c4f002902bc3fb18018a",
+      "objective": "5a8d4e4fe74e088152384c5cdee0c5301b827821c74dfcd12b32563303326f40",
+      "progress": "648124b372278d30b3673bf77e2850305d9ab0012bfd5c985317ae941fc63871",
+      "complete": "41c296d357d92aae8d785354c99d748b7632b12a82e4117b8c4faeedf44af9d4"
+    },
+    "92867": {
+      "title": "11fb58735a893c6b38141267d545c135ddbc84ed191a169edf9cf29fd9f41054",
+      "detail": "75276ecdd13c04d9cc8bea84502d3231fe0e825109621fc311cd09e228e1b32f",
+      "objective": "47168b357de95141fb791679dff8f737c8f84662d8e13b8cd7ad39bf61968256",
+      "progress": null,
+      "complete": "997430e6a5551db6286e37864a94a01e41756d0b5ae0c5150c4f09e32c5e3b53"
+    },
+    "95143": {
+      "title": "8c97dbb20fbca95f0024b101e74065eb4c8c0032d5c1e2318f881351633aeac0",
+      "detail": "b5ab32fc80d9cd3dd9222204348caddfcd413ece740ded222dc298695799fe00",
+      "objective": "e66fe72604a95f759f6b45d7b62e97edf4ee5f149f5cf86c9bc0c60069708ad2",
+      "progress": null,
+      "complete": "3cd7756606900b1757d3c5b9916f11401e9c5939aa3696b5a2a44a1dbe6abd8d"
+    },
+    "95315": {
+      "title": "a6b21e85f724b7fd4f1684755e2699b3a05f8d87ed16e18dc11e8751010b1c9e",
+      "detail": "ff517a561917873641b1f42501c2764a73d3afe48b645a698a8324535d8606bf",
+      "objective": "58789e334c452ac7e9a4d87ac7300c9e963fa5059a49628de1da732e85f4938d",
+      "progress": null,
+      "complete": "ef334c227b4e9b8e2f9dc6d14b2a76eea7bee684c76de84cabf5db8f5269a4ab"
+    },
+    "79624": {
+      "title": "4eebaa38f94cd001042795cc03ee67c52fc3c7f701db316dbbf238f5cc401cc7",
+      "detail": "8fb600822435e59331dec93e076d929365ac617c185206f9bdb6e2efffecce3f",
+      "objective": "810b11bedaae5fc38b06e46c4642c7a218cb2ac9a04cbf26abfc21434d2cc31c",
+      "progress": "b267696e8a9ae4360c1fa518aaa515bd62513f05bd60ec9bdda7a7744c9fb760",
+      "complete": "bc1ff4589363f3ed315e66f91a5caad8bc7d596aa1fe316d6d7cee8f35496429"
+    },
+    "79677": {
+      "title": "43db9deea81790873125a8ebe09908c8fa50e1171d00802ad3b467e0af00c4b6",
+      "detail": "2a348d008394c2a5ae09c76548bbc517f35a952a4c240d40528547489583e556",
+      "objective": "b891471836b152e50ae9ecb6ad13c6eb1a59c7658a0b1b8825bb659c9487c7f4",
+      "progress": "3f5545951646deba9721e03a73ebc63ea3bf854ea9679ad1c678d21025cdb5af",
+      "complete": "e5490b549d63d18c11f6c117acc66c9cb01136344209700013cbbeaca4a6670f"
+    },
+    "79678": {
+      "title": "2784490ace8694345e48f5ec1c7e0801a99e9207da6f51bd0af8648a930469cb",
+      "detail": "b572a1db74035763f2e4c8f9dcdf2ac1c27531f3648cb4a53c62815770222845",
+      "objective": "98a0f6ffc65d47b8adc1e6c779230304823783f6793e65862cd5e1102668d4e6",
+      "progress": null,
+      "complete": "73be2de21ed67a0af0de864ec3b8d68eb00d186b0909d288897d2a90b654078d"
+    }
+  },
+  "claim": "Actual source and semantic controls supplement separate assisted bilingual author reread. Independent review pending; native/live/controller not proven."
+}

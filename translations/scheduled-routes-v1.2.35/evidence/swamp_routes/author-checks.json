@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "quests": 24,
+  "fields": 114,
+  "reviewGroups": 3,
+  "checks": [
+    "actual linguistic_lint.lint",
+    "actual build_release.validate_fields",
+    "current primary reparse",
+    "paragraph boundaries",
+    "source and final hashes",
+    "genuine DeepL indexed raw proof",
+    "maintained pronunciation exact intersection"
+  ],
+  "sourceBoundSemanticCheckReceiptSHA256": "f04dc588d15d5469b7953d1450720d748d7347028acc67a63c803efa0628964c",
+  "meaningfulRejectedControls": 80,
+  "independentReviewerRequired": true
+}

@@ -1,0 +1,72 @@
+{
+  "result": "PASS",
+  "partition": "arathi_routes",
+  "reviewedAtUTC": "2026-12-07T07:16:54.647006+00:00",
+  "questIDs": 8,
+  "questIDList": [
+    92707,
+    92872,
+    92867,
+    95143,
+    95315,
+    79624,
+    79677,
+    79678
+  ],
+  "fieldSlots": 40,
+  "availableEnglishFields": 36,
+  "enabledMyanmarFields": 36,
+  "sourceAbsentProgressFields": 4,
+  "affectedTextFields": 0,
+  "affectedTextFieldList": [],
+  "documentaryChanges": 0,
+  "pronunciationChanges": 0,
+  "acceptedCorrectionsChanges": [],
+  "priorIndependentReview": "arathi_routes.json",
+  "priorIndependentReviewSHA256": "e4fcaec2faaff62ed7677f0d85f50f8cb608a22c1cde40bc53d5de99f661cb8b",
+  "priorActualFullLinguisticReviewApplies": "All candidate edited text, pronunciations, annotation exceptions and review audit bytes exactly equal the frozen author files reviewed in the prior actual full English/rawDeepL/finalMyanmar pass. No second full linguistic reread is claimed or needed for unchanged text.",
+  "candidateHashesBefore": {
+    "edited.json": "b4dbd755e11dc8615b0d3722b8d4a593d98211eaf8e6d5e86311e6b52f4b0e72",
+    "pronunciations.json": "3921ad55a7472c46d98c53fed3b7d3ea6048d9acd51993c871c6b3a4a2cdf1c4",
+    "review-audit.json": "122ac74e94ed8c0340c51eda6e449fc5ad4195cfb084154950232ca3a6f38520",
+    "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+  },
+  "candidateHashesAfter": {
+    "edited.json": "b4dbd755e11dc8615b0d3722b8d4a593d98211eaf8e6d5e86311e6b52f4b0e72",
+    "pronunciations.json": "3921ad55a7472c46d98c53fed3b7d3ea6048d9acd51993c871c6b3a4a2cdf1c4",
+    "review-audit.json": "122ac74e94ed8c0340c51eda6e449fc5ad4195cfb084154950232ca3a6f38520",
+    "annotation-exceptions.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "accepted-corrections.json": "5fbde3205ca6660f40a75696dfcf836e42a8f402042cb212f46dbaa9f277b47a"
+  },
+  "candidateContentComparison": {
+    "edited.json": "JSON content and bytes exactly match independently reviewed author file",
+    "pronunciations.json": "JSON content and bytes exactly match independently reviewed author file",
+    "review-audit.json": "JSON content and bytes exactly match independently reviewed author file",
+    "annotation-exceptions.json": "JSON content and bytes exactly match independently reviewed author file"
+  },
+  "checks": {
+    "linguisticLint": "PASS",
+    "buildReleaseValidateFields": "PASS for all8quests/all40slots",
+    "currentEnglishAndAuditHashAliases": "PASS",
+    "canonicalMyanmarHashAliasesChecked": 120,
+    "sourceAbsenceAndNullFields": "PASS4 absent Progress slots remain null",
+    "acceptedCorrections": "changes[] and immutable original author flag verified",
+    "originalIndependentReport": "unchanged and pinned by approved-corrections.json",
+    "originalAuthorFrozenFiles": "All42before+after unchanged",
+    "candidateFiles": "All5before+after unchanged"
+  },
+  "frozenAuthorManifestSHA256Before": "1313172f216a0cee18724b50e445d84176d91f789da262daea643e3b50cdb532",
+  "frozenAuthorManifestSHA256After": "1313172f216a0cee18724b50e445d84176d91f789da262daea643e3b50cdb532",
+  "frozenAuthorFilesVerifiedBefore": 42,
+  "frozenAuthorFilesVerifiedAfter": 42,
+  "validatorSourceHashes": {
+    "build_release.py": "d6c0a70ab6d57672e7d254496208d9e976fb69ba0239b69ceeb013fcb3b4a413",
+    "linguistic_lint.py": "7dcb4bddcb650c525031d5e6dc9520d0577d4ff8797bd11fc5addc2215ab6b82"
+  },
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationNativeApproval": "pending; editorial pronunciations not native-certified",
+  "currentLiveVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "mutations": "Only this assigned independent candidate-review report was written; no candidate/author/shared root/state/Git changes."
+}

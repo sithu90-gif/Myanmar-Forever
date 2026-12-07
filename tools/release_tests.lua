@@ -2359,3 +2359,43 @@ if A.quests[2258] and A.quests[92914] and A.quests[6141] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:7December morning source identities,distinct race/branch stages,source absences and unsupported selector holds.')
 end
+
+-- 7December afternoon: new exact-ID/state and distinct race/branch steps.
+if A.quests[1396] and A.quests[93224] and A.quests[79624] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({1392,1393,1396,1398,1418,1421,1423,94929,698,699,1422,1426,1427,1428,1430,93176,1424,1429,1444,1445,93429,93430,93585,93663,93568,93574,93224,93225,93226,93227,94872,94873,92811,92812,1389,93464,93465,93678,93679,93684,93685,93686,92707,92872,92867,95143,95315,79624,79677,79678}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'7DecemberAfternoon new identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'7DecemberAfternoon exactID/state:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'7DecemberAfternoon exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','7DecemberAfternoon null fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown() and MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','7DecemberAfternoon wrongtitle accepted:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:7DecemberAfternoon50 records,150 dialogue states and50 wrong-title controls.')
+end
+if A.quests[1396] and A.quests[93224] and A.quests[79624] then
+  for _,c in ipairs({{1418,"objective",{"Neeka Bloodscar"}},{1396,"objective",{"Young Sawtooth Crocolisks","Sorrow Spinners","Swamp Jaguars","Watcher Biggs"}},{1421,"objective",{"Caravan Chest","Wizards' Reagents","Fallow Sanctuary","Watcher Biggs"}},{1398,"objective",{"Sundried Driftwood","Watcher Biggs"}},{94929,"objective",{"Shipment to Farholde Keep","Demar Brant","Farholde Keep","Riverglades"}},{1423,"objective",{"Lost Supplies","Quartermaster Lungertz"}},{1393,"objective",{"Galen Goodward","Swamp of Sorrows","Galen's Strongbox"}},{1392,"objective",{"Noboru's Cudgel","Harborage","Swamp of Sorrows"}},{698,"objective",{"Unprepared Sawtooth Flanks","Tok'Kar"}},{699,"objective",{"Sawtooth Snapper Claws","Tok'Kar"}},{1422,"objective",{"Katar","Swamp of Sorrows"}},{1426,"objective",{"Marsh Murlocs","Marsh Inkspewer","Marsh Flesheater","Katar"}},{1427,"objective",{"Tok'Kar","Swamp of Sorrows"}},{1428,"objective",{"Marsh Inkspewers","Marsh Flesheaters","Marsh Oracles","Katar"}},{1430,"objective",{"Monstrous Crawler Legs","Dar"}},{93176,"objective",{"Entomology Starter Kit","Arbor Tarantula","Hay Weevil Specimen","Flesh Picker"}},{1424,"objective",{"Fel'zerul","Stonard","Atal'ai Artifacts"}},{1429,"objective",{"Bundle of Atal'ai Artifacts","Atal'ai Exile","Hinterlands"}},{1444,"objective",{"Fel'Zerul","Stonard"}},{1445,"objective",{"Fetishes of Hakkar","Fel'Zerul","Stonard"}},{93429,"objective",{"Lost Ones","Fallow Sanctuary"}},{93430,"objective",{"Pelluk","Lost One Fisherman","Lucky Lure"}},{93585,"objective",{"Father Tuttle","Harborage"}},{93663,"objective",{"Dar","Harborage","Courier's Shipment"}},{93568,"objective",{"Partially Digested Collar","Shen'dralas","Desolace"}},{93574,"objective",{"Corpsefeeder's Carapace"}},{93224,"objective",{"Carved Centaur Totems","Captain Pentigast","Nijel's Point","Desolace"}},{93225,"objective",{"Carved Centaur Totems","Gurda Wildmane","Ghost Walker Post","Desolace"}},{93226,"objective",{"Totem Tote","Magram Quartermaster","Magram Village","Magram Clan Centaur","Neutral"}},{93227,"objective",{"Totem Tote","Gelkis Quartermaster","Gelkis Village","Gelkis Clan Centaur","Neutral"}},{94872,"objective",{"Totem Tote","Magram Quartermaster","Magram Village","Magram Clan Centaur","Neutral"}},{94873,"objective",{"Totem Tote","Gelkis Quartermaster","Gelkis Village","Gelkis Clan Centaur","Neutral"}},{92811,"progress",{"Desolace","centaur","Magram Clan"}},{92812,"progress",{"Desolace","centaur","Gelkis","Khan"}},{1389,"objective",{"Draenethyst crystals","Magtoor","The Harborage","Swamp of Sorrows"}},{93464,"objective",{"mage","Desolace","draenethyst"}},{93465,"objective",{"Gimashi","Draenethyst","Gimashi's Findings","Azore Aldamort"}},{93678,"objective",{"Azore's Transcription","Magtoor","Harborage","Swamp of Sorrows"}},{93679,"objective",{"Onku","Magtoor"}},{93684,"objective",{"draenei","draenethyst","Blasted Lands"}},{93685,"objective",{"Flawless Draenethyst Sphere","Kum'isha the Collector","Blasted Lands","Azeroth"}},{93686,"objective",{"Flawless Draenethyst Sphere","Kum'isha the Collector"}},{92707,"objective",{"Goliath's Wristguards","Drum Fel","Hammerfall"}},{92872,"objective",{"Pouch of Tomb Dust","The Great Sea","Caretaker Alaric","Stromgarde Keep"}},{92867,"objective",{"Boulderfist","Syndicate","Witherbark","Stromgarde Keep","Groundskeeper Lomar"}},{95143,"objective",{"Tan'jani","Rog'mar","Riverglades"}},{95315,"objective",{"Captain Nials' Correspondence","Demar Brant","Farholde Keep","Riverglades"}},{79624,"objective",{"ogre","Illegible Recipe"}},{79677,"objective",{"Skonk","Arathi Highlands"}},{79678,"objective",{"Skonk"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'7DecemberAfternoon source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'7DecemberAfternoon source identity lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{1418,"progress"},{1422,"progress"},{1427,"progress"},{1444,"progress"},{93429,"progress"},{93585,"progress"},{92811,"detail"},{92811,"objective"},{92812,"detail"},{92812,"objective"},{93464,"progress"},{93679,"progress"},{93684,"progress"},{93686,"progress"},{93686,"complete"},{92867,"progress"},{95143,"progress"},{95315,"progress"},{79678,"progress"}}) do assert(not A.quests[r[1]][r[2]],'7DecemberAfternoon invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({}) do assert(not A.quests[r[1]][r[2]],'7DecemberAfternoon unsupported field enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[698].en==A.quests[699].en and A.quests[698].objective~=A.quests[699].objective,'Lack of Surplus stages collapsed')
+  assert(A.quests[1422].en==A.quests[1426].en and A.quests[1426].en==A.quests[1427].en and A.quests[1422].objective~=A.quests[1426].objective,'Sea threat stages collapsed')
+  assert(A.quests[93224].en==A.quests[93225].en and A.quests[93224].objective~=A.quests[93225].objective,'Faction totem recipients collapsed')
+  assert(A.quests[93226].en==A.quests[94872].en and A.quests[93226]~=A.quests[94872] and A.quests[93227].en==A.quests[94873].en and A.quests[93227]~=A.quests[94873],'Friendship faction variants collapsed')
+  assert(A.quests[92811].en==A.quests[92812].en and A.quests[92811]~=A.quests[92812],'Economic Warfare branches collapsed')
+  assert(A.quests[470].complete and A.quests[1274].detail and not A.quests[679].objective and not A.quests[511].progress and not A.quests[92743].detail and not A.quests[92743].objective and not A.quests[96018].objective and not A.quests[97821].complete,'Prior reviewed fields/source holds changed')
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:7December afternoon source identities,distinct race/branch stages,source absences and unsupported selector holds.')
+end

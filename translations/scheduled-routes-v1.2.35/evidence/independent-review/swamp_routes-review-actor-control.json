@@ -1,0 +1,44 @@
+{
+  "result": "PASS",
+  "sourceEnglishSHA256": "a53e4a669379e5b834ed15e4945ded94684a659faee81e44707e71c05acfb31d",
+  "authorMyanmarSHA256": "a783bb319a71672fd3f96235689304b01f76b3f7331539246443ea28af92b9c0",
+  "proposedMyanmarSHA256": "2f81ff93327cc7b3f80807481165f0223521b781cea7f99c7558c0cd64acd7f3",
+  "proposedSentence": "ငါးလူတွေ နာကျင်မှုအရသာကို သိသွားပြီ။",
+  "proposedOnlyNotApplied": true,
+  "sourceBoundContract": {
+    "id": 1426,
+    "field": "complete",
+    "englishTerms": [
+      "fish men",
+      "know pain"
+    ],
+    "englishSHA256": "a53e4a669379e5b834ed15e4945ded94684a659faee81e44707e71c05acfb31d",
+    "reviewedMyanmarSHA256": "a783bb319a71672fd3f96235689304b01f76b3f7331539246443ea28af92b9c0",
+    "proposedMyanmarSHA256": "2f81ff93327cc7b3f80807481165f0223521b781cea7f99c7558c0cd64acd7f3",
+    "terms": [
+      "ငါးလူတွေ နာကျင်မှုအရသာကို သိသွားပြီ။"
+    ],
+    "forbidden": [
+      "ငါးလူတွေ နာကျင်တတ်တယ်ဆိုတာ သိပြီ။"
+    ],
+    "sourceEnglishSentence": "The fish men know pain.",
+    "sourceURL": "https://www.wowhead.com/forever/quest%3D1426/threat-from-the-sea",
+    "sourceHTMLSHA256": "1869477b3cef89f8ad8fa8a8b963adeeac89daa4461289eba605dc33d5198abb",
+    "reason": "Bind the experiencer/knower to the fish-men, preserving Katar’s cruel enjoyment of their suffering. The original actor-ambiguous proposition about their capacity to feel pain must not recur.",
+    "meaningfulBadControl": "Replacing or removing the full fish-men-experience sentence must fail this source-bound guard."
+  },
+  "negativeControls": [
+    {
+      "case": "original actor-ambiguous field",
+      "result": "rejected"
+    },
+    {
+      "case": "removed experience sentence",
+      "result": "rejected"
+    },
+    {
+      "case": "speaker learns instead of fish-men",
+      "result": "rejected"
+    }
+  ]
+}
