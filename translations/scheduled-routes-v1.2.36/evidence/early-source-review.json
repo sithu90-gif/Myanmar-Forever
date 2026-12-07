@@ -1,0 +1,83 @@
+{
+  "currentUnavailable": [
+    {
+      "id": 1301,
+      "sourceHTMLSHA256": "541c20edb95c587fee0789fa92cde9aa4a4fde8bf5b777278ef733ec76b3ac81",
+      "sourceURL": "https://www.wowhead.com/forever/quest%3D1301/james-hyal",
+      "reason": "Explicit current own-page no-longer-available statement; no draft/count."
+    },
+    {
+      "id": 1374,
+      "sourceHTMLSHA256": "1bbd0991adf615665d453a5dde8c0d59b6fe20be742ccbd3f940319f66ecbfef",
+      "sourceURL": "https://www.wowhead.com/forever/quest%3D1374/khan-jehn",
+      "reason": "Explicit current own-page no-longer-available statement; no draft/count."
+    }
+  ],
+  "blockedSources": [
+    {
+      "id": 2358,
+      "references": {
+        "sixty": {
+          "url": "https://www.60.tools/quests/2358-horns-of-nezra",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "wowhead": {
+          "url": "https://www.wowhead.com/forever/quest%3D2358/horns-of-nezra",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      },
+      "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+    },
+    {
+      "id": 636,
+      "references": {
+        "sixty": {
+          "url": "https://www.60.tools/quests/636-legends-of-the-earth",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "wowhead": {
+          "url": "https://www.wowhead.com/forever/quest%3D636/legends-of-the-earth",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      },
+      "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+    },
+    {
+      "id": 1425,
+      "references": {
+        "sixty": {
+          "url": "https://www.60.tools/quests/1425-deliver-the-shipment",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "wowhead": {
+          "url": "https://www.wowhead.com/forever/quest%3D1425/deliver-the-shipment",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      },
+      "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+    }
+  ],
+  "deferredConfirmedActiveConnectedLater": [
+    {
+      "id": 79731,
+      "title": "The Troll Scroll",
+      "reason": "Priest-class Stranglethorn riddle; reserve for connected Stranglethorn chapter, not misclassified Scarlet Monastery."
+    }
+  ],
+  "newSourcePlaceholdersToHold": [
+    {
+      "id": 78699,
+      "field": "detail",
+      "english": "Description",
+      "reason": "Current primary actual placeholder and installed reward-only step; hold full field, no invented dialogue."
+    },
+    {
+      "id": 78699,
+      "field": "objective",
+      "english": "Log",
+      "reason": "Current primary placeholder and installed S8 Log agree; hold full field, no invented instruction."
+    }
+  ],
+  "previousConditionalPromotionsEvidence": "translations/scheduled-routes-v1.2.35/evidence/early-source-review.json",
+  "note": "Current source84candidate audit; Scarlet/Razorfen cross-step1109→1113 documented across partitions. Gnomeregan nine machine records are3stages across3physicalobjects142487/175084/175085, countedonceperexactID, not nine different adventures. Installed4604 prereq2955 vs expectedstage candidate mustbechecked against currenttables; no guessed repair. Current CrownWill39–43 fullchain, TarethaGift40 andotherdungeonfinales explicit, notcompletelevelband."
+}

@@ -1,0 +1,422 @@
+{
+  "result": "PASS",
+  "allRequiredFindingsResolved": true,
+  "affectedDocumentaryReviews": {
+    "gnomeregan_scarlet": [
+      {
+        "file": "semantic-contracts.json",
+        "originalSHA256": "3b18a082aef77b9c26a02850d2ad20b22b7cf048fcc8748728080c8fa766b39e",
+        "reviewedCopySHA256": "966c3e53b4e2081f9e0d03dcabdb076d477b4e527603a9bf228243784a3daba1",
+        "approvedCorrectedSHA256": "966c3e53b4e2081f9e0d03dcabdb076d477b4e527603a9bf228243784a3daba1",
+        "jsonPath": [
+          "actions",
+          12,
+          "needles",
+          0
+        ],
+        "oldValue": "ငါ့လက်ရာ မဟုတ်ဘူး",
+        "newValue": "ငါ့ဟာ မဟုတ်ဘူး",
+        "englishSHA256": "223a29cb03479b2122bd1874f9c08839aaa75f84ec724d00358c5daa64903ff4",
+        "result": "PASS; exact single leaf changed, all other document content identical; only one application mechanism used",
+        "independentAffectedReview": "independent-review/gnomeregan_scarlet-correction-review.json",
+        "independentAffectedReviewSHA256": "44353675df5e9fc40e655ddedbd5686a08440a4d2008a6c08a98fa2fab842d27"
+      }
+    ]
+  },
+  "acceptedDocumentaryCorrections": [
+    {
+      "partition": "gnomeregan_scarlet",
+      "file": "semantic-contracts.json",
+      "authorFileSHA256": "3b18a082aef77b9c26a02850d2ad20b22b7cf048fcc8748728080c8fa766b39e",
+      "correctedFileSHA256": "966c3e53b4e2081f9e0d03dcabdb076d477b4e527603a9bf228243784a3daba1",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "semantic-contracts.json",
+          "authorFileSHA256": "3b18a082aef77b9c26a02850d2ad20b22b7cf048fcc8748728080c8fa766b39e",
+          "jsonPath": [
+            "actions",
+            12,
+            "needles",
+            0
+          ],
+          "oldValue": "ငါ့လက်ရာ မဟုတ်ဘူး",
+          "newValue": "ငါ့ဟာ မဟုတ်ဘူး",
+          "englishSHA256": "223a29cb03479b2122bd1874f9c08839aaa75f84ec724d00358c5daa64903ff4",
+          "reviewedMyanmarSHA256": "4c04588d10390b37eb7de51edac00aa783ff3665a7985c6f674834243533abf6",
+          "proposedMyanmarSHA256": "a7521db298fe935c5dcb4772c48b513725fa37e2ac985ce81bc07d178c7c710b",
+          "sourceEvidence": {
+            "sourcePhrase": "A ring from Gnomeregan?  Let's see... not mine, but interesting.",
+            "corroboratingQuest": 2950,
+            "corroboratingSourcePhrase": "No, no, no - I'm not all of the sudden saying that the ring is mine.",
+            "corroboratingEnglishSHA256": "edaf44f346f3a8d7d052347dfcc165cf9da199925925b923d38d413e58dd538d",
+            "corroboratingHTMLSHA256": "bb4984a77706da8594095acc5da188ac40fd87ec459a50b200ea79971b53670b"
+          },
+          "reason": "Required source-semantic correction changes the guarded phrase from maker to ownership. Update this one existing JSON leaf in a derived evidence copy; preserve frozen author evidence. Do not also apply semanticContractChanges to this leaf."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/gnomeregan_scarlet/semantic-contracts.json",
+      "correctedPublicPath": "evidence/gnomeregan_scarlet/semantic-contracts.json"
+    }
+  ],
+  "heldSourceConflicts": [
+    {
+      "id": 2945,
+      "field": "complete",
+      "reason": "Unresolved current source quantity conflict: Progress and actual Required money table require three silver coins, while Completion explicitly deposits a silver coin. No current live capture resolves this narrative difference. Full field held without neutralizing or changing quantity.",
+      "sourceEnglish": "You place the ring inside the Sparklematic 5200 and deposit a silver coin into the slot.\n\nPainful grinding noises emanate from the machine as it begins to jerk around violently.  One can only guess what is happening with the ring inside the machine...\n\nThe machine suddenly stops, trumpeting its cessation with a simple \"Ding!\"  The item receptacle opens up to reveal a small box that is neatly wrapped with a red bow.  It would appear that the Sparklematic 5200 also gift wraps!",
+      "sourceHTMLFile": "2945-wowhead.html",
+      "sourceHTMLSHA256": "8468845dcc6ff6492a8eb13d182bc70dff3314a031fabbf2f607dd6e54bd5ccb",
+      "rawDeepLProposal": "သင်သည် လက်စွပ်ကို Sparklematic 5200 အတွင်း ထည့်ပြီး စလော့ထဲသို့ ငွေကြေးတစ်စင်း ထည့်လိုက်သည်။\n\nစက်ထဲမှ နာကျင်ဖွယ် ကြိတ်သံများ ထွက်ပေါ်လာပြီး စက်သည် ပြင်းထန်စွာ လှုပ်ခါတက်သည်။ စက်အတွင်းရှိ လက်စွပ်နှင့် ဘာဖြစ်နေသည်ကို ခန့်မှန်းနိုင်သေးပေမယ့်…\n\nစက်သည် တစ်ချက်တည်း \"ဒင်း!\" ဟု အသံထွက်ကာ ရုတ်တရက် ရပ်သွားသည်။ ပစ္စည်းထည့်ခွက်က ဖွင့်လှစ်လာပြီး နီရောင်ဘောဖြင့် သပ်သပ်ရပ်ရပ် ချုပ်ထားသော သေးငယ်တဲ့ သေတ္တာလေးတစ်လုံးကို ပြသသည်။ Sparklematic 5200 က လက်ဆောင်ထုပ်ပိုးပေးတာလည်း ပါပုံရသည်။",
+      "rawDeepLRequestFile": "deepl-3-request.json",
+      "rawDeepLResponseFile": "deepl-3-response.json",
+      "rawDeepLIndexFile": "deepl-3-index.json",
+      "requestIndex": 4,
+      "responseIndex": 4,
+      "responseTargetIndex": 0,
+      "englishSHA256": "0effbfe97817a96e3f423793b270ae1f2f210440955a1528d7175ec7c1f46ee1",
+      "rawDeepLSHA256": "18f2cfd0f0ba030332bb7234134578f9f729a7d1f609188ac36f917e3ba154a1",
+      "requiredMoneyTableEvidence": "<span>Required money: </span><span class=\"moneysilver\">3</span>",
+      "resolutionNeeded": "Sanitized current live capture or further authoritative quest-state proof."
+    },
+    {
+      "id": 78699,
+      "field": "detail",
+      "reason": "Actual current primary literal 'Description' is a generic unsupported dummy label, not quest narrative/instructions. Installed objective Log agrees for objective. No replacement English narrative or live source supports enabling it. Full field held; genuine raw label translation retained as proposal only.",
+      "sourceEnglish": "Description",
+      "sourceHTMLFile": "78699-wowhead.html",
+      "sourceHTMLSHA256": "dfe9b8d41bc4630fa40393e3db776f6f55054e271763e1e96474bcde29316c56",
+      "rawDeepLProposal": "ဖော်ပြချက်",
+      "rawDeepLRequestFile": "deepl-6-request.json",
+      "rawDeepLResponseFile": "deepl-6-response.json",
+      "rawDeepLIndexFile": "deepl-6-index.json",
+      "requestIndex": 10,
+      "responseIndex": 10,
+      "responseTargetIndex": 0,
+      "englishSHA256": "526e0087cc3f254d9f86f6c7d8e23d954c4dfda2b312efc29194ae8a860106ba",
+      "rawDeepLSHA256": "9f72d36a5fbec790a5cb50201929b21056f5e51a3d9bc72516542c13a9f9fdf0",
+      "resolutionNeeded": "Authoritative current narrative or sanitized live capture, without guessing a substitute."
+    },
+    {
+      "id": 78699,
+      "field": "objective",
+      "reason": "Actual current primary literal 'Log' is a generic unsupported dummy label, not quest narrative/instructions. Installed objective Log agrees for objective. No replacement English narrative or live source supports enabling it. Full field held; genuine raw label translation retained as proposal only.",
+      "sourceEnglish": "Log",
+      "sourceHTMLFile": "78699-wowhead.html",
+      "sourceHTMLSHA256": "dfe9b8d41bc4630fa40393e3db776f6f55054e271763e1e96474bcde29316c56",
+      "rawDeepLProposal": "မှတ်တမ်း",
+      "rawDeepLRequestFile": "deepl-6-request.json",
+      "rawDeepLResponseFile": "deepl-6-response.json",
+      "rawDeepLIndexFile": "deepl-6-index.json",
+      "requestIndex": 11,
+      "responseIndex": 11,
+      "responseTargetIndex": 0,
+      "englishSHA256": "21e49eb2b299c9f7503a1236ecc80e1c51dd9e07989a3c12283df174067cc1aa",
+      "rawDeepLSHA256": "6c4bc184aef414936551fc60a044410d066b52632b8f915982767e807365bdd0",
+      "resolutionNeeded": "Authoritative current narrative or sanitized live capture, without guessing a substitute."
+    },
+    {
+      "id": 518,
+      "field": "objective",
+      "reason": "Full field held: current English narrative and primary objective table14 NPC2254 plus UA14 conflict with installed English objective text10. Installed record10 identifies NPC2254 but does not encode a count. Current live/server count unavailable. No neutralized or guessed instruction enabled.",
+      "sourceEnglish": "Kill 14 Crushridge Maulers for Melisara in Tarren Mill.",
+      "rawDeepLProposal": "Tarren Mill တွင် Melisara အတွက် Crushridge Maulers ၁၄ ဦးကို သတ်ပါ။",
+      "rawDeepLRequestFile": "deepl-3-request.json",
+      "rawDeepLResponseFile": "deepl-3-response.json",
+      "rawDeepLIndexFile": "deepl-3-index.json",
+      "requestIndex": 6,
+      "responseIndex": 6,
+      "responseTargetIndex": 0,
+      "rawDeepLSHA256": "fcba502c142834bf2bcceecc13e84c0a9c8d481d351af7620287c258f4f28b4f",
+      "installedEnglishObjective": "Kill 10 Crushridge Maulers for Melisara in Tarren Mill.",
+      "primaryObjectiveQuantity": 14,
+      "primaryTargetNPC": 2254,
+      "nativeMyanmarProofreading": "pending",
+      "currentLiveVerification": "not tested"
+    }
+  ],
+  "semanticContractExclusions": [],
+  "sourceCaveats": {
+    "gnomeregan_scarlet": [
+      {
+        "ids": [
+          2951,
+          4601,
+          4602,
+          2952,
+          4605,
+          4606,
+          2953,
+          4603,
+          4604
+        ],
+        "decision": "Nine current active records are three stages across three actual machines, not nine adventures. GO142487:2951->2952->2953;GO175084:4601->4605->4603;GO175085:4602->4606->4604. Initial offers require item9308 and3silver; completion-only stages have only title/complete; repeats have direct Progress/title/complete and no detail/objective.",
+        "metadataDiscrepancy": "Installed zones133 versus current category721 retained separately. Installed4604record13=[2955,4605,4606] is suspect; actual current4604Requires4606. No invented replacement/runtime repair, current live eligibility remains untested."
+      },
+      {
+        "ids": [
+          2945,
+          2947,
+          2948,
+          2949,
+          2950
+        ],
+        "decision": "Shared grime-ring start then distinct Alliance Talvash/Ironforge and Horde Nogg/Orgrimmar branches. Source optional keep ring or find crafter, engravedTdK versusNOG unresolved until later NPC. Each improvement needs providedBrilliantGoldRing9362+SilverBar2842x1+MossAgate1206x1+30silver; rewards9538 versus9588.2945 S11/provided9326 and table3silver; singular completion coin unresolved, fullhold."
+      },
+      {
+        "ids": [
+          98300
+        ],
+        "decision": "Geographic Ironforge chapter, handoff from reviewed98297 via installed13; not Ring continuation. S11/currentprovideditem280392Howin'sMissive to KingMagni2784. Two travel options and King conditional northern-border response preserved."
+      },
+      {
+        "ids": [
+          1051,
+          1049,
+          1050,
+          1113,
+          96800
+        ],
+        "decision": "Five separate Scarlet-dungeon-related requests, not one chain.1051Horde revenge and off-dungeon Nancy/Monika return;1049Horde sage book;1050Alliance librarian book;1113Horde guano-to-hearts continuation1109;96800Alliance MagusOlvek overdue loan. Current1113own/Gatherer/installedHorde contradict UA Both label; no new faction/runtime alias invented."
+      },
+      {
+        "ids": [
+          78676,
+          78699
+        ],
+        "decision": "Both-faction Rogue8mask (WoW classID4) solo Eye theft then followup note/reward; source current requiredlevel25, level35. Current metadata changes retained as metadata, no unsupported pickup/live claim.78699 literalDescription/Log generic dummy fields formallyheld; legitimate title/complete enabled; progressunavailable."
+      }
+    ],
+    "hillsbrad_alterac": [
+      {
+        "id": 518,
+        "fields": [
+          "objective"
+        ],
+        "disposition": "Preserve full formal hold; no quantity chosen or neutralized.",
+        "evidence": "Current exact own-ID English and actual linked NPC2254 table14 plus UA14 versus installed full record8 prose10. Record10 identifies NPC2254 but carries no objective count. No actual current server/live quantity proof available. Genuine14 source/raw proposal and hashes preserved."
+      },
+      {
+        "ids": [
+          564,
+          95534
+        ],
+        "fields": [
+          "progress"
+        ],
+        "disposition": "UA-only Progress variants remain unavailable because current primary lacks English state and all secondary fetches403."
+      },
+      {
+        "ids": [
+          661,
+          495
+        ],
+        "fields": [
+          "progress"
+        ],
+        "disposition": "Current primary and UA omit state; final null, no invented dialogue."
+      },
+      {
+        "ids": [
+          564,
+          565,
+          1164,
+          1136,
+          95534,
+          660,
+          661,
+          522,
+          566,
+          508,
+          495,
+          518,
+          519,
+          520,
+          521
+        ],
+        "disposition": "All15 secondary60.tools requests403; not evidence of obsolescence. Primary pages exact own IDs, matching Gatherers, valid levels and actual objective/requirement/provided/reward tables reviewed; none is current live pickup proof."
+      },
+      {
+        "id": 564,
+        "disposition": "UA labels Both but current own quest side1 and installed Alliance race mask agree Alliance; no runtime routing changed."
+      },
+      {
+        "id": 565,
+        "disposition": "Current page explicitly updates rewards to choice of Yeti Fur Cloak/Yeti Skinner. Five dialogue fields still correctly retain cloak-making narrative; no invented runtime reward text."
+      },
+      {
+        "id": 1136,
+        "disposition": "Installed custom-objective record29 says Use a Fresh Carcass at the Flame of Uzel with GO1770. This auxiliary unverified instruction/location is not in any of the five canonical English/Myanmar fields; current page separately lists Fresh Carcass5810 and provided Kodo Skin Scroll5838. It was not imported into dialogue or used to invent summon advice. Native/live verification remains pending."
+      },
+      {
+        "id": 508,
+        "disposition": "Source pendant maps actual provided item3498 Taretha's Necklace;507 frightened Elysa continuity confirmed. No new Pendant item invented."
+      },
+      {
+        "id": 495,
+        "disposition": "Source Shalindra spelling retained in canonical English and reconciled to exact NPC2227 Sharlindra in Myanmar using actual495/521 Mapper identities."
+      },
+      {
+        "id": 95534,
+        "disposition": "Current new Forever quest active own-ID record; Singed Note213421 and Ancient Fire Elemental217305 exact table/Mapper identities retained. No comments or generic neighboring records used as definitive dialogue."
+      },
+      {
+        "ids": [
+          660,
+          661,
+          522,
+          566
+        ],
+        "disposition": "Handoffs657/659/507/523 freshly preserved HTML reparsed and read as references only, not additional translation IDs. Alliance523 Baron head recipient distinct from Horde566 Darthalia."
+      },
+      {
+        "ids": [
+          495,
+          518,
+          519,
+          520,
+          521
+        ],
+        "disposition": "Crown stages39,39,41,43,43 retained separately: report, thin forces, three lieutenants, Mug'Thol head plus Crown, final Crown delivery. Not a completed level-band or all-live-route claim."
+      }
+    ],
+    "razorfen_smithing": [
+      {
+        "id": 2752,
+        "finding": "Actual own-ID g_quests has no reqclass, and both matching current type5 Gatherer entries have reqclass0; envChange says Warrior/Paladin/Hunter instead of none. Preserve discrepancy; no claim about current live acceptance."
+      },
+      {
+        "id": 2754,
+        "finding": "Actual own-ID reqclass/classs7 and both type5 Gatherer entries reqclass7, with changed-class label Warrior/Paladin/Hunter instead of Warrior/Hunter/Druid. Current source eligibility only, no live pickup proof."
+      },
+      {
+        "scope": "secondary English",
+        "finding": "All13 sixty.tools references are explicitly403, without secondary HTML. No substituted field or omitted available current primary state; unsupported Progress remains null."
+      },
+      {
+        "scope": "UA secondary comparison",
+        "finding": "Every one of13 exact variants/all65slots reviewed; UA secondary paraphrases such as2751family tonnage,6626entrance wording,2752eagerness do not replace current English meaning. No unsupported route/count/stage conflict found in this partition."
+      }
+    ]
+  },
+  "finalReviews": {
+    "gnomeregan_scarlet": "44353675df5e9fc40e655ddedbd5686a08440a4d2008a6c08a98fa2fab842d27",
+    "hillsbrad_alterac": "3694bb2d763051bab3a31239a6fce342ac80c5e87d61c748d78ceb457ace7d1b",
+    "razorfen_smithing": "6e8e6d0979f3d3fbda4cc0d18548981a15db53ca813906e14f9b0b48d1c4f4fb"
+  },
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-07T20:36:57.376089+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "metadataPins": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "deferredCandidates": {
+    "currentUnavailable": [
+      {
+        "id": 1301,
+        "sourceHTMLSHA256": "541c20edb95c587fee0789fa92cde9aa4a4fde8bf5b777278ef733ec76b3ac81",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D1301/james-hyal",
+        "reason": "Explicit current own-page no-longer-available statement; no draft/count."
+      },
+      {
+        "id": 1374,
+        "sourceHTMLSHA256": "1bbd0991adf615665d453a5dde8c0d59b6fe20be742ccbd3f940319f66ecbfef",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D1374/khan-jehn",
+        "reason": "Explicit current own-page no-longer-available statement; no draft/count."
+      }
+    ],
+    "blockedSources": [
+      {
+        "id": 2358,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/2358-horns-of-nezra",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D2358/horns-of-nezra",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      },
+      {
+        "id": 636,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/636-legends-of-the-earth",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D636/legends-of-the-earth",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      },
+      {
+        "id": 1425,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/1425-deliver-the-shipment",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D1425/deliver-the-shipment",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      }
+    ],
+    "deferredConfirmedActiveConnectedLater": [
+      {
+        "id": 79731,
+        "title": "The Troll Scroll",
+        "reason": "Priest-class Stranglethorn riddle; reserve for connected Stranglethorn chapter, not misclassified Scarlet Monastery."
+      }
+    ],
+    "newSourcePlaceholdersToHold": [
+      {
+        "id": 78699,
+        "field": "detail",
+        "english": "Description",
+        "reason": "Current primary actual placeholder and installed reward-only step; hold full field, no invented dialogue."
+      },
+      {
+        "id": 78699,
+        "field": "objective",
+        "english": "Log",
+        "reason": "Current primary placeholder and installed S8 Log agree; hold full field, no invented instruction."
+      }
+    ],
+    "previousConditionalPromotionsEvidence": "translations/scheduled-routes-v1.2.35/evidence/early-source-review.json",
+    "note": "Current source84candidate audit; Scarlet/Razorfen cross-step1109→1113 documented across partitions. Gnomeregan nine machine records are3stages across3physicalobjects142487/175084/175085, countedonceperexactID, not nine different adventures. Installed4604 prereq2955 vs expectedstage candidate mustbechecked against currenttables; no guessed repair. Current CrownWill39–43 fullchain, TarethaGift40 andotherdungeonfinales explicit, notcompletelevelband.",
+    "deferredParallelVariants": [
+      81570,
+      97171,
+      97446,
+      98166,
+      99326,
+      80001
+    ],
+    "previousMissionEvidence": "translations/scheduled-routes-v1.2.35/evidence/deferred-early-candidates.json"
+  },
+  "EnglishSourcePolicy": "Currentprimarycontrols228canonicalEnglishfields;22source-unavailable slotsstaynull and4unsupported/conflictingfieldsstayheldwithgenuineproposals.All12930prior slotsunchangedincluding470/1274guardedrepairsandinheritedholds.Noexistingfill/runtimecapabilitychange.",
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}

@@ -1,0 +1,47 @@
+{
+  "status": "Isolated correction PASS; independent review and fresh full r2 build required",
+  "checkedAtUTC": "2026-12-07T21:34:22.793510+00:00",
+  "failure": "Lua Ring faction handoffs collapsed",
+  "rootCause": "New test incorrectly demanded different objectives for2947/2949. Both current English and reviewed Myanmar deliberately have identical optional keep-or-find-engraver instructions. Exact return NPCs and completion stories differ.",
+  "oldAssertion": "assert(A.quests[2947].en==A.quests[2949].en and A.quests[2947].objective~=A.quests[2949].objective,'Ring faction handoffs collapsed')",
+  "newAssertion": "assert(A.quests[2947].en==A.quests[2949].en and A.quests[2947]~=A.quests[2949] and A.quests[2947].objective==A.quests[2949].objective and A.quests[2947].complete~=A.quests[2949].complete and A.quests[2949].complete:find('Gnomes',1,true) and not A.quests[2947].complete:find('Gnomes',1,true),'Ring faction handoffs collapsed')",
+  "originalAssertionReproducedOnActualEncodedCatalog": "[string \"<python>\"]:1: Ring faction handoffs collapsed\nstack traceback:\n\t[string \"<python>\"]:1: in main chunk\n\t[C]: in function 'assert'",
+  "correctedAssertionOnActualEncodedCatalog": "PASS",
+  "negativeControls": [
+    {
+      "case": "collapse completions",
+      "result": "rejected"
+    },
+    {
+      "case": "swap completions",
+      "result": "rejected"
+    },
+    {
+      "case": "alias quest records",
+      "result": "rejected"
+    },
+    {
+      "case": "corrupt shared objective",
+      "result": "rejected"
+    }
+  ],
+  "catalogSHA256": "ad747d5cfddbcf4305df840aa7a01448816e09d69ddc7f2eba83ef1b717818fb",
+  "sourceEnglishSHA256": {
+    "2947": "11dd4bda563199fb3900bd3cd8ff094c3551f26e065d5beafd82e3e2ee92204d",
+    "2949": "11dd4bda563199fb3900bd3cd8ff094c3551f26e065d5beafd82e3e2ee92204d"
+  },
+  "returnNPCs": {
+    "2947": 6826,
+    "2949": 3412
+  },
+  "beforeLuaSourceSHA256": "d8dd0c6398efb624394e08701ba7e29f4611480a3e85356ac1ff0ca0537a032a",
+  "afterLuaSourceSHA256": "8364c616b053894476d011033f752ef841a5d82562d323a550b57368fa8034de",
+  "initialTestSnapshot": "release-tests-initial-failed.lua",
+  "all87HistoricalLuaSourcePrefixUnchanged": true,
+  "baselineNormalizedSHA256": "44927452bd6b08571628c19e1c186ad9508b6a74bb040074d923177bb72e08d2",
+  "translationFieldsChanged": false,
+  "runtimeCodeChanged": false,
+  "newFullBuildOutput": "build-v1.2.36-r2",
+  "initialFailedBuildPreserved": true,
+  "actualReviewedPackSHA256": "229242ec05869cade7ce17a9e58678e0989d74a4597fc4e1a4a27b1b3796145c"
+}

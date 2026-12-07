@@ -1,0 +1,130 @@
+{
+  "groups": [
+    {
+      "group": 1,
+      "questIDs": [
+        564,
+        565,
+        1164,
+        1136,
+        95534,
+        660,
+        661,
+        522,
+        566,
+        508
+      ],
+      "status": "author source review, editorial refinement and separate full English/Myanmar reread complete",
+      "fieldsRead": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "slotsActuallyRead": 50,
+      "sourcedFields": 47,
+      "enabledFields": 47,
+      "heldFields": [],
+      "sourcePins": {
+        "UA": {
+          "repository": "sysrover/UA_Forever",
+          "version": "1.2.1",
+          "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+          "checkedAt": "2026-12-07T20:36:57.376089+00:00",
+          "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+          "publishedAtUTC": "2026-12-04T18:53:00Z",
+          "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+          "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+          "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+        },
+        "QuestieDB": {
+          "version": "1.1.10",
+          "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+          "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+          "questCount": 6098,
+          "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+          "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+          "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+        }
+      },
+      "checks": [
+        "actual linguistic_lint.lint PASS",
+        "actual build_release.validate_fields PASS",
+        "current primary reparse PASS",
+        "paragraph and narrator-bracket cardinality PASS"
+      ],
+      "completedAtUTC": "2026-12-07T21:10:06.723221+00:00",
+      "artifactSHA256": {
+        "edited.json": "4f7f276ed31f8335f47a1be9e013a5ad4d9b390af374687e9e9be03652bc4e07",
+        "english-sources.json": "2a7f4e29582c1591a339a8a9292598483511ecd0153f1bf999801b621c010778",
+        "review-audit.json": "e7822f2420cb76df4744b219ec83cd3b44daf6151cf0270cdbdb2d741c051b6f",
+        "pronunciations.json": "3f1df2e9fcbb6c7ec42f1f942d7dfc2c874d87fd6d88cd6116eeffff3d54b4f7",
+        "annotation-exceptions.json": "b87e1dc6d079bbd62d818fec6b29166e416e2bb5dee8f597b9307bd4f5647600"
+      }
+    },
+    {
+      "group": 2,
+      "questIDs": [
+        495,
+        518,
+        519,
+        520,
+        521
+      ],
+      "status": "author source review, editorial refinement and separate full English/Myanmar reread complete",
+      "fieldsRead": [
+        "title",
+        "detail",
+        "objective",
+        "progress",
+        "complete"
+      ],
+      "slotsActuallyRead": 25,
+      "sourcedFields": 24,
+      "enabledFields": 23,
+      "heldFields": [
+        [
+          518,
+          "objective"
+        ]
+      ],
+      "sourcePins": {
+        "UA": {
+          "repository": "sysrover/UA_Forever",
+          "version": "1.2.1",
+          "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+          "checkedAt": "2026-12-07T20:36:57.376089+00:00",
+          "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+          "publishedAtUTC": "2026-12-04T18:53:00Z",
+          "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+          "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+          "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+        },
+        "QuestieDB": {
+          "version": "1.1.10",
+          "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+          "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+          "questCount": 6098,
+          "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+          "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+          "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+        }
+      },
+      "checks": [
+        "actual linguistic_lint.lint PASS",
+        "actual build_release.validate_fields PASS",
+        "current primary reparse PASS",
+        "paragraph and narrator-bracket cardinality PASS"
+      ],
+      "completedAtUTC": "2026-12-07T21:10:11.430097+00:00",
+      "artifactSHA256": {
+        "edited.json": "4f7f276ed31f8335f47a1be9e013a5ad4d9b390af374687e9e9be03652bc4e07",
+        "english-sources.json": "2a7f4e29582c1591a339a8a9292598483511ecd0153f1bf999801b621c010778",
+        "review-audit.json": "e7822f2420cb76df4744b219ec83cd3b44daf6151cf0270cdbdb2d741c051b6f",
+        "pronunciations.json": "3f1df2e9fcbb6c7ec42f1f942d7dfc2c874d87fd6d88cd6116eeffff3d54b4f7",
+        "annotation-exceptions.json": "b87e1dc6d079bbd62d818fec6b29166e416e2bb5dee8f597b9307bd4f5647600"
+      }
+    }
+  ]
+}

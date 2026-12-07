@@ -1,0 +1,16 @@
+{
+  "result": "PASS; malformed negative mutation repaired before root run",
+  "checkedAtUTC": "2026-12-07T21:07:52.583263+00:00",
+  "field": "519 source identity contract for Targ",
+  "problem": "Old marker WRONG_SOURCE_TARGET retains case-insensitive Targ; that mutation cannot test removal of this target.",
+  "resolution": "Use UNRELATED_ENTITY, which contains no Targ. Do not alter natural translation or source identity contract. Actual new root suite must run after final candidates.",
+  "helper": "check_semantics.py",
+  "beforeSHA256": "ec017efc1a117fb7457e1f1ae5b507658ff9626f64e470c2b493e38ca23bd815",
+  "afterSHA256": "7c0d84bcd33bd81906b694294495499e83aee9a1c5c7e661671c493ccc78b28a",
+  "translationChanged": false,
+  "sourceContractsWeakened": false,
+  "markerCollisionRegression": {
+    "oldMarkerContainsTarget": true,
+    "newMarkerContainsTarget": false
+  }
+}

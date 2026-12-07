@@ -1,0 +1,484 @@
+{
+  "result": "PASS",
+  "identityContracts": 13,
+  "numericBindings": 4,
+  "writtenContracts": 11,
+  "actions": 20,
+  "ordered": 4,
+  "directions": 3,
+  "negativeControls": [
+    {
+      "case": "wrong target 1102",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 1109",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 6626",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 6522",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 6521",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 3523",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 3525",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 97985",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 2751",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 2752",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 2753",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 2754",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target 2755",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong numeric target count 1109 Kraul Guano",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong numeric target count 6626 Razorfen Battleguard",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong numeric target count 6626 Razorfen Thornweavers",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong numeric target count 6626 Death's Head Cultists",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.detail Patterned Bronze Bracers (ပက်တန်ဒ် ဘရွန်းဇ် ဘရေးဆာဇ်) နှစ်စုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.detail Bronze Greatsword (ဘရွန်းဇ် ဂရိတ်တ်ဆောဒ်) နှစ်လက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.detail Sharp Claw (ရှာ့ပ် ကလော) နှစ်ခု",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.objective Patterned Bronze Bracers (ပက်တန်ဒ် ဘရွန်းဇ် ဘရေးဆာဇ်) နှစ်စုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.objective Bronze Greatsword (ဘရွန်းဇ် ဂရိတ်တ်ဆောဒ်) နှစ်လက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.objective Sharp Claw (ရှာ့ပ် ကလော) နှစ်ခု",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2752.detail Bronze Battle Axe (ဘရွန်းဇ် ဘက်တယ်လ် အက်စ်) လေးလက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2752.detail Bronze Warhammer (ဘရွန်းဇ် ဝေါဟမ်မာ) လေးလက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2752.objective Bronze Battle Axe (ဘရွန်းဇ် ဘက်တယ်လ် အက်စ်) လေးလက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2752.objective Bronze Warhammer (ဘရွန်းဇ် ဝေါဟမ်မာ) လေးလက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.detail Green Iron Helm (ဂရင်း အိုင်ယန် ဟဲလ်မ်) လေးလုံး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.detail Green Iron Bracers (ဂရင်း အိုင်ယန် ဘရေးဆာဇ်) လေးစုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.detail Green Iron Leggings (ဂရင်း အိုင်ယန် လက်ဂင်းဇ်) နှစ်စုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.objective Green Iron Helm (ဂရင်း အိုင်ယန် ဟဲလ်မ်) လေးလုံး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.objective Green Iron Bracers (ဂရင်း အိုင်ယန် ဘရေးဆာဇ်) လေးစုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.objective Green Iron Leggings (ဂရင်း အိုင်ယန် လက်ဂင်းဇ်) နှစ်စုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2754.detail Solid Iron Maul (ဆောလစ်ဒ် အိုင်ယန် မောလ်) နှစ်လက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2754.detail Silvered Bronze Boots (ဆေးလ်ဗာဒ် ဘရွန်းဇ် ဘွတ်စ်) နှစ်စုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2754.detail Silvered Bronze Gauntlets (ဆေးလ်ဗာဒ် ဘရွန်းဇ် ဂေါန့်လက်တ်စ်) နှစ်စုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2754.objective Solid Iron Maul (ဆောလစ်ဒ် အိုင်ယန် မောလ်) နှစ်လက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2754.objective Silvered Bronze Boots (ဆေးလ်ဗာဒ် ဘရွန်းဇ် ဘွတ်စ်) နှစ်စုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2754.objective Silvered Bronze Gauntlets (ဆေးလ်ဗာဒ် ဘရွန်းဇ် ဂေါန့်လက်တ်စ်) နှစ်စုံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.detail မျိုးဆက် နှစ်ဆယ်ဆက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.detail တန်ချိန်တစ်သိန်း",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2752.detail သင်ခန်းစာ သုံးခု",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.detail သင်ခန်းစာ နှစ်ခုပဲ ကျန်တော့တယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 1102.detail မောင်းထုတ်ခဲ့သူတွေ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 1102.detail ခွင့်မလွှတ်နိုင်ဘူး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 1102.detail ဆယ်စုနှစ်ပေါင်းများစွာ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 1102.detail ငြိမ်းချမ်းစွာ သေဆုံးနိုင်ပြီ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 1109.detail ရှားပါးလင်းနို့မျိုး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 1109.detail လင်းနို့ချေးကို ယူလာပေးပါ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6626.detail မကူးစက်စေကြဘူး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6626.detail သေပြီးပြန်လှုပ်ရှားတဲ့ ဘဝမျိုး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6626.detail ပေးနေသလိုပဲ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6626.detail စထင်လာပြီ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6522.detail ကျွန်ုပ်၏ လေဒီ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6522.detail လွတ်လပ်စွာ လှုပ်ရှားခွင့်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6522.detail လောလောဆယ် ကျွန်ုပ်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6522.detail အပြင်ဘက်မှာပဲ နေပါမယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6522.complete Human (ဟျူးမန်) သံတမန်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6522.complete မပြောင်းလဲခင်က",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6522.complete ကြိုးစားနေကြတာဆိုရင်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6521.detail မအောင်မြင်ဖြစ်သွားစေရမယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6521.detail ရှာပြီး သတ်ပစ်ပါ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6521.detail လုပ်ဆောင်ပြီးမှ ငါ့ဆီ ပြန်လာခဲ့",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6521.progress သူသေပြီလား",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6521.progress စစ်မျက်နှာနှစ်ဖက်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6521.progress မရှိပုံပေါ်တာပဲ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6521.progress လက်ခံလိုက်ရင်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 6521.progress သူ့ပိုင်မြေဖြစ်လာမှာ မဟုတ်ဘူး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3523.objective ကူညီဖို့ သဘောတူရင်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3523.objective ထပ်စကားပြောပြီး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3523.objective ကို သူ့ထံ ပြန်အပ်ပါ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3523.progress ဘက်ဖြစ်ဖြစ်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3523.progress အရေးမထားဘူး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3523.progress ကတိတည်ကြောင်း",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3523.progress ကျွန်ုပ်လက်ထဲ ပြန်အပ်ပါ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3525.detail တကယ် စားပစ်နေကြတာ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3525.detail ထပ်မသုံးနိုင်အောင်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3525.detail စကားပြောဖို့တောင် အနိုင်နိုင်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3525.detail ကျွန်ုပ်ကို ကာကွယ်ပေးပါ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3525.detail သတ်လိုက်နိုင်ရင် ကျွန်ုပ်တို့အားလုံးအတွက် အဆုံးပဲ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3525.complete အတောင်ပံကြီးမားတဲ့ Red Dragon",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3525.complete ပိုကြမ်းရှတဲ့ အသံ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 3525.complete သေမျိုးတို့",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.detail abomination",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.detail အကြီးကြီးတစ်လုံး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.detail ကြားတယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.detail မိတ်ဆွေတွေ ခေါ်သွားဖို့",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.detail အေးအေးဆေးဆေး နေတတ်တဲ့ သတ္တဝါလို့ မကျော်ကြားဘူး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.progress အကောင်းပကတိ ပြန်မလာရင်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.progress အသားနဲ့ ကိုယ်တွင်းအင်္ဂါတွေ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.complete လျှပ်စစ်နဲ့ နှိုးစရာ မလိုတော့ဘူး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.complete ဒီမှတ်စုတွေ မှန်တယ်ဆိုရင်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 97985.complete ကိုက်ညီပုံရတယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.detail ဆွေမျိုးလည်းမရှိ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.detail သားသမီးလည်း မရနိုင်ဘူး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2751.detail Omosh မျိုးရိုးဖြစ်ဖြစ် မဖြစ်ဖြစ်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2752.detail ဒါလုပ်ပြီးမှပဲ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.complete ရဲ့ အဘိုး Chief Gorokk of Omosh",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2753.complete ဖတ်ပါ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2754.detail နောက်ဆုံးသင်ခန်းစာ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2754.detail မြင့်မြတ်တဲ့ ပေတုံးနဲ့ မီးဖိုဆီ ပြန်သွား",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2755.detail မငိုဘူး",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2755.detail ကျပ်ခိုးဝင်နေတာ",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2755.detail <Orokk က မျက်ရည်တစ်စက်ကို သုတ်လိုက်သည်။>",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2755.detail သံလက်သီးပြုလုပ်နည်း",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2755.complete မောဟိုက်နေသည်",
+      "result": "rejected"
+    },
+    {
+      "case": "remove source condition 2755.complete မကခဲ့တာ ကြာလှပြီ",
+      "result": "rejected"
+    },
+    {
+      "case": "swap stages 3523.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "swap stages 3525.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "swap stages 3525.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "swap stages 2755.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 1102",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 6522",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 97985",
+      "result": "rejected"
+    },
+    {
+      "case": "same-multiset unequal item count swap2753.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "same-multiset unequal item count swap2753.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable Progress3525",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable Progress2755",
+      "result": "rejected"
+    }
+  ],
+  "claim": "Supplement to actual separate bilingual rereads; no native/live/controller claim."
+}

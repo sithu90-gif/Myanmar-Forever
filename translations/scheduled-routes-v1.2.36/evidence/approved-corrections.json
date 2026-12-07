@@ -1,0 +1,136 @@
+{
+  "result": "Source-supported independent corrections approved under exact source/author hash guards",
+  "acceptedFields": {
+    "razorfen_smithing": [],
+    "hillsbrad_alterac": [],
+    "gnomeregan_scarlet": [
+      "2949.complete",
+      "98300.complete"
+    ]
+  },
+  "pronunciationOverrides": {},
+  "annotationExceptionRemovals": {
+    "razorfen_smithing": [],
+    "hillsbrad_alterac": [],
+    "gnomeregan_scarlet": []
+  },
+  "semanticContractChanges": [],
+  "acceptedEvidenceCorrections": [
+    {
+      "partition": "gnomeregan_scarlet",
+      "file": "semantic-contracts.json",
+      "authorFileSHA256": "3b18a082aef77b9c26a02850d2ad20b22b7cf048fcc8748728080c8fa766b39e",
+      "correctedFileSHA256": "966c3e53b4e2081f9e0d03dcabdb076d477b4e527603a9bf228243784a3daba1",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "semantic-contracts.json",
+          "authorFileSHA256": "3b18a082aef77b9c26a02850d2ad20b22b7cf048fcc8748728080c8fa766b39e",
+          "jsonPath": [
+            "actions",
+            12,
+            "needles",
+            0
+          ],
+          "oldValue": "ငါ့လက်ရာ မဟုတ်ဘူး",
+          "newValue": "ငါ့ဟာ မဟုတ်ဘူး",
+          "englishSHA256": "223a29cb03479b2122bd1874f9c08839aaa75f84ec724d00358c5daa64903ff4",
+          "reviewedMyanmarSHA256": "4c04588d10390b37eb7de51edac00aa783ff3665a7985c6f674834243533abf6",
+          "proposedMyanmarSHA256": "a7521db298fe935c5dcb4772c48b513725fa37e2ac985ce81bc07d178c7c710b",
+          "sourceEvidence": {
+            "sourcePhrase": "A ring from Gnomeregan?  Let's see... not mine, but interesting.",
+            "corroboratingQuest": 2950,
+            "corroboratingSourcePhrase": "No, no, no - I'm not all of the sudden saying that the ring is mine.",
+            "corroboratingEnglishSHA256": "edaf44f346f3a8d7d052347dfcc165cf9da199925925b923d38d413e58dd538d",
+            "corroboratingHTMLSHA256": "bb4984a77706da8594095acc5da188ac40fd87ec459a50b200ea79971b53670b"
+          },
+          "reason": "Required source-semantic correction changes the guarded phrase from maker to ownership. Update this one existing JSON leaf in a derived evidence copy; preserve frozen author evidence. Do not also apply semanticContractChanges to this leaf."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/gnomeregan_scarlet/semantic-contracts.json",
+      "correctedPublicPath": "evidence/gnomeregan_scarlet/semantic-contracts.json"
+    }
+  ],
+  "independentReportSHA256": {
+    "razorfen_smithing": "34033f599bd9b4bc274d770caeb4dd17d959e2dcdc9d060fbb2d185b3a57e281",
+    "hillsbrad_alterac": "59e923c41920ae13b1ac1ab9f02f18e96a1b0ea33725a4a6848a483793c55271",
+    "gnomeregan_scarlet": "379c27f7cdc57b1f0cc1fc62006a59000855853f7867a38084bca66620a87a00"
+  },
+  "additionalHolds": [],
+  "semanticContractExclusions": [],
+  "additionalSemanticContracts": [
+    {
+      "id": 2949,
+      "field": "complete",
+      "englishTerms": [
+        "not mine"
+      ],
+      "terms": [
+        "ငါ့ဟာ မဟုတ်ဘူး"
+      ],
+      "forbidden": [
+        "ငါ့လက်ရာ မဟုတ်ဘူး"
+      ],
+      "englishSHA256": "223a29cb03479b2122bd1874f9c08839aaa75f84ec724d00358c5daa64903ff4",
+      "reviewedMyanmarSHA256": "4c04588d10390b37eb7de51edac00aa783ff3665a7985c6f674834243533abf6",
+      "proposedMyanmarSHA256": "a7521db298fe935c5dcb4772c48b513725fa37e2ac985ce81bc07d178c7c710b",
+      "sourceHTMLSHA256": "e2167c5ee1912e37087600be3f333396ffd33a7734892a37574a6fcabe5b337c",
+      "meaning": "Nogg denies ownership; do not assert maker authorship. Subsequent2950 ownership denial confirms context.",
+      "sourceEvidence": {
+        "sourcePhrase": "A ring from Gnomeregan?  Let's see... not mine, but interesting.",
+        "corroboratingQuest": 2950,
+        "corroboratingSourcePhrase": "No, no, no - I'm not all of the sudden saying that the ring is mine.",
+        "corroboratingEnglishSHA256": "edaf44f346f3a8d7d052347dfcc165cf9da199925925b923d38d413e58dd538d",
+        "corroboratingHTMLSHA256": "bb4984a77706da8594095acc5da188ac40fd87ec459a50b200ea79971b53670b"
+      },
+      "meaningfulBadControl": {
+        "replace": "ငါ့ဟာ မဟုတ်ဘူး",
+        "with": "ငါ့လက်ရာ မဟုတ်ဘူး",
+        "expected": "rejected while digits/player markers remain unchanged"
+      }
+    }
+  ],
+  "additionalIdentityContracts": [
+    {
+      "id": 98300,
+      "field": "complete",
+      "englishTerms": [
+        "Howin"
+      ],
+      "terms": [
+        "Howin Kindfeather",
+        "Howin Kindfeather (ဟောက်ဝင် ကိုင်းဒ်ဖဲသာ)"
+      ],
+      "englishSHA256": "fdad43a948a99a19fd365966b7602f05e4403358a85e4f19cf268dcfe9d4c9bf",
+      "reviewedMyanmarSHA256": "95fe5cad7dfdb5072cf2e50b189a69826692ec5db899ed5411c37e2b029f9296",
+      "proposedMyanmarSHA256": "02dd560ac87015ef13b9da6f0f645e5be6d08b5ed48a018e3a6becc1148cb062",
+      "sourceHTMLSHA256": "c13a24cfb847da61def5f43d3b0bf23aa8be49bd5920c9504147a4db90dd9255",
+      "sourceEvidence": {
+        "sourcePhrase": "If what this Howin reports is true",
+        "currentNPCID": 270637,
+        "currentCanonicalNPC": "Howin Kindfeather",
+        "ownPageInfobox": "Start: [url=/forever/npc=270637/howin-kindfeather]Howin Kindfeather[/url]",
+        "maintainedPronunciation": "ဟောက်ဝင် ကိုင်းဒ်ဖဲသာ",
+        "maintainedMapSHA256": "f845791467439fd8a10f8f36a95378550086d4f2e4ff610a4815a3f2dd234a1e"
+      },
+      "meaning": "English short Howin resolves to own-page canonical NPC270637; full identity and maintained whole phonetic at first use in completion.",
+      "meaningfulBadControls": [
+        {
+          "replace": "Howin Kindfeather (ဟောက်ဝင် ကိုင်းဒ်ဖဲသာ)",
+          "with": "Howin (ဟောက်ဝင်)",
+          "expected": "rejected incomplete full identity"
+        },
+        {
+          "replace": "Howin Kindfeather",
+          "with": "Howin Wrongfeather",
+          "expected": "rejected wrong NPC identity"
+        }
+      ]
+    }
+  ],
+  "priorCatalogTextChanges": false,
+  "renderedCompanionDisposition": "Frozen author HTML stays historical in source work; not published. Final download HTML is generated from corrected candidate fields, not stale author notes.",
+  "nativeMyanmarProofreading": "pending",
+  "liveClientVerification": "not tested",
+  "supplementalEvidenceReports": {}
+}

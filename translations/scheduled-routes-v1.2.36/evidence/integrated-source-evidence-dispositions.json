@@ -1,0 +1,141 @@
+{
+  "acceptedDocumentaryCorrections": [
+    {
+      "partition": "gnomeregan_scarlet",
+      "file": "semantic-contracts.json",
+      "authorFileSHA256": "3b18a082aef77b9c26a02850d2ad20b22b7cf048fcc8748728080c8fa766b39e",
+      "correctedFileSHA256": "966c3e53b4e2081f9e0d03dcabdb076d477b4e527603a9bf228243784a3daba1",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "semantic-contracts.json",
+          "authorFileSHA256": "3b18a082aef77b9c26a02850d2ad20b22b7cf048fcc8748728080c8fa766b39e",
+          "jsonPath": [
+            "actions",
+            12,
+            "needles",
+            0
+          ],
+          "oldValue": "ငါ့လက်ရာ မဟုတ်ဘူး",
+          "newValue": "ငါ့ဟာ မဟုတ်ဘူး",
+          "englishSHA256": "223a29cb03479b2122bd1874f9c08839aaa75f84ec724d00358c5daa64903ff4",
+          "reviewedMyanmarSHA256": "4c04588d10390b37eb7de51edac00aa783ff3665a7985c6f674834243533abf6",
+          "proposedMyanmarSHA256": "a7521db298fe935c5dcb4772c48b513725fa37e2ac985ce81bc07d178c7c710b",
+          "sourceEvidence": {
+            "sourcePhrase": "A ring from Gnomeregan?  Let's see... not mine, but interesting.",
+            "corroboratingQuest": 2950,
+            "corroboratingSourcePhrase": "No, no, no - I'm not all of the sudden saying that the ring is mine.",
+            "corroboratingEnglishSHA256": "edaf44f346f3a8d7d052347dfcc165cf9da199925925b923d38d413e58dd538d",
+            "corroboratingHTMLSHA256": "bb4984a77706da8594095acc5da188ac40fd87ec459a50b200ea79971b53670b"
+          },
+          "reason": "Required source-semantic correction changes the guarded phrase from maker to ownership. Update this one existing JSON leaf in a derived evidence copy; preserve frozen author evidence. Do not also apply semanticContractChanges to this leaf."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/gnomeregan_scarlet/semantic-contracts.json",
+      "correctedPublicPath": "evidence/gnomeregan_scarlet/semantic-contracts.json"
+    }
+  ],
+  "result": "PASS",
+  "questIDs": 50,
+  "exactOwnIDMetadata": "All50 exact g_quests[id] and Gatherer type5[id] records extracted, hashed and compared; no neighboring-record inference.",
+  "sourcePins": "upstream-reference.json",
+  "sourceCaveatEvidence": {
+    "gnomeregan_scarlet": "evidence/gnomeregan_scarlet/author-summary.json",
+    "hillsbrad_alterac": "evidence/hillsbrad_alterac/author-summary.json",
+    "razorfen_smithing": "evidence/razorfen_smithing/author-summary.json"
+  },
+  "deferredEarlyCandidates": {
+    "currentUnavailable": [
+      {
+        "id": 1301,
+        "sourceHTMLSHA256": "541c20edb95c587fee0789fa92cde9aa4a4fde8bf5b777278ef733ec76b3ac81",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D1301/james-hyal",
+        "reason": "Explicit current own-page no-longer-available statement; no draft/count."
+      },
+      {
+        "id": 1374,
+        "sourceHTMLSHA256": "1bbd0991adf615665d453a5dde8c0d59b6fe20be742ccbd3f940319f66ecbfef",
+        "sourceURL": "https://www.wowhead.com/forever/quest%3D1374/khan-jehn",
+        "reason": "Explicit current own-page no-longer-available statement; no draft/count."
+      }
+    ],
+    "blockedSources": [
+      {
+        "id": 2358,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/2358-horns-of-nezra",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D2358/horns-of-nezra",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      },
+      {
+        "id": 636,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/636-legends-of-the-earth",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D636/legends-of-the-earth",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      },
+      {
+        "id": 1425,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/1425-deliver-the-shipment",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D1425/deliver-the-shipment",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      }
+    ],
+    "deferredConfirmedActiveConnectedLater": [
+      {
+        "id": 79731,
+        "title": "The Troll Scroll",
+        "reason": "Priest-class Stranglethorn riddle; reserve for connected Stranglethorn chapter, not misclassified Scarlet Monastery."
+      }
+    ],
+    "newSourcePlaceholdersToHold": [
+      {
+        "id": 78699,
+        "field": "detail",
+        "english": "Description",
+        "reason": "Current primary actual placeholder and installed reward-only step; hold full field, no invented dialogue."
+      },
+      {
+        "id": 78699,
+        "field": "objective",
+        "english": "Log",
+        "reason": "Current primary placeholder and installed S8 Log agree; hold full field, no invented instruction."
+      }
+    ],
+    "previousConditionalPromotionsEvidence": "translations/scheduled-routes-v1.2.35/evidence/early-source-review.json",
+    "note": "Current source84candidate audit; Scarlet/Razorfen cross-step1109→1113 documented across partitions. Gnomeregan nine machine records are3stages across3physicalobjects142487/175084/175085, countedonceperexactID, not nine different adventures. Installed4604 prereq2955 vs expectedstage candidate mustbechecked against currenttables; no guessed repair. Current CrownWill39–43 fullchain, TarethaGift40 andotherdungeonfinales explicit, notcompletelevelband.",
+    "deferredParallelVariants": [
+      81570,
+      97171,
+      97446,
+      98166,
+      99326,
+      80001
+    ],
+    "previousMissionEvidence": "translations/scheduled-routes-v1.2.35/evidence/deferred-early-candidates.json"
+  },
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}

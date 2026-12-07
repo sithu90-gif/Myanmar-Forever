@@ -1,0 +1,32 @@
+{
+  "result": "PASS",
+  "originalScript": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-12-08\\gnomeregan_scarlet\\check_gnome.py",
+  "originalScriptSHA256": "690e47fb64a7bcea472ba57d9ae958bf4cbbbd791b4d1d33e5f890bbc28f6f71",
+  "inputRoutingChanges": [
+    {
+      "old": "D=read(P/\"edited.json\")",
+      "new": "D=read(W/\"root-reviewed/gnomeregan_scarlet/edited.json\")"
+    },
+    {
+      "old": "S=read(P/\"semantic-contracts.json\")",
+      "new": "S=read(W/\"reviewed-evidence/gnomeregan_scarlet/semantic-contracts.json\")"
+    },
+    {
+      "old": "read(P/\"review-audit.json\")",
+      "new": "read(W/\"root-reviewed/gnomeregan_scarlet/review-audit.json\")"
+    },
+    {
+      "old": "V=read(P/\"comparison-provenance.json\")",
+      "new": "V=read(P/\"comparison-provenance.json\")\nfor q,f in [(\"2949\",\"complete\"),(\"98300\",\"complete\")]:V[\"fields\"][q][f][\"editedSHA256\"]=th(D[q][f])"
+    },
+    {
+      "old": "write(\"gnome-check-receipt.json\",out)",
+      "new": "(W/\"independent-review/gnomeregan_scarlet-review-corrected-contracts.json\").write_text(json.dumps(out,ensure_ascii=False,indent=2)+\"\\n\",encoding=\"utf8\",newline=\"\\n\")"
+    }
+  ],
+  "provenanceOverlay": "Only2949.complete/98300.complete editedSHA256 updated in memory; original provenance and original source remain unchanged. New pins equal exact prior approved proposals.",
+  "semanticDocumentSHA256": "966c3e53b4e2081f9e0d03dcabdb076d477b4e527603a9bf228243784a3daba1",
+  "stdout": "{\"result\": \"PASS\", \"checkedAtUTC\": \"2026-12-07T21:24:46.534178+00:00\", \"questRecords\": 22, \"slots\": 110, \"sourcedFields\": 94, \"enabledFields\": 91, \"formalHeldFields\": 3, \"unavailableFields\": 16, \"identityContracts\": 22, \"semanticContracts\": {\"numeric\": 3, \"written\": 14, \"actions\": 25, \"ordered\": 9, \"directions\": 2}, \"negativeControls\": 131, \"negativeControlsPreservingPlayerMarkersAndDigits\": 117, \"claim\": \"Current source-bound regressions and full prior bilingual rereads; not native proofreading/current live/controller verification.\"}\n",
+  "negativeControls": 131,
+  "negativeControlsPreservingPlayerMarkersAndDigits": 117
+}

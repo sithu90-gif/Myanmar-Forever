@@ -1,0 +1,20 @@
+{
+  "result": "PASS after corrected controls",
+  "diagnostics": [
+    {
+      "initialFailure": "Replacing Targ with WRONG_SOURCE_TARGET was accepted by substring identity check.",
+      "cause": "The sentinel contains case-insensitive Targ at the start of TARGET. This did not actually remove the target string.",
+      "correction": "Use UNRELATED_ENTITY. Natural translation and Targ contract retained.",
+      "translationChangedForControlFix": false
+    },
+    {
+      "initialFailure": "Swapping Kinelory and Quae in660 objective passed loose separate-name/action needles.",
+      "cause": "Both identities and the until-return phrase remained; roles were not bound.",
+      "correction": "Action contract now binds Kinelory with Myanmar object particle and Quae with destination particle; swapped roles are rejected.",
+      "translationChangedForControlFix": false
+    }
+  ],
+  "finalCheckScriptSHA256": "30e502833e3882a060572d9818da66d3e955ca26a7df137e8e01a5544c0ed84d",
+  "finalSemanticContractsSHA256": "786d5ea808a538e350d267c1a93bca7b1b6bd9acc07ab92643da313f34256df2",
+  "negativeControlsRejected": 67
+}

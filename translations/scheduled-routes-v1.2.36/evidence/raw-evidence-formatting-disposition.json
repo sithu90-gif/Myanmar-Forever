@@ -1,0 +1,53 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-07T21:13:19.550899+00:00",
+  "policy": "Original repository-fetcher raw bytes are immutable, including its CRLF output. Authored JSON uses UTF8/LF. All raw JSON is parsed and pinned without normalizing frozen evidence. This does not claim all JSON files have LF. Per-pack -text attributes preserve exact raw Git blob bytes.",
+  "partitions": {
+    "gnomeregan_scarlet": {
+      "rawCRLFJSON": [
+        {
+          "file": "fetched.json",
+          "sha256": "9347bd9732616f389158d54de5b98f872de46c19d357db054829f564de5c7233",
+          "CRLFLines": 463,
+          "source": "Unmodified repository fetch_quest_sources.py raw output",
+          "decision": "Preserve original bytes and hashes, not editorial content."
+        }
+      ],
+      "allFrozenFileHashesReverified": 80,
+      "authoredJSONUTF8LF": "PASS"
+    },
+    "hillsbrad_alterac": {
+      "rawCRLFJSON": [
+        {
+          "file": "fetched.json",
+          "sha256": "27ccfd6d78a775d22e27c2e51440f16d7a7f3d52bfeb16e75bbd0900815d8d4b",
+          "CRLFLines": 316,
+          "source": "Unmodified repository fetch_quest_sources.py raw output",
+          "decision": "Preserve original bytes and hashes, not editorial content."
+        },
+        {
+          "file": "handoff-references/fetched.json",
+          "sha256": "1146826fd0fb92ffc702949edf2a9da955947d60ce872cb244aa0a9f2de35d47",
+          "CRLFLines": 85,
+          "source": "Unmodified repository fetch_quest_sources.py raw output",
+          "decision": "Preserve original bytes and hashes, not editorial content."
+        }
+      ],
+      "allFrozenFileHashesReverified": 69,
+      "authoredJSONUTF8LF": "PASS"
+    },
+    "razorfen_smithing": {
+      "rawCRLFJSON": [
+        {
+          "file": "fetched.json",
+          "sha256": "63b7e231cff94448010b4b516b9965fe3b4ac030f39e7960f1ef35ea011dc33f",
+          "CRLFLines": 274,
+          "source": "Unmodified repository fetch_quest_sources.py raw output",
+          "decision": "Preserve original bytes and hashes, not editorial content."
+        }
+      ],
+      "allFrozenFileHashesReverified": 49,
+      "authoredJSONUTF8LF": "PASS"
+    }
+  }
+}

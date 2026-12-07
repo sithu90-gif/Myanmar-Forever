@@ -1,0 +1,26 @@
+[
+  {
+    "file": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-12-08\\verify_workers.py",
+    "originalFileSHA256": "14b41f0a65100a77d805261e44f3c537ccde0387fdb63d6005c28988817e469b",
+    "originalSourceTextSHA256": "14b41f0a65100a77d805261e44f3c537ccde0387fdb63d6005c28988817e469b",
+    "executedTextSHA256": "fac90b99cf4e85e45f3e755c9acf02f74691fb8e85c9db32783ba67c9bfeb765",
+    "onlyReplacement": {
+      "old": "(W/filename if len(groups)==3 else W/groups[0]/filename).write_text",
+      "new": "(W/'independent-review/hillsbrad_alterac-review-raw.json').write_text"
+    },
+    "validationLogicUnchanged": true,
+    "result": "PASS"
+  },
+  {
+    "file": "C:\\Users\\edwar\\Documents\\Codex\\2026-11-05\\what-is-our-latest-wow-addon\\work\\morning-2026-12-08\\hillsbrad_alterac\\check-author-contracts.py",
+    "originalFileSHA256": "30e502833e3882a060572d9818da66d3e955ca26a7df137e8e01a5544c0ed84d",
+    "originalSourceTextSHA256": "30e502833e3882a060572d9818da66d3e955ca26a7df137e8e01a5544c0ed84d",
+    "executedTextSHA256": "af2cf8261d9a4880104c8776833bab452275a4249725cfe0531c5df42d48d674",
+    "onlyReplacement": {
+      "old": "(D/n).write_text",
+      "new": "(W/'independent-review'/('hillsbrad_alterac-review-'+n)).write_text"
+    },
+    "validationLogicUnchanged": true,
+    "result": "PASS"
+  }
+]

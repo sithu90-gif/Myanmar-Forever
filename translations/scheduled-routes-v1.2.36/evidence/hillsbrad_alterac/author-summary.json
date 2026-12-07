@@ -1,0 +1,113 @@
+{
+  "partition": "hillsbrad_alterac",
+  "versionTarget": "1.2.36",
+  "questIDs": [
+    564,
+    565,
+    1164,
+    1136,
+    95534,
+    660,
+    661,
+    522,
+    566,
+    508,
+    495,
+    518,
+    519,
+    520,
+    521
+  ],
+  "newQuestRecords": 15,
+  "allFieldSlotsRead": 75,
+  "sourcedFields": 71,
+  "enabledFields": 70,
+  "formalHeldFields": [
+    [
+      518,
+      "objective"
+    ]
+  ],
+  "unavailablePrimaryFields": [
+    [
+      564,
+      "progress"
+    ],
+    [
+      95534,
+      "progress"
+    ],
+    [
+      661,
+      "progress"
+    ],
+    [
+      495,
+      "progress"
+    ]
+  ],
+  "rawDeepLCalls": 3,
+  "actualRawTranslatedFields": 71,
+  "pronunciationTerms": 68,
+  "routes": [
+    "10 geographic Hillsbrad/Alterac tasks, including connected Arathi plague finale660/661 and full508 Taretha handoff from existing507; faction and Thunder Bluff/Undercity travel remain explicit.",
+    "Five-step Crown of Will495→518→519→520→521, quest levels39,39,41,43,43; report, thin forces, three lieutenants, Mug head plus crown, final crown delivery."
+  ],
+  "coverageClaim": "Connected geographic/thematic chapters; not a fabricated single linear chain or completed level-band coverage.",
+  "sourcePins": {
+    "UA": {
+      "repository": "sysrover/UA_Forever",
+      "version": "1.2.1",
+      "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+      "checkedAt": "2026-12-07T20:36:57.376089+00:00",
+      "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+      "publishedAtUTC": "2026-12-04T18:53:00Z",
+      "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+      "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+      "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+    },
+    "QuestieDB": {
+      "version": "1.1.10",
+      "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+      "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+      "questCount": 6098,
+      "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+      "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+      "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+    }
+  },
+  "fieldSourceCaveats": [
+    "518.objective current primary narrative/table14 and UA14 conflict with installed English summary10; installed NPC tracking row has no quantity. Genuine14 proposal preserved; no guessed count enabled.",
+    "564 and95534 UA progress variants lack current English primary state; unavailable, no Ukrainian backtranslation.",
+    "All15 secondary60.tools requests403; primary current Forever pages active.403 is not evidence of obsolescence.",
+    "508 narrative pendant is exact provided item3498 Taretha Necklace;565 Bolt of Wool is item2997 Bolt of Woolen Cloth;495 Shalindra typo resolves exact NPC2227 Sharlindra.",
+    "95534 exact Mapper target217305 Ancient Fire Elemental full identity retained in completion and starting Singed Note213421 in narrator field; all new pronunciations are assisted proposals."
+  ],
+  "checks": {
+    "separateAuthorBilingualGroups": 2,
+    "actualLinguisticLint": "PASS",
+    "actualBuildValidateFields": "PASS",
+    "primaryReparse": "PASS",
+    "paragraphAndStageBoundaries": "PASS",
+    "sourceBoundSemanticChecks": "author-contract-checks.json",
+    "negativeControlsRejected": 67,
+    "allEnglishContractTermsAndNoneHashes": "PASS",
+    "actualScopedRootValidator": {
+      "result": "PASS",
+      "receipt": "scoped-root-validator-receipt.json",
+      "receiptSHA256": "eb7ad73c5f43c28892de877b2deee7ec0fc0f33a22d72d584ce8917f76115556",
+      "logicUnchanged": true,
+      "scope": "hillsbrad_alterac",
+      "onlyChangedWrite": "Final terminal report destination into owned folder"
+    },
+    "sourceAwareOmissionDispositions": 25,
+    "fieldSlotsWithDispositions": 75
+  },
+  "independentAssistedReview": "pending different fresh reviewer",
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationReview": "pending native review",
+  "currentLiveForeverVerification": "not tested",
+  "controllerHardwareVerification": "not tested",
+  "runtimeOrPriorProductMutations": false,
+  "outputScope": "Only this assigned author folder; no product, Git, automation state or other partition writes."
+}
