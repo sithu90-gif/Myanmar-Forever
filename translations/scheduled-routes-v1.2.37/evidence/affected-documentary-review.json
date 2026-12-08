@@ -1,0 +1,208 @@
+{
+  "result": "PASS",
+  "reviews": {
+    "flats_coast": [
+      {
+        "file": "source-boundaries.json",
+        "originalSHA256": "237e4b53ea0abcdca5a6ea19d541712324e306e41983c3e24b85f8bc7f96f117",
+        "reviewedCopySHA256": "15194887a72f04e468dd2c92251f233c9ba0473c433dbe172ca49d9d3b474be8",
+        "result": "PASS; exactly three provided flags corrected from false to true, all other JSON leaves unchanged",
+        "changedLeaves": [
+          {
+            "jsonPath": [
+              "1194",
+              "currentObjectiveOrProvidedItemRows",
+              0,
+              "provided"
+            ],
+            "oldValue": false,
+            "newValue": true
+          },
+          {
+            "jsonPath": [
+              "93443",
+              "currentObjectiveOrProvidedItemRows",
+              0,
+              "provided"
+            ],
+            "oldValue": false,
+            "newValue": true
+          },
+          {
+            "jsonPath": [
+              "94930",
+              "currentObjectiveOrProvidedItemRows",
+              0,
+              "provided"
+            ],
+            "oldValue": false,
+            "newValue": true
+          }
+        ],
+        "actualHTMLAndInstalledChecks": [
+          {
+            "id": 1194,
+            "itemID": 5866,
+            "fullLabel": "Sample of Indurium Ore",
+            "quantity": 1,
+            "providedHeader": "Provided item:",
+            "provided": true,
+            "installedS11": 5866,
+            "sourceHTMLSHA256": "d5c93d46011511ca99b55e89857b9bf1ec949541f669c132fa87ef5c49e073c3"
+          },
+          {
+            "id": 93443,
+            "itemID": 276067,
+            "fullLabel": "Lost Shipping Crate",
+            "quantity": 1,
+            "providedHeader": "Provided item:",
+            "provided": true,
+            "installedS11": 276067,
+            "sourceHTMLSHA256": "9373dadf90ec214f655b107d4cdc6ecd143021b4b9ee4caa530e9119185195ae"
+          },
+          {
+            "id": 94930,
+            "itemID": 276067,
+            "fullLabel": "Lost Shipping Crate",
+            "quantity": 1,
+            "providedHeader": "Provided item:",
+            "provided": true,
+            "installedS11": 276067,
+            "sourceHTMLSHA256": "d448ebd21a7ecf4d1513554df0009e12bd1449846b7b621a0e758dd10a6712d4"
+          }
+        ],
+        "independentAffectedReview": "independent-review/flats_coast-correction-review.json",
+        "independentAffectedReviewSHA256": "c376f0e1b29210a098a743691adedf9679f7f0bd8a4a5667614b031eb1b6de02"
+      }
+    ],
+    "northern_routes": [
+      {
+        "file": "source-sanity.json",
+        "originalSHA256": "e98fedf7ab8b4e0e693b532f3c88d1aede60f606d069da4d8b0f9e77fc8518a3",
+        "reviewedCopySHA256": "0564112806cc259e139946140dc161b505048e39d7c609893170519d362dc2ee",
+        "result": "PASS",
+        "jsonPath": [
+          "2240",
+          "UAConflictsOrDifferences"
+        ],
+        "actualChecks": {
+          "exactApprovedLeafApplied": true,
+          "allOtherJSONLeavesUnchanged": true,
+          "originalOldValueGuard": true,
+          "originalSourceHashGuards": true,
+          "current2240ProgressHeadingAbsent": true,
+          "current2240ProgressReplyDivAbsent": true,
+          "current2240ReparsedProgress": null,
+          "candidate2240Progress": null,
+          "secondaryHTTP403Verified": true,
+          "UA2240ProgressPresentAndExact": true,
+          "UAStateMatrixPreserved": true,
+          "noTextOrHoldCreated": true
+        },
+        "sourceHTMLSHA256": "6f0349b17523be0c95595fbb8a3f4913de443e38cf48b0da3dd7583da1a8587e",
+        "UAProgress": "У тебе є про що розказати?",
+        "independentAffectedReview": "independent-review/northern_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "1a541a1aadafa4bc9cb037217650f0c0edbb765376090a113ff50a034b0bbbb8"
+      }
+    ],
+    "stv_routes": [
+      {
+        "file": "source-boundaries.json",
+        "originalSHA256": "52082d558507c3653c83516eb3b0528a16c7ae580c0b126033aebd137dcd4ac2",
+        "reviewedCopySHA256": "ac9b963f7a27fe0fa3ef5d99be23dda986427b76e80d29b388574d6febdbaaec",
+        "result": "PASS exact guarded corrections; every other value unchanged",
+        "actualChecks": {
+          "guardedApprovedLeaves": 1,
+          "originalFileHashAndOldValues": "PASS",
+          "approvedNewValues": "PASS",
+          "entireExpectedCopyEquality": "PASS",
+          "unrelatedLeavesUnchanged": "PASS",
+          "sourceMeaningRead": "PASS; exact NPC684/1713 panthers and772 tigress, compensation/commendation well uses, or unaffected97420detail identities as applicable"
+        },
+        "independentAffectedReview": "independent-review/stv_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "36a8d0f442fcdc1333e0527ab4de5222f3d4d59b9bb835c10a2e0b7bcc1e6d17"
+      },
+      {
+        "file": "source-sanity.json",
+        "originalSHA256": "d1a9daf646bbadb91622d49aad54c447202b110fdf3a823026fd1689782cb76a",
+        "reviewedCopySHA256": "08965c268af71f722fc1347d36253bff500455fbd7e15e771d878c7aabf15b3e",
+        "result": "PASS exact guarded corrections; every other value unchanged",
+        "actualChecks": {
+          "guardedApprovedLeaves": 1,
+          "originalFileHashAndOldValues": "PASS",
+          "approvedNewValues": "PASS",
+          "entireExpectedCopyEquality": "PASS",
+          "unrelatedLeavesUnchanged": "PASS",
+          "sourceMeaningRead": "PASS; exact NPC684/1713 panthers and772 tigress, compensation/commendation well uses, or unaffected97420detail identities as applicable"
+        },
+        "independentAffectedReview": "independent-review/stv_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "36a8d0f442fcdc1333e0527ab4de5222f3d4d59b9bb835c10a2e0b7bcc1e6d17"
+      },
+      {
+        "file": "semantic-notes.json",
+        "originalSHA256": "7b0718a9d6c83b66bd9da87697be6d51c372e211a44540b023312e00fb8193aa",
+        "reviewedCopySHA256": "ca871cb125fb9692497dc7430ff210427e0b9fcdaa758be79297d75e519793dc",
+        "result": "PASS exact guarded corrections; every other value unchanged",
+        "actualChecks": {
+          "guardedApprovedLeaves": 1,
+          "originalFileHashAndOldValues": "PASS",
+          "approvedNewValues": "PASS",
+          "entireExpectedCopyEquality": "PASS",
+          "unrelatedLeavesUnchanged": "PASS",
+          "sourceMeaningRead": "PASS; exact NPC684/1713 panthers and772 tigress, compensation/commendation well uses, or unaffected97420detail identities as applicable"
+        },
+        "independentAffectedReview": "independent-review/stv_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "36a8d0f442fcdc1333e0527ab4de5222f3d4d59b9bb835c10a2e0b7bcc1e6d17"
+      },
+      {
+        "file": "review-audit.json",
+        "originalSHA256": "f52d8c3ec18c83857810463d89ed4e168664e821d5d478463f932d56ee96c2f9",
+        "reviewedCopySHA256": "0e5afd93b3c4ad6839770bc71036b568d5f7871d04144ca2563c1fc101aca863",
+        "result": "PASS exact guarded corrections; every other value unchanged",
+        "actualChecks": {
+          "guardedApprovedLeaves": 5,
+          "originalFileHashAndOldValues": "PASS",
+          "approvedNewValues": "PASS",
+          "entireExpectedCopyEquality": "PASS",
+          "unrelatedLeavesUnchanged": "PASS",
+          "sourceMeaningRead": "PASS; exact NPC684/1713 panthers and772 tigress, compensation/commendation well uses, or unaffected97420detail identities as applicable"
+        },
+        "independentAffectedReview": "independent-review/stv_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "36a8d0f442fcdc1333e0527ab4de5222f3d4d59b9bb835c10a2e0b7bcc1e6d17"
+      },
+      {
+        "file": "maintained-identity-screen.json",
+        "originalSHA256": "a682ef81b7901110e2c34d5daee8e18ab5d5a35a4480bb50067879f17cee0390",
+        "reviewedCopySHA256": "373bd57f696929bee2abd1c61c74e766c72e52ada74d6161f5a45eb6124668c6",
+        "result": "PASS exact guarded corrections; every other value unchanged",
+        "actualChecks": {
+          "guardedApprovedLeaves": 4,
+          "originalFileHashAndOldValues": "PASS",
+          "approvedNewValues": "PASS",
+          "entireExpectedCopyEquality": "PASS",
+          "unrelatedLeavesUnchanged": "PASS",
+          "sourceMeaningRead": "PASS; exact NPC684/1713 panthers and772 tigress, compensation/commendation well uses, or unaffected97420detail identities as applicable"
+        },
+        "independentAffectedReview": "independent-review/stv_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "36a8d0f442fcdc1333e0527ab4de5222f3d4d59b9bb835c10a2e0b7bcc1e6d17"
+      },
+      {
+        "file": "identity-contracts.json",
+        "originalSHA256": "33d9ddea9d25d5f5fe69c28def0c462cc68531ffacf3f8edd1d5ce19177dc513",
+        "reviewedCopySHA256": "984fb336a5c15dcd1bdb491400ee803ed55d81b100846575a1deef48db829bf5",
+        "result": "PASS exact guarded corrections; every other value unchanged",
+        "actualChecks": {
+          "guardedApprovedLeaves": 4,
+          "originalFileHashAndOldValues": "PASS",
+          "approvedNewValues": "PASS",
+          "entireExpectedCopyEquality": "PASS",
+          "unrelatedLeavesUnchanged": "PASS",
+          "sourceMeaningRead": "PASS; exact NPC684/1713 panthers and772 tigress, compensation/commendation well uses, or unaffected97420detail identities as applicable"
+        },
+        "independentAffectedReview": "independent-review/stv_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "36a8d0f442fcdc1333e0527ab4de5222f3d4d59b9bb835c10a2e0b7bcc1e6d17"
+      }
+    ]
+  },
+  "basis": "Derived from actual independent final affected checks; exact original/corrected document hashes matched, frozen originals untouched."
+}

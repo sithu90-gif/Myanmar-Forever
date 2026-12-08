@@ -1,0 +1,104 @@
+{
+  "version": "1.2.37",
+  "result": "PASS",
+  "kind": "scheduled_afternoon",
+  "localDate": "2026-12-08",
+  "newQuestIDs": 50,
+  "newQuestFields": 230,
+  "filledExistingFields": 0,
+  "newEnabledFieldsTotal": 230,
+  "availableNewRecordSourceFields": 231,
+  "unavailableNewSourceSlots": 19,
+  "newHeldFields": [
+    {
+      "id": 97420,
+      "field": "objective",
+      "englishSHA256": "0e277c6c291132d4b1b71ab0acd41feade60d76964923b4961167915003a2ec1",
+      "reviewedMyanmarSHA256": "f93a1b7984ccfa15fa4bcedd4678731bb023ac4e30475c150e0fd28acdb9e844",
+      "proposalSHA256": "f93a1b7984ccfa15fa4bcedd4678731bb023ac4e30475c150e0fd28acdb9e844",
+      "canonicalEnglish": "Acquire 4 Drums of Crude Oil from the Venture Co. operations at Lake Nazferiti, then return to Knaz Blunderflame in Stranglethorn Vale.",
+      "proposedMyanmar": "Lake Nazferiti (လိတ် နက်ဇ်ဖာရီတီ) ရှိ Venture Co. (ဗန်ချာ ကို) လုပ်ငန်းများမှ Drums of Crude Oil (ဒရမ်ဇ် အော့ဖ် ခရုဒ် အွိုင်းလ်) 4 ခုကို ရယူပြီးနောက် Stranglethorn Vale (စထရန်းဂယ်လ်သော်န် ဗေးလ်) ရှိ Knaz Blunderflame (နက်ဇ် ဘလန်ဒါဖလိမ်း) ထံ ပြန်သွားပါ။",
+      "rawDeepLProposal": "Lake Nazferiti တွင် Venture Co. ၏ လုပ်ငန်းများမှ သဘာဝအဆီထုပ် ၄ လုံး ရယူပြီး Stranglethorn Vale တွင်ရှိသည့် Knaz Blunderflame ဆီ ပြန်သွားပါ။",
+      "reason": "Unresolved NPC identity conflict: English objective and installed S8 name Knaz Blunderflame8679, but exact current quest mapper and installed quest start/end bind Gnaz Blunderflame2687. Exact current NPC pages and installed NPC quest lists prove distinct identities. No sanitized live evidence resolves the contradiction. Hold the entire objective; do not silently replace Knaz with Gnaz or treat them as a spelling alias.",
+      "sourceHTMLSHA256": "7e78d15357ba0eac5e3655b040eb8ac54e58172ec0b552cd3af0808233e3fb3d",
+      "sourceEvidenceFile": "npc-identity-resolution.json",
+      "sourceEvidenceSHA256": "5cc9658c67142309fec9ffa16468903583229ee43ae7445f500c8fc42749065f",
+      "genuineProposalProvenance": {
+        "englishSHA256": "0e277c6c291132d4b1b71ab0acd41feade60d76964923b4961167915003a2ec1",
+        "editedSHA256": "f93a1b7984ccfa15fa4bcedd4678731bb023ac4e30475c150e0fd28acdb9e844",
+        "rawDeepLSHA256": "bdc7b14f9292301bb18be548d6ff501b1e8036b1801da2f8feddd28c48e75518",
+        "rawDeepLRequestFile": "deepl-g1-2-request.json",
+        "rawDeepLResponseFile": "deepl-g1-2-response.json",
+        "rawDeepLIndexFile": "deepl-g1-2-index.json",
+        "requestIndex": 11,
+        "responseIndex": 11,
+        "responseTargetIndex": 0,
+        "rawDeepLRequestSHA256": "35a78cac7729850535205397bdb448c4d9db9a4c5b86294acdc8b6db55fc5822",
+        "rawDeepLResponseSHA256": "1ecfbd9e3bae23e91788684494555fa716e6487641286b14b975def5669e3a31",
+        "rawDeepLIndexSHA256": "59eea3dd10b909ca3a4870d652a6c0c47fd4cfdd33bd02d5524da9ab7ee7850e"
+      },
+      "resolutionNeeded": "Current sanitized client objective/turn-in capture or authoritative corrected source tying the objective name to the actual NPC ID.",
+      "nativeMyanmarProofreading": "pending",
+      "currentLiveVerification": "not tested",
+      "partition": "stv_routes",
+      "independentAssistedReview": "completed; held source/runtime disposition confirmed",
+      "independentReviewEvidence": "evidence/independent-review/stv_routes.json"
+    }
+  ],
+  "questIDs": 2686,
+  "translatedFields": 12288,
+  "dialogueStates": 7050,
+  "activeHeldUniqueFields": 110,
+  "pythonTests": 42,
+  "luaRegressionGroups": 91,
+  "newDialogueRoutingCases": 150,
+  "newWrongTitleControls": 50,
+  "sourceBoundNegativeControls": 180,
+  "reviewedGroups": 7,
+  "priorRecords": 2636,
+  "priorFieldSlots": 13180,
+  "unchangedPriorFieldSlots": 13180,
+  "priorRowsAliasesPreserved": true,
+  "sourceAndIndependentTranslationReview": "PASS; required guarded corrections and affected review repeated",
+  "postBuildSavedCaptureAudit": {
+    "result": "PASS",
+    "checkedAtUTC": "2026-12-08T07:32:27.741479+00:00",
+    "catalogVersion": "1.2.37",
+    "capturedStates": 478,
+    "capturedQuestIDs": 229,
+    "statusCounts": {
+      "translated": 478
+    },
+    "remainingSavedGaps": [],
+    "sourceFiles": [
+      {
+        "sha256": "a1fec5c443dc6a7a361fd04e4fdb3b73195719f83a82d265d4be49798647911f",
+        "savedAtUTC": "2026-12-04T16:22:36.338438+00:00"
+      }
+    ],
+    "method": "Private restricted Lua read and title/state classification against composed catalog. Only canonical static titles, IDs, state names, presence status and hashes exported; no raw account/character/substituted dialogue.",
+    "currentLivePlaytest": "not performed",
+    "nativeMyanmarProofreading": "pending"
+  },
+  "upstreamReference": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-08T06:36:19.744692+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationApproval": "pending",
+  "currentLiveClient": "not tested",
+  "controllerHardware": "not tested",
+  "MissingDiplomatBroaderReaderIssue": "Reader-window visibility still requires current live evidence; opening repair retained unchanged.",
+  "zip": {
+    "name": "MyanmarForever_v1.2.37.zip",
+    "bytes": 1623546,
+    "sha256": "5ae93ff9b31725f43b709a1735e56ff851e1b966a6240ef371e353becb3b9e8a"
+  }
+}

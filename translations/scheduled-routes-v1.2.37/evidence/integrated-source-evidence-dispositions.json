@@ -1,0 +1,497 @@
+{
+  "acceptedDocumentaryCorrections": [
+    {
+      "partition": "flats_coast",
+      "file": "source-boundaries.json",
+      "authorFileSHA256": "237e4b53ea0abcdca5a6ea19d541712324e306e41983c3e24b85f8bc7f96f117",
+      "correctedFileSHA256": "15194887a72f04e468dd2c92251f233c9ba0473c433dbe172ca49d9d3b474be8",
+      "correctionCount": 3,
+      "changes": [
+        {
+          "file": "source-boundaries.json",
+          "authorFileSHA256": "237e4b53ea0abcdca5a6ea19d541712324e306e41983c3e24b85f8bc7f96f117",
+          "jsonPath": [
+            "1194",
+            "currentObjectiveOrProvidedItemRows",
+            0,
+            "provided"
+          ],
+          "oldValue": false,
+          "newValue": true,
+          "sourceEvidence": {
+            "file": "1194-wowhead.html",
+            "sourceHTMLSHA256": "d5c93d46011511ca99b55e89857b9bf1ec949541f669c132fa87ef5c49e073c3",
+            "sourcePhrase": "Provided item:",
+            "itemID": 5866,
+            "label": "Sample of Indurium Ore",
+            "quantity": 1,
+            "installedS11": 5866
+          },
+          "reason": "This exact current source table is explicitly introduced by Provided item:, and installed S11 independently names the same single item. The false boolean is an evidence classification error; the existing item label, quantity and translation remain valid."
+        },
+        {
+          "file": "source-boundaries.json",
+          "authorFileSHA256": "237e4b53ea0abcdca5a6ea19d541712324e306e41983c3e24b85f8bc7f96f117",
+          "jsonPath": [
+            "93443",
+            "currentObjectiveOrProvidedItemRows",
+            0,
+            "provided"
+          ],
+          "oldValue": false,
+          "newValue": true,
+          "sourceEvidence": {
+            "file": "93443-wowhead.html",
+            "sourceHTMLSHA256": "9373dadf90ec214f655b107d4cdc6ecd143021b4b9ee4caa530e9119185195ae",
+            "sourcePhrase": "Provided item:",
+            "itemID": 276067,
+            "label": "Lost Shipping Crate",
+            "quantity": 1,
+            "installedS11": 276067
+          },
+          "reason": "This exact current source table is explicitly introduced by Provided item:, and installed S11 independently names the same single item. The false boolean is an evidence classification error; the existing item label, quantity and translation remain valid."
+        },
+        {
+          "file": "source-boundaries.json",
+          "authorFileSHA256": "237e4b53ea0abcdca5a6ea19d541712324e306e41983c3e24b85f8bc7f96f117",
+          "jsonPath": [
+            "94930",
+            "currentObjectiveOrProvidedItemRows",
+            0,
+            "provided"
+          ],
+          "oldValue": false,
+          "newValue": true,
+          "sourceEvidence": {
+            "file": "94930-wowhead.html",
+            "sourceHTMLSHA256": "d448ebd21a7ecf4d1513554df0009e12bd1449846b7b621a0e758dd10a6712d4",
+            "sourcePhrase": "Provided item:",
+            "itemID": 276067,
+            "label": "Lost Shipping Crate",
+            "quantity": 1,
+            "installedS11": 276067
+          },
+          "reason": "This exact current source table is explicitly introduced by Provided item:, and installed S11 independently names the same single item. The false boolean is an evidence classification error; the existing item label, quantity and translation remain valid."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/flats_coast/source-boundaries.json",
+      "correctedPublicPath": "evidence/flats_coast/source-boundaries.json"
+    },
+    {
+      "partition": "northern_routes",
+      "file": "source-sanity.json",
+      "authorFileSHA256": "e98fedf7ab8b4e0e693b532f3c88d1aede60f606d069da4d8b0f9e77fc8518a3",
+      "correctedFileSHA256": "0564112806cc259e139946140dc161b505048e39d7c609893170519d362dc2ee",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "source-sanity.json",
+          "authorFileSHA256": "e98fedf7ab8b4e0e693b532f3c88d1aede60f606d069da4d8b0f9e77fc8518a3",
+          "jsonPath": [
+            "2240",
+            "UAConflictsOrDifferences"
+          ],
+          "oldValue": [],
+          "newValue": [
+            {
+              "kind": "absent current Progress",
+              "detail": "UA provides Progress for2240, but the current own-ID primary HTML has no Progress heading or text and the secondary returned HTTP403. No current English is available for that state; Myanmar Progress remains null without inventing a translation or claiming a formal English-backed hold."
+            }
+          ],
+          "sourceEvidence": {
+            "primaryHTMLFile": "2240-wowhead.html",
+            "primaryHTMLSHA256": "6f0349b17523be0c95595fbb8a3f4913de443e38cf48b0da3dd7583da1a8587e",
+            "primaryProgressHeadingPresent": false,
+            "parsedPrimaryProgress": null,
+            "englishSourceFileSHA256": "ea91e709e6d78fc245d427e17853cb06eb5456e54d4ff19e8833a6ffc4e16f25",
+            "currentEnglishProgress": null,
+            "secondaryError": "HTTP Error 403: Forbidden",
+            "UAvariantsFile": "own-id-source-metadata.json",
+            "UAvariantsFileSHA256": "2e23b7a7bf2845bd4223b6c25c6633deefac50d5d07beb57998ed15db5cd85ad",
+            "UAvariantPath": [
+              "2240",
+              "UAvariants",
+              0,
+              "progress"
+            ],
+            "UAProgress": "У тебе є про що розказати?"
+          },
+          "reason": "The empty differences list omits a real UA/current-English state-availability difference. The existing2932 record documents the same kind of UA-only Progress. This correction records2240's source caveat without changing any enabled or null field."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/northern_routes/source-sanity.json",
+      "correctedPublicPath": "evidence/northern_routes/source-sanity.json"
+    },
+    {
+      "partition": "stv_routes",
+      "file": "source-boundaries.json",
+      "authorFileSHA256": "52082d558507c3653c83516eb3b0528a16c7ae580c0b126033aebd137dcd4ac2",
+      "correctedFileSHA256": "ac9b963f7a27fe0fa3ef5d99be23dda986427b76e80d29b388574d6febdbaaec",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "source-boundaries.json",
+          "authorFileSHA256": "52082d558507c3653c83516eb3b0528a16c7ae580c0b126033aebd137dcd4ac2",
+          "jsonPath": [
+            "570",
+            "separateSourceReviewNotes"
+          ],
+          "oldValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "newValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther684/Elder Shadowmaw Panther1713 and Stranglethorn Tigress772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "sourceEvidence": "570-wowhead.html SHA256 c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa; actualMapperRecords NPC684/1713 Shadowmaw Panther variants, NPC772 Stranglethorn Tigress.",
+          "reason": "Exact own mapper assigns772 to Stranglethorn Tigress, not Shadowmaw Panther; correct the NPC attribution only."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/stv_routes/source-boundaries.json",
+      "correctedPublicPath": "evidence/stv_routes/source-boundaries.json"
+    },
+    {
+      "partition": "stv_routes",
+      "file": "source-sanity.json",
+      "authorFileSHA256": "d1a9daf646bbadb91622d49aad54c447202b110fdf3a823026fd1689782cb76a",
+      "correctedFileSHA256": "08965c268af71f722fc1347d36253bff500455fbd7e15e771d878c7aabf15b3e",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "source-sanity.json",
+          "authorFileSHA256": "d1a9daf646bbadb91622d49aad54c447202b110fdf3a823026fd1689782cb76a",
+          "jsonPath": [
+            "570",
+            "sourceNote"
+          ],
+          "oldValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "newValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther684/Elder Shadowmaw Panther1713 and Stranglethorn Tigress772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "sourceEvidence": "570-wowhead.html SHA256 c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa; actualMapperRecords NPC684/1713 Shadowmaw Panther variants, NPC772 Stranglethorn Tigress.",
+          "reason": "Exact own mapper assigns772 to Stranglethorn Tigress, not Shadowmaw Panther; correct the NPC attribution only."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/stv_routes/source-sanity.json",
+      "correctedPublicPath": "evidence/stv_routes/source-sanity.json"
+    },
+    {
+      "partition": "stv_routes",
+      "file": "semantic-notes.json",
+      "authorFileSHA256": "7b0718a9d6c83b66bd9da87697be6d51c372e211a44540b023312e00fb8193aa",
+      "correctedFileSHA256": "ca871cb125fb9692497dc7430ff210427e0b9fcdaa758be79297d75e519793dc",
+      "correctionCount": 1,
+      "changes": [
+        {
+          "file": "semantic-notes.json",
+          "authorFileSHA256": "7b0718a9d6c83b66bd9da87697be6d51c372e211a44540b023312e00fb8193aa",
+          "jsonPath": [
+            "570",
+            "notes"
+          ],
+          "oldValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "newValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther684/Elder Shadowmaw Panther1713 and Stranglethorn Tigress772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "sourceEvidence": "570-wowhead.html SHA256 c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa; actualMapperRecords NPC684/1713 Shadowmaw Panther variants, NPC772 Stranglethorn Tigress.",
+          "reason": "Exact own mapper assigns772 to Stranglethorn Tigress, not Shadowmaw Panther; correct the NPC attribution only."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/stv_routes/semantic-notes.json",
+      "correctedPublicPath": "evidence/stv_routes/semantic-notes.json"
+    },
+    {
+      "partition": "stv_routes",
+      "file": "review-audit.json",
+      "authorFileSHA256": "f52d8c3ec18c83857810463d89ed4e168664e821d5d478463f932d56ee96c2f9",
+      "correctedFileSHA256": "0e5afd93b3c4ad6839770bc71036b568d5f7871d04144ca2563c1fc101aca863",
+      "correctionCount": 5,
+      "changes": [
+        {
+          "file": "review-audit.json",
+          "authorFileSHA256": "f52d8c3ec18c83857810463d89ed4e168664e821d5d478463f932d56ee96c2f9",
+          "jsonPath": [
+            19,
+            "fields",
+            "title",
+            "reviewNotes"
+          ],
+          "oldValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "newValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther684/Elder Shadowmaw Panther1713 and Stranglethorn Tigress772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "sourceEvidence": "570-wowhead.html SHA256 c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa; actualMapperRecords NPC684/1713 Shadowmaw Panther variants, NPC772 Stranglethorn Tigress.",
+          "reason": "Exact own mapper assigns772 to Stranglethorn Tigress, not Shadowmaw Panther; correct the NPC attribution only."
+        },
+        {
+          "file": "review-audit.json",
+          "authorFileSHA256": "f52d8c3ec18c83857810463d89ed4e168664e821d5d478463f932d56ee96c2f9",
+          "jsonPath": [
+            19,
+            "fields",
+            "detail",
+            "reviewNotes"
+          ],
+          "oldValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "newValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther684/Elder Shadowmaw Panther1713 and Stranglethorn Tigress772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "sourceEvidence": "570-wowhead.html SHA256 c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa; actualMapperRecords NPC684/1713 Shadowmaw Panther variants, NPC772 Stranglethorn Tigress.",
+          "reason": "Exact own mapper assigns772 to Stranglethorn Tigress, not Shadowmaw Panther; correct the NPC attribution only."
+        },
+        {
+          "file": "review-audit.json",
+          "authorFileSHA256": "f52d8c3ec18c83857810463d89ed4e168664e821d5d478463f932d56ee96c2f9",
+          "jsonPath": [
+            19,
+            "fields",
+            "objective",
+            "reviewNotes"
+          ],
+          "oldValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "newValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther684/Elder Shadowmaw Panther1713 and Stranglethorn Tigress772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "sourceEvidence": "570-wowhead.html SHA256 c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa; actualMapperRecords NPC684/1713 Shadowmaw Panther variants, NPC772 Stranglethorn Tigress.",
+          "reason": "Exact own mapper assigns772 to Stranglethorn Tigress, not Shadowmaw Panther; correct the NPC attribution only."
+        },
+        {
+          "file": "review-audit.json",
+          "authorFileSHA256": "f52d8c3ec18c83857810463d89ed4e168664e821d5d478463f932d56ee96c2f9",
+          "jsonPath": [
+            19,
+            "fields",
+            "progress",
+            "reviewNotes"
+          ],
+          "oldValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "newValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther684/Elder Shadowmaw Panther1713 and Stranglethorn Tigress772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "sourceEvidence": "570-wowhead.html SHA256 c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa; actualMapperRecords NPC684/1713 Shadowmaw Panther variants, NPC772 Stranglethorn Tigress.",
+          "reason": "Exact own mapper assigns772 to Stranglethorn Tigress, not Shadowmaw Panther; correct the NPC attribution only."
+        },
+        {
+          "file": "review-audit.json",
+          "authorFileSHA256": "f52d8c3ec18c83857810463d89ed4e168664e821d5d478463f932d56ee96c2f9",
+          "jsonPath": [
+            19,
+            "fields",
+            "complete",
+            "reviewNotes"
+          ],
+          "oldValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "newValue": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther684/Elder Shadowmaw Panther1713 and Stranglethorn Tigress772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+          "sourceEvidence": "570-wowhead.html SHA256 c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa; actualMapperRecords NPC684/1713 Shadowmaw Panther variants, NPC772 Stranglethorn Tigress.",
+          "reason": "Exact own mapper assigns772 to Stranglethorn Tigress, not Shadowmaw Panther; correct the NPC attribution only."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/stv_routes/review-audit.json",
+      "correctedPublicPath": "evidence/stv_routes/review-audit.json"
+    },
+    {
+      "partition": "stv_routes",
+      "file": "maintained-identity-screen.json",
+      "authorFileSHA256": "a682ef81b7901110e2c34d5daee8e18ab5d5a35a4480bb50067879f17cee0390",
+      "correctedFileSHA256": "373bd57f696929bee2abd1c61c74e766c72e52ada74d6161f5a45eb6124668c6",
+      "correctionCount": 4,
+      "changes": [
+        {
+          "file": "maintained-identity-screen.json",
+          "authorFileSHA256": "a682ef81b7901110e2c34d5daee8e18ab5d5a35a4480bb50067879f17cee0390",
+          "jsonPath": [
+            "fields",
+            11,
+            "termDispositions",
+            0,
+            "reason"
+          ],
+          "oldValue": "Source Well is a discourse interjection, rendered naturally in this greeting/qualification; no Well object identity.",
+          "newValue": "Source 'well' modifies compensation in 'I'll compensate you well', rendered ကောင်းကောင်းပေးမယ်; it is not a discourse interjection or a named Well object.",
+          "sourceEvidence": "189.detail EnglishSHA256 ce746d18cae841fa6f1d97b5f201f7a1b1b68f562bbeed4645e0cb5ba9be0fa0",
+          "reason": "Replace the incorrect discourse-interjection explanation with the actual source use; no translation change."
+        },
+        {
+          "file": "maintained-identity-screen.json",
+          "authorFileSHA256": "a682ef81b7901110e2c34d5daee8e18ab5d5a35a4480bb50067879f17cee0390",
+          "jsonPath": [
+            "fields",
+            89,
+            "termDispositions",
+            0,
+            "reason"
+          ],
+          "oldValue": "Source Well is a discourse interjection, rendered naturally in this greeting/qualification; no Well object identity.",
+          "newValue": "Source 'Well done' commends performance, rendered တော်တယ်; this is not a greeting/interjection or a named Well object.",
+          "sourceEvidence": "569.complete EnglishSHA256 9a8838ce63524b1386b3f0cafe2b04f1f6594f7a6e83b4d30acf6bfb5023bace",
+          "reason": "Replace the incorrect discourse-interjection explanation with the actual source use; no translation change."
+        },
+        {
+          "file": "maintained-identity-screen.json",
+          "authorFileSHA256": "a682ef81b7901110e2c34d5daee8e18ab5d5a35a4480bb50067879f17cee0390",
+          "jsonPath": [
+            "maintainedIdentityScreenDispositions",
+            11,
+            "termDispositions",
+            0,
+            "reason"
+          ],
+          "oldValue": "Source Well is a discourse interjection, rendered naturally in this greeting/qualification; no Well object identity.",
+          "newValue": "Source 'well' modifies compensation in 'I'll compensate you well', rendered ကောင်းကောင်းပေးမယ်; it is not a discourse interjection or a named Well object.",
+          "sourceEvidence": "189.detail EnglishSHA256 ce746d18cae841fa6f1d97b5f201f7a1b1b68f562bbeed4645e0cb5ba9be0fa0",
+          "reason": "Replace the incorrect discourse-interjection explanation with the actual source use; no translation change."
+        },
+        {
+          "file": "maintained-identity-screen.json",
+          "authorFileSHA256": "a682ef81b7901110e2c34d5daee8e18ab5d5a35a4480bb50067879f17cee0390",
+          "jsonPath": [
+            "maintainedIdentityScreenDispositions",
+            89,
+            "termDispositions",
+            0,
+            "reason"
+          ],
+          "oldValue": "Source Well is a discourse interjection, rendered naturally in this greeting/qualification; no Well object identity.",
+          "newValue": "Source 'Well done' commends performance, rendered တော်တယ်; this is not a greeting/interjection or a named Well object.",
+          "sourceEvidence": "569.complete EnglishSHA256 9a8838ce63524b1386b3f0cafe2b04f1f6594f7a6e83b4d30acf6bfb5023bace",
+          "reason": "Replace the incorrect discourse-interjection explanation with the actual source use; no translation change."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/stv_routes/maintained-identity-screen.json",
+      "correctedPublicPath": "evidence/stv_routes/maintained-identity-screen.json"
+    },
+    {
+      "partition": "stv_routes",
+      "file": "identity-contracts.json",
+      "authorFileSHA256": "33d9ddea9d25d5f5fe69c28def0c462cc68531ffacf3f8edd1d5ce19177dc513",
+      "correctedFileSHA256": "984fb336a5c15dcd1bdb491400ee803ed55d81b100846575a1deef48db829bf5",
+      "correctionCount": 4,
+      "changes": [
+        {
+          "file": "identity-contracts.json",
+          "authorFileSHA256": "33d9ddea9d25d5f5fe69c28def0c462cc68531ffacf3f8edd1d5ce19177dc513",
+          "jsonPath": [
+            "contracts",
+            7,
+            "field"
+          ],
+          "oldValue": "objective",
+          "newValue": "detail",
+          "sourceEvidence": "Unresolved NPC identity conflict: English objective and installed S8 name Knaz Blunderflame8679, but exact current quest mapper and installed quest start/end bind Gnaz Blunderflame2687. Exact current NPC pages and installed NPC quest lists prove distinct identities. No sanitized live evidence resolves the contradiction. Hold the entire objective; do not silently replace Knaz with Gnaz or treat them as a spelling alias. Detail sourceHTMLSHA256 7e78d15357ba0eac5e3655b040eb8ac54e58172ec0b552cd3af0808233e3fb3d",
+          "reason": "97420 objective is formally held for distinct NPC identity conflict. Keep this quest source identity coverage on the unaffected detail containing Thousand Needles and Venture Co; never assert a held objective is enabled."
+        },
+        {
+          "file": "identity-contracts.json",
+          "authorFileSHA256": "33d9ddea9d25d5f5fe69c28def0c462cc68531ffacf3f8edd1d5ce19177dc513",
+          "jsonPath": [
+            "contracts",
+            7,
+            "terms"
+          ],
+          "oldValue": [
+            "Drums of Crude Oil",
+            "Knaz Blunderflame"
+          ],
+          "newValue": [
+            "Thousand Needles",
+            "Venture Co."
+          ],
+          "sourceEvidence": "Unresolved NPC identity conflict: English objective and installed S8 name Knaz Blunderflame8679, but exact current quest mapper and installed quest start/end bind Gnaz Blunderflame2687. Exact current NPC pages and installed NPC quest lists prove distinct identities. No sanitized live evidence resolves the contradiction. Hold the entire objective; do not silently replace Knaz with Gnaz or treat them as a spelling alias. Detail sourceHTMLSHA256 7e78d15357ba0eac5e3655b040eb8ac54e58172ec0b552cd3af0808233e3fb3d",
+          "reason": "97420 objective is formally held for distinct NPC identity conflict. Keep this quest source identity coverage on the unaffected detail containing Thousand Needles and Venture Co; never assert a held objective is enabled."
+        },
+        {
+          "file": "identity-contracts.json",
+          "authorFileSHA256": "33d9ddea9d25d5f5fe69c28def0c462cc68531ffacf3f8edd1d5ce19177dc513",
+          "jsonPath": [
+            "contracts",
+            7,
+            "englishTerms"
+          ],
+          "oldValue": [
+            "Drums of Crude Oil",
+            "Knaz Blunderflame"
+          ],
+          "newValue": [
+            "Thousand Needles",
+            "Venture Co"
+          ],
+          "sourceEvidence": "Unresolved NPC identity conflict: English objective and installed S8 name Knaz Blunderflame8679, but exact current quest mapper and installed quest start/end bind Gnaz Blunderflame2687. Exact current NPC pages and installed NPC quest lists prove distinct identities. No sanitized live evidence resolves the contradiction. Hold the entire objective; do not silently replace Knaz with Gnaz or treat them as a spelling alias. Detail sourceHTMLSHA256 7e78d15357ba0eac5e3655b040eb8ac54e58172ec0b552cd3af0808233e3fb3d",
+          "reason": "97420 objective is formally held for distinct NPC identity conflict. Keep this quest source identity coverage on the unaffected detail containing Thousand Needles and Venture Co; never assert a held objective is enabled."
+        },
+        {
+          "file": "identity-contracts.json",
+          "authorFileSHA256": "33d9ddea9d25d5f5fe69c28def0c462cc68531ffacf3f8edd1d5ce19177dc513",
+          "jsonPath": [
+            "contracts",
+            7,
+            "englishSHA256"
+          ],
+          "oldValue": "0e277c6c291132d4b1b71ab0acd41feade60d76964923b4961167915003a2ec1",
+          "newValue": "55e3bf99675b3a84ce808e525f316232e6964e5e8c952466e8cc16760a000b3f",
+          "sourceEvidence": "Unresolved NPC identity conflict: English objective and installed S8 name Knaz Blunderflame8679, but exact current quest mapper and installed quest start/end bind Gnaz Blunderflame2687. Exact current NPC pages and installed NPC quest lists prove distinct identities. No sanitized live evidence resolves the contradiction. Hold the entire objective; do not silently replace Knaz with Gnaz or treat them as a spelling alias. Detail sourceHTMLSHA256 7e78d15357ba0eac5e3655b040eb8ac54e58172ec0b552cd3af0808233e3fb3d",
+          "reason": "97420 objective is formally held for distinct NPC identity conflict. Keep this quest source identity coverage on the unaffected detail containing Thousand Needles and Venture Co; never assert a held objective is enabled."
+        }
+      ],
+      "frozenOriginalRelocatedInPublicEvidenceTo": "evidence/candidate-history/author-original/stv_routes/identity-contracts.json",
+      "correctedPublicPath": "evidence/stv_routes/identity-contracts.json"
+    }
+  ],
+  "result": "PASS",
+  "questIDs": 50,
+  "exactOwnIDMetadata": "All50 exact g_quests[id] and Gatherer type5[id] records extracted, hashed and compared; no neighboring-record inference.",
+  "sourcePins": "upstream-reference.json",
+  "sourceCaveatEvidence": {
+    "northern_routes": "evidence/northern_routes/author-summary.json",
+    "stv_routes": "evidence/stv_routes/author-summary.json",
+    "flats_coast": "evidence/flats_coast/author-summary.json"
+  },
+  "deferredEarlyCandidates": {
+    "currentUnavailable": [],
+    "blockedSources": [
+      {
+        "id": 2358,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/2358-horns-of-nezra",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D2358/horns-of-nezra",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      },
+      {
+        "id": 636,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/636-legends-of-the-earth",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D636/legends-of-the-earth",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      },
+      {
+        "id": 1425,
+        "references": {
+          "sixty": {
+            "url": "https://www.60.tools/quests/1425-deliver-the-shipment",
+            "error": "HTTP Error 403: Forbidden"
+          },
+          "wowhead": {
+            "url": "https://www.wowhead.com/forever/quest%3D1425/deliver-the-shipment",
+            "error": "HTTP Error 403: Forbidden"
+          }
+        },
+        "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+      }
+    ],
+    "morningCoverageClarification": {
+      "id": 507,
+      "title": "Lord Aliden Perenolde",
+      "reason": "Morning v36 translated only later508 Taretha Gift, not507. Prior reference to old507 was inaccurate coverage wording, not translation/source evidence.507 newly selected now; 508 preserved."
+    },
+    "newSourcePlaceholdersToHold": [],
+    "previousConditionalPromotionsEvidence": "translations/scheduled-routes-v1.2.35/evidence/early-source-review.json",
+    "note": "Fresh94candidate audit including2northern records. Geographic chapters, not a single invented chain. Northern5 includes separate Alterac/Scarlet/Hinterlands links; latter2932 starts inGromgol. STV33–44, northern36–43, Flats38–44. Priest79731 riddle only, no added solution. Shipping93443/94930 distinctfaction/zone ownIDs with same text and sameRiverglades destination; preserveboth, do notclaimfullRivergladescoverage. 1191/1192 incompleteprimary states require boundary/secondary review; no inventedoffer/objective.",
+    "deferredParallelVariants": [
+      81570,
+      97171,
+      97446,
+      98166,
+      99326,
+      80001
+    ],
+    "previousMissionEvidence": "translations/scheduled-routes-v1.2.36/evidence/deferred-early-candidates.json"
+  },
+  "nativeMyanmarProofreading": "pending",
+  "currentLiveVerification": "not tested"
+}

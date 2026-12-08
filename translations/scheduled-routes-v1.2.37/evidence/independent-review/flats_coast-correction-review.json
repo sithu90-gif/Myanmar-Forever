@@ -1,0 +1,195 @@
+{
+  "result": "PASS",
+  "partition": "flats_coast",
+  "reviewType": "Final root-derived candidate and affected-field/evidence review",
+  "reviewer": "Original fresh independent reviewer, not author or candidate editor",
+  "checkedAtUTC": "2026-12-08T07:14:49.624532+00:00",
+  "questIDs": 14,
+  "fieldSlots": 70,
+  "enabledFields": 60,
+  "unavailableSlots": 10,
+  "formalHolds": 0,
+  "requiredTextFindingsResolved": 1,
+  "requiredEvidenceLeavesResolved": 3,
+  "unresolvedRequiredFindings": [],
+  "initialReviewFile": "independent-review/flats_coast.json",
+  "initialReviewSHA256": "6a4a5dab7c29258aae65ab0fc09515c3f281396e99ce6a47d66e8f9c889f426b",
+  "initialReviewScope": "All70slots actually read in initial independent source/English/Myanmar review. This follow-up fully reread the one changed field; equality checks for unchanged fields are not represented as another full reread.",
+  "affectedFieldsReread": [
+    {
+      "id": 1192,
+      "field": "progress",
+      "englishSHA256": "8edf1e00fc8ff1d58991249df62a2580c0e51c7ec0b9527139585684a56d6151",
+      "reviewedMyanmarSHA256": "2f53c4c71deb3c6f8f9e4c7865c1cd83a4ff9ffb71cc0622902be699a8069080",
+      "fullEnglishRead": "I'd like to integrate indurium into different parts of our racers, but I need large amounts of raw indurium to create these parts.\n\nYou can find indurium ore in the Uldaman excavation in the Badlands, across the sea in Khaz Modan.\n\nThe gnomes are getting their own supply of it, so it's important we get our own to keep pace with them.",
+      "fullMyanmarRead": "ငါတို့ရဲ့ ပြိုင်ကားအစိတ်အပိုင်းအမျိုးမျိုးမှာ Indurium (အင်ဒူရီယမ်) ကို ပေါင်းစပ်အသုံးပြုချင်တယ်။ ဒါပေမယ့် အဲဒီအစိတ်အပိုင်းတွေ ဖန်တီးဖို့ Indurium ကုန်ကြမ်း အမြောက်အမြားလိုတယ်။\n\nပင်လယ်တစ်ဖက်ကမ်းက Khaz Modan (ခါ့ဇ် မိုဒန်) မှာရှိတဲ့ Badlands (ဘက်ဒ်လန်းဒ်ဇ်) က Uldaman (အူလ်ဒါမန်) တူးဖော်ရေးနေရာမှာ Indurium Ore (အင်ဒူရီယမ် အော်ရ်) ကို ရနိုင်တယ်။\n\ngnomes (နိုးမ်ဇ်) တွေက သူတို့အတွက် ကိုယ်ပိုင် Indurium ရနေကြပြီ။ ဒါကြောင့် သူတို့ကို အမီလိုက်နိုင်ဖို့ ငါတို့လည်း ကိုယ့်အတွက် ရထားဖို့ အရေးကြီးတယ်။",
+      "result": "PASS",
+      "actualRereadNotes": "Read all three complete paragraphs against the current heading-direct Progress source. Paragraph1 preserves vehicle parts, large raw indurium demand and first Indurium pronunciation. Paragraph2 preserves the ore/Uldaman/Badlands route across the sea in Khaz Modan, with whole pronunciations. Paragraph3 now says gnomes are obtaining their own Indurium supply, rather than assistance, and preserves the need to obtain our own supply to keep pace. The existing competitive NPC voice, six whole identities, source paragraph boundaries and lack of player markers/narrative quantities remain sound. No table-only4 or missing offer/objective was invented.",
+      "paragraphs": 3,
+      "markers": [],
+      "wholeIdentityPronunciationChecks": [
+        "Indurium",
+        "Khaz Modan",
+        "Badlands",
+        "Uldaman",
+        "Indurium Ore",
+        "gnomes"
+      ],
+      "existingSemanticNeedles": "PASS, unaffected by the phrase correction",
+      "sourceBoundMaterialSupplyPositiveControl": "PASS",
+      "meaningfulOldAssistanceBadControl": "rejected"
+    }
+  ],
+  "unchangedFieldChecks": {
+    "enabledFields": 59,
+    "unavailableNullSlots": 10,
+    "method": "Exact JSON values and UTF8 string bytes equal frozen author values; initial independent field rereads remain the basis for linguistic review.",
+    "otherChangedFields": [],
+    "pronunciationsUnchanged": true,
+    "annotationExceptionsUnchanged": true
+  },
+  "allCandidateFieldValidation": {
+    "linguisticLint": "PASS, actual lint() with all candidate fields and candidate pronunciation/exception maps;0issues",
+    "validateFields": "PASS, actual build_release.validate_fields() for14quests/70slots",
+    "EnglishFieldHashesChecked": 70,
+    "currentMyanmarHashAliasesChecked": 210,
+    "historicalAliasDisposition": "Changed field authorEditedSHA256 and authorFinalEditedSHA256 explicitly retain original author hashes; current Myanmar/edited/finalEdited hashes all bind final candidate text.",
+    "acceptedCorrectionsBridge": "PASS, one1192.progress correction binds original and final Myanmar hashes under unchanged English hash"
+  },
+  "sourceAndRawProvenance": {
+    "result": "PASS",
+    "unchangedGenuineRawChains": 60,
+    "disposition": "Frozen source/request/response/index evidence and original comparison-provenance remain immutable. Its edited hashes bind original frozen author fields; candidate accepted-corrections explicitly bridges the sole changed field to final text.",
+    "sourceHTMLSHA256": "bdc854093385f0c7288251f9291d8551e15a8b09bcbd681e90502dbd992bc901",
+    "initialReviewUnchanged": true
+  },
+  "affectedEvidenceChecks": [
+    {
+      "file": "source-boundaries.json",
+      "originalSHA256": "237e4b53ea0abcdca5a6ea19d541712324e306e41983c3e24b85f8bc7f96f117",
+      "reviewedCopySHA256": "15194887a72f04e468dd2c92251f233c9ba0473c433dbe172ca49d9d3b474be8",
+      "result": "PASS; exactly three provided flags corrected from false to true, all other JSON leaves unchanged",
+      "changedLeaves": [
+        {
+          "jsonPath": [
+            "1194",
+            "currentObjectiveOrProvidedItemRows",
+            0,
+            "provided"
+          ],
+          "oldValue": false,
+          "newValue": true
+        },
+        {
+          "jsonPath": [
+            "93443",
+            "currentObjectiveOrProvidedItemRows",
+            0,
+            "provided"
+          ],
+          "oldValue": false,
+          "newValue": true
+        },
+        {
+          "jsonPath": [
+            "94930",
+            "currentObjectiveOrProvidedItemRows",
+            0,
+            "provided"
+          ],
+          "oldValue": false,
+          "newValue": true
+        }
+      ],
+      "actualHTMLAndInstalledChecks": [
+        {
+          "id": 1194,
+          "itemID": 5866,
+          "fullLabel": "Sample of Indurium Ore",
+          "quantity": 1,
+          "providedHeader": "Provided item:",
+          "provided": true,
+          "installedS11": 5866,
+          "sourceHTMLSHA256": "d5c93d46011511ca99b55e89857b9bf1ec949541f669c132fa87ef5c49e073c3"
+        },
+        {
+          "id": 93443,
+          "itemID": 276067,
+          "fullLabel": "Lost Shipping Crate",
+          "quantity": 1,
+          "providedHeader": "Provided item:",
+          "provided": true,
+          "installedS11": 276067,
+          "sourceHTMLSHA256": "9373dadf90ec214f655b107d4cdc6ecd143021b4b9ee4caa530e9119185195ae"
+        },
+        {
+          "id": 94930,
+          "itemID": 276067,
+          "fullLabel": "Lost Shipping Crate",
+          "quantity": 1,
+          "providedHeader": "Provided item:",
+          "provided": true,
+          "installedS11": 276067,
+          "sourceHTMLSHA256": "d448ebd21a7ecf4d1513554df0009e12bd1449846b7b621a0e758dd10a6712d4"
+        }
+      ]
+    }
+  ],
+  "candidateHashesBefore": {
+    "edited.json": "9546895eb37971431547313e274477d1a767f085a044bb9f97a98237df8c622b",
+    "pronunciations.json": "15e0055c2395a2a11ced5b6811b25bac0642ec399d71d43c3427032e287f4df4",
+    "review-audit.json": "3f63e4a6ab8a44915953d222f0230fac0104fc120868a5603b1a7f602db15103",
+    "annotation-exceptions.json": "36c7a8554d8e07114be79b33ba61c53fde332d3da1c678407b569c2c17c5d8da",
+    "accepted-corrections.json": "190a9d62d8540e2d7471ab1bd534bc5cfd9d768cfb18f946a17449608408cbfa"
+  },
+  "candidateHashesAfter": {
+    "edited.json": "9546895eb37971431547313e274477d1a767f085a044bb9f97a98237df8c622b",
+    "pronunciations.json": "15e0055c2395a2a11ced5b6811b25bac0642ec399d71d43c3427032e287f4df4",
+    "review-audit.json": "3f63e4a6ab8a44915953d222f0230fac0104fc120868a5603b1a7f602db15103",
+    "annotation-exceptions.json": "36c7a8554d8e07114be79b33ba61c53fde332d3da1c678407b569c2c17c5d8da",
+    "accepted-corrections.json": "190a9d62d8540e2d7471ab1bd534bc5cfd9d768cfb18f946a17449608408cbfa"
+  },
+  "frozenIntegrity": {
+    "result": "PASS",
+    "manifestSHA256": "08cffc3e14203dc5c666a14bc0ea052139468833f25cba3689550804a02a3919",
+    "fileCount": 56,
+    "all56Before": "PASS, rehashed against registered/frozen hashes",
+    "all56After": "PASS, rehashed unchanged after checks",
+    "mismatches": [],
+    "fullBeforeAfterHashReceipt": "independent-review/flats_coast-review-candidate-checks.json"
+  },
+  "checkReceipt": "independent-review/flats_coast-review-candidate-checks.json",
+  "checkReceiptSHA256": "9143c7aa5fce7f1c24cff16d1cec72300fe0e0fc15fbf1ee5673b9c109805859",
+  "actualValidatorSourceSHA256": {
+    "build_release.py": "d6c0a70ab6d57672e7d254496208d9e976fb69ba0239b69ceeb013fcb3b4a413",
+    "linguistic_lint.py": "7dcb4bddcb650c525031d5e6dc9520d0577d4ff8797bd11fc5addc2215ab6b82"
+  },
+  "sourcePins": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-08T06:36:19.744692+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "metadataPins": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "pending": {
+    "nativeMyanmarProofreading": "pending",
+    "newPronunciationNativeApproval": "pending,17 assisted terms",
+    "currentLiveForeverVerification": "not tested",
+    "controllerHardwareVerification": "not tested"
+  },
+  "scope": "PASS resolves the independent required text/evidence findings and pins all five candidate files. This is assisted review and machine validation, not native proofreading, a live-client test or a completed release.",
+  "authorCandidateSharedMutations": []
+}

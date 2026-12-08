@@ -1,0 +1,8418 @@
+{
+  "79731": {
+    "ownQuest": {
+      "category": -262,
+      "category2": 4,
+      "classs": 16,
+      "id": 79731,
+      "level": 35,
+      "name": "The Troll Scroll",
+      "reqclass": 16,
+      "reqlevel": 1,
+      "side": 3,
+      "xp": 2750,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "The Troll Scroll",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 16,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "The Troll Scroll",
+      "4": 1,
+      "5": 35,
+      "7": 16,
+      "17": -262,
+      "p": 134
+    },
+    "installedTypedRecord": {
+      "2": {
+        "3": [
+          216880
+        ]
+      },
+      "3": [
+        [
+          715
+        ]
+      ],
+      "8": [
+        "Solve the riddle of the scroll. Once you've done that, Hemet Nesingwary might like to hear the tale."
+      ],
+      "S": {
+        "1": "The Troll Scroll",
+        "4": 1,
+        "5": 35,
+        "7": 16,
+        "17": -262,
+        "p": 134
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Трольський сувій",
+        "detail": "<Стародавні гліфи перетворюються на слова прямо перед вашими очима.>\n\nКоли фонтан Зул'Кунди наповнюється водами святого джерела, боги дарують своє благословення.",
+        "objective": "Розгадайте загадку сувою. Як тільки ви це зробите, Гемет Несінґварі, можливо, захоче почути історію.",
+        "progress": null,
+        "complete": "Чарівний фонтан, захований у джунглях? Що за історія, {ім'я}!\n\nЦе дає мені ідею для ще одного розділу в моїй книзі! Подивимося, куди я подів той рукопис...",
+        "en": "The Troll Scroll",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Solve the riddle of the scroll. Once you've done that, Hemet Nesingwary might like to hear the tale.\nLearn: Solve the riddle (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 715,
+        "label": "Hemet Nesingwary"
+      },
+      {
+        "type": "spell",
+        "id": 425314,
+        "label": "Solve the riddle"
+      }
+    ],
+    "sectionHeadings": [
+      "Description",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "complete"
+    ],
+    "missingFields": [
+      "progress"
+    ],
+    "sourceHTMLSHA256": "373da4a15cd85f393f299d22e3893289b80e666de96d72cffffc5606c78943e7",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "No current primary heading/reply text; not invented",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Hemet Nesingwary",
+        "coord": [
+          35.6,
+          10.8
+        ],
+        "coords": [
+          [
+            35.6,
+            10.8
+          ]
+        ],
+        "id": 715,
+        "reactalliance": 1,
+        "reacthorde": 1
+      }
+    ],
+    "actualItemLabels": {},
+    "separateSourceReviewNotes": "Read every English/Myanmar slot separately: ancient-glyph stage brackets, fountain water condition, blessing, optional might-hear objective, book/manuscript surprise. Priest class16/reqlevel1/currentquest35; no riddle solution added; Progress genuinely absent.",
+    "allUAEnglishTitleAliases": [
+      "The Troll Scroll"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "98463": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 98463,
+      "level": 33,
+      "name": "Talk of the Town",
+      "reqlevel": 28,
+      "side": 1,
+      "xp": 265,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Talk of the Town",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Talk of the Town",
+      "4": 28,
+      "5": 33,
+      "6": 4294967373,
+      "17": 33,
+      "p": 134
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2366
+        ]
+      ],
+      "3": [
+        [
+          2832
+        ]
+      ],
+      "8": [
+        "Visit Nixxrax Fillamug in the Salty Sailor Tavern in Booty Bay in Stranglethorn."
+      ],
+      "S": {
+        "1": "Talk of the Town",
+        "4": 28,
+        "5": 33,
+        "6": 4294967373,
+        "17": 33,
+        "p": 134
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Про що гомонить місто",
+        "detail": "Слухай, я радий бачити тебе у своєму барі, і саме тому кажу це.\n\nДе справжні веселощі? У таверні «Солоний Моряк» у Грабіжній Бухті. Так, у Тернистій долині — у тій самій Грабіжній Бухті.\n\nНе дивися на мене так. Знаю, там усім заправляють гобліни. Бармени балакають, а відвідувачі — ДУЖЕ багато. Я лише кажу: якщо хочеш побачити по-справжньому шалені веселощі, вирушай туди.\n\nНіксраз Наливайко подбає, щоб твій кухоль був повним. Навіть не хвилюйся.",
+        "objective": "Відвідайте Ніксраза Наливайка в таверні «Солоний Моряк» у Грабіжній Бухті в Тернистій долині.",
+        "progress": null,
+        "complete": "У мене є те, що тобі потрібно, друже! Затримайся трохи, витрать частину золота, що обтяжує твою кишеню, і гарно розважся.\n\nЛаскаво просимо до таверни «Солоний Моряк»!",
+        "en": "Talk of the Town",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveBlockText": "Visit Nixxrax Fillamug in the Salty Sailor Tavern in Booty Bay in Stranglethorn.",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 2832,
+        "label": "Nixxrax Fillamug"
+      }
+    ],
+    "sectionHeadings": [
+      "Description",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "complete"
+    ],
+    "missingFields": [
+      "progress"
+    ],
+    "sourceHTMLSHA256": "c49ad67fb06f056e47af7c6364ab70d5d9682ae44b8781a134e033f3f00a7224",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "No current primary heading/reply text; not invented",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Barkeep Kelly",
+        "coord": [
+          51.4,
+          58.6
+        ],
+        "coords": [
+          [
+            51.4,
+            58.4
+          ],
+          [
+            51.4,
+            58.6
+          ],
+          [
+            51.6,
+            58.6
+          ]
+        ],
+        "id": 2366,
+        "reactalliance": 1,
+        "reacthorde": -1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Nixxrax Fillamug",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 2832,
+        "reactalliance": 1,
+        "reacthorde": 1
+      }
+    ],
+    "actualItemLabels": {},
+    "separateSourceReviewNotes": "Bar-recommendation voice and LOT emphasis, Goblin ownership, literal first per-field Salty Sailor Tavern/Nixxrax/Booty Bay/Stranglethorn identities; title is ordinary idiom. Alliance side1 verified, Progress absent.",
+    "allUAEnglishTitleAliases": [
+      "Talk of the Town"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "189": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 189,
+      "itemrewards": [
+        [
+          4598,
+          8
+        ]
+      ],
+      "level": 35,
+      "money": 3500,
+      "name": "Bloodscalp Ears",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 2050,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Bloodscalp Ears",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Bloodscalp Ears",
+      "4": 30,
+      "5": 35,
+      "17": 33,
+      "22": 209,
+      "23": 8,
+      "p": 33555078
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          737
+        ]
+      ],
+      "3": [
+        [
+          737
+        ]
+      ],
+      "8": [
+        "Acquire 15 Bloodscalp Ears and return them to Kebok in Booty Bay."
+      ],
+      "10": {
+        "3": [
+          [
+            1519,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Bloodscalp Ears",
+        "4": 30,
+        "5": 35,
+        "17": 33,
+        "22": 209,
+        "23": 8,
+        "p": 33555078
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Вуха Кровоскальпих",
+        "detail": "Кляті тролі! Вони вбивають наших агентів у джунглях! Я вже втратив чимало своїх найкращих бійців у сутичках з ними. Збитки ростуть! Як я поясню це барону Ревілґазу?\n\nПотрібні рішучі дії... Думай, Кебок, думай... Тебе призначили на цю посаду не для того, щоб ти сидів, склавши руки... Придумав! Ти... {ім'я}, так? Ти ж мені допоможеш, чи не так? Є гарна можливість підзаробити!\n\nОсь, що я пропоную... ти принесеш мені вуха п'ятнадцяти кровоскальпих тролів, а я тобі добре заплачу за це.",
+        "objective": "Роздобудьте 15 вух Кровоскальпих і принесіть їх Кебоку в Грабіжну Бухту.",
+        "progress": "Сподіваюсь, тобі вдалося? Ці тролі скрізь. Брудні тварюки.\n\nДо речі! Візьми з собою друзів, добре? Нам би не завадила допомога!",
+        "complete": "Чудово, чудово. Це тимчасово розв'яже проблему...\n\n<Він затихає, бурмочучи щось про прибутки й витрати...>\n\nЩо? Ти ще тут? Винагорода? А, так... звичайно, ось, візьми... цього має бути більш ніж достатньо.",
+        "en": "Bloodscalp Ears",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Acquire 15 Bloodscalp Ears and return them to Kebok in Booty Bay.\nBloodscalp Ear (15)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 1519,
+        "label": "Bloodscalp Ears"
+      },
+      {
+        "type": "npc",
+        "id": 737,
+        "label": "Kebok"
+      },
+      {
+        "type": "item",
+        "id": 1519,
+        "label": "Bloodscalp Ear"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "6965ebccbb4699366f1811b96bc4dd90c76ba45065fe5436a221855eea119ced",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Kebok",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 737,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Kebok",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 737,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Warrior",
+        "coord": [
+          29.6,
+          19.2
+        ],
+        "coords": [
+          [
+            28.2,
+            19.2
+          ],
+          [
+            28.6,
+            19.2
+          ],
+          [
+            29.2,
+            20
+          ],
+          [
+            29.4,
+            20.8
+          ],
+          [
+            29.6,
+            19.2
+          ],
+          [
+            29.6,
+            19.6
+          ],
+          [
+            29.8,
+            21.4
+          ],
+          [
+            29.8,
+            21.6
+          ],
+          [
+            30.4,
+            16.8
+          ],
+          [
+            30.4,
+            18
+          ],
+          [
+            30.6,
+            18.2
+          ],
+          [
+            30.6,
+            20.6
+          ],
+          [
+            30.8,
+            19
+          ],
+          [
+            33,
+            14.6
+          ],
+          [
+            33,
+            15.8
+          ],
+          [
+            33.4,
+            13.8
+          ],
+          [
+            33.4,
+            17
+          ],
+          [
+            33.6,
+            15.6
+          ],
+          [
+            34,
+            15
+          ],
+          [
+            34,
+            16.8
+          ],
+          [
+            34.2,
+            14.4
+          ],
+          [
+            34.6,
+            16
+          ]
+        ],
+        "objective": 0,
+        "id": 587,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Scout",
+        "coord": [
+          25.5,
+          10.6
+        ],
+        "coords": [
+          [
+            23,
+            12.2
+          ],
+          [
+            23.2,
+            13.2
+          ],
+          [
+            23.2,
+            13.8
+          ],
+          [
+            24,
+            13.2
+          ],
+          [
+            24.4,
+            11.2
+          ],
+          [
+            24.4,
+            12.4
+          ],
+          [
+            24.6,
+            11.4
+          ],
+          [
+            24.6,
+            12.4
+          ],
+          [
+            25.2,
+            9.2
+          ],
+          [
+            25.4,
+            9.8
+          ],
+          [
+            25.4,
+            13.3
+          ],
+          [
+            25.5,
+            10.6
+          ],
+          [
+            25.6,
+            10.4
+          ],
+          [
+            26,
+            8.4
+          ],
+          [
+            26,
+            9
+          ],
+          [
+            26,
+            12.2
+          ],
+          [
+            26.2,
+            13.2
+          ],
+          [
+            27.2,
+            11.2
+          ],
+          [
+            27.6,
+            11.4
+          ]
+        ],
+        "objective": 0,
+        "id": 588,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Hunter",
+        "coord": [
+          24.6,
+          11.4
+        ],
+        "coords": [
+          [
+            22.2,
+            13
+          ],
+          [
+            22.9,
+            11
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            23.2,
+            12.6
+          ],
+          [
+            24,
+            13.2
+          ],
+          [
+            24.2,
+            12.4
+          ],
+          [
+            24.4,
+            11.2
+          ],
+          [
+            24.6,
+            11.4
+          ],
+          [
+            24.6,
+            12.4
+          ],
+          [
+            25,
+            9.4
+          ],
+          [
+            25,
+            9.7
+          ],
+          [
+            25,
+            13.2
+          ],
+          [
+            25.7,
+            10
+          ],
+          [
+            25.8,
+            11.2
+          ],
+          [
+            26,
+            8.4
+          ],
+          [
+            26,
+            8.8
+          ],
+          [
+            26,
+            12.2
+          ],
+          [
+            26.2,
+            13.2
+          ],
+          [
+            27.2,
+            11.2
+          ],
+          [
+            27.3,
+            11.5
+          ],
+          [
+            27.6,
+            11
+          ],
+          [
+            27.6,
+            11.6
+          ]
+        ],
+        "objective": 0,
+        "id": 595,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Berserker",
+        "coord": [
+          25,
+          13
+        ],
+        "coords": [
+          [
+            19.4,
+            11.4
+          ],
+          [
+            19.4,
+            12.6
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            20,
+            13.6
+          ],
+          [
+            20.8,
+            12
+          ],
+          [
+            20.8,
+            15.2
+          ],
+          [
+            21,
+            13.4
+          ],
+          [
+            21.4,
+            11.4
+          ],
+          [
+            21.4,
+            14.4
+          ],
+          [
+            22.8,
+            8.8
+          ],
+          [
+            22.8,
+            10
+          ],
+          [
+            23.2,
+            10.8
+          ],
+          [
+            23.4,
+            8.4
+          ],
+          [
+            24.2,
+            10.6
+          ],
+          [
+            24.4,
+            9.4
+          ],
+          [
+            24.4,
+            10.4
+          ],
+          [
+            24.6,
+            9
+          ],
+          [
+            24.6,
+            10.4
+          ],
+          [
+            24.6,
+            10.5
+          ],
+          [
+            25,
+            13
+          ]
+        ],
+        "objective": 0,
+        "id": 597,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Witch Doctor",
+        "coord": [
+          25.5,
+          10.6
+        ],
+        "coords": [
+          [
+            19.4,
+            11.4
+          ],
+          [
+            19.4,
+            12.8
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            20,
+            13.6
+          ],
+          [
+            20.8,
+            12.2
+          ],
+          [
+            20.8,
+            15.2
+          ],
+          [
+            21,
+            13.4
+          ],
+          [
+            21.4,
+            11.4
+          ],
+          [
+            21.4,
+            14.4
+          ],
+          [
+            23.2,
+            10.1
+          ],
+          [
+            23.4,
+            8.4
+          ],
+          [
+            23.4,
+            8.8
+          ],
+          [
+            23.5,
+            8.3
+          ],
+          [
+            23.5,
+            8.6
+          ],
+          [
+            24.2,
+            10.6
+          ],
+          [
+            24.4,
+            10.4
+          ],
+          [
+            24.5,
+            10.6
+          ],
+          [
+            24.5,
+            11.6
+          ],
+          [
+            24.6,
+            9.2
+          ],
+          [
+            24.6,
+            10.4
+          ],
+          [
+            25.5,
+            10.6
+          ]
+        ],
+        "objective": 0,
+        "id": 660,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Headhunter",
+        "coord": [
+          23.6,
+          12.2
+        ],
+        "coords": [
+          [
+            19.4,
+            11.4
+          ],
+          [
+            19.4,
+            12.8
+          ],
+          [
+            20,
+            13.6
+          ],
+          [
+            20.8,
+            12
+          ],
+          [
+            20.8,
+            15.2
+          ],
+          [
+            21,
+            13.4
+          ],
+          [
+            21,
+            13.6
+          ],
+          [
+            21.4,
+            10.2
+          ],
+          [
+            21.4,
+            11.4
+          ],
+          [
+            22.8,
+            8.8
+          ],
+          [
+            22.8,
+            10
+          ],
+          [
+            23.4,
+            8.4
+          ],
+          [
+            23.4,
+            10.8
+          ],
+          [
+            23.6,
+            8.8
+          ],
+          [
+            23.6,
+            10.8
+          ],
+          [
+            23.6,
+            12.2
+          ],
+          [
+            24.2,
+            10.4
+          ],
+          [
+            24.6,
+            10.4
+          ],
+          [
+            24.6,
+            10.5
+          ],
+          [
+            24.7,
+            9.3
+          ]
+        ],
+        "objective": 0,
+        "id": 671,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Axe Thrower",
+        "coord": [
+          29.6,
+          19.4
+        ],
+        "coords": [
+          [
+            28.2,
+            19.2
+          ],
+          [
+            28.8,
+            19.2
+          ],
+          [
+            29.2,
+            20
+          ],
+          [
+            29.4,
+            20.8
+          ],
+          [
+            29.6,
+            19.4
+          ],
+          [
+            29.6,
+            19.6
+          ],
+          [
+            29.8,
+            21.4
+          ],
+          [
+            29.8,
+            21.6
+          ],
+          [
+            30.4,
+            16.8
+          ],
+          [
+            30.4,
+            18
+          ],
+          [
+            30.6,
+            18.2
+          ],
+          [
+            30.8,
+            19
+          ],
+          [
+            33,
+            14.6
+          ],
+          [
+            33,
+            15.8
+          ],
+          [
+            33.4,
+            13.8
+          ],
+          [
+            33.4,
+            17
+          ],
+          [
+            33.8,
+            15.6
+          ],
+          [
+            34,
+            16.8
+          ],
+          [
+            34.2,
+            14.4
+          ],
+          [
+            34.2,
+            14.6
+          ],
+          [
+            34.6,
+            16
+          ]
+        ],
+        "objective": 0,
+        "id": 694,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Shaman",
+        "coord": [
+          29.2,
+          20
+        ],
+        "coords": [
+          [
+            28.2,
+            19.2
+          ],
+          [
+            28.8,
+            19.2
+          ],
+          [
+            29.2,
+            20
+          ],
+          [
+            29.4,
+            20.8
+          ],
+          [
+            29.6,
+            19.6
+          ],
+          [
+            29.8,
+            19.4
+          ],
+          [
+            29.8,
+            21.6
+          ],
+          [
+            30.2,
+            20.8
+          ],
+          [
+            30.4,
+            16.8
+          ],
+          [
+            30.4,
+            18
+          ],
+          [
+            30.6,
+            18.2
+          ],
+          [
+            30.8,
+            19
+          ],
+          [
+            33,
+            14.6
+          ],
+          [
+            33,
+            15.8
+          ],
+          [
+            33.4,
+            13.8
+          ],
+          [
+            33.4,
+            17
+          ],
+          [
+            33.6,
+            15.6
+          ],
+          [
+            34,
+            16.8
+          ],
+          [
+            34.2,
+            14.4
+          ],
+          [
+            34.2,
+            14.6
+          ],
+          [
+            34.5,
+            16
+          ]
+        ],
+        "objective": 0,
+        "id": 697,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Beastmaster",
+        "coord": [
+          27.6,
+          11.2
+        ],
+        "coords": [
+          [
+            22.4,
+            8.4
+          ],
+          [
+            22.6,
+            8.4
+          ],
+          [
+            22.6,
+            8.5
+          ],
+          [
+            22.9,
+            11.3
+          ],
+          [
+            23.4,
+            13.2
+          ],
+          [
+            23.9,
+            12.4
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25.2,
+            9
+          ],
+          [
+            25.2,
+            10.6
+          ],
+          [
+            25.3,
+            9.9
+          ],
+          [
+            25.9,
+            11.3
+          ],
+          [
+            26,
+            8.4
+          ],
+          [
+            26,
+            8.5
+          ],
+          [
+            26.2,
+            13.2
+          ],
+          [
+            27.4,
+            11.4
+          ],
+          [
+            27.6,
+            11.2
+          ],
+          [
+            27.6,
+            11.6
+          ]
+        ],
+        "objective": 0,
+        "id": 699,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Mystic",
+        "coord": [
+          24.6,
+          11.4
+        ],
+        "coords": [
+          [
+            22.3,
+            12.7
+          ],
+          [
+            22.9,
+            11
+          ],
+          [
+            23,
+            12.2
+          ],
+          [
+            23.2,
+            13.2
+          ],
+          [
+            23.8,
+            12.2
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            24.4,
+            11.1
+          ],
+          [
+            24.6,
+            11.4
+          ],
+          [
+            24.6,
+            12.2
+          ],
+          [
+            25,
+            9.4
+          ],
+          [
+            25,
+            13.2
+          ],
+          [
+            25.2,
+            9.8
+          ],
+          [
+            25.4,
+            13.6
+          ],
+          [
+            25.6,
+            10.4
+          ],
+          [
+            25.8,
+            11
+          ],
+          [
+            26,
+            8.4
+          ],
+          [
+            26,
+            9.4
+          ],
+          [
+            26,
+            12.4
+          ],
+          [
+            26.2,
+            13.2
+          ],
+          [
+            27.2,
+            11.2
+          ],
+          [
+            27.6,
+            11
+          ],
+          [
+            27.6,
+            11.6
+          ],
+          [
+            28.6,
+            11.4
+          ]
+        ],
+        "objective": 0,
+        "id": 701,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Bloodscalp Scavenger",
+        "coord": [
+          31.4,
+          11.4
+        ],
+        "coords": [
+          [
+            30.8,
+            14.6
+          ],
+          [
+            31.1,
+            12.4
+          ],
+          [
+            31.4,
+            11.4
+          ],
+          [
+            31.4,
+            12.8
+          ],
+          [
+            31.4,
+            14.2
+          ],
+          [
+            31.6,
+            11.4
+          ],
+          [
+            32,
+            14.6
+          ],
+          [
+            32.4,
+            12.2
+          ],
+          [
+            32.4,
+            13.4
+          ],
+          [
+            32.4,
+            13.6
+          ],
+          [
+            32.6,
+            12
+          ],
+          [
+            32.6,
+            13
+          ],
+          [
+            33,
+            13.6
+          ]
+        ],
+        "objective": 0,
+        "id": 702,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Bloodscalp Ear"
+      }
+    ],
+    "actualItemLabels": {
+      "3901": "Bloodscalp Tusk",
+      "4598": "Goblin Fishing Pole",
+      "1519": "Bloodscalp Ear"
+    },
+    "separateSourceReviewNotes": "15 item1519 ears versus fifteen Bloodscalp Trolls, Baron rank preserved, self-addressed Kebok, best guards/loss/cost distress and distracted reward stage; source quantity and three completion paragraphs preserved.",
+    "allUAEnglishTitleAliases": [
+      "Bloodscalp Ears"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "605": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 605,
+      "level": 35,
+      "money": 3500,
+      "name": "Singing Blue Shards",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 2750,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Singing Blue Shards",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Singing Blue Shards",
+      "4": 30,
+      "5": 35,
+      "17": 33,
+      "22": 600,
+      "23": 8,
+      "p": 33555078
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2498
+        ]
+      ],
+      "3": [
+        [
+          2498
+        ]
+      ],
+      "8": [
+        "Bring 10 Singing Crystal Shards to Crank Fizzlebub."
+      ],
+      "10": {
+        "3": [
+          [
+            3918,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Singing Blue Shards",
+        "4": 30,
+        "5": 35,
+        "17": 33,
+        "22": 600,
+        "23": 8,
+        "p": 33555078
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Співочі блакитні осколки",
+        "detail": "Співочі кристали можна знайти лише в Тернистій долині й деякі покупці їх дуже цінують. Я знаю кому продати ці кристали, але клята ТзНБ \"Авантюра\" заважає таким чесним підприємцям, як я, збирати їх!\n\nЯ хотів би найняти тебе.\n\nВасиліски Тернистої долини їдять ці кристали. Завдяки кристалам у них така тверда шкіра, з якої іноді можна добувати кристали непоганої якості.\n\nЇх можна добути з будь-якого василіска, але вздовж північних берегів, південніше від Зул'Кунди, вони не такі мерзенні.",
+        "objective": "Принесіть 10 осколків співочих кристалів Вибрику Бульчуку.",
+        "progress": "Ти вже {стать:добув:добула} осколки? Ти отримаєш непогану частку від прибутку!",
+        "complete": "Ага! Ці підійдуть, {ім'я}. Так, дуже добре!\n\nОсь твоя частка... і було приємно мати з тобою справу.",
+        "en": "Singing Blue Shards",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Bring 10 Singing Crystal Shards to Crank Fizzlebub.\nSinging Crystal Shard (10)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 3918,
+        "label": "Singing Crystal Shards"
+      },
+      {
+        "type": "npc",
+        "id": 2498,
+        "label": "Crank Fizzlebub"
+      },
+      {
+        "type": "item",
+        "id": 3918,
+        "label": "Singing Crystal Shard"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "b05cd68cde86d1ac195b9fcfb90a308f5a3d70c6df099a4e06363a3fcd6d3a02",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Crank Fizzlebub",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 2498,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Crank Fizzlebub",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 2498,
+        "reactalliance": 1,
+        "reacthorde": 1
+      }
+    ],
+    "actualItemLabels": {
+      "3918": "Singing Crystal Shard"
+    },
+    "separateSourceReviewNotes": "10 item3918 Singing Crystal Shards distinct from item3917 in600; sales move/cut idioms fixed, crystal-eating cause retained, northward destination shores south of Zul Kunda restored from reversed raw draft. Less nasty means less dangerous, not moral character. Four offer paragraphs.",
+    "allUAEnglishTitleAliases": [
+      "Singing Blue Shards"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "600": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 600,
+      "itemchoices": [
+        [
+          5253,
+          1
+        ],
+        [
+          4128,
+          1
+        ],
+        [
+          287071,
+          1
+        ]
+      ],
+      "level": 41,
+      "name": "Venture Company Mining",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 3300,
+      "envChange": {
+        "status": "updated",
+        "labels": [
+          "rewards_changed"
+        ],
+        "lines": [
+          "Rewards: adds Choice of Goblin Switchblade"
+        ],
+        "notShown": [
+          "Rewards: adds Choice of Goblin Switchblade"
+        ]
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Venture Company Mining",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Venture Company Mining",
+      "4": 30,
+      "5": 41,
+      "17": 33,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2498
+        ]
+      ],
+      "3": [
+        [
+          2498
+        ]
+      ],
+      "8": [
+        "Bring 10 Singing Blue Crystals to Crank Fizzlebub in Booty Bay."
+      ],
+      "10": {
+        "3": [
+          [
+            3917,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        605
+      ],
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Venture Company Mining",
+        "4": 30,
+        "5": 41,
+        "17": 33,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Копальня ТзНБ \"Авантюра\"",
+        "detail": "ТзНБ \"Авантюра\" проводить свої операції в Тернистій долині, які заважають працьовитим гоблінам, таким як я, чесно заробляти золото! Прошу тебе, ти {стать:повинен:повинна} мені допомогти!\n\nТзНБ \"Авантюра\" видобуває золото біля Кришталевої копальні на північ звідси. Вони не можуть потрапити в шахту через василіска, але вони все одно примудряються викопувати співочі кристали з навколишніх пагорбів.\n\nЗабери у них кристали й дай їм зрозуміти, що вони не можуть керувати джунглями.\n\nІ... кхм... як доказ, принеси мені ці кристали!",
+        "objective": "Принесіть 10 співочих блакитних кристалів Вибрику Бульчуку в Грабіжну Бухту.",
+        "progress": "Ти {стать:дістав:дістала} ті кристали? Вони мені потрібні!!!\n\nТобто... Мені потрібно знати, що клята ТзНБ \"Авантюра\" втрачає землі в Тернистій долині. Тому що нам, чесному народу, треба заробляти на життя!",
+        "complete": "Чудово! Прекрасно! Я зароблю на них цілу купу!!\n\nТзНБ \"Авантюра\" вибрала не ті джунглі для копання, еге ж? Нам усім було б краще, якби вони забралися звідси.\n\nСпасибі тобі, {ім'я}. Ти сьогодні {стать:зробив:зробила} добру справу.",
+        "en": "Venture Company Mining",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Bring 10 Singing Blue Crystals to Crank Fizzlebub in Booty Bay.\nSinging Blue Crystal (10)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 3917,
+        "label": "Singing Blue Crystals"
+      },
+      {
+        "type": "npc",
+        "id": 2498,
+        "label": "Crank Fizzlebub"
+      },
+      {
+        "type": "item",
+        "id": 3917,
+        "label": "Singing Blue Crystal"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "91b1c8ca4d452825d27c96c1b07b102d58952388d03cb229a2b3f242902f4e49",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Crank Fizzlebub",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 2498,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Crank Fizzlebub",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 2498,
+        "reactalliance": 1,
+        "reacthorde": 1
+      }
+    ],
+    "actualItemLabels": {
+      "5253": "Goblin Igniter",
+      "4128": "Silver Spade",
+      "287071": "Goblin Switchblade",
+      "3917": "Singing Blue Crystal"
+    },
+    "separateSourceReviewNotes": "605 prerequisite; 10 item3917 Singing Blue Crystals, northern Crystalvein Mine blocked by basilisks yet surrounding hills still mined; coercive theft/proof and mercenary bundle idiom corrected. Three completion paragraphs, two Progress paragraphs.",
+    "allUAEnglishTitleAliases": [
+      "Venture Company Mining"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "213": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 213,
+      "itemrewards": [
+        [
+          4121,
+          1
+        ]
+      ],
+      "level": 36,
+      "name": "Hostile Takeover",
+      "reprewards": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "reqlevel": 31,
+      "side": 3,
+      "xp": 2800,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Hostile Takeover",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Hostile Takeover",
+      "4": 31,
+      "5": 36,
+      "17": 33,
+      "23": 8,
+      "p": 33555078
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          737
+        ]
+      ],
+      "3": [
+        [
+          737
+        ]
+      ],
+      "8": [
+        "Retrieve 8 Tumbled Crystals and return them to Kebok in Booty Bay."
+      ],
+      "10": {
+        "3": [
+          [
+            4106,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          21,
+          100
+        ],
+        [
+          87,
+          -500
+        ]
+      ],
+      "S": {
+        "1": "Hostile Takeover",
+        "4": 31,
+        "5": 36,
+        "17": 33,
+        "23": 8,
+        "p": 33555078
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Вороже поглинання",
+        "detail": "Цього разу він зробив це! Мало того, що Ґелріз тисне на управителів, призначених торговими принцами, тепер він ще й намагається втрутитися в справи найвідомішого пірата!\n\nРевілґаз цього не допустить, він сказав мені, щоб я вирішив проблему будь-яким способом.\n\nЯким саме способом? Я обираю крадіжку! Геологи ТзНБ \"Авантюра\", що працюють біля озера Назферіті, цікавляться дивними блакитними кристалами, які вони знаходять у шахтах. Принеси мені зразки каменів від їхніх геологів і мені байдуже, що тобі доведеться зробити, щоб їх дістати.",
+        "objective": "Добудьте 8 галтованих кристалів і принесіть їх Кебоку в Грабіжну Бухту.",
+        "progress": "Мені потрібні ті камінці, {ім'я}. За будь-яку ціну! Просто зроби це, не розповідай мені подробиць!\n\nТільки результат, {ім'я}, ні більше, ні менше.",
+        "complete": "Чудово. Те, що кристали були галтовані, може свідчити лише про те, що вони планують використовувати їх як якесь паливо або як каталізатор. Більше я нічого не знаю. Зразки треба буде відправити головному хіміку Сміхопису.",
+        "en": "Hostile Takeover",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Retrieve 8 Tumbled Crystals and return them to Kebok in Booty Bay.\nTumbled Crystal (8)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 4106,
+        "label": "Tumbled Crystals"
+      },
+      {
+        "type": "npc",
+        "id": 737,
+        "label": "Kebok"
+      },
+      {
+        "type": "item",
+        "id": 4106,
+        "label": "Tumbled Crystal"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "e62d9133f0d6c464e2dd9f502a2e71a33c6ddea6fa592e4617afa104a08c880e",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Kebok",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 737,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Kebok",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 737,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Venture Co. Geologist",
+        "coord": [
+          42.4,
+          19
+        ],
+        "coords": [
+          [
+            27.6,
+            8
+          ],
+          [
+            42.4,
+            18.4
+          ],
+          [
+            42.4,
+            19
+          ],
+          [
+            42.4,
+            22
+          ],
+          [
+            42.4,
+            23.2
+          ],
+          [
+            42.6,
+            18.4
+          ],
+          [
+            42.6,
+            18.6
+          ],
+          [
+            42.6,
+            21.8
+          ],
+          [
+            43,
+            23.4
+          ],
+          [
+            43.2,
+            21
+          ],
+          [
+            43.2,
+            23.6
+          ],
+          [
+            43.4,
+            16.2
+          ],
+          [
+            43.6,
+            16.4
+          ],
+          [
+            43.6,
+            17.2
+          ],
+          [
+            43.6,
+            18
+          ],
+          [
+            43.6,
+            22.4
+          ],
+          [
+            43.6,
+            22.6
+          ],
+          [
+            44,
+            21.2
+          ],
+          [
+            44.2,
+            18.8
+          ],
+          [
+            44.2,
+            20.2
+          ],
+          [
+            44.4,
+            23.6
+          ],
+          [
+            44.6,
+            17.2
+          ],
+          [
+            44.6,
+            22.6
+          ],
+          [
+            44.6,
+            23.6
+          ],
+          [
+            44.8,
+            16.4
+          ],
+          [
+            44.8,
+            21.8
+          ],
+          [
+            45.2,
+            18
+          ],
+          [
+            45.2,
+            20.4
+          ],
+          [
+            45.4,
+            19.2
+          ],
+          [
+            45.4,
+            20.6
+          ],
+          [
+            45.6,
+            19.4
+          ],
+          [
+            45.8,
+            19.6
+          ],
+          [
+            46.2,
+            18.2
+          ],
+          [
+            46.2,
+            21.8
+          ],
+          [
+            46.2,
+            22.8
+          ],
+          [
+            46.4,
+            20.6
+          ],
+          [
+            46.4,
+            23.6
+          ],
+          [
+            46.8,
+            20
+          ],
+          [
+            47.4,
+            19
+          ]
+        ],
+        "objective": 0,
+        "id": 1096,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Tumbled Crystal"
+      }
+    ],
+    "actualItemLabels": {
+      "4121": "Gemmed Gloves",
+      "4106": "Tumbled Crystal"
+    },
+    "separateSourceReviewNotes": "8 item4106 Tumbled Crystals, Gelriz competes against trade-prince appointees/Revilgaz; theft/no-method-constraints/no-details, speculative fuel/catalyst and Head Chemist full rank preserved. Revilgaz short source identity reconciled to maintained Baron Revilgaz.",
+    "allUAEnglishTitleAliases": [
+      "Hostile Takeover"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "97328": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 97328,
+      "level": 35,
+      "money": 1800,
+      "name": "Anything of Value",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 2750,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Anything of Value",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Anything of Value",
+      "4": 30,
+      "5": 35,
+      "17": 33,
+      "p": 646
+    },
+    "installedTypedRecord": {
+      "2": [
+        null,
+        [
+          661516
+        ]
+      ],
+      "3": [
+        [
+          4631
+        ]
+      ],
+      "8": [
+        "Recover 8 Stolen Shipments from the Ruins of Zul'Kunda in Stranglethorn Vale and return your haul to someone in Booty Bay."
+      ],
+      "10": {
+        "3": [
+          [
+            277953,
+            null,
+            0
+          ]
+        ]
+      },
+      "S": {
+        "1": "Anything of Value",
+        "4": 30,
+        "5": 35,
+        "17": 33,
+        "p": 646
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Усе, що має цінність",
+        "detail": "<Перебираючи уламки дирижабля, який зазнав жахливої аварії просто над цим місцем, ви знаходите сліди великої партії припасів, давно розграбованої до останньої цінної речі. Навіть транспортні наліпки розірвані на шматки. Лише на одній ледь читаються слова «Грабіжна Бухта».\n\nНезліченні двопалі сліди й кілька ділянок поритої землі ведуть до руїн на північному заході.>",
+        "objective": "Поверніть 8 украдених вантажів із руїн Зул’Кунди в Тернистій долині й віднесіть здобич комусь у Грабіжній Бухті.",
+        "progress": "Ти виглядаєш розгублено. {стать:Заблукав:Заблукала}?",
+        "complete": "Кажеш, усе це випало з дирижабля, що розбився на півночі джунглів, і потрапило до тролів Кривавого Скальпа? Воно мало прибути в порт Порохогнота ШІСТЬ ТИЖНІВ тому! Ми навіть домовилися з Ґром’ґолом використовувати їхню вежу дирижаблів для швидшої доставки!\n\nА я ще дивуюся, чому Дзижкосвист надсилає мені такі їдкі листи. Не слід було знову пускати Зіммікса за кермо після того, що сталося минулого разу.\n\nЧудово. Просто чудово. Бери це й іди — мені ще подавати страхові вимоги.",
+        "en": "Anything of Value",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Recover 8 Stolen Shipments from the Ruins of Zul'Kunda in Stranglethorn Vale and return your haul to someone in Booty Bay.\nStolen Shipment (8)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 277953,
+        "label": "Stolen Shipments"
+      },
+      {
+        "type": "zone",
+        "id": 33,
+        "label": "Stranglethorn Vale"
+      },
+      {
+        "type": "item",
+        "id": 277953,
+        "label": "Stolen Shipment"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "aea4d1ebe49a9adaa58ae7d4959f28444a39beeb75bb171e6ca531021614be0a",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 2,
+        "point": "start",
+        "name": "Thoroughly Scavenged Supplies",
+        "coord": [
+          31.5,
+          12.8
+        ],
+        "coords": [
+          [
+            31.4,
+            12.8
+          ],
+          [
+            31.5,
+            12.8
+          ]
+        ],
+        "id": 661516
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Wharfmaster Lozgil",
+        "coord": [
+          26.2,
+          73.4
+        ],
+        "coords": [
+          [
+            26.2,
+            73.4
+          ],
+          [
+            26.4,
+            73.6
+          ]
+        ],
+        "id": 4631,
+        "reactalliance": 1,
+        "reacthorde": 1
+      }
+    ],
+    "actualItemLabels": {
+      "277953": "Stolen Shipment"
+    },
+    "separateSourceReviewNotes": "8 item277953 Stolen Shipments, two-toed footprints corrected from two legs, northwest clue, anonymous Booty Bay hand-in unchanged; SIX WEEKS delay, Gromgol tower arrangement, snarky letters and sarcastic insurance conclusion. Zimmix is short narrative reference, not a new character.",
+    "allUAEnglishTitleAliases": [
+      "Anything of Value"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "97420": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 97420,
+      "level": 36,
+      "name": "Reduce, Reuse, Reconcile",
+      "reqlevel": 31,
+      "side": 1,
+      "xp": 2800,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Reduce, Reuse, Reconcile",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Reduce, Reuse, Reconcile",
+      "4": 31,
+      "5": 36,
+      "6": 4294967373,
+      "17": 33,
+      "p": 646
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2687
+        ]
+      ],
+      "3": [
+        [
+          2687
+        ]
+      ],
+      "8": [
+        "Acquire 4 Drums of Crude Oil from the Venture Co. operations at Lake Nazferiti, then return to Knaz Blunderflame in Stranglethorn Vale."
+      ],
+      "10": {
+        "3": [
+          [
+            277986,
+            null,
+            0
+          ]
+        ]
+      },
+      "S": {
+        "1": "Reduce, Reuse, Reconcile",
+        "4": 31,
+        "5": 36,
+        "6": 4294967373,
+        "17": 33,
+        "p": 646
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Заощадь, використай знову, залагодь",
+        "detail": "Хочу попросити когось про послугу, а ти наче не проти допомогти!\n\nБачиш цю крихітку? Хіба не красуня? Це моя нова перегонова машина, яку я спроєктував і збудував цілком сам, бо ДЕХТО не захотів допомагати. Планую взяти її на перегони в Тисячі Шипів, але їй потрібен додатковий поштовх.\n\nЯ надто вродливий, щоб бути гобліном, і знаю, що їхній техніці довіряти не варто, але ТзНБ «Авантюра» знайшло біля озера рідке золото. Певен, вони не заперечуватимуть, якщо ти, гм, трохи позичиш? Вони навіть не помітять!",
+        "objective": "Добудьте 4 бочки сирої нафти на підприємстві ТзНБ «Авантюра» біля озера Назферіті, а потім поверніться до Кназа Грубопала в Тернисту долину.",
+        "progress": "О, знову привіт! Як успіхи з нафтою?",
+        "complete": "Ого-го! Із цього вийде досить ракетного пального, щоб домчати аж до перегонового треку! Ну, насправді ні: через океан і все таке це неможливо... зате, мабуть, зможу доїхати решту шляху на цій штуці, коли переправлю її до Калімдору!\n\nДякую, {стать:друже:подруго}! Мені небагато є що запропонувати за винагороду, але, може, колись позмагаємося разом?",
+        "en": "Reduce, Reuse, Reconcile",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveBlockText": "Acquire 4 Drums of Crude Oil from the Venture Co. operations at Lake Nazferiti, then return to Knaz Blunderflame in Stranglethorn Vale.\nDrum of Crude Oil (4)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 277986,
+        "label": "Drums of Crude Oil"
+      },
+      {
+        "type": "zone",
+        "id": 33,
+        "label": "Stranglethorn Vale"
+      },
+      {
+        "type": "item",
+        "id": 277986,
+        "label": "Drum of Crude Oil"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "7e78d15357ba0eac5e3655b040eb8ac54e58172ec0b552cd3af0808233e3fb3d",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Gnaz Blunderflame",
+        "coord": [
+          51,
+          35.2
+        ],
+        "coords": [
+          [
+            51,
+            35.2
+          ],
+          [
+            51,
+            35.6
+          ]
+        ],
+        "id": 2687,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Gnaz Blunderflame",
+        "coord": [
+          51,
+          35.2
+        ],
+        "coords": [
+          [
+            51,
+            35.2
+          ],
+          [
+            51,
+            35.6
+          ]
+        ],
+        "id": 2687,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Venture Co. Mechanic",
+        "coord": [
+          42.4,
+          18.4
+        ],
+        "coords": [
+          [
+            28.6,
+            8.4
+          ],
+          [
+            28.6,
+            8.6
+          ],
+          [
+            28.8,
+            7.4
+          ],
+          [
+            42.4,
+            18.4
+          ],
+          [
+            42.4,
+            18.6
+          ],
+          [
+            42.6,
+            18.4
+          ],
+          [
+            42.6,
+            18.5
+          ]
+        ],
+        "objective": 0,
+        "id": 1097,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Drum of Crude Oil"
+      },
+      {
+        "type": 2,
+        "point": "sourcerequirement",
+        "name": "Drum of Crude Oil",
+        "coord": [
+          42.7,
+          18.7
+        ],
+        "coords": [
+          [
+            42.2,
+            18.4
+          ],
+          [
+            42.2,
+            18.7
+          ],
+          [
+            42.7,
+            18.3
+          ],
+          [
+            42.7,
+            18.7
+          ]
+        ],
+        "objective": 0,
+        "id": 665153,
+        "item": "Drum of Crude Oil"
+      }
+    ],
+    "actualItemLabels": {
+      "277986": "Drum of Crude Oil"
+    },
+    "separateSourceReviewNotes": "4 item277986 Drums of Crude Oil, lake Venture Co then Knaz return; newest self-built racer, SOMEONE refusal, Goblin vanity and negative do-not-trust-tech sense corrected; liquid-gold oil joke, borrowing hesitation and non-objection, impossible sea trip then Kalimdor shipping conditional retained.",
+    "allUAEnglishTitleAliases": [
+      "Reduce, Reuse, Reconcile"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "97329": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 97329,
+      "level": 35,
+      "name": "Where's the Key?",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 2750,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Where's the Key?",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Where's the Key?",
+      "4": 30,
+      "5": 35,
+      "17": 33,
+      "22": 97331,
+      "p": 646
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          268992
+        ]
+      ],
+      "3": [
+        [
+          268992
+        ]
+      ],
+      "8": [
+        "Bring the Primitive Key obtained from the trolls at the Ruins of Zul'kunda in Stranglethorn Vale to Zimmix Sputterspark."
+      ],
+      "10": {
+        "3": [
+          [
+            277957,
+            null,
+            0
+          ]
+        ]
+      },
+      "S": {
+        "1": "Where's the Key?",
+        "4": 30,
+        "5": 35,
+        "17": 33,
+        "22": 97331,
+        "p": 646
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Де ключ?",
+        "detail": "Ти! Так, ти! Підійди сюди й говори тихіше!\n\nЯ страшенно влип. Уклав вигідну угоду з Бухтою Наживи про використання їхньої вежі дирижаблів для термінових доставок. І вже під час першого рейсу побачив величезного птаха... е-е, МЕНЕ ЗБИЛИ трохи на схід звідси!\n\nНа жаль, падіння я пережив, але ще до того, як отямився, мене вже тягли за вуха! Тепер я серед кровожерливих тролів, замкнений у клітці!\n\nСлухай, мені потрібен лише ключ, гаразд? Утекти я й сам зможу.",
+        "objective": "Принесіть Зімміксу Бризкоіскру примітивний ключ, здобутий у тролів у руїнах Зул'Кунди в Тернистій долині.",
+        "progress": "Слухай, ти мені подобаєшся й усе таке, але, поки ти тут стовбичиш, ми виглядаємо підозріло! Якщо не маєш ключа, то, не знаю, ПІДИ Й ДІСТАНЬ ЙОГО!\n\nБудь ласка?",
+        "complete": "Це ключ?\n\n<Зіммікс кидається до передньої стінки клітки й раз по раз намагається вихопити у вас ключ.>\n\nПросто віддай його!",
+        "en": "Where's the Key?",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Bring the Primitive Key obtained from the trolls at the Ruins of Zul'kunda in Stranglethorn Vale to Zimmix Sputterspark.\nPrimitive Key (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 277957,
+        "label": "Primitive Key"
+      },
+      {
+        "type": "zone",
+        "id": 33,
+        "label": "Stranglethorn Vale"
+      },
+      {
+        "type": "npc",
+        "id": 268992,
+        "label": "Zimmix Sputterspark"
+      },
+      {
+        "type": "item",
+        "id": 277957,
+        "label": "Primitive Key"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "055d443fa2a38831852e21b5405f2201765fe8792d7b8f4fbdba4ce841854c8e",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Zimmix Sputterspark",
+        "coord": [
+          25.5,
+          10.7
+        ],
+        "coords": [
+          [
+            23.1,
+            12.4
+          ],
+          [
+            23.4,
+            12.6
+          ],
+          [
+            23.6,
+            12.3
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            25.2,
+            11.3
+          ],
+          [
+            25.3,
+            9.8
+          ],
+          [
+            25.3,
+            12.2
+          ],
+          [
+            25.5,
+            10.7
+          ],
+          [
+            25.6,
+            11.5
+          ]
+        ],
+        "id": 268992,
+        "reactalliance": 0,
+        "reacthorde": 0
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Zimmix Sputterspark",
+        "coord": [
+          25.5,
+          10.7
+        ],
+        "coords": [
+          [
+            23.1,
+            12.4
+          ],
+          [
+            23.4,
+            12.6
+          ],
+          [
+            23.6,
+            12.3
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            25.2,
+            11.3
+          ],
+          [
+            25.3,
+            9.8
+          ],
+          [
+            25.3,
+            12.2
+          ],
+          [
+            25.5,
+            10.7
+          ],
+          [
+            25.6,
+            11.5
+          ]
+        ],
+        "id": 268992,
+        "reactalliance": 0,
+        "reacthorde": 0
+      }
+    ],
+    "actualItemLabels": {
+      "277957": "Primitive Key"
+    },
+    "separateSourceReviewNotes": "All five fields separately reread: quiet summons, unfortunate survival, dragged-by-ears, bird versus SHOT DOWN evasive correction and eastward crash. Booty Bay arrangement retains source their-tower pronoun;97328 explicitly identifies Gromgol tower, no invented Booty Bay tower ownership. Primitive Key277957, current Zul kunda case alias, Zimmix268992 full NPC name and three completion paragraphs.",
+    "allUAEnglishTitleAliases": [
+      "Where's the Key?"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "97331": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 97331,
+      "level": 35,
+      "money": 3500,
+      "name": "Zimmix's Great Escape",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 2750,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Zimmix's Great Escape",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Zimmix's Great Escape",
+      "4": 30,
+      "5": 35,
+      "17": 33,
+      "p": 4486
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          268992
+        ]
+      ],
+      "3": [
+        [
+          4631
+        ]
+      ],
+      "8": [
+        "Escort Zimmix Sputterspark away from the Ruins of Zul'Kunda then tell Wharfmaster Lozgil in Booty Bay of your successful rescue."
+      ],
+      "9": [
+        "Escort Zimmix Sputterspark to safety",
+        {
+          "33": [
+            [
+              26.85,
+              11.42
+            ]
+          ]
+        }
+      ],
+      "13": [
+        97329
+      ],
+      "S": {
+        "1": "Zimmix's Great Escape",
+        "4": 30,
+        "5": 35,
+        "17": 33,
+        "p": 4486
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Велика втеча Зіммікса",
+        "detail": "Стривай, стривай, не йди!\n\nЗнаю, я казав, що потрібен лише ключ, але... ну, вони вже раз мене впіймали, можуть упіймати й знову, правда? Я лише один гоблін, а тут сотні тролів!\n\nЩоб дістати цей ключ, ти вже добряче {стать:прорідив:прорідила} їхні лави. Тож тобі буде нескладно мене прикрити, поки ми потихеньку вибиратимемося звідси, еге ж?",
+        "objective": "Виведіть Зіммікса Бризкоіскра з руїн Зул'Кунди, а потім повідомте завідувачу причалу Лозґілу в Бухті Наживи про успішний порятунок.",
+        "progress": null,
+        "complete": "Золото моє. То це ТИ {стать:врятував:врятувала} Зіммікса?\n\nГіршого часу годі було вибрати. Ми щойно підняли святковий тост, гадаючи, що нарешті назавжди позбулися його клопотів. А попереду ще одна вкрай важлива доставка, яку поки нікому не доручили. Звісно, він уже намагається її дістати, і, звісно, мені знову доводиться заперечувати, інакше матимемо черговий його грандіозний провал!\n\nДружня порада: якщо бачиш гобліна в клітці, він, найімовірніше, на це заслужив. Наступного разу просто залиш його там.",
+        "en": "Zimmix's Great Escape",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Escort Zimmix Sputterspark away from the Ruins of Zul'Kunda then tell Wharfmaster Lozgil in Booty Bay of your successful rescue.\n Escort Zimmix Sputterspark to safety (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 268992,
+        "label": "Zimmix Sputterspark"
+      },
+      {
+        "type": "npc",
+        "id": 4631,
+        "label": "Wharfmaster Lozgil"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "complete"
+    ],
+    "missingFields": [
+      "progress"
+    ],
+    "sourceHTMLSHA256": "44f4319a51dee4a91aee7751f5c26ed2b7dc455138f8d2ee80d8d78e0d161584",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "No current primary heading/reply text; not invented",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Zimmix Sputterspark",
+        "coord": [
+          25.5,
+          10.7
+        ],
+        "coords": [
+          [
+            23.1,
+            12.4
+          ],
+          [
+            23.4,
+            12.6
+          ],
+          [
+            23.6,
+            12.3
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            25,
+            13
+          ],
+          [
+            25.2,
+            11.3
+          ],
+          [
+            25.3,
+            9.8
+          ],
+          [
+            25.3,
+            12.2
+          ],
+          [
+            25.5,
+            10.7
+          ],
+          [
+            25.6,
+            11.5
+          ]
+        ],
+        "id": 268992,
+        "reactalliance": 0,
+        "reacthorde": 0
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Wharfmaster Lozgil",
+        "coord": [
+          26.2,
+          73.4
+        ],
+        "coords": [
+          [
+            26.2,
+            73.4
+          ],
+          [
+            26.4,
+            73.6
+          ]
+        ],
+        "id": 4631,
+        "reactalliance": 1,
+        "reacthorde": 1
+      }
+    ],
+    "actualItemLabels": {},
+    "separateSourceReviewNotes": "97329 before escort; all available fields plus absent Progress reread. One Goblin versus hundreds of Trolls, reduced enemy numbers, guard during mosey-out then report to Wharfmaster Lozgil4631, rank retained. Sarcastic gold/toast/out-of-our-hair/undeserved-rescue and conditional next-time advice preserved.",
+    "allUAEnglishTitleAliases": [
+      "Zimmix's Great Escape"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "97047": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 97047,
+      "level": 38,
+      "name": "The Cook in the Cage",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 2850,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "The Cook in the Cage",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "The Cook in the Cage",
+      "4": 30,
+      "5": 38,
+      "17": 33,
+      "22": 97048,
+      "p": 646
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          218230
+        ]
+      ],
+      "3": [
+        [
+          218230
+        ]
+      ],
+      "8": [
+        "Find a key to Wendel's cage, and a disguise for him to sneak out, within the Kurzen compound."
+      ],
+      "10": {
+        "3": [
+          [
+            216616,
+            null,
+            0
+          ],
+          [
+            216617,
+            null,
+            0
+          ]
+        ]
+      },
+      "S": {
+        "1": "The Cook in the Cage",
+        "4": 30,
+        "5": 38,
+        "17": 33,
+        "22": 97048,
+        "p": 646
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Кухар у клітці",
+        "detail": "Гей! Ти! Допоможи мені! Я просто досліджував джунглі, аж раптом ці божевільні напали із засідки! Не знаю, що вони збираються зі мною робити, але чув розмови про тигрів і сушіння голів. Не хочу ні першого, ні другого!\n\nНе знаю як, але ти мусиш витягти мене звідси! Прошу! Ключ від клітки, якесь маскування, щоб вислизнути, хоч щось! Що завгодно!",
+        "objective": "Знайдіть у таборі Курцена ключ від клітки Вендела та маскування, з яким він зможе непомітно втекти.",
+        "progress": "<Юнака в клітці охопила паніка. Він насилу може зв’язати слова.>",
+        "complete": "<Обличчя Вендела осяває полегшення.>\n\nО, дякую! Дуже тобі дякую, друже! Ти справді {стать:врятував:врятувала} мою шкуру.",
+        "en": "The Cook in the Cage",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Find a key to Wendel's cage, and a disguise for him to sneak out, within the Kurzen compound.\nCompound Cage Key (1)\nKurzen Fighter's Uniform (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 216616,
+        "label": "Compound Cage Key"
+      },
+      {
+        "type": "item",
+        "id": 216617,
+        "label": "Kurzen Fighter's Uniform"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "35a880ae988671df873ffaa1f9f43dd3e139e8b5d76ea7aa5b1a32d26b582406",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Wendel Mathers",
+        "coord": [
+          44.2,
+          8
+        ],
+        "coords": [
+          [
+            44.2,
+            8
+          ]
+        ],
+        "id": 218230,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Wendel Mathers",
+        "coord": [
+          44.2,
+          8
+        ],
+        "coords": [
+          [
+            44.2,
+            8
+          ]
+        ],
+        "id": 218230,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Colonel Kurzen",
+        "coord": [
+          49.6,
+          4
+        ],
+        "coords": [
+          [
+            49.4,
+            4
+          ],
+          [
+            49.6,
+            4
+          ]
+        ],
+        "objective": 0,
+        "id": 813,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Compound Cage Key"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Kurzen Elite",
+        "coord": [
+          48.2,
+          8.4
+        ],
+        "coords": [
+          [
+            46.2,
+            7.7
+          ],
+          [
+            46.3,
+            7.4
+          ],
+          [
+            46.8,
+            6.4
+          ],
+          [
+            47.3,
+            6.8
+          ],
+          [
+            47.8,
+            7
+          ],
+          [
+            48.2,
+            8.4
+          ],
+          [
+            48.4,
+            8.6
+          ],
+          [
+            48.6,
+            8.6
+          ],
+          [
+            49,
+            8.2
+          ],
+          [
+            49.2,
+            7.4
+          ],
+          [
+            49.5,
+            7.7
+          ]
+        ],
+        "objective": 0,
+        "id": 939,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Compound Cage Key"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Kurzen Subchief",
+        "coord": [
+          49,
+          4.2
+        ],
+        "coords": [
+          [
+            48.4,
+            5.6
+          ],
+          [
+            48.8,
+            5.4
+          ],
+          [
+            49,
+            4.2
+          ],
+          [
+            49,
+            5.6
+          ],
+          [
+            49.2,
+            6.8
+          ],
+          [
+            49.2,
+            7.6
+          ],
+          [
+            49.5,
+            6.9
+          ],
+          [
+            49.6,
+            4.1
+          ],
+          [
+            49.6,
+            6
+          ]
+        ],
+        "objective": 0,
+        "id": 978,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Compound Cage Key"
+      }
+    ],
+    "actualItemLabels": {
+      "216616": "Compound Cage Key",
+      "216617": "Kurzen Fighter's Uniform"
+    },
+    "separateSourceReviewNotes": "All five slots reread. Cage is not cooking pot; young man panic and relief stage brackets restored. Primary mapper NPC218230 Wendel Mathers supports source Wendel short form; objective table216616 Compound Cage Key and216617 Kurzen Fighters Uniform explicitly support generic key/disguise phrase identities, no count added. Tigers and headshrinker fear, anything plea kept.",
+    "allUAEnglishTitleAliases": [
+      "The Cook in the Cage"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "97048": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 97048,
+      "itemchoices": [
+        [
+          277224,
+          1
+        ],
+        [
+          277232,
+          1
+        ],
+        [
+          277214,
+          1
+        ]
+      ],
+      "level": 38,
+      "money": 4500,
+      "name": "Returning to Port",
+      "reqlevel": 30,
+      "side": 3,
+      "xp": 2850,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Returning to Port",
+      "icon": "quest-start",
+      "_side": 3,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Returning to Port",
+      "4": 30,
+      "5": 38,
+      "17": 33,
+      "p": 4230
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          218230
+        ]
+      ],
+      "3": [
+        [
+          218229
+        ]
+      ],
+      "8": [
+        "Speak to Captain Aransas in Booty Bay."
+      ],
+      "13": [
+        97047
+      ],
+      "S": {
+        "1": "Returning to Port",
+        "4": 30,
+        "5": 38,
+        "17": 33,
+        "p": 4230
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Повернення до порту",
+        "detail": "Слухай, зараз я не можу тобі віддячити, але я кухар на кораблі капітана Арансас. Коли повернуся до Бухти Наживи, неодмінно замовлю за тебе добре слово. Поговори з капітаном, коли матимеш нагоду. Певен, вона буде вдячна, що я повернувся.",
+        "objective": "Поговоріть із капітаном Арансас у Бухті Наживи.",
+        "progress": null,
+        "complete": "А, то ти, певно, {ім'я:к}. Матерс каже, ви разом вибралися з табору Курцена. Казав, від вас двох голови так і котилися. Справжні шибайголови, обоє!\n\nХа-гар! Знаю я, що все це вигадки, {стать:друже:подруго}. Матерс — хороший хлопець, але єдиний клинок, яким йому варто орудувати, — кухонний ніж.\n\nХай там як, я вдячна за порятунок члена моєї команди. У нашому ремеслі хороший кухар — на вагу золота.",
+        "en": "Returning to Port",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Speak to Captain Aransas in Booty Bay.",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 218229,
+        "label": "Captain Aransas"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "complete"
+    ],
+    "missingFields": [
+      "progress"
+    ],
+    "sourceHTMLSHA256": "e0c18c42cba39d39bb5819512e524e9f78fcbf54eaa8b4f5b145268bcc4627bc",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "No current primary heading/reply text; not invented",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Wendel Mathers",
+        "coord": [
+          44.2,
+          8
+        ],
+        "coords": [
+          [
+            44.2,
+            8
+          ]
+        ],
+        "id": 218230,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Captain Aransas",
+        "coord": [
+          27.6,
+          76.6
+        ],
+        "coords": [
+          [
+            27.4,
+            76.6
+          ],
+          [
+            27.6,
+            76.4
+          ],
+          [
+            27.6,
+            76.6
+          ]
+        ],
+        "id": 218229,
+        "reactalliance": 0,
+        "reacthorde": 0
+      }
+    ],
+    "actualItemLabels": {
+      "277224": "Kurzen Headshrinker's Cinch",
+      "277232": "Jailer's Discarded Chain",
+      "277214": "Crusty Cuffs"
+    },
+    "separateSourceReviewNotes": "All slots reread, Progress absent. Source she for Captain Aransas218229, Wendel Mathers218230 mapper backs surname; claimed heroics are a fib, only kitchen knife skill retained. Original four-newline paragraph break conserved, thanks to rescuer not certification of invented battle.",
+    "allUAEnglishTitleAliases": [
+      "Returning to Port"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "210": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 210,
+      "level": 37,
+      "name": "Krazek's Cookery",
+      "reprewards": [
+        [
+          21,
+          50
+        ],
+        [
+          87,
+          -250
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 1,
+      "xp": 1400,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Krazek's Cookery",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Krazek's Cookery",
+      "4": 32,
+      "5": 37,
+      "6": 4294967373,
+      "11": 4085,
+      "17": 33,
+      "22": 627,
+      "p": 33554566
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          770
+        ]
+      ],
+      "3": [
+        [
+          773
+        ]
+      ],
+      "8": [
+        "Bring Krazek's Crock Pot to Krazek the goblin."
+      ],
+      "26": [
+        [
+          21,
+          50
+        ],
+        [
+          87,
+          -250
+        ]
+      ],
+      "S": {
+        "1": "Krazek's Cookery",
+        "4": 32,
+        "5": 37,
+        "6": 4294967373,
+        "11": 4085,
+        "17": 33,
+        "22": 627,
+        "p": 33554566
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Горщик Кронжека",
+        "detail": "Здебільшого я беру відповідальність за приготування їжі в таборі. І раніше це займало багато часу, поки я не купив механічний горщик у гобліна-торговця в Грабіжній Бухті. Цей горщик — просто диво! Він зберіг мені купу часу, поки не зламався!\n\nМожеш віднести горщик до гобліна, щоб він його полагодив? Його звуть Кронжек.",
+        "objective": "Принесіть зламаний горщик Кронжека до гобліна Кронжека.",
+        "progress": "Привіт! Ти мені щось {стать:приніс:принесла}?",
+        "complete": "О, це ж горщик Кронжека! Геніальна річ, але час від часу може ламатися пружина або вилітати шестерня. Дай подивлюся, що з ним не так...\n\nАга! Паровий зарядник проржавів, прокладка тріснула, а на фобуляторі стерлись зубці. Дивно, як в такому стані вдавалося варити хоча б ріпу!\n\nЧи можу я його полагодити? Звісно, що я можу його полагодити!\n\nАле за це треба заплатити. Звісно, будь-яка робота має свою ціну...",
+        "en": "Krazek's Cookery",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveBlockText": "Bring Krazek's Crock Pot to Krazek the goblin.\nKrazek's Crock Pot (Provided) (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 4085,
+        "label": "Krazek's Crock Pot"
+      },
+      {
+        "type": "npc",
+        "id": 773,
+        "label": "Krazek"
+      },
+      {
+        "type": "item",
+        "id": 4085,
+        "label": "Krazek's Crock Pot"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "dd8bd3ed4ec70ac4adb259d83e817ec309ab5c7c967db2f4bc9ef1de435c7fe4",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Corporal Kaleb",
+        "coord": [
+          37.8,
+          3.2
+        ],
+        "coords": [
+          [
+            37.8,
+            3.2
+          ]
+        ],
+        "id": 770,
+        "reactalliance": 1,
+        "reacthorde": -1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Krazek",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 773,
+        "reactalliance": 1,
+        "reacthorde": 1
+      }
+    ],
+    "actualItemLabels": {
+      "4085": "Krazek's Crock Pot"
+    },
+    "separateSourceReviewNotes": "Source/installed S11 provided4085 equals primary provided Krazeks Crock Pot. All five fields reread: camp labor saving until breakage, request return for repair, spring versus gear faults, rusty steam charger/cracked knuckle gasket/missing fobulator teeth, can-fix confidence but always a price. No arbitrary annotations for ordinary spring/gear/pot nouns.",
+    "allUAEnglishTitleAliases": [
+      "Krazek's Cookery"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "627": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 627,
+      "level": 37,
+      "money": 3000,
+      "name": "Favor for Krazek",
+      "reprewards": [
+        [
+          21,
+          75
+        ],
+        [
+          87,
+          -375
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 1,
+      "xp": 2100,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Favor for Krazek",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Favor for Krazek",
+      "4": 32,
+      "5": 37,
+      "6": 4294967373,
+      "17": 33,
+      "22": 622,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          773
+        ]
+      ],
+      "3": [
+        [
+          773
+        ]
+      ],
+      "8": [
+        "Bring 4 loads of Lesser Bloodstone Ore to Krazek in Booty Bay."
+      ],
+      "10": {
+        "3": [
+          [
+            4278,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        210
+      ],
+      "26": [
+        [
+          21,
+          75
+        ],
+        [
+          87,
+          -375
+        ]
+      ],
+      "S": {
+        "1": "Favor for Krazek",
+        "4": 32,
+        "5": 37,
+        "6": 4294967373,
+        "17": 33,
+        "22": 622,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Послуга для Кронжека",
+        "detail": "В ущелині Суховусих, далеко на півночі височини Араті, є печера. У цій печері є рідкісна руда — кривавий камінь. Це каміння у печері не найвищої якості, але навіть низькоякісний кривавий камінь високо ціниться тими, хто знає, як його використовувати.\n\nА я знаю.\n\nЯ полагоджу твій горщик, але поки я працюю над ним, принеси мені зразки кривавого каменю. Якщо принесеш достатньо, я заплачу тобі.\n\nА якщо ти не вмієш його добувати... знайди того, хто вміє!",
+        "objective": "Принесіть 4 партії малої руди кривавого каменю Кронжеку в Грабіжну Бухту.",
+        "progress": "Привіт, {ім'я}. Тобі вдалось добути кривавий камінь?",
+        "complete": "Чудово! Ти {стать:зробив:зробила} велику послугу для мене.\n\nОсь твоя оплата...",
+        "en": "Favor for Krazek",
+        "faction": "Alliance"
+      }
+    ],
+    "objectiveBlockText": "Bring 4 loads of Lesser Bloodstone Ore to Krazek in Booty Bay.\nLesser Bloodstone Ore (4)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 4278,
+        "label": "Lesser Bloodstone Ore"
+      },
+      {
+        "type": "npc",
+        "id": 773,
+        "label": "Krazek"
+      },
+      {
+        "type": "item",
+        "id": 4278,
+        "label": "Lesser Bloodstone Ore"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "ebbffcb69d958b7de1f0bc20c3fa8111bf71a919bfae3c322aab1a6082830a66",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Krazek",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 773,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Krazek",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 773,
+        "reactalliance": 1,
+        "reacthorde": 1
+      }
+    ],
+    "actualItemLabels": {
+      "872": "Rockslicer",
+      "4278": "Lesser Bloodstone Ore"
+    },
+    "separateSourceReviewNotes": "210 prerequisite and622 successor, four item4278 loads not four trips; far north Arathi Highlands/Drywhisker cave, lower-grade yet valuable ore, desire distinct from UA I know, repair during retrieval, enough condition bonus, mining skill fallback to someone skilled all preserved.",
+    "allUAEnglishTitleAliases": [
+      "Favor for Krazek"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "622": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 622,
+      "itemrewards": [
+        [
+          4124,
+          1
+        ]
+      ],
+      "level": 37,
+      "name": "Return to Corporal Kaleb",
+      "reprewards": [
+        [
+          72,
+          100
+        ]
+      ],
+      "reqlevel": 32,
+      "side": 1,
+      "xp": 2850,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Return to Corporal Kaleb",
+      "icon": "quest-start",
+      "_side": 1,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Return to Corporal Kaleb",
+      "4": 32,
+      "5": 37,
+      "6": 4294967373,
+      "11": 1987,
+      "17": 33,
+      "p": 33558662
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          773
+        ]
+      ],
+      "3": [
+        [
+          770
+        ]
+      ],
+      "8": [
+        "Bring Krazek's Fixed Pot to Corporal Kaleb at the Rebel Camp."
+      ],
+      "13": [
+        627
+      ],
+      "26": [
+        [
+          72,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Return to Corporal Kaleb",
+        "4": 32,
+        "5": 37,
+        "6": 4294967373,
+        "11": 1987,
+        "17": 33,
+        "p": 33558662
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Повернення до капрала Калеба",
+        "detail": "Поки тебе не було, я полагодив горщик, який ти мені {стать:приніс:принесла}. Я навіть доробив додатковий паровий свисток, тільки поглянь! На дні є новий подрібнювач, який з легкістю розрубує найтовщі кістки!\n\nТак-так, горщик Кронжека — це 100% задоволення для кухаря! Я впевнений, що власник буде задоволений.",
+        "objective": "Принесіть відремонтований горщик Кронжека капралу Калебу в табір Повстання.",
+        "progress": "Привіт, {ім'я}. Ти {стать:дістався:дісталася} до Грабіжної Бухти? Гоблін Кронжек полагодив мій горщик?",
+        "complete": "Він полагодив його! Чудово, тепер я можу починати готувати вечерю! Дуже тобі дякую, {ім'я}.\n\nСподіваюсь, з тобою нічого не сталося в Грабіжній Бухті. Там буває всяке. До мене навіть доходили чутки, що гобліни затягують п'яних моряків на свої човни, приковують їх і відвозять хтозна-куди, щоб робити хтозна-що...",
+        "en": "Return to Corporal Kaleb",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Bring Krazek's Fixed Pot to Corporal Kaleb at the Rebel Camp.\nKrazek's Fixed Pot (Provided) (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 1987,
+        "label": "Krazek's Fixed Pot"
+      },
+      {
+        "type": "npc",
+        "id": 770,
+        "label": "Corporal Kaleb"
+      },
+      {
+        "type": "item",
+        "id": 1987,
+        "label": "Krazek's Fixed Pot"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "d09660cd833345cf9e8850f38a8f191fcd7353875567ec128cde7cd1dab92230",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Krazek",
+        "coord": [
+          27,
+          77.2
+        ],
+        "coords": [
+          [
+            27,
+            77.2
+          ]
+        ],
+        "id": 773,
+        "reactalliance": 1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Corporal Kaleb",
+        "coord": [
+          37.8,
+          3.2
+        ],
+        "coords": [
+          [
+            37.8,
+            3.2
+          ]
+        ],
+        "id": 770,
+        "reactalliance": 1,
+        "reacthorde": -1
+      }
+    ],
+    "actualItemLabels": {
+      "4124": "Cap of Harmony",
+      "1987": "Krazek's Fixed Pot"
+    },
+    "separateSourceReviewNotes": "627 prerequisite; source/installed S11 provided1987 equals primary Krazeks Fixed Pot, distinct4085 broken original. Full Corporal Kaleb rank and Rebel Camp retained per field. Leg bones not toe bones, additional steam whistle,100% slogan, dinner relief and rumors/unknown destination and purpose preserved as uncertainty.",
+    "allUAEnglishTitleAliases": [
+      "Return to Corporal Kaleb"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "97453": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 97453,
+      "level": 38,
+      "name": "Weed Whacked",
+      "reqlevel": 33,
+      "side": 2,
+      "xp": 1450,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Weed Whacked",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Weed Whacked",
+      "4": 33,
+      "5": 38,
+      "6": 8589934770,
+      "17": 33,
+      "p": 646
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          269166
+        ]
+      ],
+      "3": [
+        [
+          1148
+        ]
+      ],
+      "8": [
+        "Slay 6 Carnivorous Weeds south of Grom'gol and then inform Gemmil's mother."
+      ],
+      "10": [
+        [
+          [
+            269175,
+            null,
+            0
+          ]
+        ]
+      ],
+      "S": {
+        "1": "Weed Whacked",
+        "4": 33,
+        "5": 38,
+        "6": 8589934770,
+        "17": 33,
+        "p": 646
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Приборкати бур’яни",
+        "detail": "Привіт, можеш допомогти?\n\nБатьки нарешті дозволили мені поїхати з ними в ці величезні джунглі й навіть збирати рослини відразу за брамою. Я вчуся травництва, щоб колись стати алхіміком!\n\nТак от, я вже майже наповнив наплічник, коли зненацька з’явилася купа величезних сердитих бур’янів і почала в мене плюватися!\n\nЯ втік і не постраждав, але тепер мені більше не дозволяють гратися за межами табору. Можеш зробити там безпечно, а потім сказати моїй мамі?",
+        "objective": "Убийте 6 м’ясоїдних бур’янів на південь від Ґром’ґола, а потім повідомте матері Ґемміла.",
+        "progress": "Вітаю, вам потрібні припаси?",
+        "complete": "А, слід було здогадатися, що малий Ґеммі спробує вмовити когось допомогти йому з цією справою.\n\nНа жаль, минулого разу він ледве уникнув лиха, а я навіть не знаю, що ще може ховатися там, назовні.\n\nНі, він не ступить за цю браму ще років із десять. Ба більше, щойно батько повернеться з Бухти Наживи, він одразу ж поїде назад у Дуротар.\n\nНе потрібно повідомляти йому цю новину, я сама скажу.",
+        "en": "Weed Whacked",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveBlockText": "Slay 6 Carnivorous Weeds south of Grom'gol and then inform Gemmil's mother.\n Carnivorous Weed slain (6)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 269175,
+        "label": "Carnivorous Weeds"
+      },
+      {
+        "type": "npc",
+        "id": 269166,
+        "label": "Gemmil"
+      },
+      {
+        "type": "npc",
+        "id": 269175,
+        "label": "Carnivorous Weed"
+      }
+    ],
+    "sectionHeadings": [
+      "Description",
+      "Progress",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "c870408d7d744d0be8093d9b264a7c947d66a371aab5bf39e84e6a179b541f03",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Gemmil",
+        "coord": [
+          32.8,
+          28.4
+        ],
+        "coords": [
+          [
+            32.8,
+            28.4
+          ]
+        ],
+        "id": 269166,
+        "reactalliance": 0,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Nerrist",
+        "coord": [
+          32.6,
+          29.2
+        ],
+        "coords": [
+          [
+            32.6,
+            29.2
+          ]
+        ],
+        "id": 1148,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Carnivorous Weed",
+        "coord": [
+          34,
+          29.1
+        ],
+        "coords": [
+          [
+            32.9,
+            30.6
+          ],
+          [
+            33,
+            26.8
+          ],
+          [
+            33.1,
+            26.3
+          ],
+          [
+            33.4,
+            25.4
+          ],
+          [
+            33.6,
+            27.7
+          ],
+          [
+            33.7,
+            30.1
+          ],
+          [
+            34,
+            29.1
+          ],
+          [
+            34.3,
+            30.9
+          ],
+          [
+            34.4,
+            27.1
+          ],
+          [
+            34.7,
+            29.8
+          ],
+          [
+            34.8,
+            28.8
+          ],
+          [
+            34.8,
+            31.6
+          ],
+          [
+            35.2,
+            30.5
+          ],
+          [
+            35.7,
+            29
+          ]
+        ],
+        "objective": 269175,
+        "id": 269175,
+        "reactalliance": -1,
+        "reacthorde": -1
+      }
+    ],
+    "actualItemLabels": {},
+    "separateSourceReviewNotes": "Horde side2 even UA same. Six Carnivorous Weeds south of Gromgol then tell Gemmils mother; mapper Nerrist1148 hand-in distinct child269166. Young herbalist aspiration, spit attack and safe escape; mother refuses another step for about ten years (not raw twelve), father returns Booty Bay then child Durotar, mother delivers news. Gemmy source affectionate nickname retained.",
+    "allUAEnglishTitleAliases": [
+      "Weed Whacked"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "568": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 568,
+      "level": 36,
+      "money": 4000,
+      "name": "The Defense of Grom'gol",
+      "reprewards": [
+        [
+          76,
+          100
+        ]
+      ],
+      "reqlevel": 33,
+      "side": 2,
+      "xp": 2800,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "The Defense of Grom'gol",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "The Defense of Grom'gol",
+      "4": 33,
+      "5": 36,
+      "6": 8589934770,
+      "17": 33,
+      "22": 569,
+      "23": 8,
+      "p": 33555078
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2464
+        ]
+      ],
+      "3": [
+        [
+          2464
+        ]
+      ],
+      "8": [
+        "Commander Aggro'gosh of the Grom'gol base camp wants you to kill 15 Lashtail Raptors."
+      ],
+      "10": [
+        [
+          [
+            686,
+            null,
+            0
+          ]
+        ]
+      ],
+      "26": [
+        [
+          76,
+          100
+        ]
+      ],
+      "S": {
+        "1": "The Defense of Grom'gol",
+        "4": 33,
+        "5": 36,
+        "6": 8589934770,
+        "17": 33,
+        "22": 569,
+        "23": 8,
+        "p": 33555078
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Оборона Ґром'ґола",
+        "detail": "Тром'ка, {клас:к}!\n\nТи дуже вчасно {стать:прибув:прибула} в Ґром'ґол. Як командир військового табору воєвождя, я відповідаю честю за безпеку всіх членів Орди тут, у джунглях. Нашій місії з забезпечення безперебійного ланцюга постачання до Камінарда перешкоджають деякі місцеві жителі.\n\nЯ призначаю тебе {стать:відповідальним:відповідальною} за зменшення популяції хижаків за межами Ґром'ґола. Як тільки досягнеш значних успіхів — повертайся, і я назначу тобі нове завдання.",
+        "objective": "Командир Аґґро'ґош з військового табору Ґром'ґол хоче, щоб ви вбили 15 хлястохвостих рапторів.",
+        "progress": "Нашим постачанням все ще перешкоджають місцеві раптори, {клас:к}.",
+        "complete": "Ти {стать:виконав:виконала} свій обов'язок з честю, {клас:к}.",
+        "en": "The Defense of Grom'gol",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveBlockText": "Commander Aggro'gosh of the Grom'gol base camp wants you to kill 15 Lashtail Raptors.\n Lashtail Raptor slain (15)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 2464,
+        "label": "Commander Aggro'gosh"
+      },
+      {
+        "type": "npc",
+        "id": 686,
+        "label": "Lashtail Raptors"
+      },
+      {
+        "type": "npc",
+        "id": 686,
+        "label": "Lashtail Raptor"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "864b644f2317f08ccc38ff45ac1b4a0774d35749139eb966bf1f0dd6faaed47a",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Commander Aggro'gosh",
+        "coord": [
+          32.2,
+          28.8
+        ],
+        "coords": [
+          [
+            32.2,
+            28.8
+          ]
+        ],
+        "id": 2464,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Commander Aggro'gosh",
+        "coord": [
+          32.2,
+          28.8
+        ],
+        "coords": [
+          [
+            32.2,
+            28.8
+          ]
+        ],
+        "id": 2464,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Lashtail Raptor",
+        "coord": [
+          30.8,
+          23.2
+        ],
+        "coords": [
+          [
+            30.2,
+            24.8
+          ],
+          [
+            30.4,
+            22.2
+          ],
+          [
+            30.4,
+            24.2
+          ],
+          [
+            30.6,
+            24
+          ],
+          [
+            30.8,
+            23.2
+          ],
+          [
+            31.2,
+            24.6
+          ],
+          [
+            31.4,
+            21.4
+          ],
+          [
+            31.4,
+            21.6
+          ],
+          [
+            31.8,
+            22.4
+          ],
+          [
+            32.4,
+            21.2
+          ],
+          [
+            32.4,
+            23
+          ],
+          [
+            32.4,
+            24.4
+          ],
+          [
+            32.4,
+            24.6
+          ],
+          [
+            32.6,
+            21.2
+          ],
+          [
+            32.6,
+            23.4
+          ],
+          [
+            32.8,
+            23.8
+          ],
+          [
+            33.4,
+            24.6
+          ],
+          [
+            34,
+            25.4
+          ],
+          [
+            34,
+            25.6
+          ],
+          [
+            34.8,
+            25.6
+          ],
+          [
+            35,
+            26.6
+          ],
+          [
+            35.6,
+            26.2
+          ],
+          [
+            36,
+            25.4
+          ],
+          [
+            36,
+            26.8
+          ],
+          [
+            36.6,
+            24.6
+          ],
+          [
+            37,
+            25.6
+          ],
+          [
+            37.2,
+            23.6
+          ],
+          [
+            37.4,
+            23.4
+          ],
+          [
+            37.4,
+            27.6
+          ],
+          [
+            37.6,
+            19.8
+          ],
+          [
+            37.6,
+            21.4
+          ],
+          [
+            37.6,
+            23.2
+          ],
+          [
+            37.6,
+            27.6
+          ],
+          [
+            38,
+            27.2
+          ],
+          [
+            38.4,
+            25.4
+          ],
+          [
+            38.5,
+            26.8
+          ],
+          [
+            38.6,
+            19.8
+          ],
+          [
+            38.6,
+            21.2
+          ],
+          [
+            38.8,
+            24.6
+          ],
+          [
+            38.8,
+            26
+          ],
+          [
+            39.2,
+            19.2
+          ],
+          [
+            39.4,
+            22.2
+          ]
+        ],
+        "objective": 686,
+        "id": 686,
+        "reactalliance": -1,
+        "reacthorde": -1
+      }
+    ],
+    "actualItemLabels": {
+      "4115": "Grom'gol Buckler"
+    },
+    "separateSourceReviewNotes": "Full separate reread all5: Thromka, class marker in offer/progress/complete, commander honors all Horde, Stonard safe supply,15 Lashtail Raptors NPC686 not569 targets; marked progress before reassignment. Full Gromgol Base Camp whole maintained annotation.",
+    "allUAEnglishTitleAliases": [
+      "The Defense of Grom'gol"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "569": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 569,
+      "itemrewards": [
+        [
+          4115,
+          1
+        ]
+      ],
+      "level": 37,
+      "name": "The Defense of Grom'gol",
+      "reprewards": [
+        [
+          76,
+          100
+        ]
+      ],
+      "reqlevel": 33,
+      "side": 2,
+      "xp": 2850,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "The Defense of Grom'gol",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "The Defense of Grom'gol",
+      "4": 33,
+      "5": 37,
+      "6": 8589934770,
+      "17": 33,
+      "22": 97386,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2464
+        ]
+      ],
+      "3": [
+        [
+          2464
+        ]
+      ],
+      "8": [
+        "Commander Aggro'gosh of the Grom'gol base camp wants you to kill 10 Ogre Brutes and 5 Ogre Witch Doctors."
+      ],
+      "10": [
+        [
+          [
+            1142,
+            null,
+            0
+          ],
+          [
+            1144,
+            null,
+            0
+          ]
+        ]
+      ],
+      "13": [
+        568
+      ],
+      "26": [
+        [
+          76,
+          100
+        ]
+      ],
+      "S": {
+        "1": "The Defense of Grom'gol",
+        "4": 33,
+        "5": 37,
+        "6": 8589934770,
+        "17": 33,
+        "22": 97386,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Оборона Ґром'ґола",
+        "detail": "Коли ми вперше прибули в ці джунглі, ми не мали наміру воювати з місцевими племенами. Наша місія — постачання Камінарда, має найвищий пріоритет. Але виникли ускладнення. Місцеві огри зайняли руїни Мізжа на південному сході від Ґром'ґола. І попри попередження, вони продовжують нападати на наші каравани з припасами.\n\nЯ призначаю тебе {стать:відповідальним:відповідальною} за боротьбу з цими впертими ограми.\n\nВирушай до руїн і спробуй вигнати їх звідти. Принаймні, це буде їм хорошим уроком.",
+        "objective": "Командир Аґґро'ґош з військового табору Ґром'ґол хоче, щоб ви вбили 10 мош'оґґських моцаків та 5 мош'оґґських знахарів.",
+        "progress": "Ти вже {стать:просунувся:просунулась} в завданні з ограми з руїн Мізжа, {клас:к}?",
+        "complete": "Молодець. Ти з честю {стать:послужив:послужила} воєвождю.",
+        "en": "The Defense of Grom'gol",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveBlockText": "Commander Aggro'gosh of the Grom'gol base camp wants you to kill 10 Ogre Brutes and 5 Ogre Witch Doctors.\n Mosh'Ogg Brute slain (10)\n Mosh'Ogg Witch Doctor slain (5)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 2464,
+        "label": "Commander Aggro'gosh"
+      },
+      {
+        "type": "npc",
+        "id": 1142,
+        "label": "Mosh'Ogg Brute"
+      },
+      {
+        "type": "npc",
+        "id": 1144,
+        "label": "Mosh'Ogg Witch Doctor"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "d1aca301dcb179d33aa3b6e8b9e6d3e13d422452de2f2c5a18cff02719980511",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Commander Aggro'gosh",
+        "coord": [
+          32.2,
+          28.8
+        ],
+        "coords": [
+          [
+            32.2,
+            28.8
+          ]
+        ],
+        "id": 2464,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Commander Aggro'gosh",
+        "coord": [
+          32.2,
+          28.8
+        ],
+        "coords": [
+          [
+            32.2,
+            28.8
+          ]
+        ],
+        "id": 2464,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Mosh'Ogg Brute",
+        "coord": [
+          37,
+          29.8
+        ],
+        "coords": [
+          [
+            35.4,
+            30.8
+          ],
+          [
+            36,
+            31.6
+          ],
+          [
+            36.2,
+            30.4
+          ],
+          [
+            36.4,
+            30.6
+          ],
+          [
+            37,
+            28.4
+          ],
+          [
+            37,
+            29.8
+          ],
+          [
+            37.2,
+            29.4
+          ],
+          [
+            37.4,
+            31.4
+          ],
+          [
+            37.4,
+            31.6
+          ],
+          [
+            37.5,
+            29.3
+          ],
+          [
+            37.6,
+            31.4
+          ],
+          [
+            37.6,
+            31.6
+          ],
+          [
+            37.8,
+            30.4
+          ]
+        ],
+        "objective": 1142,
+        "id": 1142,
+        "reactalliance": -1,
+        "reacthorde": -1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Mosh'Ogg Witch Doctor",
+        "coord": [
+          37.4,
+          31
+        ],
+        "coords": [
+          [
+            35.4,
+            31
+          ],
+          [
+            35.4,
+            31.7
+          ],
+          [
+            35.6,
+            30.4
+          ],
+          [
+            36,
+            31.6
+          ],
+          [
+            36.2,
+            31.4
+          ],
+          [
+            37,
+            28.4
+          ],
+          [
+            37.4,
+            29.4
+          ],
+          [
+            37.4,
+            30.1
+          ],
+          [
+            37.4,
+            31
+          ],
+          [
+            37.4,
+            31.6
+          ],
+          [
+            37.5,
+            30.9
+          ],
+          [
+            38,
+            30.2
+          ],
+          [
+            38.1,
+            29.1
+          ],
+          [
+            38.6,
+            30.4
+          ],
+          [
+            38.8,
+            28.7
+          ]
+        ],
+        "objective": 1144,
+        "id": 1144,
+        "reactalliance": -1,
+        "reacthorde": -1
+      }
+    ],
+    "actualItemLabels": {
+      "4115": "Grom'gol Buckler"
+    },
+    "separateSourceReviewNotes": "568 prerequisite/97386 next. All5fields reread: did NOT intend local war, southeast Mizjah Ruins from Gromgol despite warnings ambush; attempt drive out/at least message.10 Ogre Brutes1142 and5 Ogre Witch Doctors1144 source exact table identifies MoshOgg Brute and MoshOgg Witch Doctor; full target names/plural retained. Warchief honor, class marker.",
+    "allUAEnglishTitleAliases": [
+      "The Defense of Grom'gol"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "97386": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 97386,
+      "itemchoices": [
+        [
+          277979,
+          1
+        ],
+        [
+          277980,
+          1
+        ],
+        [
+          277981,
+          1
+        ]
+      ],
+      "level": 44,
+      "name": "The Offense of Grom'gol",
+      "reprewards": [
+        [
+          76,
+          100
+        ]
+      ],
+      "reqlevel": 38,
+      "side": 2,
+      "type": 1,
+      "xp": 4650,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "The Offense of Grom'gol",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "The Offense of Grom'gol",
+      "4": 38,
+      "5": 44,
+      "6": 8589934770,
+      "17": 33,
+      "p": 33559174
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2464
+        ]
+      ],
+      "3": [
+        [
+          2464
+        ]
+      ],
+      "8": [
+        "Commander Aggro'gosh of the Grom'gol base camp wants you to kill ogres at the Mosh'Ogg Ogre Mount."
+      ],
+      "10": [
+        [
+          [
+            710,
+            null,
+            0
+          ],
+          [
+            709,
+            null,
+            0
+          ],
+          [
+            678,
+            null,
+            0
+          ],
+          [
+            679,
+            null,
+            0
+          ]
+        ]
+      ],
+      "13": [
+        569
+      ],
+      "26": [
+        [
+          67,
+          25
+        ],
+        [
+          68,
+          25
+        ],
+        [
+          76,
+          100
+        ],
+        [
+          81,
+          25
+        ],
+        [
+          530,
+          25
+        ]
+      ],
+      "S": {
+        "1": "The Offense of Grom'gol",
+        "4": 38,
+        "5": 44,
+        "6": 8589934770,
+        "17": 33,
+        "p": 33559174
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Наступ Ґром'ґола",
+        "detail": "{ім'я:к}! Як завжди, ти дуже вчасно.\n\nТи {стать:надав:надала} неоціненну допомогу обороні Ґром'ґола, і ми вдячні. Після твого нещодавнього наступу на місцевих огрів ми відправили розвідника перевірити, чи немає поблизу інших, охочих нам помститися. Виявилося, далеко на сході є печера, яку вони обрали собі за лігво.\n\nЗбери одного-двох друзів і дай їм чітко зрозуміти: ми не потерпимо нової загрози нашому поселенню — ні зараз, ні будь-коли!",
+        "objective": "Командир Аґґро'ґош із військового табору Ґром'ґол просить вас убити огрів на горі огрів Мош'Оґґ.",
+        "progress": "Тебе беруть сумніви, {ім'я:к}?",
+        "complete": "Можливо, вони й не виглядали готовими напасти на Ґром’ґол, але ризикувати цим ще раз ми не могли.\n\nЗа Орду!",
+        "en": "The Offense of Grom'gol",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Commander Aggro'gosh of the Grom'gol base camp wants you to kill ogres at the Mosh'Ogg Ogre Mount.\n Mosh'Ogg Spellcrafter slain (3)\n Mosh'Ogg Warmonger slain (3)\n Mosh'Ogg Mauler slain (3)\n Mosh'Ogg Shaman slain (3)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 2464,
+        "label": "Commander Aggro'gosh"
+      },
+      {
+        "type": "npc",
+        "id": 710,
+        "label": "Mosh'Ogg Spellcrafter"
+      },
+      {
+        "type": "npc",
+        "id": 709,
+        "label": "Mosh'Ogg Warmonger"
+      },
+      {
+        "type": "npc",
+        "id": 678,
+        "label": "Mosh'Ogg Mauler"
+      },
+      {
+        "type": "npc",
+        "id": 679,
+        "label": "Mosh'Ogg Shaman"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "complete"
+    ],
+    "missingFields": [
+      "progress"
+    ],
+    "sourceHTMLSHA256": "a056c98b862790e615b3ebe8b6670738ae57776fb69ea74baea9f29efca57dc0",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "No current primary heading/reply text; not invented",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Commander Aggro'gosh",
+        "coord": [
+          32.2,
+          28.8
+        ],
+        "coords": [
+          [
+            32.2,
+            28.8
+          ]
+        ],
+        "id": 2464,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Commander Aggro'gosh",
+        "coord": [
+          32.2,
+          28.8
+        ],
+        "coords": [
+          [
+            32.2,
+            28.8
+          ]
+        ],
+        "id": 2464,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Mosh'Ogg Mauler",
+        "coord": [
+          50.6,
+          27.8
+        ],
+        "coords": [
+          [
+            48.3,
+            25.9
+          ],
+          [
+            49.4,
+            27.2
+          ],
+          [
+            49.4,
+            30.9
+          ],
+          [
+            49.6,
+            27.4
+          ],
+          [
+            49.8,
+            28.6
+          ],
+          [
+            50,
+            30.8
+          ],
+          [
+            50.2,
+            30.4
+          ],
+          [
+            50.4,
+            28
+          ],
+          [
+            50.6,
+            27.8
+          ],
+          [
+            51,
+            26.6
+          ],
+          [
+            51.8,
+            27.4
+          ],
+          [
+            52,
+            27.6
+          ],
+          [
+            52.6,
+            28.2
+          ]
+        ],
+        "objective": 678,
+        "id": 678,
+        "reactalliance": -1,
+        "reacthorde": -1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Mosh'Ogg Shaman",
+        "coord": [
+          50.6,
+          27.8
+        ],
+        "coords": [
+          [
+            49.4,
+            27.4
+          ],
+          [
+            49.4,
+            28.8
+          ],
+          [
+            49.6,
+            27.4
+          ],
+          [
+            49.9,
+            30.8
+          ],
+          [
+            50,
+            27.8
+          ],
+          [
+            50.1,
+            30.3
+          ],
+          [
+            50.6,
+            27.8
+          ],
+          [
+            51,
+            26.6
+          ],
+          [
+            51.4,
+            28.5
+          ],
+          [
+            51.6,
+            27.2
+          ],
+          [
+            52,
+            27.6
+          ]
+        ],
+        "objective": 679,
+        "id": 679,
+        "reactalliance": -1,
+        "reacthorde": -1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Mosh'Ogg Warmonger",
+        "coord": [
+          50,
+          27.8
+        ],
+        "coords": [
+          [
+            46.4,
+            25.4
+          ],
+          [
+            46.4,
+            25.6
+          ],
+          [
+            46.4,
+            29
+          ],
+          [
+            46.6,
+            25.6
+          ],
+          [
+            46.8,
+            24.2
+          ],
+          [
+            47,
+            24.8
+          ],
+          [
+            47.7,
+            29.3
+          ],
+          [
+            47.9,
+            29.5
+          ],
+          [
+            48.2,
+            31
+          ],
+          [
+            48.4,
+            26
+          ],
+          [
+            48.4,
+            31.6
+          ],
+          [
+            48.8,
+            26.4
+          ],
+          [
+            48.8,
+            28.4
+          ],
+          [
+            48.8,
+            28.6
+          ],
+          [
+            48.8,
+            31.6
+          ],
+          [
+            49,
+            30.2
+          ],
+          [
+            49,
+            30.8
+          ],
+          [
+            49.2,
+            27
+          ],
+          [
+            49.6,
+            27.4
+          ],
+          [
+            49.6,
+            30
+          ],
+          [
+            49.8,
+            28.6
+          ],
+          [
+            49.8,
+            31
+          ],
+          [
+            50,
+            27.8
+          ],
+          [
+            50.4,
+            26.4
+          ]
+        ],
+        "objective": 709,
+        "id": 709,
+        "reactalliance": -1,
+        "reacthorde": -1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Mosh'Ogg Spellcrafter",
+        "coord": [
+          52.8,
+          27.8
+        ],
+        "coords": [
+          [
+            49.2,
+            30.9
+          ],
+          [
+            49.8,
+            30.8
+          ],
+          [
+            50,
+            27.8
+          ],
+          [
+            50.3,
+            30.4
+          ],
+          [
+            50.6,
+            27.8
+          ],
+          [
+            51,
+            26.6
+          ],
+          [
+            51.6,
+            27.2
+          ],
+          [
+            52,
+            27.6
+          ],
+          [
+            52.8,
+            27.8
+          ]
+        ],
+        "objective": 710,
+        "id": 710,
+        "reactalliance": -1,
+        "reacthorde": -1
+      }
+    ],
+    "actualItemLabels": {
+      "277979": "Mauler's Mutton",
+      "277980": "Ogre Bone",
+      "277981": "Souvenir Ogre Tooth"
+    },
+    "separateSourceReviewNotes": "Current ownside2/groupquest38required44level despite UA Both; after569. Allslots reread, Progress currentprimary absent althoughUAhastranslatedprogress; no unavailable English invented. Eastern cave scout/potential vengeance, friend or two, now or ever refusal and may-not-look-ready assault caveat. Objective table fourdistinctNPC710/709/678/679 threeeach, not inserted into prose withno numericcounts.",
+    "allUAEnglishTitleAliases": [
+      "The Offense of Grom'gol"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "570": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 570,
+      "level": 38,
+      "name": "Mok'thardin's Enchantment",
+      "reprewards": [
+        [
+          76,
+          100
+        ]
+      ],
+      "reqlevel": 33,
+      "side": 2,
+      "xp": 2150,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Mok'thardin's Enchantment",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Mok'thardin's Enchantment",
+      "4": 33,
+      "5": 38,
+      "6": 8589934770,
+      "17": 33,
+      "22": 572,
+      "23": 8,
+      "p": 33555078
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2465
+        ]
+      ],
+      "3": [
+        [
+          2465
+        ]
+      ],
+      "8": [
+        "Far Seer Mok'thardin at the Grom'gol base camp wants 8 Shadowmaw Claws and a Pristine Tigress Fang."
+      ],
+      "10": {
+        "3": [
+          [
+            3838,
+            null,
+            0
+          ],
+          [
+            3839,
+            null,
+            0
+          ]
+        ]
+      },
+      "26": [
+        [
+          76,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Mok'thardin's Enchantment",
+        "4": 33,
+        "5": 38,
+        "6": 8589934770,
+        "17": 33,
+        "22": 572,
+        "23": 8,
+        "p": 33555078
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Чари Мок'тардіна",
+        "detail": "Орда повинна вивчити силу джунглів та почати використовувати її. Мені вже вдалося досягти успіху в ритуалах. Я можу накладати дуже потужні чари. Для тебе, {стать:хоробрий:хоробра} {клас:к}, я зроблю особливу річ.\n\nПринеси мені пазурі тінепащих пантер, а також ікло тигриці. Аби яке ікло не підійде. Воно повинно бути в бездоганному стані.\n\nЦі звірі ховаються по всіх джунглях, але ти можеш знайти кількох неподалік, за річкою, поблизу руїн Мізжа, що на південному сході.",
+        "objective": "Провидець Мок'тардін з військового табору Ґром'ґол хоче, щоб ви принесли йому 8 пазурів тінепащих пантер і бездоганне ікло тигриці.",
+        "progress": "Які новини ти {стать:приніс:принесла}?",
+        "complete": "Ти добре знаєш джунглі, {ім'я}. Ці екземпляри ідеально підійдуть. Я подякую духам за те, що вони принесли в жертву таких чудових звірів заради потреб Орди.",
+        "en": "Mok'thardin's Enchantment",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveBlockText": "Far Seer Mok'thardin at the Grom'gol base camp wants 8 Shadowmaw Claws and a Pristine Tigress Fang.\nShadowmaw Claw (8)\nPristine Tigress Fang (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 2465,
+        "label": "Far Seer Mok'thardin"
+      },
+      {
+        "type": "item",
+        "id": 3838,
+        "label": "Shadowmaw Claws"
+      },
+      {
+        "type": "item",
+        "id": 3839,
+        "label": "Pristine Tigress Fang"
+      },
+      {
+        "type": "item",
+        "id": 3838,
+        "label": "Shadowmaw Claw"
+      },
+      {
+        "type": "item",
+        "id": 3839,
+        "label": "Pristine Tigress Fang"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "c39dea0088346e62fcee9bfa4cf754064b920240e14dbec9f8153664ceb12ffa",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Far Seer Mok'thardin",
+        "coord": [
+          32,
+          29.2
+        ],
+        "coords": [
+          [
+            32,
+            29.2
+          ]
+        ],
+        "id": 2465,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Far Seer Mok'thardin",
+        "coord": [
+          32,
+          29.2
+        ],
+        "coords": [
+          [
+            32,
+            29.2
+          ]
+        ],
+        "id": 2465,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Shadowmaw Panther",
+        "coord": [
+          50.6,
+          20.6
+        ],
+        "coords": [
+          [
+            35,
+            37
+          ],
+          [
+            35.4,
+            36.2
+          ],
+          [
+            35.4,
+            38
+          ],
+          [
+            36,
+            34
+          ],
+          [
+            36,
+            37.2
+          ],
+          [
+            36,
+            38.6
+          ],
+          [
+            36.2,
+            35.6
+          ],
+          [
+            36.4,
+            34.8
+          ],
+          [
+            36.4,
+            38
+          ],
+          [
+            36.6,
+            36.4
+          ],
+          [
+            36.6,
+            36.6
+          ],
+          [
+            36.6,
+            38
+          ],
+          [
+            36.6,
+            39.6
+          ],
+          [
+            37.2,
+            35.4
+          ],
+          [
+            37.2,
+            38.8
+          ],
+          [
+            37.2,
+            45.4
+          ],
+          [
+            37.2,
+            45.6
+          ],
+          [
+            37.4,
+            33
+          ],
+          [
+            37.4,
+            44
+          ],
+          [
+            37.6,
+            33
+          ],
+          [
+            37.6,
+            36.2
+          ],
+          [
+            37.6,
+            44
+          ],
+          [
+            37.8,
+            41.6
+          ],
+          [
+            38,
+            37.2
+          ],
+          [
+            38,
+            39.4
+          ],
+          [
+            38,
+            39.6
+          ],
+          [
+            38.2,
+            34.6
+          ],
+          [
+            38.4,
+            34.4
+          ],
+          [
+            38.4,
+            38.4
+          ],
+          [
+            38.6,
+            32.4
+          ],
+          [
+            38.6,
+            35.6
+          ],
+          [
+            38.6,
+            37.2
+          ],
+          [
+            38.6,
+            38.6
+          ],
+          [
+            39.2,
+            33.4
+          ],
+          [
+            39.2,
+            33.6
+          ],
+          [
+            39.2,
+            34.8
+          ],
+          [
+            39.2,
+            38
+          ],
+          [
+            39.2,
+            40.8
+          ],
+          [
+            39.4,
+            42
+          ],
+          [
+            39.4,
+            43
+          ],
+          [
+            39.4,
+            44.4
+          ],
+          [
+            39.4,
+            45.4
+          ],
+          [
+            39.4,
+            45.6
+          ],
+          [
+            39.5,
+            37.5
+          ],
+          [
+            39.6,
+            41.8
+          ],
+          [
+            39.6,
+            42.8
+          ],
+          [
+            39.6,
+            44.4
+          ],
+          [
+            39.8,
+            32.4
+          ],
+          [
+            39.8,
+            32.6
+          ],
+          [
+            39.8,
+            34
+          ],
+          [
+            39.8,
+            35.4
+          ],
+          [
+            39.8,
+            35.6
+          ],
+          [
+            39.8,
+            37
+          ],
+          [
+            40,
+            39.4
+          ],
+          [
+            40,
+            39.6
+          ],
+          [
+            40.2,
+            41
+          ],
+          [
+            40.4,
+            31.4
+          ],
+          [
+            40.6,
+            40.2
+          ],
+          [
+            41,
+            36.2
+          ],
+          [
+            41.2,
+            31.6
+          ],
+          [
+            41.2,
+            34.6
+          ],
+          [
+            41.2,
+            38
+          ],
+          [
+            41.2,
+            39.4
+          ],
+          [
+            41.2,
+            41.2
+          ],
+          [
+            41.4,
+            31.4
+          ],
+          [
+            42,
+            38.6
+          ],
+          [
+            42.4,
+            37.2
+          ],
+          [
+            42.4,
+            37.8
+          ],
+          [
+            42.5,
+            37
+          ],
+          [
+            42.8,
+            38.2
+          ],
+          [
+            45,
+            24.2
+          ],
+          [
+            45,
+            26.2
+          ],
+          [
+            45.4,
+            25.2
+          ],
+          [
+            45.4,
+            26.8
+          ],
+          [
+            46,
+            27.6
+          ],
+          [
+            46.2,
+            26.2
+          ],
+          [
+            46.4,
+            22.4
+          ],
+          [
+            46.4,
+            22.6
+          ],
+          [
+            46.4,
+            26.8
+          ],
+          [
+            46.4,
+            28.6
+          ],
+          [
+            46.6,
+            22.4
+          ],
+          [
+            46.6,
+            27
+          ],
+          [
+            47,
+            22.8
+          ],
+          [
+            47,
+            27.8
+          ],
+          [
+            47,
+            29.4
+          ],
+          [
+            47,
+            29.6
+          ],
+          [
+            47.4,
+            24
+          ],
+          [
+            47.6,
+            24
+          ],
+          [
+            47.6,
+            27
+          ],
+          [
+            47.6,
+            28.6
+          ],
+          [
+            48,
+            20
+          ],
+          [
+            48,
+            21.4
+          ],
+          [
+            48,
+            21.6
+          ],
+          [
+            48,
+            23
+          ],
+          [
+            48,
+            27.6
+          ],
+          [
+            48.6,
+            20.6
+          ],
+          [
+            48.6,
+            22.2
+          ],
+          [
+            48.6,
+            23.6
+          ],
+          [
+            49,
+            24.6
+          ],
+          [
+            49.2,
+            20
+          ],
+          [
+            49.2,
+            23
+          ],
+          [
+            49.4,
+            25.6
+          ],
+          [
+            49.6,
+            22.4
+          ],
+          [
+            49.6,
+            23.8
+          ],
+          [
+            49.6,
+            25.6
+          ],
+          [
+            50.2,
+            21.4
+          ],
+          [
+            50.2,
+            23.2
+          ],
+          [
+            50.2,
+            24.6
+          ],
+          [
+            50.4,
+            20.4
+          ],
+          [
+            50.6,
+            20.4
+          ],
+          [
+            50.6,
+            20.6
+          ]
+        ],
+        "objective": 0,
+        "id": 684,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Shadowmaw Claw"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Stranglethorn Tigress",
+        "coord": [
+          50.6,
+          20.6
+        ],
+        "coords": [
+          [
+            31.8,
+            35.5
+          ],
+          [
+            33.4,
+            36.8
+          ],
+          [
+            33.5,
+            36.8
+          ],
+          [
+            35,
+            36.8
+          ],
+          [
+            35.3,
+            38.2
+          ],
+          [
+            35.3,
+            39
+          ],
+          [
+            35.4,
+            34.2
+          ],
+          [
+            35.4,
+            34.5
+          ],
+          [
+            35.4,
+            36
+          ],
+          [
+            35.8,
+            38.2
+          ],
+          [
+            36,
+            34
+          ],
+          [
+            36,
+            38.5
+          ],
+          [
+            36.2,
+            35.6
+          ],
+          [
+            36.2,
+            37.2
+          ],
+          [
+            36.4,
+            35.2
+          ],
+          [
+            36.5,
+            37.3
+          ],
+          [
+            36.6,
+            34.4
+          ],
+          [
+            36.6,
+            38
+          ],
+          [
+            37.2,
+            35.3
+          ],
+          [
+            37.2,
+            35.5
+          ],
+          [
+            37.4,
+            33
+          ],
+          [
+            37.4,
+            38.6
+          ],
+          [
+            37.4,
+            45.2
+          ],
+          [
+            37.5,
+            38.4
+          ],
+          [
+            37.5,
+            43.9
+          ],
+          [
+            37.6,
+            32.4
+          ],
+          [
+            37.6,
+            33.2
+          ],
+          [
+            37.7,
+            44.6
+          ],
+          [
+            37.7,
+            46.1
+          ],
+          [
+            38.1,
+            41.7
+          ],
+          [
+            38.2,
+            35.4
+          ],
+          [
+            38.2,
+            35.6
+          ],
+          [
+            38.2,
+            37
+          ],
+          [
+            38.3,
+            40
+          ],
+          [
+            38.3,
+            43.1
+          ],
+          [
+            38.4,
+            34.2
+          ],
+          [
+            38.4,
+            39.4
+          ],
+          [
+            38.6,
+            34.8
+          ],
+          [
+            38.6,
+            37.2
+          ],
+          [
+            38.6,
+            38.7
+          ],
+          [
+            38.6,
+            43.8
+          ],
+          [
+            38.7,
+            35.8
+          ],
+          [
+            38.8,
+            32.4
+          ],
+          [
+            38.8,
+            40.2
+          ],
+          [
+            38.8,
+            40.8
+          ],
+          [
+            39,
+            33
+          ],
+          [
+            39.2,
+            38
+          ],
+          [
+            39.3,
+            33.5
+          ],
+          [
+            39.4,
+            42.4
+          ],
+          [
+            39.4,
+            42.8
+          ],
+          [
+            39.4,
+            45.5
+          ],
+          [
+            39.5,
+            33.3
+          ],
+          [
+            39.6,
+            34.8
+          ],
+          [
+            39.6,
+            41.6
+          ],
+          [
+            39.6,
+            42.8
+          ],
+          [
+            39.7,
+            44.4
+          ],
+          [
+            39.8,
+            34
+          ],
+          [
+            39.8,
+            37
+          ],
+          [
+            39.9,
+            32.1
+          ],
+          [
+            39.9,
+            35.8
+          ],
+          [
+            40,
+            39.4
+          ],
+          [
+            40,
+            39.7
+          ],
+          [
+            40,
+            40.8
+          ],
+          [
+            40.2,
+            38
+          ],
+          [
+            40.4,
+            31.4
+          ],
+          [
+            40.5,
+            37.5
+          ],
+          [
+            40.6,
+            36.8
+          ],
+          [
+            40.7,
+            33.2
+          ],
+          [
+            40.7,
+            33.5
+          ],
+          [
+            40.7,
+            40.3
+          ],
+          [
+            40.8,
+            38.8
+          ],
+          [
+            40.8,
+            41.2
+          ],
+          [
+            41,
+            31.5
+          ],
+          [
+            41,
+            36.2
+          ],
+          [
+            41.1,
+            34.9
+          ],
+          [
+            41.2,
+            30.6
+          ],
+          [
+            41.3,
+            41.6
+          ],
+          [
+            41.9,
+            36.9
+          ],
+          [
+            41.9,
+            38.6
+          ],
+          [
+            42,
+            38.4
+          ],
+          [
+            42.4,
+            39.7
+          ],
+          [
+            42.5,
+            38.3
+          ],
+          [
+            42.5,
+            39.8
+          ],
+          [
+            45,
+            24.2
+          ],
+          [
+            45,
+            26.2
+          ],
+          [
+            45.3,
+            26.7
+          ],
+          [
+            45.4,
+            25.2
+          ],
+          [
+            45.6,
+            26.8
+          ],
+          [
+            45.8,
+            27.5
+          ],
+          [
+            46.2,
+            26.4
+          ],
+          [
+            46.4,
+            22.4
+          ],
+          [
+            46.4,
+            22.6
+          ],
+          [
+            46.4,
+            28.6
+          ],
+          [
+            46.6,
+            24.9
+          ],
+          [
+            46.7,
+            31.4
+          ],
+          [
+            47,
+            22.6
+          ],
+          [
+            47,
+            27.8
+          ],
+          [
+            47,
+            29.6
+          ],
+          [
+            47.2,
+            27.4
+          ],
+          [
+            47.4,
+            21.4
+          ],
+          [
+            47.4,
+            22.4
+          ],
+          [
+            47.4,
+            24
+          ],
+          [
+            47.4,
+            28.6
+          ],
+          [
+            47.5,
+            28.5
+          ],
+          [
+            47.6,
+            22.4
+          ],
+          [
+            47.6,
+            24
+          ],
+          [
+            47.6,
+            27.6
+          ],
+          [
+            47.8,
+            27.4
+          ],
+          [
+            48,
+            20
+          ],
+          [
+            48,
+            21.4
+          ],
+          [
+            48,
+            23
+          ],
+          [
+            48.3,
+            17.4
+          ],
+          [
+            48.3,
+            17.6
+          ],
+          [
+            48.6,
+            20.2
+          ],
+          [
+            48.6,
+            20.6
+          ],
+          [
+            48.6,
+            23.8
+          ],
+          [
+            49.2,
+            22.3
+          ],
+          [
+            49.2,
+            23.2
+          ],
+          [
+            49.2,
+            25.2
+          ],
+          [
+            49.4,
+            19.1
+          ],
+          [
+            49.4,
+            25.6
+          ],
+          [
+            49.5,
+            19.3
+          ],
+          [
+            49.6,
+            20.8
+          ],
+          [
+            49.6,
+            22.4
+          ],
+          [
+            49.6,
+            23.8
+          ],
+          [
+            49.6,
+            25.4
+          ],
+          [
+            49.6,
+            25.6
+          ],
+          [
+            50,
+            23.2
+          ],
+          [
+            50.4,
+            20.4
+          ],
+          [
+            50.6,
+            20.4
+          ],
+          [
+            50.6,
+            20.6
+          ]
+        ],
+        "objective": 1,
+        "id": 772,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Pristine Tigress Fang"
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Elder Shadowmaw Panther",
+        "coord": [
+          34.5,
+          58.7
+        ],
+        "coords": [
+          [
+            29.7,
+            56.4
+          ],
+          [
+            30,
+            57.2
+          ],
+          [
+            30,
+            58.4
+          ],
+          [
+            30.3,
+            58.6
+          ],
+          [
+            30.5,
+            58.6
+          ],
+          [
+            31,
+            58.4
+          ],
+          [
+            32.2,
+            57.8
+          ],
+          [
+            32.2,
+            59
+          ],
+          [
+            32.4,
+            57.3
+          ],
+          [
+            34.4,
+            58.4
+          ],
+          [
+            34.4,
+            58.6
+          ],
+          [
+            34.5,
+            58.7
+          ],
+          [
+            34.6,
+            58.4
+          ],
+          [
+            35.4,
+            55.4
+          ],
+          [
+            35.4,
+            55.6
+          ],
+          [
+            35.4,
+            57.4
+          ],
+          [
+            35.8,
+            55.6
+          ],
+          [
+            35.8,
+            57.2
+          ],
+          [
+            35.8,
+            57.6
+          ],
+          [
+            36,
+            55.4
+          ],
+          [
+            36.4,
+            53.8
+          ],
+          [
+            36.6,
+            54.2
+          ],
+          [
+            36.6,
+            55.4
+          ],
+          [
+            36.8,
+            55.8
+          ]
+        ],
+        "objective": 0,
+        "id": 1713,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Shadowmaw Claw"
+      }
+    ],
+    "actualItemLabels": {
+      "3838": "Shadowmaw Claw",
+      "3839": "Pristine Tigress Fang",
+      "4112": "Choker of the High Shaman"
+    },
+    "separateSourceReviewNotes": "First Mokstage, installed S22=572. Full separate five-slot reread: understand then harness, successful rituals/enchantment, braveclass; Shadowmaw Panther772 and item3838 claws8 plus item3839 pristinefang1, not anyfang, southeastMizjah acrossriver. Currenttable backs full item names in ordinary narrative references. Spirits thanked for finebeasts, Horde purpose.",
+    "allUAEnglishTitleAliases": [
+      "Mok'thardin's Enchantment"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "572": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 572,
+      "level": 41,
+      "name": "Mok'thardin's Enchantment",
+      "reprewards": [
+        [
+          76,
+          100
+        ]
+      ],
+      "reqlevel": 33,
+      "side": 2,
+      "xp": 2450,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Mok'thardin's Enchantment",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Mok'thardin's Enchantment",
+      "4": 33,
+      "5": 41,
+      "6": 8589934770,
+      "17": 33,
+      "22": 571,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2465
+        ]
+      ],
+      "3": [
+        [
+          2465
+        ]
+      ],
+      "8": [
+        "Bring 10 Jungle Stalker Feathers to Far Seer Mok'thardin at the Grom'gol base camp."
+      ],
+      "10": {
+        "3": [
+          [
+            3863,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        570
+      ],
+      "26": [
+        [
+          76,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Mok'thardin's Enchantment",
+        "4": 33,
+        "5": 41,
+        "6": 8589934770,
+        "17": 33,
+        "22": 571,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Чари Мок'тардіна",
+        "detail": "Предмети, які тобі вдалося зібрати з котячих Тернистої долини — це лише перше, що потрібно для потужного зачарованого предмета. Ці дрібнички з джунглів у поєднанні з моїм шаманським ритуалом дадуть тобі дуже корисний інструмент для допомоги Орді та воєвождю.\n\nАле зараз ти {стать:повинен:повинна} дістати для мене пір'я ловця джунглів. Зазвичай ці звірі носять пір'я на лапах. Ти знайдеш це плем'я рапторів на південь від Ґром'ґола, неподалік великої арени.",
+        "objective": "Принесіть 10 пір'їн ловця джунглів провидцю Мок'тардіну в військовий табір Ґром'ґол.",
+        "progress": "Чи принесло плоди твоє полювання?",
+        "complete": "Чудово. Я негайно їх підготую.",
+        "en": "Mok'thardin's Enchantment",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveBlockText": "Bring 10 Jungle Stalker Feathers to Far Seer Mok'thardin at the Grom'gol base camp.\nJungle Stalker Feather (10)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 3863,
+        "label": "Jungle Stalker Feathers"
+      },
+      {
+        "type": "npc",
+        "id": 2465,
+        "label": "Far Seer Mok'thardin"
+      },
+      {
+        "type": "item",
+        "id": 3863,
+        "label": "Jungle Stalker Feather"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "4f1f9382f20edf76ad473cd7ee3c289045f857af7bee2fd50c2d469e8d8d7f85",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Far Seer Mok'thardin",
+        "coord": [
+          32,
+          29.2
+        ],
+        "coords": [
+          [
+            32,
+            29.2
+          ]
+        ],
+        "id": 2465,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Far Seer Mok'thardin",
+        "coord": [
+          32,
+          29.2
+        ],
+        "coords": [
+          [
+            32,
+            29.2
+          ]
+        ],
+        "id": 2465,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Jungle Stalker",
+        "coord": [
+          32.4,
+          38.6
+        ],
+        "coords": [
+          [
+            23,
+            51.2
+          ],
+          [
+            23.4,
+            48.4
+          ],
+          [
+            23.4,
+            48.8
+          ],
+          [
+            23.4,
+            50.4
+          ],
+          [
+            23.6,
+            48.8
+          ],
+          [
+            24,
+            49.6
+          ],
+          [
+            24.2,
+            51.2
+          ],
+          [
+            25.2,
+            51.2
+          ],
+          [
+            26,
+            51.2
+          ],
+          [
+            26.2,
+            49.2
+          ],
+          [
+            26.2,
+            49.8
+          ],
+          [
+            26.6,
+            50.6
+          ],
+          [
+            27.2,
+            49.6
+          ],
+          [
+            27.4,
+            43.2
+          ],
+          [
+            27.4,
+            47.8
+          ],
+          [
+            27.4,
+            48.6
+          ],
+          [
+            27.6,
+            47.6
+          ],
+          [
+            27.6,
+            50.4
+          ],
+          [
+            27.8,
+            48.8
+          ],
+          [
+            27.8,
+            50.6
+          ],
+          [
+            28.2,
+            43.4
+          ],
+          [
+            28.2,
+            46.5
+          ],
+          [
+            28.3,
+            43.5
+          ],
+          [
+            28.4,
+            44.8
+          ],
+          [
+            28.4,
+            46.4
+          ],
+          [
+            28.6,
+            44.6
+          ],
+          [
+            28.8,
+            42.4
+          ],
+          [
+            28.8,
+            44.2
+          ],
+          [
+            28.8,
+            45.8
+          ],
+          [
+            29.4,
+            43.4
+          ],
+          [
+            29.8,
+            44.2
+          ],
+          [
+            29.8,
+            44.6
+          ],
+          [
+            30.3,
+            43.4
+          ],
+          [
+            30.4,
+            41.8
+          ],
+          [
+            30.6,
+            44
+          ],
+          [
+            31,
+            42.4
+          ],
+          [
+            31,
+            42.6
+          ],
+          [
+            31.2,
+            44.6
+          ],
+          [
+            31.3,
+            39
+          ],
+          [
+            31.4,
+            40.2
+          ],
+          [
+            31.4,
+            40.6
+          ],
+          [
+            31.8,
+            37.8
+          ],
+          [
+            31.8,
+            42.4
+          ],
+          [
+            31.8,
+            42.6
+          ],
+          [
+            31.9,
+            43.6
+          ],
+          [
+            32.2,
+            40.4
+          ],
+          [
+            32.2,
+            40.6
+          ],
+          [
+            32.4,
+            37
+          ],
+          [
+            32.4,
+            38.6
+          ],
+          [
+            32.6,
+            41.6
+          ],
+          [
+            32.8,
+            36.4
+          ],
+          [
+            32.8,
+            38.4
+          ],
+          [
+            32.8,
+            39.2
+          ],
+          [
+            32.8,
+            41.2
+          ],
+          [
+            32.9,
+            37
+          ],
+          [
+            33.4,
+            40.4
+          ],
+          [
+            33.6,
+            37.4
+          ],
+          [
+            33.6,
+            38.8
+          ],
+          [
+            34,
+            38
+          ],
+          [
+            34.3,
+            40.5
+          ],
+          [
+            34.4,
+            40
+          ],
+          [
+            34.5,
+            38.4
+          ],
+          [
+            34.6,
+            38.6
+          ],
+          [
+            34.6,
+            40.4
+          ],
+          [
+            35.4,
+            41.7
+          ],
+          [
+            36.5,
+            37.3
+          ]
+        ],
+        "objective": 0,
+        "id": 687,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Jungle Stalker Feather"
+      }
+    ],
+    "actualItemLabels": {
+      "3863": "Jungle Stalker Feather",
+      "4112": "Choker of the High Shaman"
+    },
+    "separateSourceReviewNotes": "SecondMokstage after570/before571, same title but10 item3863 feathers. Everyfield reread, Vale is source short Stranglethorn Vale; prior feline gifts onlyfirst requirement plus shamanritual, Horde andWarchief. Feathers wornon armbands (not ordinary bodyfeathers); raptors directlySOUTH Gromgol/near greatarena, generic arena not invented properplace. Prepare atonce.",
+    "allUAEnglishTitleAliases": [
+      "Mok'thardin's Enchantment"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "571": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 571,
+      "level": 41,
+      "name": "Mok'thardin's Enchantment",
+      "reprewards": [
+        [
+          76,
+          100
+        ]
+      ],
+      "reqlevel": 33,
+      "side": 2,
+      "xp": 2450,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Mok'thardin's Enchantment",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Mok'thardin's Enchantment",
+      "4": 33,
+      "5": 41,
+      "6": 8589934770,
+      "17": 33,
+      "22": 573,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2465
+        ]
+      ],
+      "3": [
+        [
+          2465
+        ]
+      ],
+      "8": [
+        "Bring an Aged Gorilla Sinew to Far Seer Mok'thardin in Grom'gol."
+      ],
+      "10": {
+        "3": [
+          [
+            3862,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        572
+      ],
+      "26": [
+        [
+          76,
+          100
+        ]
+      ],
+      "S": {
+        "1": "Mok'thardin's Enchantment",
+        "4": 33,
+        "5": 41,
+        "6": 8589934770,
+        "17": 33,
+        "22": 573,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Чари Мок'тардіна",
+        "detail": "Наступний компонент буде дуже важко знайти.\n\nЩоб з'єднати все це пір'я, пазурі та бездоганне ікло разом, мені потрібна магічна мотузка. Для неї підійде лише сухожилля старої горили.\n\nЙого можна отримати лише у старої туманодільної горили. Відомо, що вони полюють на сході від Грабіжної Бухти.\n\nСухожилля має бути ідеальним. Можливо, тобі доведеться вбити чимало тварин, щоб знайти те, що мені потрібно, але полювання буде варте того.",
+        "objective": "Принесіть сухожилля старої горили провидцю Мок'тардіну в Ґром'ґол.",
+        "progress": "Чи була удача на твоїй стороні, {ім'я}? Чи {стать:зміг:змогла} ти дістати сухожилля старої горили?",
+        "complete": "Чудове сухожилля, {ім'я}. Твої зусилля незабаром окупляться.",
+        "en": "Mok'thardin's Enchantment",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveBlockText": "Bring an Aged Gorilla Sinew to Far Seer Mok'thardin in Grom'gol.\nAged Gorilla Sinew (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 3862,
+        "label": "Aged Gorilla Sinew"
+      },
+      {
+        "type": "npc",
+        "id": 2465,
+        "label": "Far Seer Mok'thardin"
+      },
+      {
+        "type": "item",
+        "id": 3862,
+        "label": "Aged Gorilla Sinew"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "e36c57e3cedbd02c0c005f4982a69300db84029ad0d1f62d404436f96d2b3ec7",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Far Seer Mok'thardin",
+        "coord": [
+          32,
+          29.2
+        ],
+        "coords": [
+          [
+            32,
+            29.2
+          ]
+        ],
+        "id": 2465,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Far Seer Mok'thardin",
+        "coord": [
+          32,
+          29.2
+        ],
+        "coords": [
+          [
+            32,
+            29.2
+          ]
+        ],
+        "id": 2465,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Elder Mistvale Gorilla",
+        "coord": [
+          34.2,
+          66.4
+        ],
+        "coords": [
+          [
+            31,
+            60
+          ],
+          [
+            31.2,
+            65.2
+          ],
+          [
+            31.2,
+            66.4
+          ],
+          [
+            31.2,
+            66.6
+          ],
+          [
+            31.2,
+            68.2
+          ],
+          [
+            31.2,
+            68.6
+          ],
+          [
+            31.4,
+            60.6
+          ],
+          [
+            31.6,
+            60.6
+          ],
+          [
+            31.6,
+            67.4
+          ],
+          [
+            31.6,
+            67.6
+          ],
+          [
+            32,
+            60
+          ],
+          [
+            32.2,
+            68.8
+          ],
+          [
+            32.4,
+            59.2
+          ],
+          [
+            32.4,
+            65.4
+          ],
+          [
+            32.4,
+            65.8
+          ],
+          [
+            32.6,
+            59
+          ],
+          [
+            32.6,
+            67.2
+          ],
+          [
+            32.8,
+            59.8
+          ],
+          [
+            32.8,
+            61.4
+          ],
+          [
+            32.8,
+            61.6
+          ],
+          [
+            32.8,
+            67.6
+          ],
+          [
+            33.2,
+            64.6
+          ],
+          [
+            33.2,
+            65.8
+          ],
+          [
+            33.4,
+            63.4
+          ],
+          [
+            33.4,
+            64.2
+          ],
+          [
+            33.6,
+            62.4
+          ],
+          [
+            33.6,
+            63.6
+          ],
+          [
+            33.6,
+            67
+          ],
+          [
+            33.8,
+            67.6
+          ],
+          [
+            34.2,
+            66.4
+          ],
+          [
+            34.4,
+            62.8
+          ],
+          [
+            34.4,
+            65.4
+          ],
+          [
+            34.6,
+            62
+          ],
+          [
+            34.6,
+            62.6
+          ],
+          [
+            34.6,
+            65.4
+          ],
+          [
+            34.8,
+            64.4
+          ]
+        ],
+        "objective": 0,
+        "id": 1557,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Aged Gorilla Sinew"
+      }
+    ],
+    "actualItemLabels": {
+      "3862": "Aged Gorilla Sinew",
+      "4112": "Choker of the High Shaman"
+    },
+    "separateSourceReviewNotes": "ThirdMokstage after572/before573. All5reread: magical tether binds priorfeathers/claws/pristinefang; full prior itemnames source-chain-backed perfield. Only agedgorillasinew3862 fromElderMistvaleGorilla, eastBootyBay, perfectcondition/mayrequiremanykills/worthhunt. Sinew is tendon not rawmuscle orlove-tether. Singularwrittenone not digit invented.",
+    "allUAEnglishTitleAliases": [
+      "Mok'thardin's Enchantment"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "573": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 573,
+      "itemrewards": [
+        [
+          4112,
+          1
+        ]
+      ],
+      "level": 44,
+      "name": "Mok'thardin's Enchantment",
+      "reprewards": [
+        [
+          76,
+          150
+        ]
+      ],
+      "reqlevel": 33,
+      "side": 2,
+      "xp": 4650,
+      "envChange": {
+        "status": "unchanged",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Mok'thardin's Enchantment",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Mok'thardin's Enchantment",
+      "4": 33,
+      "5": 44,
+      "6": 8589934770,
+      "17": 33,
+      "23": 8,
+      "p": 33559174
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2465
+        ]
+      ],
+      "3": [
+        [
+          2465
+        ]
+      ],
+      "8": [
+        "Far Seer Mok'thardin of Grom'gol needs Holy Spring Water. He also wants you to kill 10 Naga Explorers."
+      ],
+      "10": [
+        [
+          [
+            1907,
+            null,
+            0
+          ]
+        ],
+        null,
+        [
+          [
+            737,
+            null,
+            0
+          ]
+        ]
+      ],
+      "13": [
+        571
+      ],
+      "26": [
+        [
+          76,
+          150
+        ]
+      ],
+      "S": {
+        "1": "Mok'thardin's Enchantment",
+        "4": 33,
+        "5": 44,
+        "6": 8589934770,
+        "17": 33,
+        "23": 8,
+        "p": 33559174
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Чари Мок'тардіна",
+        "detail": "Для накладання чарів не вистачає лише одного реагенту.\n\nНа півдні, на західному узбережжі, високо над урвищами розміщується святе джерело. Це джерело є предметом великого конфлікту між релігійними та містичними вченими. Кожна раса в Азероті стверджує, що води джерела освячені саме для їхнього народу.\n\nМоє останнє прохання до тебе: принеси мені воду зі святого джерела. Будь {стать:обережним:обережною}. Зараз його околиці захопили наги-дослідники. З ними теж слід розібратися.",
+        "objective": "Провидцю Мок'тардіну з Ґром'ґола потрібна вода святого джерела. Він також просить вас вбити 10 наг-дослідників.",
+        "progress": "Я майже готовий накласти чари. Ти {стать:виконав:виконала} моє прохання?",
+        "complete": "Завдяки цій джерельній воді, я можу накласти чари на обрядове намисто.\n\nНоси його з гордістю, {ім'я}, в ім'я воєвождя і для захисту могутньої Орди.",
+        "en": "Mok'thardin's Enchantment",
+        "faction": "Horde"
+      }
+    ],
+    "objectiveBlockText": "Far Seer Mok'thardin of Grom'gol needs Holy Spring Water.  He also wants you to kill 10 Naga Explorers.\n Naga Explorer slain (10)\nHoly Spring Water (1)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "npc",
+        "id": 2465,
+        "label": "Far Seer Mok'thardin"
+      },
+      {
+        "type": "item",
+        "id": 737,
+        "label": "Holy Spring Water"
+      },
+      {
+        "type": "npc",
+        "id": 1907,
+        "label": "Naga Explorers"
+      },
+      {
+        "type": "npc",
+        "id": 1907,
+        "label": "Naga Explorer"
+      },
+      {
+        "type": "item",
+        "id": 737,
+        "label": "Holy Spring Water"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "d5790b3b7fac5354f9bfa06b36219eea2cfd2604b2cedc5761c878a8c8010f38",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Far Seer Mok'thardin",
+        "coord": [
+          32,
+          29.2
+        ],
+        "coords": [
+          [
+            32,
+            29.2
+          ]
+        ],
+        "id": 2465,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Far Seer Mok'thardin",
+        "coord": [
+          32,
+          29.2
+        ],
+        "coords": [
+          [
+            32,
+            29.2
+          ]
+        ],
+        "id": 2465,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "requirement",
+        "name": "Naga Explorer",
+        "coord": [
+          27.6,
+          62.8
+        ],
+        "coords": [
+          [
+            24,
+            62.4
+          ],
+          [
+            24,
+            63.8
+          ],
+          [
+            24.4,
+            61.4
+          ],
+          [
+            24.4,
+            62.8
+          ],
+          [
+            24.4,
+            64.6
+          ],
+          [
+            24.6,
+            61.4
+          ],
+          [
+            24.6,
+            61.6
+          ],
+          [
+            24.6,
+            63
+          ],
+          [
+            24.6,
+            64.6
+          ],
+          [
+            25,
+            60.4
+          ],
+          [
+            25,
+            63.6
+          ],
+          [
+            25.2,
+            59.2
+          ],
+          [
+            25.6,
+            63
+          ],
+          [
+            25.8,
+            59.4
+          ],
+          [
+            26,
+            60.8
+          ],
+          [
+            26,
+            62.2
+          ],
+          [
+            26.2,
+            60.4
+          ],
+          [
+            26.8,
+            59.2
+          ],
+          [
+            26.8,
+            63.6
+          ],
+          [
+            27,
+            60.2
+          ],
+          [
+            27,
+            61.2
+          ],
+          [
+            27,
+            62.4
+          ],
+          [
+            27,
+            63
+          ],
+          [
+            27.6,
+            62.8
+          ],
+          [
+            27.8,
+            62.2
+          ],
+          [
+            27.9,
+            64.5
+          ],
+          [
+            28.2,
+            64.2
+          ]
+        ],
+        "objective": 1907,
+        "id": 1907,
+        "reactalliance": -1,
+        "reacthorde": -1
+      }
+    ],
+    "actualItemLabels": {
+      "4112": "Choker of the High Shaman",
+      "737": "Holy Spring Water"
+    },
+    "separateSourceReviewNotes": "FourthMokstage after571. All5reread: onefinal reagent, HolySpring south towardWESTcoast highabovebluffs, everyAzerothrace claims divinewaters (claim notfact), currentnagaexpeditionwarning. HolySpringWater737 plus10 NagaExplorer1907. FullrankFarSeerMokthardin/wholeGromgol, nearreadiness andchoker readyforenchantment. Ceremonialchoker actualcurrentreward4112 Choker of the High Shaman identity source-backed, Warchief name/prouddefense ofHorde.",
+    "allUAEnglishTitleAliases": [
+      "Mok'thardin's Enchantment"
+    ],
+    "fieldSourceOverrides": {}
+  },
+  "95773": {
+    "ownQuest": {
+      "category": 33,
+      "category2": 0,
+      "id": 95773,
+      "level": 37,
+      "money": 4000,
+      "name": "Enemies in the Water",
+      "reprewards": [
+        [
+          530,
+          100
+        ],
+        [
+          76,
+          75
+        ]
+      ],
+      "reqlevel": 30,
+      "side": 2,
+      "xp": 2850,
+      "envChange": {
+        "status": "new",
+        "labels": [],
+        "lines": []
+      }
+    },
+    "ownType5Gatherer16": {
+      "name_enus": "Enemies in the Water",
+      "icon": "quest-start",
+      "_side": 2,
+      "reqclass": 0,
+      "reqrace": 0
+    },
+    "installedSummary": {
+      "1": "Enemies in the Water",
+      "4": 30,
+      "5": 37,
+      "6": 8589934770,
+      "17": 33,
+      "p": 33559174
+    },
+    "installedTypedRecord": {
+      "2": [
+        [
+          2464
+        ]
+      ],
+      "3": [
+        [
+          2464
+        ]
+      ],
+      "8": [
+        "Gather 10 Brinescale Tridents from Brinescale Skirmishers."
+      ],
+      "10": {
+        "3": [
+          [
+            270305,
+            null,
+            0
+          ]
+        ]
+      },
+      "13": [
+        95748
+      ],
+      "26": [
+        [
+          67,
+          43
+        ],
+        [
+          68,
+          43
+        ],
+        [
+          76,
+          100
+        ],
+        [
+          81,
+          43
+        ],
+        [
+          530,
+          118
+        ]
+      ],
+      "S": {
+        "1": "Enemies in the Water",
+        "4": 30,
+        "5": 37,
+        "6": 8589934770,
+        "17": 33,
+        "p": 33559174
+      }
+    },
+    "uaVariants": [
+      {
+        "title": "Вороги у воді",
+        "detail": "{Клас:к}, ти дуже вчасно. Я щойно отримав нові повідомлення про наг неподалік нашого узбережжя. Здається, вони кишать біля старих тролячих руїн на морському дні.\n\nМи й так ледве встигаємо відбиватися від місцевих Кровоскальпих та огрів, які грабують наші каравани. Несподіваного нападу з моря нам тільки бракувало.\n\nІди й убий їх якомога більше, а їхні тризуби принеси як доказ успіху.",
+        "objective": "Зберіть 10 тризубів Солелуски із сутичників Солелуски.",
+        "progress": "Що більше надходить звісток про цих добре озброєних наг, то дужче я хочу їх позбутися. Ти вже {стать:розв'язав:розв'язала} цю проблему?",
+        "complete": "Гарна робота. Своїми справами тут ти швидко доводиш Орді свою цінність, {клас:к}.\n\nЦі тризубці, встановлені за брамою Ґром’ґола, дадуть зрозуміти, що з Ордою жарти кепські.",
+        "en": "Enemies in the Water",
+        "faction": "Both"
+      }
+    ],
+    "objectiveBlockText": "Gather 10 Brinescale Tridents from Brinescale Skirmishers.\nBrinescale Trident (10)",
+    "objectiveLinkedLabels": [
+      {
+        "type": "item",
+        "id": 270305,
+        "label": "Brinescale Tridents"
+      },
+      {
+        "type": "item",
+        "id": 270305,
+        "label": "Brinescale Trident"
+      }
+    ],
+    "sectionHeadings": [
+      "Comments",
+      "Description",
+      "Progress",
+      "Completion",
+      "Rewards",
+      "Gains",
+      "Related",
+      "Contribute"
+    ],
+    "availableFields": [
+      "title",
+      "detail",
+      "objective",
+      "progress",
+      "complete"
+    ],
+    "missingFields": [],
+    "sourceHTMLSHA256": "e2ecc3118b7a8180fb84abb73616eb8bb4d0e5e5144c592ca09aabedcaabe628",
+    "eligibility": "PASS exact own-ID primary title and type-5 Gatherer; no unavailable/unused title; live pickup not tested",
+    "sourceStateNotes": {
+      "title": "Available in current primary",
+      "detail": "Available in current primary",
+      "objective": "Available in current primary",
+      "progress": "Available in current primary",
+      "complete": "Available in current primary"
+    },
+    "actualMapperRecords": [
+      {
+        "type": 1,
+        "point": "start",
+        "name": "Commander Aggro'gosh",
+        "coord": [
+          32.2,
+          28.8
+        ],
+        "coords": [
+          [
+            32.2,
+            28.8
+          ]
+        ],
+        "id": 2464,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "end",
+        "name": "Commander Aggro'gosh",
+        "coord": [
+          32.2,
+          28.8
+        ],
+        "coords": [
+          [
+            32.2,
+            28.8
+          ]
+        ],
+        "id": 2464,
+        "reactalliance": -1,
+        "reacthorde": 1
+      },
+      {
+        "type": 1,
+        "point": "sourcerequirement",
+        "name": "Brinescale Skirmisher",
+        "coord": [
+          22.9,
+          27.8
+        ],
+        "coords": [
+          [
+            20.9,
+            26.3
+          ],
+          [
+            21,
+            27.4
+          ],
+          [
+            21.4,
+            27.5
+          ],
+          [
+            21.4,
+            28.7
+          ],
+          [
+            21.8,
+            28.8
+          ],
+          [
+            21.9,
+            27.8
+          ],
+          [
+            22,
+            26.3
+          ],
+          [
+            22.2,
+            26.6
+          ],
+          [
+            22.7,
+            21.9
+          ],
+          [
+            22.8,
+            28.8
+          ],
+          [
+            22.9,
+            27.8
+          ],
+          [
+            23.1,
+            24.8
+          ],
+          [
+            23.1,
+            29.8
+          ],
+          [
+            23.2,
+            23
+          ],
+          [
+            23.2,
+            25.8
+          ],
+          [
+            23.4,
+            27
+          ],
+          [
+            23.6,
+            26.6
+          ],
+          [
+            23.9,
+            25.6
+          ],
+          [
+            24.3,
+            29.2
+          ],
+          [
+            24.5,
+            26.6
+          ],
+          [
+            24.6,
+            28.4
+          ],
+          [
+            24.6,
+            28.7
+          ],
+          [
+            24.8,
+            25.7
+          ]
+        ],
+        "objective": 0,
+        "id": 262397,
+        "reactalliance": -1,
+        "reacthorde": -1,
+        "item": "Brinescale Trident"
+      }
+    ],
+    "actualItemLabels": {
+      "18294": "Draught of Greater Water Breathing",
+      "5996": "Draught of Water Breathing",
+      "270305": "Brinescale Trident"
+    },
+    "separateSourceReviewNotes": "Current Horde side2 despite UA Both, prerequisite95748. Everyfield separatelyreread: justoffcoast naga SEEM swarming oldTrollruins nearoceanfloor, Bloodscalp/ogres straincaravans, preventsurpriseseaattack; asmanyable/prooftridents.10 BrinescaleTridents270305 fromBrinescaleSkirmishers. Progresswellarmed, classmarker, plantoutsideGromgolgates signalsHorde nottrifledwith.",
+    "allUAEnglishTitleAliases": [
+      "Enemies in the Water"
+    ],
+    "fieldSourceOverrides": {}
+  }
+}

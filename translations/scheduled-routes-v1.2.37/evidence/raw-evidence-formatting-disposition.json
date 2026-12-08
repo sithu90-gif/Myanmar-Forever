@@ -1,0 +1,46 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-08T07:11:09.011086+00:00",
+  "policy": "Original repository-fetcher raw bytes are immutable, including its CRLF output. Authored JSON uses UTF8/LF. All raw JSON is parsed and pinned without normalizing frozen evidence. This does not claim all JSON files have LF. Per-pack -text attributes preserve exact raw Git blob bytes.",
+  "partitions": {
+    "northern_routes": {
+      "rawCRLFJSON": [
+        {
+          "file": "fetched.json",
+          "sha256": "94629e18da70b244bddc3199a7394a22de4e232bcc1e33c678bad1e6d1d7472d",
+          "CRLFLines": 253,
+          "source": "Unmodified repository fetch_quest_sources.py raw output",
+          "decision": "Preserve original bytes and hashes, not editorial content."
+        }
+      ],
+      "allFrozenFileHashesReverified": 51,
+      "authoredJSONUTF8LF": "PASS"
+    },
+    "stv_routes": {
+      "rawCRLFJSON": [
+        {
+          "file": "fetched.json",
+          "sha256": "e739315a1f456a4d8a97b0085c8adf2220f956222162b07e34ad1c664aeff30e",
+          "CRLFLines": 505,
+          "source": "Unmodified repository fetch_quest_sources.py raw output",
+          "decision": "Preserve original bytes and hashes, not editorial content."
+        }
+      ],
+      "allFrozenFileHashesReverified": 73,
+      "authoredJSONUTF8LF": "PASS"
+    },
+    "flats_coast": {
+      "rawCRLFJSON": [
+        {
+          "file": "fetched.json",
+          "sha256": "192cf84af10c7ec7ad91e4ee67f47a3f53a24aa4c5bf641aa2d56a260828258e",
+          "CRLFLines": 295,
+          "source": "Unmodified repository fetch_quest_sources.py raw output",
+          "decision": "Preserve original bytes and hashes, not editorial content."
+        }
+      ],
+      "allFrozenFileHashesReverified": 56,
+      "authoredJSONUTF8LF": "PASS"
+    }
+  }
+}

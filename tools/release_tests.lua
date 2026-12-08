@@ -2440,3 +2440,44 @@ if A.quests[2951] and A.quests[495] and A.quests[1102] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:8December morning source identities,distinct race/branch stages,source absences and unsupported selector holds.')
 end
+
+-- 8December afternoon: new exact-ID/state and distinct race/branch steps.
+if A.quests[507] and A.quests[79731] and A.quests[1108] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({212,507,543,704,707,1048,1360,2240,2342,2398,2418,2932,79731,98463,189,605,600,213,97328,97420,97329,97331,97047,97048,210,627,622,97453,568,569,97386,570,572,571,573,95773,1108,1137,1190,1191,1192,1194,621,1118,1119,1120,1121,1122,93443,94930}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'8DecemberAfternoon new identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'8DecemberAfternoon exactID/state:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'8DecemberAfternoon exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','8DecemberAfternoon null fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown() and MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','8DecemberAfternoon wrongtitle accepted:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:8DecemberAfternoon50 records,150 dialogue states and50 wrong-title controls.')
+end
+if A.quests[507] and A.quests[79731] and A.quests[1108] then
+  for _,c in ipairs({{2418,"objective",{"Dentrium Power Stones","An'Alleum Power Stones","Rigglefuzz","Badlands"}},{707,"objective",{"Prospector Ironband","Ironband's Excavation Site","Loch Modan"}},{704,"objective",{"Carved Stone Urns","Prospector Ironband","Loch Modan"}},{2398,"objective",{"Baelog","Uldaman"}},{2240,"objective",{"Baelog's Journal","Prospector Stormpike"}},{1360,"objective",{"Krom Stoutarm","North Common Hall","Uldaman","Ironforge"}},{2342,"objective",{"Patrick Garrett","South Common Hall","Uldaman","Undercity"}},{507,"objective",{"Lord Aliden Perenolde","Elysa","Taretha"}},{543,"objective",{"Perenolde Tiara","Remington Ridgewell","Stormwind"}},{212,"objective",{"Cold Eye Basilisk","Chilled Basilisk Haunch","Angus Stern","Blue Recluse"}},{1048,"objective",{"High Inquisitor Whitemane","Scarlet Commander Mograine","Herod, the Scarlet Champion","Houndmaster Loksey","Varimathras","Undercity"}},{2932,"objective",{"Witherbark Skulls","Nimboya's Pike","Nimboya's Laden Pike","Hinterlands","Nimboya","Stranglethorn"}},{79731,"objective",{"Hemet Nesingwary"}},{98463,"objective",{"Nixxrax Fillamug","Salty Sailor Tavern"}},{189,"objective",{"Bloodscalp Ears","Kebok"}},{605,"objective",{"Singing Crystal Shards","Crank Fizzlebub"}},{600,"objective",{"Singing Blue Crystals","Crank Fizzlebub"}},{213,"objective",{"Tumbled Crystals","Kebok"}},{97328,"objective",{"Stolen Shipments","Ruins of Zul'Kunda"}},{97420,"detail",{"Thousand Needles","Venture Co."}},{97329,"objective",{"Primitive Key","Zimmix Sputterspark"}},{97331,"objective",{"Zimmix Sputterspark","Wharfmaster Lozgil"}},{97047,"objective",{"Kurzen Compound"}},{97048,"objective",{"Captain Aransas"}},{210,"objective",{"Krazek's Crock Pot"}},{627,"objective",{"Lesser Bloodstone Ore","Krazek"}},{622,"objective",{"Krazek's Fixed Pot","Corporal Kaleb"}},{97453,"objective",{"Carnivorous Weeds","Gemmil"}},{568,"objective",{"Lashtail Raptors","Commander Aggro'gosh"}},{569,"objective",{"Commander Aggro'gosh"}},{97386,"objective",{"Mosh'Ogg Ogre Mount","Commander Aggro'gosh"}},{570,"objective",{"Shadowmaw Claws","Pristine Tigress Fang","Far Seer Mok'thardin"}},{572,"objective",{"Jungle Stalker Feathers","Far Seer Mok'thardin"}},{571,"objective",{"Aged Gorilla Sinew","Far Seer Mok'thardin"}},{573,"objective",{"Holy Spring Water","Naga Explorers"}},{95773,"objective",{"Brinescale Tridents","Brinescale Skirmishers"}},{1108,"objective",{"Indurium Flakes","Martek the Exiled","Badlands"}},{1137,"objective",{"Fizzle Brassbolts","Shimmering Flats"}},{1190,"objective",{"Zamek","Rizzle Brassbolts","Pozzik","Shimmering Flats"}},{1191,"title",{"Zamek"}},{1194,"objective",{"Sample of Indurium Ore","Pozzik","Shimmering Flats"}},{1192,"title",{"Indurium Ore"}},{621,"objective",{"Zanzil's Mixture","Crank Fizzlebub","Booty Bay"}},{1118,"objective",{"Kravel's Scheme","Crank Fizzlebub","Booty Bay"}},{1119,"objective",{"Fool's Stout","Kravel Koalbeard","Shimmering Flats"}},{1120,"objective",{"Fool's Stout","Gnome Pit Boss"}},{1121,"objective",{"Fool's Stout","Goblin Pit Boss"}},{1122,"objective",{"Fool's Stout Report","Crank Fizzlebub","Booty Bay"}},{93443,"objective",{"Lost Shipping Crate","Friz Frazzlespark","Powderfuse Port","Riverglades"}},{94930,"objective",{"Lost Shipping Crate","Friz Frazzlespark","Powderfuse Port","Riverglades"}},{213,"detail",{"Venture Co. Geologist"}},{570,"detail",{"Stranglethorn Tigress"}},{97328,"complete",{"Zimmix Sputterspark"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'8DecemberAfternoon source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'8DecemberAfternoon source identity lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{707,"progress"},{2398,"progress"},{2240,"progress"},{2932,"progress"},{79731,"progress"},{98463,"progress"},{97331,"progress"},{97048,"progress"},{97386,"progress"},{1137,"progress"},{1190,"progress"},{1191,"detail"},{1191,"objective"},{1191,"progress"},{1194,"progress"},{1192,"detail"},{1192,"objective"},{93443,"progress"},{94930,"progress"}}) do assert(not A.quests[r[1]][r[2]],'8DecemberAfternoon invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({{97420,"objective"}}) do assert(not A.quests[r[1]][r[2]],'8DecemberAfternoon unsupported field enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[1360].en==A.quests[2342].en and A.quests[1360]~=A.quests[2342] and A.quests[1360].objective~=A.quests[2342].objective,'Reclaimed Treasures faction objectives collapsed')
+  assert(A.quests[568].en==A.quests[569].en and A.quests[568].objective~=A.quests[569].objective,'Gromgol defense stages collapsed')
+  assert(A.quests[570].en==A.quests[572].en and A.quests[572].en==A.quests[571].en and A.quests[571].en==A.quests[573].en and A.quests[570].objective~=A.quests[572].objective and A.quests[571].objective~=A.quests[573].objective,'Mokthardin four stages collapsed')
+  assert(A.quests[93443].en==A.quests[94930].en and A.quests[93443]~=A.quests[94930] and A.quests[93443].objective==A.quests[94930].objective,'Shipping same-text faction IDs collapsed or invented divergence')
+  assert(A.quests[1120].objective~=A.quests[1121].objective,'Racer drink targets collapsed')
+  assert(A.quests[507].en~=A.quests[508].en and A.quests[507].complete~=A.quests[508].complete,'Lord Aliden and Taretha handoff collapsed')
+  assert(A.quests[470].complete and A.quests[1274].detail and not A.quests[679].objective and not A.quests[511].progress and not A.quests[92743].detail and not A.quests[92743].objective and not A.quests[96018].objective and not A.quests[97821].complete and not A.quests[78699].detail and not A.quests[78699].objective,'Prior reviewed fields/source holds changed')
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:8December afternoon source identities,distinct race/branch stages,source absences and unsupported selector holds.')
+end

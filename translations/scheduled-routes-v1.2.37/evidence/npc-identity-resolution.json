@@ -1,0 +1,93 @@
+{
+  "result": "UNRESOLVED_SOURCE_CONFLICT; hold entire97420.objective",
+  "checkedAtUTC": "2026-12-08T07:16:31.167901+00:00",
+  "installedNpcRecords": {
+    "2687": {
+      "7": {
+        "33": [
+          [
+            50.98,
+            35.21
+          ]
+        ]
+      },
+      "10": [
+        97420
+      ],
+      "11": [
+        97420
+      ],
+      "S": {
+        "1": "Gnaz Blunderflame",
+        "4": 42,
+        "5": 42,
+        "9": 33,
+        "12": 35,
+        "13": "AH",
+        "14": "Engineering Supplies",
+        "15": 4,
+        "p": 1600
+      }
+    },
+    "8679": {
+      "7": {
+        "33": [
+          [
+            51.05,
+            35.23
+          ]
+        ]
+      },
+      "10": [
+        97405
+      ],
+      "11": [
+        97405
+      ],
+      "S": {
+        "1": "Knaz Blunderflame",
+        "4": 42,
+        "5": 42,
+        "9": 33,
+        "12": 35,
+        "13": "AH",
+        "14": "Engineering Supplies",
+        "15": 4,
+        "p": 1600
+      }
+    }
+  },
+  "installedTOCSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+  "currentNpcSources": {
+    "2687": {
+      "url": "https://www.wowhead.com/forever/npc%3D2687/gnaz-blunderflame",
+      "file": "npc-identity-sources/2687-gnaz.html",
+      "sha256": "b85fbcccf69a620a6daa88ffcfdbcead35e87d63c721fc6102cdfdba82a2a7be",
+      "pageTitle": "Gnaz Blunderflame - NPC - WoW Forever"
+    },
+    "8679": {
+      "url": "https://www.wowhead.com/forever/npc%3D8679/knaz-blunderflame",
+      "file": "npc-identity-sources/8679-knaz.html",
+      "sha256": "67f1c26baefc82fbf7a1db4779fc8646da477433f8652cb9dd27c534e074b342",
+      "pageTitle": "Knaz Blunderflame - NPC - WoW Forever"
+    }
+  },
+  "quest97420": {
+    "installedQuestGiverNPCIDs": [
+      2687
+    ],
+    "installedQuestEndNPCIDs": [
+      2687
+    ],
+    "primaryQuestMapperStartEndNPCIDs": [
+      2687
+    ],
+    "objectiveNames": "Knaz Blunderflame",
+    "namedNPCIdentity": 8679,
+    "mappedNPCIdentity": 2687
+  },
+  "reason": "Gnaz2687 and Knaz8679 are distinct installed and current primary NPC identities, not a supported spelling alias. Both quest objective and installed S8 name Knaz, but exact installed start/end and current mapper sayGnaz2687. No sanitized capture proves which objective name is correct; do not silently rewrite or enable ambiguous full objective. Other fields require their own source review.",
+  "sourceQuestHTML": "stv_routes/97420-wowhead.html",
+  "sourceQuestHTMLSHA256": "7e78d15357ba0eac5e3655b040eb8ac54e58172ec0b552cd3af0808233e3fb3d",
+  "currentLiveVerification": "not tested"
+}

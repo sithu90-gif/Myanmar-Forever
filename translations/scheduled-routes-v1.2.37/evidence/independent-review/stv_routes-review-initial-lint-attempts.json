@@ -1,0 +1,22 @@
+{
+  "result": "RESOLVED",
+  "scope": "Own proposed in-memory candidate lint only; frozen author and product never changed",
+  "attempts": [
+    {
+      "result": "missing_glossary_entry",
+      "id": "213",
+      "field": "detail",
+      "term": "Geologist",
+      "resolution": "Inspected actual linter; periods split Venture Co. Geologist into separate English runs."
+    },
+    {
+      "result": "glossary_mismatch",
+      "id": "213",
+      "field": "detail",
+      "term": "Geologist",
+      "annotation": "ဗန်ချာ ကို ဂျီအော်လဂျစ်စ်တ်",
+      "canonicalAttempt": "ဂျီအော်လဂျစ်စ်တ်",
+      "resolution": "Removed redundant Geologist core proposal. Added narrow field-specific tokenization exception covering exactly the full Venture Co. Geologist whole annotation; final linguistic lint PASS."
+    }
+  ]
+}
