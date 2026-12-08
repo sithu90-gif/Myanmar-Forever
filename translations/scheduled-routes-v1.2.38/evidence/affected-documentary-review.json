@@ -1,0 +1,696 @@
+{
+  "result": "PASS",
+  "reviews": {
+    "drowned_routes": [
+      {
+        "file": "new-pronunciations.json",
+        "originalSHA256": "b84edde893f1e3444f22cd8d1bf1910c59671ef1445c95670493b0792270114d",
+        "reviewedCopySHA256": "81b75b8005edceacb928c47ca58e7ed199ca90be935371f7acc59b60ac1ed023",
+        "result": "PASS: exact accepted leaf corrected; all other JSON values unchanged",
+        "jsonPath": [
+          "witch doctors"
+        ],
+        "oldValue": "ဝစ်ချ် ဒေါက်တာဇ်",
+        "newValue": "ဝစ်ချ် ဒေါ့ခ်တာဇ်",
+        "allOtherValuesUnchanged": true,
+        "independentAffectedReview": "independent-review/drowned_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "ce3bec029d782490d6975d8b3e17c14e28bfd1f6c21fd2ce9938f0217b66365a"
+      }
+    ],
+    "stv_routes": [
+      {
+        "file": "source-boundaries.json",
+        "originalSHA256": "488f5b53a7c8a3d2f1552516f6fc736726b79a6de102c1ad09a1961bce32d7f8",
+        "reviewedCopySHA256": "7b61731e53e0c465cb50d1b12b9bb3ea9ba1afb1065b930b5bd9c93b1eb75dd9",
+        "result": "PASS: all39acceptedheading leaves match actual hidden source headings/replies; allother documentary leaves unchanged.",
+        "checks": {
+          "acceptedLeafCorrections": 39,
+          "actualHiddenProgressHeadings": 17,
+          "actualHiddenCompletionHeadings": 22,
+          "all69HeadingPresenceValuesMatchSourceFields": true,
+          "allOtherDocumentaryLeavesUnchanged": true,
+          "actualAbsentHeadingStatesUnchanged": [
+            {
+              "id": 595,
+              "field": "progress"
+            },
+            {
+              "id": 597,
+              "field": "progress"
+            },
+            {
+              "id": 599,
+              "field": "progress"
+            },
+            {
+              "id": 588,
+              "field": "progress"
+            },
+            {
+              "id": 593,
+              "field": "detail"
+            },
+            {
+              "id": 1127,
+              "field": "progress"
+            },
+            {
+              "id": 1127,
+              "field": "complete"
+            }
+          ],
+          "originalAuthorBytesUnchanged": true
+        },
+        "affectedLeaves": [
+          {
+            "id": 595,
+            "field": "complete",
+            "jsonPath": [
+              "595",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "aad881b8298ec080d4fd51696e8243f570c14ca2b179b3a7f308543e14aed2bc",
+            "englishSHA256": "023890501207f97aa679e32eada4d1d78c2d1269049bf37aa0ff65ef7102f425",
+            "result": "PASS"
+          },
+          {
+            "id": 597,
+            "field": "complete",
+            "jsonPath": [
+              "597",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "a3e2a7df049a67e32c4d34c9fd79145bc4d47ab1cf903333e8e4a0313ae1d1cf",
+            "englishSHA256": "c1cdf8fc36830f987e6eb7025ce91bbddb7655c3b45bc97df1419f4118795435",
+            "result": "PASS"
+          },
+          {
+            "id": 599,
+            "field": "complete",
+            "jsonPath": [
+              "599",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "13472568202819a0743ef066327ad1af2ed49470aea96690d48991e304bb6d9b",
+            "englishSHA256": "0f347a073c46c4fe1ea9dc8310585032d54beed66d69fce580baa6601f7418dc",
+            "result": "PASS"
+          },
+          {
+            "id": 604,
+            "field": "progress",
+            "jsonPath": [
+              "604",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "be2e076092f26ebb253925bbdd3fae55b7e1b63bf0758202a36348ca0982e101",
+            "englishSHA256": "ebcd4bd8d6a2bef666728d63d10007054ba2449ffacc99f5a8e3c44a8471e69e",
+            "result": "PASS"
+          },
+          {
+            "id": 604,
+            "field": "complete",
+            "jsonPath": [
+              "604",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "be2e076092f26ebb253925bbdd3fae55b7e1b63bf0758202a36348ca0982e101",
+            "englishSHA256": "0003447c39b05f10a090eec9b6f3b26d57e7199301ff2774351f55fe9d0800b7",
+            "result": "PASS"
+          },
+          {
+            "id": 608,
+            "field": "progress",
+            "jsonPath": [
+              "608",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "a69a84bd98a991109973ea3f4f4aabf24c4ff64ddb201187f973a279cc4151c5",
+            "englishSHA256": "3b66bab2e22028994251756d6ec720792b6c91eee225168f045ba7e0fd91823a",
+            "result": "PASS"
+          },
+          {
+            "id": 608,
+            "field": "complete",
+            "jsonPath": [
+              "608",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "a69a84bd98a991109973ea3f4f4aabf24c4ff64ddb201187f973a279cc4151c5",
+            "englishSHA256": "ae88bd69a0a5602abda9b9abb97520f6c72db391f2a9d7c9d5126b443d76bb6b",
+            "result": "PASS"
+          },
+          {
+            "id": 587,
+            "field": "progress",
+            "jsonPath": [
+              "587",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "e9c2cbaee5647f4f4d204d799e70c77835ff946310b2d68f33ac923363dc1776",
+            "englishSHA256": "ffdeed5342b11765bce18df1e94b8fef16a67dddfc5d5efc5d062907e1a5f35c",
+            "result": "PASS"
+          },
+          {
+            "id": 587,
+            "field": "complete",
+            "jsonPath": [
+              "587",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "e9c2cbaee5647f4f4d204d799e70c77835ff946310b2d68f33ac923363dc1776",
+            "englishSHA256": "48fbfdbe5f7ccc155a2330e2a48c5d504f0d73ef5a978ae30450470624379fbf",
+            "result": "PASS"
+          },
+          {
+            "id": 576,
+            "field": "progress",
+            "jsonPath": [
+              "576",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "fdbe3c369f3d70cc8949e130fc30a06548aa3992e1c560879c30d2541bee25cb",
+            "englishSHA256": "45b1f71f59e6c26da131e27e14603d75e86ae84cdf73286489eb6798e6bab138",
+            "result": "PASS"
+          },
+          {
+            "id": 576,
+            "field": "complete",
+            "jsonPath": [
+              "576",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "fdbe3c369f3d70cc8949e130fc30a06548aa3992e1c560879c30d2541bee25cb",
+            "englishSHA256": "a2a85b49668cd53ec45e237e536372e137c61865c1af311171cba5e97cd7bfbe",
+            "result": "PASS"
+          },
+          {
+            "id": 586,
+            "field": "progress",
+            "jsonPath": [
+              "586",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "40b52a719a352b9f325785e71cb67f5862509d54278ad6f9aa42badc03f66584",
+            "englishSHA256": "215f191e065059eaf9ce83d399fe8940866ba1fddd84f678f3bf3391daf5c338",
+            "result": "PASS"
+          },
+          {
+            "id": 586,
+            "field": "complete",
+            "jsonPath": [
+              "586",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "40b52a719a352b9f325785e71cb67f5862509d54278ad6f9aa42badc03f66584",
+            "englishSHA256": "53e0156656afe2a4eba496b34521605e09cbc91669a11740fedccd7150bfd50e",
+            "result": "PASS"
+          },
+          {
+            "id": 588,
+            "field": "complete",
+            "jsonPath": [
+              "588",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "638ce482cba5dd91a1755e5acb2408ccf03075b744173f9a32e88ce70e26a658",
+            "englishSHA256": "465dba244ed76b0cd7ad3dcc10d8d5ef5aa67b72a671d6428f3f6e5e21f65f41",
+            "result": "PASS"
+          },
+          {
+            "id": 589,
+            "field": "progress",
+            "jsonPath": [
+              "589",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "56ac804e3f4654c29e6995e8bc8323a3451dab7020b4aff0a7a327e66c3b021a",
+            "englishSHA256": "3e6648d25e36d604db279f89901cf33fb76e9111e9e08c6ca5a9e290ad11b091",
+            "result": "PASS"
+          },
+          {
+            "id": 589,
+            "field": "complete",
+            "jsonPath": [
+              "589",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "56ac804e3f4654c29e6995e8bc8323a3451dab7020b4aff0a7a327e66c3b021a",
+            "englishSHA256": "28d29cbc9e7a73646462cd81b9efd1b050ee329eced4f92a54b1cbc141e3ea8c",
+            "result": "PASS"
+          },
+          {
+            "id": 591,
+            "field": "progress",
+            "jsonPath": [
+              "591",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "68087101c0a07a27142f91fef299a4c497ee4d236a4510d9f176d791485be2f8",
+            "englishSHA256": "13cf6c509e1875df4d5c9bb266e7ecf7712c368764015b9b3a9b422910dedf5a",
+            "result": "PASS"
+          },
+          {
+            "id": 591,
+            "field": "complete",
+            "jsonPath": [
+              "591",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "68087101c0a07a27142f91fef299a4c497ee4d236a4510d9f176d791485be2f8",
+            "englishSHA256": "bf46a9017669e642fad3a839dc03438e88a183e4040fc3df0cf9a43f2162608f",
+            "result": "PASS"
+          },
+          {
+            "id": 592,
+            "field": "progress",
+            "jsonPath": [
+              "592",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "07ba5e3332c5b3276d20a5e237440b7e9c64ccb5181e04c7f839bef2f0f0b19d",
+            "englishSHA256": "00a0cefd75b9d3d1c2411179e06eb0aaa707977751c8d65b8f78bd6620c07763",
+            "result": "PASS"
+          },
+          {
+            "id": 592,
+            "field": "complete",
+            "jsonPath": [
+              "592",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "07ba5e3332c5b3276d20a5e237440b7e9c64ccb5181e04c7f839bef2f0f0b19d",
+            "englishSHA256": "49fefc3ce80111445503eadd11f8b76addebabdbf420be59dc4a1b7b2f8bdc60",
+            "result": "PASS"
+          },
+          {
+            "id": 593,
+            "field": "complete",
+            "jsonPath": [
+              "593",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "cd87175ab50edf4ff665e8177f06cf6d0dfa6d3d139e71bf4677f6f41074052c",
+            "englishSHA256": "7e43e5972bc0a31db99fd5ef5143fb5046ca27bb24fc3d53d0ad61f0bcfa2aa8",
+            "result": "PASS"
+          },
+          {
+            "id": 598,
+            "field": "progress",
+            "jsonPath": [
+              "598",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "23a4c76cc1641e12839d28409daff4c8f335c485e4b4cb402a6e8d18ecccf970",
+            "englishSHA256": "83b5e1e28d62b62faedc63fb204e0861d6ae36ee4c3fee94e67b3d8140de3cdc",
+            "result": "PASS"
+          },
+          {
+            "id": 598,
+            "field": "complete",
+            "jsonPath": [
+              "598",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "23a4c76cc1641e12839d28409daff4c8f335c485e4b4cb402a6e8d18ecccf970",
+            "englishSHA256": "6077b517aaee2f1a3e79b6916f6ca2ea6a2dcdc4a0e90691fab61f278173b12c",
+            "result": "PASS"
+          },
+          {
+            "id": 209,
+            "field": "progress",
+            "jsonPath": [
+              "209",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "24bdc72aa2e2f063ab61d0a93e8ad9848282ecb1e4045a4fe8dfb260c06c8ab8",
+            "englishSHA256": "82fdbc35ef5ba5cae018c651d3b0d8e9b5f526d79eb465fb9c4d4590a3f07b27",
+            "result": "PASS"
+          },
+          {
+            "id": 209,
+            "field": "complete",
+            "jsonPath": [
+              "209",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "24bdc72aa2e2f063ab61d0a93e8ad9848282ecb1e4045a4fe8dfb260c06c8ab8",
+            "englishSHA256": "dbb2b24f55d5b769c23c73572e882c7efc394f01e4c51bd041a0f47d5b65f83d",
+            "result": "PASS"
+          },
+          {
+            "id": 606,
+            "field": "progress",
+            "jsonPath": [
+              "606",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "182e786e562b78a8c5284f8940e357ee8d5d9dfad8186eda6b2f09f7f5e71c93",
+            "englishSHA256": "4c9d1d76ed4a71d3e46a7887a82513e835a87968f34e1b37dee8336678f34bd4",
+            "result": "PASS"
+          },
+          {
+            "id": 606,
+            "field": "complete",
+            "jsonPath": [
+              "606",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "182e786e562b78a8c5284f8940e357ee8d5d9dfad8186eda6b2f09f7f5e71c93",
+            "englishSHA256": "192b28b8ba1b752c0b779914e59ee9dc7d32d40605915d0151d9153aede34dc2",
+            "result": "PASS"
+          },
+          {
+            "id": 607,
+            "field": "progress",
+            "jsonPath": [
+              "607",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "52d8cbd62e1dda9d4863749eba4e49c51e8cd3d4e61b56cc593df0a03a7376c6",
+            "englishSHA256": "1ba0340f8974bd8a545b61657da99d434c8dbe28be34b92be604391908654ee0",
+            "result": "PASS"
+          },
+          {
+            "id": 607,
+            "field": "complete",
+            "jsonPath": [
+              "607",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "52d8cbd62e1dda9d4863749eba4e49c51e8cd3d4e61b56cc593df0a03a7376c6",
+            "englishSHA256": "1562cd94566948f0e01d0ce1a7e39630c1da60c52ff33fad2ec5b9cb063aedeb",
+            "result": "PASS"
+          },
+          {
+            "id": 609,
+            "field": "progress",
+            "jsonPath": [
+              "609",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "c73717cdf5020eed7f9b1e80469d2bef846b95ba947e39b8c5931eee68f55bb4",
+            "englishSHA256": "fb03576e47a20e290530631b0e8e373acc349bebdd1c2b441776b225519f29a2",
+            "result": "PASS"
+          },
+          {
+            "id": 609,
+            "field": "complete",
+            "jsonPath": [
+              "609",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "c73717cdf5020eed7f9b1e80469d2bef846b95ba947e39b8c5931eee68f55bb4",
+            "englishSHA256": "5ae1abd963924febbcac8aa06f3e7ef210f647ce3b2ee7a8f35577412d22be7b",
+            "result": "PASS"
+          },
+          {
+            "id": 613,
+            "field": "progress",
+            "jsonPath": [
+              "613",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "2f72dad6fdd4cda554f6f302e2fee7e8917e3a1315f359a95f7bf3dad3a6df60",
+            "englishSHA256": "fffc89ce44ed977ce5f683cb86142c81cf50660434a2d5e79d3ab3cf204ea678",
+            "result": "PASS"
+          },
+          {
+            "id": 613,
+            "field": "complete",
+            "jsonPath": [
+              "613",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "2f72dad6fdd4cda554f6f302e2fee7e8917e3a1315f359a95f7bf3dad3a6df60",
+            "englishSHA256": "326caec335aa955efefed4eacf3e120dca3d3480c3ff558e9334e6d21b7f7cf5",
+            "result": "PASS"
+          },
+          {
+            "id": 97332,
+            "field": "progress",
+            "jsonPath": [
+              "97332",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "4e5d83c810c029b480bded96113b1ef3da81e1b8eefea463ecaee8709ee9e767",
+            "englishSHA256": "1622588884a61d4929f4b3ab15aa5bbaeca756be8abd332fa37a4737a04dd002",
+            "result": "PASS"
+          },
+          {
+            "id": 97332,
+            "field": "complete",
+            "jsonPath": [
+              "97332",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "4e5d83c810c029b480bded96113b1ef3da81e1b8eefea463ecaee8709ee9e767",
+            "englishSHA256": "ec805e9b30f83306574c133d7a0cf0c90bae40a31c36021bad92fc3970af78f3",
+            "result": "PASS"
+          },
+          {
+            "id": 617,
+            "field": "progress",
+            "jsonPath": [
+              "617",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "69514765b548f2b84086412cfb99449de970022a866b7cec9c0b8cb55358be16",
+            "englishSHA256": "3d7d8212fb094ce76d2d67378d9926e5f7af6385e7b6256dabad62840c38ab2b",
+            "result": "PASS"
+          },
+          {
+            "id": 617,
+            "field": "complete",
+            "jsonPath": [
+              "617",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "69514765b548f2b84086412cfb99449de970022a866b7cec9c0b8cb55358be16",
+            "englishSHA256": "4fca01323410791858ac28546447ba12471d705a91c20f0106448ee1ae19b0b6",
+            "result": "PASS"
+          },
+          {
+            "id": 623,
+            "field": "progress",
+            "jsonPath": [
+              "623",
+              "headingStates",
+              "progress"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-progress'), this)\">Progress</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "2ece3fe53e5b35747f36c81154fed45eb397b103507dea7589fe6b14423deda3",
+            "englishSHA256": "1032684d93c794bf2aefb35d07bbfcc747f679b4b87e8b1e44526034e2627e43",
+            "result": "PASS"
+          },
+          {
+            "id": 623,
+            "field": "complete",
+            "jsonPath": [
+              "623",
+              "headingStates",
+              "complete"
+            ],
+            "oldValue": false,
+            "reviewedValue": true,
+            "headingHTML": "<h2 class=\"heading-size-3\"><a href=\"javascript:\" class=\"disclosure-off\" onclick=\"return WH.disclose(WH.ge('lknlksndgg-completion'), this)\">Completion</a></h2>",
+            "hiddenReplyMatchesCanonicalEnglish": true,
+            "sourceHTMLSHA256": "2ece3fe53e5b35747f36c81154fed45eb397b103507dea7589fe6b14423deda3",
+            "englishSHA256": "d22726227d01b18f338f6522cc20547ce6ecc2c8d6ca12e377efeda29e4162fb",
+            "result": "PASS"
+          }
+        ],
+        "independentAffectedReview": "independent-review/stv_routes-correction-review.json",
+        "independentAffectedReviewSHA256": "c9cf83b6d0f1e71bf01d62dc043f38c595c39c8ed4a1df425d370084678a4cb7"
+      }
+    ]
+  },
+  "basis": "Derived from actual independent final affected checks; exact original/corrected document hashes matched, frozen originals untouched."
+}

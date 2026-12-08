@@ -1,0 +1,165 @@
+{
+  "1168.objective": {
+    "decision": "FULL HOLD",
+    "currentEnglish": "Tharg in Brackenwall Village wants you to kill 15 Firemane Scouts, 10 Firemane Ash Tails, and 5 Firemane Guards.",
+    "currentPrimaryHTMLSHA256": "7e93a837619b259326e8ba39c89c550f56d887552c48d5db39246cdb8c43950b",
+    "installedEnglishS8": [
+      "Tharg in Brackenwall Village wants you to kill 10 Firemane Scouts, 10 Firemane Ash Tails, and 5 Firemane Scalebanes."
+    ],
+    "currentTable": [
+      {
+        "text": "Firemane Scout slain (15)\n Firemane Ash Tail slain (10)\n Firemane Scalebane slain (5)",
+        "quantities": [
+          "15",
+          "10",
+          "5"
+        ],
+        "links": [
+          {
+            "url": "/forever/npc=4329/firemane-scout",
+            "text": "Firemane Scout"
+          },
+          {
+            "url": "/forever/npc=4331/firemane-ash-tail",
+            "text": "Firemane Ash Tail"
+          },
+          {
+            "url": "/forever/npc=4328/firemane-scalebane",
+            "text": "Firemane Scalebane"
+          }
+        ]
+      }
+    ],
+    "currentNPC4328File": "4328-wowhead-npc.html",
+    "currentNPC4328SHA256": "e0a68d81d52a1ffcc9916c5a308b5f41d16a26c0d071a6f9567c90937d91d1cb",
+    "installedNPCProofFile": "installed-npc-conflict-evidence.json",
+    "reasons": [
+      "Explicit installedS8 Scouts10 versus current primary+table15 unresolved. Typed10 target rows final0 is not requiredCount.",
+      "Current prose Guards5 versus objective tableNPC4328Scalebane5; current exact NPC4328name unchanged Scalebane. Distinct installedGuard255965 exists, no grounds for alias."
+    ],
+    "otherDialogueDisposition": "Detail/progress/complete only generic black-dragon army and no disputed Firemane identity or quantity; separately reviewed, not affected selectors.",
+    "currentLiveVerification": "not tested"
+  },
+  "1172.detail": {
+    "decision": "Regional south supported, UA southwest not adopted",
+    "currentEnglish": "Onyxia's brood has been scattered across the Dragonmurk. It is imperative that no more whelps be permitted to hatch.\n\nMake haste to Wyrmbog in the south of Dustwallow Marsh. Surely, she has made her lair there. Track down the evil dragon's eggs and destroy them.\n\nWe will never reclaim Stonemaul Village if the surrounding area remains a breeding ground.\n\nAs for Mok'Morokk... I have other plans for the sod.",
+    "sourceHTMLSHA256": "6b4417200d04e186e05a34715502d7c34ff121c950ce194b7349777613398956",
+    "mapper": [
+      {
+        "parent": "fweiuasf",
+        "objectives": {
+          "15": {
+            "zone": "Dustwallow Marsh",
+            "mappable": 1,
+            "levels": [
+              [
+                {
+                  "type": 1,
+                  "point": "start",
+                  "name": "Draz'Zilb",
+                  "coord": [
+                    37,
+                    33
+                  ],
+                  "coords": [
+                    [
+                      37,
+                      33
+                    ]
+                  ],
+                  "id": 4501,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 1,
+                  "point": "end",
+                  "name": "Draz'Zilb",
+                  "coord": [
+                    37,
+                    33
+                  ],
+                  "coords": [
+                    [
+                      37,
+                      33
+                    ]
+                  ],
+                  "id": 4501,
+                  "reactalliance": 0,
+                  "reacthorde": 1
+                },
+                {
+                  "type": 2,
+                  "point": "requirement",
+                  "name": "Egg of Onyxia",
+                  "coord": [
+                    48.4,
+                    73.7
+                  ],
+                  "coords": [
+                    [
+                      48.3,
+                      76
+                    ],
+                    [
+                      48.4,
+                      73.4
+                    ],
+                    [
+                      48.4,
+                      73.7
+                    ],
+                    [
+                      48.5,
+                      73.4
+                    ],
+                    [
+                      48.5,
+                      76
+                    ],
+                    [
+                      48.6,
+                      73.5
+                    ],
+                    [
+                      52.1,
+                      83.8
+                    ],
+                    [
+                      53.5,
+                      72.7
+                    ]
+                  ],
+                  "objective": 0,
+                  "id": 20359
+                }
+              ]
+            ]
+          }
+        },
+        "zoneparent": "lksjdowlha",
+        "zones": [
+          [
+            15,
+            2
+          ]
+        ],
+        "missing": 0
+      }
+    ],
+    "sourcePhrase": "Wyrmbog in the south of Dustwallow Marsh",
+    "interpretation": "Regional location, not relative heading from NPC. Object20359targets x48.3–53.5,y72.7–83.8 support southern region. NPC4501origin37,33 makes targets southeast relative to NPC; no southwest direction inserted.",
+    "currentLiveVerification": "not tested"
+  },
+  "1173.progress": {
+    "decision": "Unavailable",
+    "primaryState": null,
+    "headings": [
+      "Description",
+      "Completion"
+    ],
+    "uaHasProgress": true,
+    "secondary": "60.tools403; no current English to translate; no duplicated text or invented state."
+  }
+}

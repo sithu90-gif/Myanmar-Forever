@@ -1,0 +1,292 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-08T21:02:40.021199+00:00",
+  "identityContracts": 13,
+  "numericBindings": 3,
+  "writtenContracts": 4,
+  "actionContracts": 11,
+  "orderedContracts": 3,
+  "directionBindings": 2,
+  "formalHolds": 3,
+  "negativeCases": [
+    {
+      "case": "Wrong source identity 95776",
+      "id": 95776,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95775",
+      "id": 95775,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 96078",
+      "id": 96078,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 96774",
+      "id": 96774,
+      "field": "title",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95789",
+      "id": 95789,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95791",
+      "id": 95791,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95384",
+      "id": 95384,
+      "field": "title",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95787",
+      "id": 95787,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95788",
+      "id": 95788,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95798",
+      "id": 95798,
+      "field": "title",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95799",
+      "id": 95799,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 97130",
+      "id": 97130,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong source identity 95385",
+      "id": 95385,
+      "field": "title",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target count 95789",
+      "id": 95789,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target count 95791",
+      "id": 95791,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong target count 95788",
+      "id": 95788,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Same digit multiset, captain and coroner counts exchanged",
+      "id": 95791,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written target amount 96774",
+      "id": 96774,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written target amount 97130",
+      "id": 97130,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written target amount 95775",
+      "id": 95775,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Wrong written target amount 95787",
+      "id": 95787,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95775.objective",
+      "id": 95775,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95787.objective",
+      "id": 95787,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95776.progress",
+      "id": 95776,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95776.detail",
+      "id": 95776,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 96078.detail",
+      "id": 96078,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95791.detail",
+      "id": 95791,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95384.detail",
+      "id": 95384,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95788.detail",
+      "id": 95788,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95788.progress",
+      "id": 95788,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 97130.progress",
+      "id": 97130,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse source action/condition 95385.detail",
+      "id": 95385,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse meaningful story stages 95789",
+      "id": 95789,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse meaningful story stages 95787",
+      "id": 95787,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse meaningful story stages 95385",
+      "id": 95385,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse delivery source/destination 96078",
+      "id": 96078,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Reverse delivery source/destination 95799",
+      "id": 95799,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable unsupported item referent detail",
+      "id": 95798,
+      "field": "detail",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable unsupported item referent objective",
+      "id": 95798,
+      "field": "objective",
+      "result": "rejected"
+    },
+    {
+      "case": "Enable unsupported item referent complete",
+      "id": 95798,
+      "field": "complete",
+      "result": "rejected"
+    },
+    {
+      "case": "Invent unavailable state 96078.progress",
+      "id": 96078,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Invent unavailable state 95791.progress",
+      "id": 95791,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Invent unavailable state 95384.progress",
+      "id": 95384,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Invent unavailable state 95798.progress",
+      "id": 95798,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Invent unavailable state 95799.progress",
+      "id": 95799,
+      "field": "progress",
+      "result": "rejected"
+    },
+    {
+      "case": "Invent unavailable state 95385.progress",
+      "id": 95385,
+      "field": "progress",
+      "result": "rejected"
+    }
+  ],
+  "editedSHA256": "4e694a7fe297d23598a7f80a915c8ac7c82d9c12195dfc731ddeacc6e1cd45a2",
+  "sourceSHA256": "d1d0c89a1dccfb04f3bbf7ef11859a8931cc241a171cd47b8e1aa41807a4bb37",
+  "claim": "Unicode semantic controls supplement actual source-aware separate bilingual reread; native pronunciation, independent review, current live and controller proof remain pending."
+}

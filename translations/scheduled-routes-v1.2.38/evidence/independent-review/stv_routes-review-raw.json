@@ -1,0 +1,93 @@
+{
+  "result": "PASS",
+  "checkedAtUTC": "2026-12-08T21:05:28.539400+00:00",
+  "partitions": {
+    "stv_routes": {
+      "result": "PASS",
+      "questIDs": 23,
+      "sourcedFields": 107,
+      "enabledFields": 106,
+      "holds": [
+        {
+          "id": 617,
+          "field": "objective",
+          "reason": "Unresolved current primary unit conflict: objective says 10 Bundles of Akiris Reed, detail and completion say ten/10 stalks. HTML target table and installed item4029 require10 Akiris Reed; distinct provided item4028 Bundle of Akiris Reeds belongs to623. Full objective held pending authoritative current unit resolution; no neutralized rewrite.",
+          "sourceEnglish": "Bring 10 Bundles of Akiris Reed to Privateer Bloads in Booty Bay.",
+          "rawDeepLProposal": "အကီရစ်စ် ရီးဒ် ၁၀ စုကို Booty Bay ရှိ Privateer Bloads ဆီ ယူဆောင်ပါ။",
+          "rawDeepLRequestFile": "deepl-g3-b2-request.json",
+          "rawDeepLResponseFile": "deepl-g3-b2-response.json",
+          "rawDeepLIndexFile": "deepl-g3-b2-index.json",
+          "requestIndex": 1,
+          "responseIndex": 1,
+          "responseTargetIndex": 0,
+          "englishSHA256": "e9c6f09511c6b75d1e06591aa64c8c808510e2e83ee5b18c8ef2bb5ed573f692",
+          "rawDeepLSHA256": "584a78ac87e3f44ea58504bf9fbcbc72e007276f2718f36a234424fc14f15eb3",
+          "sourceHTMLFile": "617-wowhead.html",
+          "sourceHTMLSHA256": "69514765b548f2b84086412cfb99449de970022a866b7cec9c0b8cb55358be16",
+          "relatedPrimaryClaims": {
+            "detail": "You looking fer work, <name>? I might have some if you're up for a little challenge.\n\nI got a friend named Groy who makes a killing selling what the naga call akiris reed: it's some kind of valuable ocean reed. Not too sure what it's for, but he pays well for bundles of the stuff.\n\nYa bring me ten stalks of the stuff, and we'll have business to do. The naga were last seen along the beach to the north of here.",
+            "complete": "Well done, <name>. 10 stalks of akiris reed wasn't too much a challenge after all, huh? No offense to the naga, but hey, everybody's gotta make a living.",
+            "objectiveTable": [
+              "Akiris Reed (10)"
+            ],
+            "installedTargetItemID": 4029,
+            "distinct623ProvidedBundleItemID": 4028
+          },
+          "currentLiveVerification": "not tested",
+          "rawDeepLRequestSHA256": "80f9577de41ad8aa3ec0e7fadc890c19d71678ed1df9d13364d50fd6ecbb86f3",
+          "rawDeepLResponseSHA256": "706406bef05161990cdc275903da08ced427ec92811065be81c05ca3bdc7d8fa",
+          "rawDeepLIndexSHA256": "5236dac6776476d77dd44fea3fbae0f33efa37e937d0a7ac5d9705ebcacbab82"
+        }
+      ],
+      "reviewGroups": 3,
+      "additionalActualSourceVariants": 0,
+      "allWorkerJSONSHA256": {
+        "annotation-exceptions.json": "ac199d499211898f8d322fece6d5d08d6d07ed7b978c10bf073c19260408d6c7",
+        "author-scoped-root-validator-receipt.json": "d39eef6ab3b83084aa7f6083cf217a0e152c41d7e5cdc0f3a0b4fa90d466f409",
+        "author-summary.json": "a6d5d596a5fc612e527c8d67b92d73447830392a014d1cdfc5365459a528ccce",
+        "comparison-provenance.json": "309712bba29184e22a3340f8bb77cabd35320e85fd44e87d247ac302569b4e7c",
+        "deepl-g1-b1-index.json": "36c58f3104732b7da84fe80e8f9139b2c62ca2dfdc8d7a74c4044daa844daf6d",
+        "deepl-g1-b1-request.json": "8591373b3edad06fcd0da289613afc6bdfbdd2248977188ffb7186db57424c11",
+        "deepl-g1-b1-response.json": "1739d3aad786f64aeea2d95f778228b176452ed501113231938539c8db3a131c",
+        "deepl-g1-b2-index.json": "ba33c0194eaba74d77c577f69522cbf3a4ba01bf08882382019f0ffd0ded1de0",
+        "deepl-g1-b2-request.json": "25e5f9803fa0dabe60ab0a6b4f69eea8a1f83cf4dc1cdf112d5c4342382622a7",
+        "deepl-g1-b2-response.json": "379486867a58bed09e1dd0528c81e0918633c40976b4942561051531be6f2214",
+        "deepl-g2-b1-index.json": "836d86e5cee887caa1a053a40b55c17c1d65576d5a7017c3eb200924c4a7c370",
+        "deepl-g2-b1-request.json": "875c57d2c4f06e12160bca26fbb9265953cdfb8ff506d62ad0011fde024e4a15",
+        "deepl-g2-b1-response.json": "25aacdc3dad2586d9b5fe24e596fa9cf8abb1f573e48b3ba59acf145df28d1bd",
+        "deepl-g2-b2-index.json": "d5b8397836f574acee0782023d68f40e248bc987ad649e085dd4fd5b78d4f20f",
+        "deepl-g2-b2-request.json": "987ed54bdd75e99ce37fc4a593d52fb8ce9d2e375c777052fcbb3b713a75be37",
+        "deepl-g2-b2-response.json": "492573eb22c30ee416a903c2506942fa935f3669cdce271eea6de4fb9e57488a",
+        "deepl-g3-b1-index.json": "4f3ba5373fcfd42856db8621941bcc61e92a1db5dc555ea1aa4fb5be4c476c23",
+        "deepl-g3-b1-request.json": "1a73dcbf60be5416f82d9a33c611d7dd9c5bc119ca2479ed150f3b29bf1a9a9c",
+        "deepl-g3-b1-response.json": "73c5f7fc482d7af85a5dd6001bcfafa9f74f6827abc5971ca6fe83e49aa15fbb",
+        "deepl-g3-b2-index.json": "5236dac6776476d77dd44fea3fbae0f33efa37e937d0a7ac5d9705ebcacbab82",
+        "deepl-g3-b2-request.json": "80f9577de41ad8aa3ec0e7fadc890c19d71678ed1df9d13364d50fd6ecbb86f3",
+        "deepl-g3-b2-response.json": "706406bef05161990cdc275903da08ced427ec92811065be81c05ca3bdc7d8fa",
+        "edited.json": "cf61632b8b951c41edca741891aefb14bbc861897b85046b470654be75f2068b",
+        "editorial-g1.json": "cd08f3c96cb7ed84a5f68f9053a7be0505b0c19f36c2365ecabd2fdbe62b760f",
+        "editorial-g2.json": "e8b10bcc07008ea3f904e4c549a63392df6790bb3f1ca0a546434fcf25736450",
+        "editorial-g3.json": "29166cb18280f8f43ae59b3171cbe93f8fd5a7f5353ae7b20b079a67c41a922b",
+        "english-sources.json": "55ce3fb3759f06ba940b48f8a2c6059affd170d165a9b0b1614c2b2666a9a1e6",
+        "fetched.json": "6464994b7ad5d5cf4778402785d1070fa5778644f485625da32eb6dd9ada16a1",
+        "frozen-artifact-hashes.json": "39a9ab8c06f51e387c4472d260eb8f25bfb32ed54de44b02602e962cfc819c30",
+        "full-name-reference-proof.json": "63f7dd747134ecc618a9c38f1e69cd331f29734e6b1a2913237d381c572e19c8",
+        "held-fields.json": "5d232587cf4666b50274959b8d4f0d7cffebaf09e88b84e82a000534a227837f",
+        "identity-contracts.json": "18a31ce23029af1f348be2043026ce6d38dd08e4fcd83bed1feadbc441c4994b",
+        "linguistic-lint.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "maintained-identity-screen.json": "c5cd8441fc3686ed9763df1a65a2a83eac161ca86545707720fbdd64c8702429",
+        "owned-source-contract-receipt.json": "d693c644bbada40541e09f44dfc7bceaae5137d06e7365a1e5e958d0fa5bdbc7",
+        "pronunciations.json": "3a67fd046823f62a85703a4c2d24526012c77b3e847b6d93922f09d4bfb998e6",
+        "review-audit.json": "bd180e2a2100715a65ed21204e7fc43f16ac2d8b93802d1ca55c1b76d158fb01",
+        "review-groups.json": "ed8089c345c19cd0cdf7e30814832989e69702b6609671c361a74b4541384ab3",
+        "semantic-contracts.json": "1dffe919d1a17acce2c9cb17addfff4ff5dc641a4eeb78f4a3fed203fccc537e",
+        "semantic-notes.json": "bc9fb671e8bc95eb0bffa5d45b0e0bb4428771de938361d01076adf1696c1f48",
+        "source-boundaries.json": "488f5b53a7c8a3d2f1552516f6fc736726b79a6de102c1ad09a1961bce32d7f8",
+        "source-sanity.json": "4782c29aa6cafa0c79b278e7bf9fee373b66d644ab312b2108e47581194d9c5d"
+      },
+      "checks": "Actual raw input/output/index/hash and all source/edited/review field hashes; current primary reparsed; linguistic lint and validate_fields PASS"
+    }
+  },
+  "sourcedFields": 107,
+  "enabledFields": 106
+}

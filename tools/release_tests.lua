@@ -2481,3 +2481,44 @@ if A.quests[507] and A.quests[79731] and A.quests[1108] then
   questID=0;titleOverride=nil;fire('QUEST_FINISHED')
   print('PASS:8December afternoon source identities,distinct race/branch stages,source absences and unsupported selector holds.')
 end
+
+-- 9December morning: new exact-ID/state and distinct race/branch steps.
+if A.quests[95775] and A.quests[595] and A.quests[1169] then
+  debugCommand('on')
+  if A.debugButtons.auto.text=='Auto: OFF' then clickDebug('auto') end
+  debugCommand('off');titleOverride=nil;titleUnavailable=false;titleError=false;titleSecret=false
+  logTitleOverride=nil;logTitleUnavailable=false;fontFailure=false;coldLayout=false
+  for _,id in ipairs({95776,95775,96078,96774,95789,95791,95384,95787,95788,95798,95799,97130,95385,576,587,595,597,599,604,608,209,586,588,589,591,592,593,598,606,607,609,613,617,623,1127,97332,1177,1260,1204,1258,1205,97378,98233,1166,1168,1169,1170,1171,1172,1173}) do
+    local q=assert(A.quests[id]);assert(q.title and q.en,'9DecemberMorning new identity missing:'..id)
+    questID=id
+    for event,field in pairs({QUEST_DETAIL='detail',QUEST_PROGRESS='progress',QUEST_COMPLETE='complete'}) do
+      fire(event);flush()
+      assert(A.window:IsShown()==(q[field]~=nil),'9DecemberMorning exactID/state:'..id..'/'..field)
+      local state=assert(MMNorthshireCaptures[id].states[field])
+      assert(state.title==q.en and state.titleMatch==true,'9DecemberMorning exact title capture:'..id)
+      if q[field]==nil then assert(state.translationFallback=='state_absent_or_held','9DecemberMorning null fallback:'..id..'/'..field) end
+    end
+    titleOverride=q.en..' [UNMATCHED SOURCE TITLE]';fire('QUEST_DETAIL');flush()
+    assert(not A.window:IsShown() and MMNorthshireCaptures[id].states.detail.translationFallback=='title_mismatch','9DecemberMorning wrongtitle accepted:'..id)
+    titleOverride=nil
+  end
+  questID=0;fire('QUEST_FINISHED')
+  print('PASS:9DecemberMorning50 records,150 dialogue states and50 wrong-title controls.')
+end
+if A.quests[95775] and A.quests[595] and A.quests[1169] then
+  for _,c in ipairs({{95776,"objective",{"Var'Taka","Drowned City"}},{95775,"objective",{"Drowned City"}},{96078,"objective",{"Master Gadrin","Sen'jin Village","Durotar"}},{96774,"title",{"Ancient Gurubashi Idol"}},{95789,"objective",{"Voodoo Infused Artifacts","Saltseer","Drowned City"}},{95791,"objective",{"Saltseer Coroners","Captain Dreadrise","Drowned City"}},{95384,"title",{"Partial Mystical Notes"}},{95787,"objective",{"Drowned City"}},{95788,"objective",{"I'lalai Fetishes","Drowned City"}},{95799,"objective",{"Loremaster Dibbs' I'lalai Translations","Historian Karnik","Ironforge"}},{97130,"objective",{"Ancient Gurubashi Idol","Drowned City"}},{95385,"title",{"Torn Mystical Scroll"}},{595,"objective",{"First Mate Crazz","Booty Bay"}},{597,"objective",{"First Mate Crazz","Booty Bay"}},{599,"objective",{"Fleet Master Seahorn","Bloodsail Buccaneers"}},{604,"objective",{"Fleet Master Seahorn","Bloodsail Swashbucklers","Bloodsail Charts","Bloodsail Orders"}},{608,"objective",{"Captain Stillwater","Captain Keelhaul","Fleet Master Firallon"}},{587,"objective",{"Deeg","Snuff","Booty Bay"}},{576,"objective",{"Dizzy One-Eye","Bloodsail Buccaneers","Booty Bay"}},{586,"objective",{"Skullsplitter Hunters","Skullsplitter Headhunters","Skullsplitter Berserkers","Broken Armor of Ana'thek","Bubbling Cauldron"}},{588,"objective",{"Kin'weelay"}},{589,"objective",{"Pulsing Blue Shards","Kin'weelay"}},{591,"objective",{"Mind's Eye","Kin'weelay"}},{592,"objective",{"Filled Soul Gem","Nimboya"}},{593,"progress",{"Yenniku"}},{598,"objective",{"Split Bone Necklaces","Kin'weelay"}},{209,"objective",{"Skullsplitter Tusks","Kebok"}},{606,"objective",{"Mistvale Giblets","Shaky Phillipe"}},{607,"objective",{"Shaky's Payment","Sea Wolf MacKinley"}},{609,"objective",{"Maury's Clubbed Foot","Jon-Jon's Golden Spyglass","Chucky's Huge Ring","Sea Wolf MacKinley"}},{613,"objective",{"Maury's Key","Sea Wolf Mackinley"}},{97332,"objective",{"Twice Reordered Package","Wharfmaster Whizzbuzz","Powderfuse Port","Riverglades"}},{1127,"objective",{"Zanzil's Mixture","Crank Fizzlebub"}},{617,"detail",{"Privateer Groy","Akiris Reed","Naga"}},{623,"objective",{"Bundle of Akiris Reeds","Privateer Groy","Theramore"}},{1177,"objective",{"Mudcrush Durtfeet","Mirefin Heads","Dustwallow"}},{1260,"objective",{"Morgan Stern","Theramore"}},{1204,"objective",{"Forked Mudrock Tongues","Morgan Stern","Theramore"}},{1258,"objective",{"Pristine Crawler Legs","Morgan Stern","Theramore"}},{1205,"objective",{"Deadmire's Tooth","Melor Stonehoof","Thunder Bluff"}},{97378,"objective",{"Mirrorscale's Wing","Melor Stonehoof","Thunder Bluff"}},{98233,"objective",{"Jameson's Training Sword","Guard Jameson"}},{1166,"detail",{"Overlord Mok'Morokk","Rexxar","Stonemaul Clan","Den of Flame","Stonemaul Ruins"}},{1168,"detail",{"Overlord Mok'Morokk","Rexxar","Tharg","Stonemaul Ruins"}},{1169,"objective",{"Draz'Zilb","Brackenwall Village","Searing Tongues","Searing Hearts"}},{1170,"objective",{"Overlord Mok'Morokk","Brackenwall Village"}},{1171,"objective",{"Draz'Zilb","Brackenwall Village"}},{1172,"objective",{"Draz'Zilb","Brackenwall Village","Eggs of Onyxia"}},{1173,"objective",{"Overlord Mok'Morokk","Draz'Zilb","Brackenwall Village"}},{97378,"detail",{"Wind Serpent","Mirrorscale","Feralas","Earthmother"}}}) do
+    local t=assert(A.quests[c[1]][c[2]],'9DecemberMorning source contract field missing'):lower()
+    for _,term in ipairs(c[3]) do assert(t:find(term:lower(),1,true),'9DecemberMorning source identity lost:'..c[1]..'/'..term) end
+  end
+  for _,r in ipairs({{96078,"progress"},{95791,"progress"},{95384,"progress"},{95798,"progress"},{95799,"progress"},{95385,"progress"},{595,"progress"},{597,"progress"},{599,"progress"},{588,"progress"},{593,"detail"},{593,"objective"},{1127,"progress"},{1127,"complete"},{1260,"progress"},{1170,"progress"},{1171,"progress"},{1173,"progress"}}) do assert(not A.quests[r[1]][r[2]],'9DecemberMorning invented source state:'..r[1]..'/'..r[2]) end
+  for _,r in ipairs({{95798,"detail"},{95798,"objective"},{95798,"complete"},{617,"objective"},{1168,"objective"}}) do assert(not A.quests[r[1]][r[2]],'9DecemberMorning unsupported field enabled:'..r[1]..'/'..r[2]) end
+  assert(A.quests[95775].en~=A.quests[95787].en and A.quests[95775]~=A.quests[95787] and A.quests[95775].detail~=A.quests[95787].detail,'Drowned faction stories collapsed')
+  assert(A.quests[595].en==A.quests[597].en and A.quests[597].en==A.quests[599].en and A.quests[599].en==A.quests[604].en and A.quests[604].en==A.quests[608].en and A.quests[595]~=A.quests[597] and A.quests[604]~=A.quests[608],'Bloodsail five stages collapsed')
+  assert(A.quests[617].en==A.quests[623].en and A.quests[617]~=A.quests[623] and A.quests[617].objective~=A.quests[623].objective,'Akiris collection and delivery collapsed')
+  assert(A.quests[1170].en==A.quests[1171].en and A.quests[1171].en==A.quests[1172].en and A.quests[1170]~=A.quests[1171] and A.quests[1170].objective~=A.quests[1172].objective,'Brood Onyxia stages collapsed')
+  assert(A.quests[592].en~=A.quests[593].en and A.quests[592]~=A.quests[593] and not A.quests[593].detail and not A.quests[593].objective,'Yenniku sparse gem stage invented or collapsed')
+  assert(A.quests[1127].detail and A.quests[1127].objective and not A.quests[1127].progress and not A.quests[1127].complete,'Repeat stout unavailable states invented')
+  assert(A.quests[470].complete and A.quests[1274].detail and not A.quests[679].objective and not A.quests[511].progress and not A.quests[92743].detail and not A.quests[92743].objective and not A.quests[96018].objective and not A.quests[97821].complete and not A.quests[78699].detail and not A.quests[78699].objective and not A.quests[97420].objective,'Prior reviewed fields/source holds changed')
+  questID=0;titleOverride=nil;fire('QUEST_FINISHED')
+  print('PASS:9December morning source identities,distinct race/branch stages,source absences and unsupported selector holds.')
+end

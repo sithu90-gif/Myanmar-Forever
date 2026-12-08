@@ -1,0 +1,168 @@
+{
+  "result": "PASS",
+  "negativeControlsRejected": 14,
+  "cases": [
+    {
+      "id": 1177,
+      "field": "complete",
+      "sourceEnglishSHA256": "c190444897bc166bf4989dba0338bb21e0aa87d90be8e4826965830bb5b86fd6",
+      "candidateMyanmarSHA256": "ce3d03c41ea995315ddc80b5a15dbd282786ecd1524650f2fd42c43bc0b23126",
+      "sourceEnglish": "Me like fishy head!\n\nMe no eat you now.",
+      "requiredPhrase": "အခုတော့",
+      "meaning": "Current temporary refusal to eat player",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1260,
+      "field": "complete",
+      "sourceEnglishSHA256": "1f3edfaed43e8cae2c3ceace42c48136918bd81c2b6a2b4cf37b2b7bf7058c0d",
+      "candidateMyanmarSHA256": "46b69c7ff33a1c2f3c59d1cf9b772bd8f9f56511304b93efed36ff3a3534ffe2",
+      "sourceEnglish": "Oh, my uncle sent you, did he?\n\nWell I've been researching recipes and I have some leads, but I need help.\n\nHelp from someone willing to get his feet wet.",
+      "requiredPhrase": "ဦးလေး",
+      "meaning": "Morgan answers uncle, not brother",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1204,
+      "field": "detail",
+      "sourceEnglishSHA256": "76d285f8ed3bd428a97d9da7902b44d17778014306b696d62413c8f3303a590a",
+      "candidateMyanmarSHA256": "65cba5e06fd3ed049d21fbac8ca8dbbe4540d29e9cff72c9991cb484462487aa",
+      "sourceEnglish": "I'm working on a dish I call \"Mudrock Soup and Bugs.\"  I still need the major ingredients, and... well, I don't think I'd last long trudging through Dustwallow Marsh!\n\nSo, <name>, can you do some hunting for me?  First, I need the tongues of Mudrock turtles.  You can find Mudrocks along the coast, mostly around the bay.\n\nBut I don't want just any tongues!  I hear that the tongues of some Mudrocks are forked...\n\nThey say the forked tongues have a distinct flavor, and I want that flavor in my dish...",
+      "requiredPhrase": "နှစ်ခွလျှာတွေမှာ ထူးခြားတဲ့ အရသာ",
+      "meaning": "Distinct forked-tongue flavor",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1258,
+      "field": "detail",
+      "sourceEnglishSHA256": "a02a2956fb3f0055635597a6e4330298aeefc3f5d38c94ae889983afa1b3b75f",
+      "candidateMyanmarSHA256": "1b909dda59d1c2fbeab9ec8f7234ff9a2bbbb7aa87d3dadbf9e2577695309815",
+      "sourceEnglish": "Another component of my new recipe is the shelled leg of a giant crab.  And the crabs they have in Dustwallow -- Muckshells they call them -- just won't do!  I'm afraid the only suitable crabs live far away, in the Swamp of Sorrows.\n\nThe shell of the crab leg is a key element of the dish's presentation so I need pristine, unscarred legs.  An adult crab might only have one or two such legs, and I need a lot in order to research my dish.\n\nSo, <name>... are you willing to travel?",
+      "requiredPhrase": "အခွံပါတဲ့",
+      "meaning": "Crab leg still shelled",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1258,
+      "field": "detail",
+      "sourceEnglishSHA256": "a02a2956fb3f0055635597a6e4330298aeefc3f5d38c94ae889983afa1b3b75f",
+      "candidateMyanmarSHA256": "1b909dda59d1c2fbeab9ec8f7234ff9a2bbbb7aa87d3dadbf9e2577695309815",
+      "sourceEnglish": "Another component of my new recipe is the shelled leg of a giant crab.  And the crabs they have in Dustwallow -- Muckshells they call them -- just won't do!  I'm afraid the only suitable crabs live far away, in the Swamp of Sorrows.\n\nThe shell of the crab leg is a key element of the dish's presentation so I need pristine, unscarred legs.  An adult crab might only have one or two such legs, and I need a lot in order to research my dish.\n\nSo, <name>... are you willing to travel?",
+      "requiredPhrase": "မှာပဲ နေတာ",
+      "meaning": "Suitable crabs only in distant region",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1205,
+      "field": "progress",
+      "sourceEnglishSHA256": "6e81cf5a789748b9ced5658939717772db7ddb82334cd1341914363305d5c502",
+      "candidateMyanmarSHA256": "e99eb3b5247d6e632dfe5cc42d7c25021779f8c1eb32b8fced3a77ade743d184",
+      "sourceEnglish": "Do you have the tooth of Deadmire, <name>?  Have you ended the creature's suffering?",
+      "requiredPhrase": "ခံစားနေရမှုကို အဆုံးသတ်",
+      "meaning": "End creature suffering",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 97378,
+      "field": "detail",
+      "sourceEnglishSHA256": "19053f1dcb6c0812287194436c6b57c2f4366327879c247b7fbdfffd9ae57b42",
+      "candidateMyanmarSHA256": "32aed9799cc70643814fd63d188ef3c94b9c33d28403704d44791951134a6c04",
+      "sourceEnglish": "<name>, you have proven you are a strong and dutiful hunter and I am impressed by your bravery. It is only because of this I offer you this hunt.\n\nA wind serpent hunts along a road off the coast of Feralas and has been ambushing travelers, and leaving their corpses strewn about the road. It is clear she does not hunt out of necessity. This is a creature that no longer shares the Earthmother's blessing.\n\nThe windserpent Mirrorscale makes her lair at the bottom of the waterfall along the coast of Feralas.",
+      "requiredPhrase": "Earthmother",
+      "meaning": "Earthmother blessing",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 97378,
+      "field": "progress",
+      "sourceEnglishSHA256": "ddedea344878e8e4c0d6b7e167916a7ac2ac3f5e6d5d4e9930e49c8ca1fba617",
+      "candidateMyanmarSHA256": "fa750fe8d8ed7c90e53ec4801d108fe213fc6cc427fe168e2ad1641ca98a7297",
+      "sourceEnglish": "Have you defeated Mirrorscale, <name>?\n\nBe warned, it is said her belly scales are so luminous that they cause her prey to falter momentarily giving her an opportunity to attack.",
+      "requiredPhrase": "ဆိုကြတယ်",
+      "meaning": "Reported luminous-scale warning remains uncertain",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 98233,
+      "field": "complete",
+      "sourceEnglishSHA256": "3c8355503014a67ee4af4cf8f289abe0ab69af8da41d98c8be0eb16fcd276a8d",
+      "candidateMyanmarSHA256": "b45152bba46b19149eaacd9ff67f60353ac805c6e200a1bb47b2a473a7f6a144",
+      "sourceEnglish": "By the Light, that smells awful! I have no idea how I am going to get that foul odor off of this blade.\n\nOh great. Now I've gotten the ooze all over myself as well.\n\nWell, thank you for getting my sword back, <name>. I endeavor to repay the favor someday.\n\nPreferably when I smell better than I do now.",
+      "requiredPhrase": "အော်၊ ကောင်းလိုက်တာ",
+      "meaning": "Ironic reaction to ooze coating speaker",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1168,
+      "field": "detail",
+      "sourceEnglishSHA256": "2ab4cd2b530b38b7524d78983ef4fa9340dbb1057e24b5b4b0fb8b7a8c23c6ae",
+      "candidateMyanmarSHA256": "cdc5eca8149c2547ca338090ea6e3eeefffd0cc818ad07505d408f55036bfe13",
+      "sourceEnglish": "Mok'Morokk was made Overlord by Rexxar. He care more for power than he care for ogres.\n\nBlack dragons kill many ogre. Kill Tharg's wife. Mok'Morokk tell us to run. Make us come here.\n\nOgre should fight. Ogres not good at running. Mok'Morokk care only about Mok'Morokk.\n\nMe call Stonemaul Ruins home. Me like it in the south. This place not home.\n\nHelp ogres fight army of the black dragon. Me want revenge. Me want to go home.",
+      "requiredPhrase": "ဒီနေရာ အိမ်မဟုတ်ဘူး",
+      "meaning": "Tharg does not regard present place as home",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1170,
+      "field": "detail",
+      "sourceEnglishSHA256": "76f7c9ddf593f93262574a48a30ae4311043a6c3b67dea46026db5ff4852109c",
+      "candidateMyanmarSHA256": "5537e9b9650c8b4d4d214e852e0553908874395e4246fbd2f9bb27fa1fa5e9ac",
+      "sourceEnglish": "Stonemaul Village was invaded by the brood of Onyxia. But why would the daughter of the black dragonlord, Deathwing, descend upon our lands?\n\nThis is most troubling. Surely, Onyxia was driven here for a purpose beyond laying siege to a small band of ogres.\n\nNotify Mok'Morokk at once! Action must be taken.",
+      "requiredPhrase": "ရဲ့ သမီး",
+      "meaning": "Onyxia is daughter of Deathwing",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1171,
+      "field": "complete",
+      "sourceEnglishSHA256": "1f434cbabb1603fb9dcc41ac9ae206363ab843176c746353d1ec62c10cdbeb0a",
+      "candidateMyanmarSHA256": "69d37580c39d2c4a6da7897154c372d5d89adfd1f54db738786c2faaa1674e06",
+      "sourceEnglish": "That lazy coward!\n\nMok'Morokk displayed strength when Rexxar was our leader. But soon after Rexxar's departure Mok'Morokk fell prey to temptations of power. Rather than lead, he demanded. He does not serve his people but rather expects us to serve him.\n\nSomething must be done.",
+      "requiredPhrase": "မကြာခင်မှာပဲ",
+      "meaning": "Fall follows Rexxar departure shortly",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1172,
+      "field": "progress",
+      "sourceEnglishSHA256": "4ac78a7bac302f9d5be9bb2277683cfde4937b247258fd051c5223b838868294",
+      "candidateMyanmarSHA256": "c61ac0b8530b0b984b7f29b02e2464064fe83de3b8584e9a119c182447f05576",
+      "sourceEnglish": "You must hurry to the Dragonmurk, <name>. With Onyxia's eggs riddled around the Wyrmbog, we face overwhelming numbers unless something is done quickly.\n\nDestroy her eggs! Don't let the black dragon plague spread across our homeland!",
+      "requiredPhrase": "မသွားစေနဲ့",
+      "meaning": "Negative command to prevent spread",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    },
+    {
+      "id": 1173,
+      "field": "objective",
+      "sourceEnglishSHA256": "d979a6c409661df8c652732df8b043d95610405f79ca98ecd7c38a207bf58a31",
+      "candidateMyanmarSHA256": "2cff94a9bc73706c63f4c77be7785a5258556d03afa26c54761f9ffefd725498",
+      "sourceEnglish": "Defeat Mok'Morokk and report the news to Draz'Zilb in Brackenwall Village.",
+      "requiredPhrase": "အနိုင်ယူပြီး",
+      "meaning": "Defeat then report, not kill",
+      "meaningfulBadControl": "Remove the required phrase while retaining all other field text",
+      "result": "rejected"
+    }
+  ],
+  "proposal": {
+    "id": 97378,
+    "field": "detail",
+    "beforeSHA256": "32aed9799cc70643814fd63d188ef3c94b9c33d28403704d44791951134a6c04",
+    "candidateSHA256": "dfdb4332d2321b0c22ee2ab29bca93432b29df39b6ba626d4dc19f04cdf34fcd",
+    "memoryLint": "PASS",
+    "allSurroundingTextConserved": "PASS"
+  }
+}

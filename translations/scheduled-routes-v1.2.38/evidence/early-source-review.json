@@ -1,0 +1,100 @@
+{
+  "currentUnavailable": [
+    {
+      "id": 1301,
+      "sourceHTMLSHA256": "d484e0f297d3eb06f0aeb7c00e0cc41c443da8acb423d234916e27c438aad90c",
+      "sourceURL": "https://www.wowhead.com/forever/quest%3D1301/james-hyal",
+      "reason": "Explicit current own-page unavailable statement; not drafted or counted."
+    },
+    {
+      "id": 1374,
+      "sourceHTMLSHA256": "7052dda90ba10effb2412682038dfedd7f4e049e8be37dbd81fb79d58b9aaa40",
+      "sourceURL": "https://www.wowhead.com/forever/quest%3D1374/khan-jehn",
+      "reason": "Explicit current own-page unavailable statement; not drafted or counted."
+    }
+  ],
+  "blockedSources": [
+    {
+      "id": 2358,
+      "references": {
+        "sixty": {
+          "url": "https://www.60.tools/quests/2358-horns-of-nezra",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "wowhead": {
+          "url": "https://www.wowhead.com/forever/quest%3D2358/horns-of-nezra",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      },
+      "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+    },
+    {
+      "id": 636,
+      "references": {
+        "sixty": {
+          "url": "https://www.60.tools/quests/636-legends-of-the-earth",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "wowhead": {
+          "url": "https://www.wowhead.com/forever/quest%3D636/legends-of-the-earth",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      },
+      "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+    },
+    {
+      "id": 1425,
+      "references": {
+        "sixty": {
+          "url": "https://www.60.tools/quests/1425-deliver-the-shipment",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "wowhead": {
+          "url": "https://www.wowhead.com/forever/quest%3D1425/deliver-the-shipment",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      },
+      "decision": "Not drafted/count; HTTP403 does not establish obsolescence."
+    }
+  ],
+  "deferredParallelVariants": [
+    {
+      "id": 81570,
+      "currentOwnID": {
+        "category": 15,
+        "category2": 1,
+        "id": 81570,
+        "itemrewards": [
+          [
+            9622,
+            1
+          ],
+          [
+            5016,
+            1
+          ]
+        ],
+        "level": 35,
+        "money": 3500,
+        "name": "Jarl Needs a Blade",
+        "reqlevel": 30,
+        "side": 3,
+        "xp": 3450,
+        "envChange": {
+          "status": "updated",
+          "labels": [
+            "objectives_changed"
+          ],
+          "lines": [
+            "Objectives: no longer Moonsteel Broadsword"
+          ],
+          "notShown": []
+        }
+      },
+      "sourceHTMLSHA256": "89c3d8901552d11c8a654a4cdbd8bd1c19d0b74b8ac529e07bebe3263253e2ea",
+      "reason": "Current page labels objectives changed: no longer Moonsteel Broadsword, while English narrative/objective still demands that weapon and installed variant has no typed item objective. Exclusive alternate of already reviewed1203. Current pickup/objective conflict unresolved; not a safe ordinary route record and not declared obsolete."
+    }
+  ],
+  "priorEvidence": "translations/scheduled-routes-v1.2.37/evidence/deferred-early-candidates.json",
+  "note": "Fresh66record audit includes historical prereference records.586and604 were fetched earlier but not translated; now newly selected, not falsely treated asoldcoverage. DrownedCity13 includes factiongeographic handoffs toDalaran/Ironforge/Durotar andBootyBay scrolls, notoneinventedlinear chain. STV23 includes fullBloodsail5and2sidequests,586plusYenniku5and598/209,MacKinley4/post-rescue97332/racerrepeat1127/Akiris2. Dustwallow14 includesMorgan3/fishing/Deadmire→MirrorscaleFeralaslevel50/newslimesword andBroodOnyxiafullchain;50finaleexplicitnotcompleteband. Sparse593/1127states requireactualboundaries, no inventedoffer/objectives. Existing110holdsunchangedincluding97420Gnaz/Knaz."
+}

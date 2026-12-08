@@ -1,0 +1,621 @@
+{
+  "result": "PASS",
+  "questIDs": 23,
+  "sourceIdentityContracts": 23,
+  "numericTargetBindings": 11,
+  "writtenContracts": 3,
+  "actionContracts": 14,
+  "orderedContracts": 5,
+  "directionBindings": 8,
+  "broadTermDispositions": 31,
+  "negativeCases": [
+    {
+      "case": "wrong task identity 595",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 597",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 599",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 604",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 608",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 587",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 576",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 586",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 588",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 589",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 591",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 592",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 593",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 598",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 209",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 606",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 607",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 609",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 613",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 97332",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 1127",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 617",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong task identity 623",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 604 Bloodsail Swashbucklers",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 587 Snuff",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 586 Skullsplitter Hunters",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 586 Skullsplitter Headhunters",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 586 Skullsplitter Berserkers",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 589 Pulsing Blue Shards",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 598 Split Bone Necklaces",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 209 Skullsplitter Tusks",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 606 Mistvale Giblets",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 1127 Zanzil's Mixture",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong target count 617 Akiris Reed",
+      "result": "rejected"
+    },
+    {
+      "case": "same total unequal target count swap 586",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 608.complete #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 609.progress #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 617.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 617.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 597.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 597.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 597.detail #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 608.progress #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 608.progress #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 588.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 588.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 588.detail #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 589.progress #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 589.progress #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 589.progress #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 591.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 591.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 591.detail #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 591.complete #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 591.complete #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 591.complete #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 606.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 606.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 607.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 607.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 607.detail #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 609.complete #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 609.complete #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 613.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 613.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 613.detail #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 97332.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 97332.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 97332.detail #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 97332.detail #4",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 97332.complete #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 97332.complete #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 97332.complete #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 97332.complete #4",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 1127.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 1127.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 1127.detail #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 623.detail #1",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 623.detail #2",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 623.detail #3",
+      "result": "rejected"
+    },
+    {
+      "case": "remove condition/written quantity 623.detail #4",
+      "result": "rejected"
+    },
+    {
+      "case": "swap task order 586",
+      "result": "rejected"
+    },
+    {
+      "case": "swap task order 604",
+      "result": "rejected"
+    },
+    {
+      "case": "swap task order 592",
+      "result": "rejected"
+    },
+    {
+      "case": "swap task order 593",
+      "result": "rejected"
+    },
+    {
+      "case": "swap task order 606",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 595.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong place with direction retained 595.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 586.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong place with direction retained 586.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 589.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong place with direction retained 589.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 591.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong place with direction retained 591.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 598.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong place with direction retained 598.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 609.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong place with direction retained 609.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 613.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong place with direction retained 613.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong direction 617.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "wrong place with direction retained 617.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "enable unresolved unit field 617",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable state 595.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable state 597.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable state 599.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable state 588.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable state 593.detail",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable state 593.objective",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable state 1127.progress",
+      "result": "rejected"
+    },
+    {
+      "case": "invent unavailable state 1127.complete",
+      "result": "rejected"
+    }
+  ],
+  "guardedFinalFields": {
+    "576": {
+      "title": "7cf95f9441e8ad61577817f06d500027740bc6de30f8e6f56f02d47d1d0c9763",
+      "detail": "f465cb0c32c3249cac5ad11fdc5524a45303e3de36d0d9c0505a66282d630da0",
+      "objective": "c6b8a2b1abcca5db40a322bb21b66b1f810c1811b4513a2b1b328548f98329d0",
+      "progress": "c9fbb9dc90da4b370cc4de2bfc8f19f94b040b0d09a29976b467befa1876356d",
+      "complete": "c4af0b85c30b99ec6b12f84df87b675b0f216781b48fab0d6d88f36c6e18128a"
+    },
+    "587": {
+      "title": "6ef379265d33eb99a006ed0f893cf5d609894aa8a33442fe8052d6b5e167deb3",
+      "detail": "93b7a804d651ea7fb4aea39c6e3d2b017d684d2f3966e7ddbcadeb090b30ed36",
+      "objective": "d5876d6a08cd1ee7961976bddde1ffeb4996d7e47191be51cc7fcb4079b20568",
+      "progress": "1d77dd68e95826a62c308fcbf9923f5fdb8df4a3f0696889daa9830a089f546e",
+      "complete": "aa271cc7da046e0f373aa70a1f08170397f48be07e53348891c285ec24943c01"
+    },
+    "595": {
+      "title": "20d786ff46fe2b0f23156f7c02ec1b12864c961ae99060226aa1dd6a9b8b9349",
+      "detail": "2db0fabcc8a29ad1dbd5e26e6c97785deb75eb7c8e31eecb3ff2361637d124d4",
+      "objective": "77ea3f869d49157eecce6e478ecd19e236bbdeceaff70c2b61d3b2df575d9694",
+      "progress": null,
+      "complete": "308b406ba5c5905574f5b87fdcff7f40f7c04a19c303e6842786c18e28ba3f52"
+    },
+    "597": {
+      "title": "20d786ff46fe2b0f23156f7c02ec1b12864c961ae99060226aa1dd6a9b8b9349",
+      "detail": "dcf7a3e4f8553b6bbaa54485ad51c8c074bb2cdc5c294966a189643db35cf9da",
+      "objective": "de9565d9330a1ccc573a8d6e021957ea3d079a3ef58524646f4efdc481ac15ff",
+      "progress": null,
+      "complete": "1681e182006a9b54bdf7207ccfd1985ca8960aee83fd3a6d6b64913556ca448a"
+    },
+    "599": {
+      "title": "20d786ff46fe2b0f23156f7c02ec1b12864c961ae99060226aa1dd6a9b8b9349",
+      "detail": "967f08defa19b978dffc177b753fae5e9301ac729e2d4fb3f3d01e73fff98287",
+      "objective": "55a99208c2c1a7cf8d446fd978535900904e9eec46d49ad70787f52e13975706",
+      "progress": null,
+      "complete": "3faadce3576c7a9618fe81fadc8fc9f3c963431974ba840eeea2ecf37d1b92b1"
+    },
+    "604": {
+      "title": "20d786ff46fe2b0f23156f7c02ec1b12864c961ae99060226aa1dd6a9b8b9349",
+      "detail": "59cc07f7f0ba463359b5edd831c33c7dd8a8d9bc3eb3aa75ab1bd06ca337a7a3",
+      "objective": "003e9f75250d0a4f916b8aec1068d51730663dc2dc5ff7e1d8fd1b9b8b1e858c",
+      "progress": "9c789bb4a3ee2c9158e76bf0b33103afa9401aca4a978b98fccc9015999246a9",
+      "complete": "5c346afda71ac7c30d5c6411cdfe1b97146e721ed7f834cdd61e2dac7c64d3d0"
+    },
+    "608": {
+      "title": "20d786ff46fe2b0f23156f7c02ec1b12864c961ae99060226aa1dd6a9b8b9349",
+      "detail": "8c34b33dbaf17ca0cce314eda5b33dfd6a2f371c68ad9806970c21dfc223d124",
+      "objective": "b5acd73c8334f23624feadfd3b04585e9a2fd9f2a4d955da368d193b8495a8e2",
+      "progress": "3c4a29b973fcb6dae1fcf36cb042f4b0bf946089108617fefd4ec3c4e6e6c358",
+      "complete": "a77e022dd38def5550121140172ec06e59abecb88ef0b7b4d6277a828b35bdc6"
+    },
+    "209": {
+      "title": "58c93e8d9f711219b13ed00795e24d43bdcf00581d95b3a0c56ef41a83e2ff35",
+      "detail": "0389790510bfb94c607cc9cbd80e34bd5477405594fb7bdd79e4c4a646ff6be0",
+      "objective": "82bae0ebd00140b17ec6c06d5d80f03e816968c838dea54394a488e6a60bfed3",
+      "progress": "c5c185984db14af2833e459514d5d137a29240f3ebe766c6fd762c8d36ebc6bc",
+      "complete": "fcf2dd3af6bd72147777f37076f41c5093f0dcee641191537b0a29c3f7852729"
+    },
+    "586": {
+      "title": "771b81ca023b0c6122aa286d6687dbe384a31b0462461b33e3a6acd0c09e04f2",
+      "detail": "23215dd57121552e6303e8cbbc116d8d6d5e73db8e8a572cb02078c32bbe46b4",
+      "objective": "cc8d820d23e00884e215da64fc9987d6e595fa62e62c8f70757cd2c8ae5e3404",
+      "progress": "7249e4fcec77fcdb3e7723a92f9218dd4843998e6d5b4be683bc1de2438aaeb3",
+      "complete": "48954cb5234f6758251264cff2c0eb0f10427daaeed998475360e0087b7b1c74"
+    },
+    "588": {
+      "title": "b762d6b375fa688b13d4f823bdcc68f9fc268bb4b8abf2c834419770030965b0",
+      "detail": "f2d5c7dae7a3171dde1facba818d529b19be91503e8511a85f048746e88bad40",
+      "objective": "ea8501ba04787e71fd796805b5ae5af56ba1a65e7e0fba792345013cc707c8fc",
+      "progress": null,
+      "complete": "68622d565ae88f4852cc70ef53b8e5d8a88b8d0dcbc9161703296178651fdf02"
+    },
+    "589": {
+      "title": "aaf62fa3b7825b96a2e308cccbe93a7ad85d98b408df9dbd17dfbb5ea8c0926f",
+      "detail": "1fad62a409b36628c97f1ca8b403cdc2cae353eb146f1320fa778ce61353df77",
+      "objective": "8547936b7524a9c029f6a8af774d478bf938593900da9c43857781d50f73373c",
+      "progress": "97be1aeac21dbb11a04cafc02caece55462624e4bc47bc54d1619de7672628cf",
+      "complete": "b6e82692cf827e3ac8bccf85a54baa7333d77dfcc1f3093314b77da082518525"
+    },
+    "591": {
+      "title": "4f3b04566b27f4061bcb08613b8e113f50743b464ffb8baae2230a63b0739f14",
+      "detail": "f8d350b36688f464df65092d845ddc4f741a52e4189fe267cd6380e0deeca415",
+      "objective": "0d2413d0e686982282010aea59711695c468b75726c40e9d0904093c4fd3f9d9",
+      "progress": "393bbfd3dab650a3d544dceaf1e60cdbaab5bf0a5c7313be913aef0d56c2bd22",
+      "complete": "38e753ee89964eaae0c2978e26db9f03fadeb57c658c0eac73a52a33f9bf3ace"
+    },
+    "592": {
+      "title": "32a789309abaac66899680adbfb0c0680e5859ec501ae1b52848bcf3e92e6fdd",
+      "detail": "a2d276dfe924a6cb349c9ea691137794cdd4a4954a5a4ed9d20d55e06bf90d87",
+      "objective": "2169da5fc54919cf741ac108bee313b1c92d272031f2e1e165502bc220e916b1",
+      "progress": "50dc1c6bc9d2e9ee0c41bdee05d131afeabc438702490aae9dd8424f8fea6047",
+      "complete": "b6f72e267cbb88a98eab36c6613cc02238b8ff7e4be7f07fb6549ed2758c9647"
+    },
+    "593": {
+      "title": "68e3edb0334b300a5ad7fdc80a908b33b0e834581e5b218b2323db4a1cfcbae7",
+      "detail": null,
+      "objective": null,
+      "progress": "ec20ddbc21984857b4ed84d56ce2b91ad5bf392f664e468b0c0bdd2032d9b580",
+      "complete": "28aa900866e1ecd735fdc2d061b0645ca42b517ec295829cd967a6005c7ca9e1"
+    },
+    "598": {
+      "title": "aac03e0380d1d93d6012ba276a77fd5528b6af11571f9be0292c4f73d36d5bc1",
+      "detail": "a80f86c9bf5c953a2c53e679aebae150c4b3a9888b7755089fdeab8b3de81dd6",
+      "objective": "e73a68809f20948e718984ac61a6afba5c562aea0204492b476b71531d48c986",
+      "progress": "f8b66078ea9c52b2aaa3a3078b78377084bd51e9a73cc84a088828812332564e",
+      "complete": "79cc5e3bb85b83e59829b58bed76ef4ef07af19bb3b3e8fb1e04f8c18707ad7f"
+    },
+    "606": {
+      "title": "cc08aa0e5dd2b7e448c0d75d17a58ea45f9e3f63d6e4eeee0af11b36ef641c36",
+      "detail": "da180b641584239d35bc63a2df453cf585c7b63a295d25a654122c65e5a31dcf",
+      "objective": "f0d840fd1269469c06ff03ca24c2f1ca28581f4bd7d6647bded1b8b51ccc9843",
+      "progress": "e818ea69bcce515f834d694951aa25aec8d4fa7ca23a952f45f4e42b9c79b215",
+      "complete": "e37ef5da3b27ec123278ea2e5f6f46805aa1dd6d6efc9146c46fe6817726d83d"
+    },
+    "607": {
+      "title": "c169907a5afc0f89a63fdc962adf2eb0cd4e91f79ef8f74108a19ad72f4a0d32",
+      "detail": "a146401617e25062db1880bec61aaa7abeab57a7ad4135cbdac59c8598a699cf",
+      "objective": "be78bf1a37b4981942d3b8694905de5fff7aa889cf41eaab0b43ff32a4156d38",
+      "progress": "6df7b2adbcdffae8904ab7d182686d057d5f84bc16127ebe9b355005a410dfdc",
+      "complete": "e6ae4e11191c1c449370b056764fc10a0ad68eb9bea38492c6840517d0784fd2"
+    },
+    "609": {
+      "title": "456997bfcde2765065284e102de5a939b331d1bb3899f965239fc17bcf678b00",
+      "detail": "aa2adfd1732bb525f0b91de9d0a9caf6e4a6edb7776f8723a84aed9d2f9941af",
+      "objective": "9482785798b97fdadb3d252c3310d4b95dbdb2d0f29a1a2a450dcb51941ec806",
+      "progress": "c69ef96842e7135ecbc0e00922cc5bf922007c22770cb5e71ca8115efb8435b6",
+      "complete": "b9209e3e89dd254b2a637306e01125ce025cbe9c511b76d3ccfd3f3a3d4ed366"
+    },
+    "613": {
+      "title": "448cc11e8dd3d6b0f54d8ea1032955d4bcde00edf2f5e048c470d756f81a6f89",
+      "detail": "d2a31150645ed9e51d2cc8f9706b216e8a4a87d7da7606e8373e16f2ee758183",
+      "objective": "a2f39dfb3fe8c8d0b4311e58edfbaace178bd4b847d74f85d80f351284386b1a",
+      "progress": "582b7d14b79fe65febde6e71b15f268ec7f2add934e33879ec37e709d46d5b43",
+      "complete": "ba789bbc5fe5ab6bb61ffe10774c3b31ccfd12b0ee846388ba97f8a3da6b3cb3"
+    },
+    "617": {
+      "title": "0660a4e7fed1b306ddc5c2d9167b212f0c0d2d52cfa3bad3e7458bdf1eb875f0",
+      "detail": "89e71a86d11ebf6495b398a9265551821c0b275c56d776ced74723c22f2fd3e3",
+      "objective": null,
+      "progress": "8fe6039315ff92157530632576f0253ee13588a51f98eba688da18afbb42a79f",
+      "complete": "eb580739a474f7e40e49edd723c882929ef7ef88250f946b256d4e1598c04e27"
+    },
+    "623": {
+      "title": "0660a4e7fed1b306ddc5c2d9167b212f0c0d2d52cfa3bad3e7458bdf1eb875f0",
+      "detail": "6d3363db316b77409af82a0caa28c517f367492a6d53e6229c7bf572dc7d080e",
+      "objective": "4c0af7e87302cb7173466baca0632c61618d62ee922094f7a8f91e0996423820",
+      "progress": "17cfd37cb9bd13d95b245cbdfba95045cddf0c6ff0e0f424179e03bf15cf2405",
+      "complete": "622a43e7b960e24ca70d15dd4330ef175fab70e240a6fcbeaf15b6b4dcb79cbe"
+    },
+    "1127": {
+      "title": "c97d69f6977925e17329f23879f62717dbe541a114a1540a7fde380bac5808a3",
+      "detail": "452929f0663f3f11e2b9309bad410fd8890aa0b9a4965c73b6c121987b7b861f",
+      "objective": "02b2068ebd7d830341f09a34f71b2df457000964506e42d18cc5aaab8bf72db4",
+      "progress": null,
+      "complete": null
+    },
+    "97332": {
+      "title": "4a43d45bbc0cae31d08fd4099fab6e488212bb40b24bef9a48c617600c1428b4",
+      "detail": "ef5f0aab8b5978e97fcedd424bb4f7530043317c4b91e19ceccae4f7c9e70335",
+      "objective": "f2211c2e9d5a6396a5bf1145152208e97e4ce6148137e5d089921cfb613f4e4d",
+      "progress": "4ae8dad78efbb17cc7b092e6c7a87f9ad17bb71899cfa1a41a016136a114f8a0",
+      "complete": "05b34b85441d25ac228925c35150e11662dabccf80f6e5e7cc0cd87970562c59"
+    }
+  },
+  "claim": "Actual source-bound controls; supplementary to actual separate assisted bilingual rereads. Native/live/controller pending."
+}

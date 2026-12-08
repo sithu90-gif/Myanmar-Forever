@@ -1,0 +1,123 @@
+{
+  "partition": "dustwallow_routes",
+  "versionCandidate": "1.2.38",
+  "questIDs": [
+    1177,
+    1260,
+    1204,
+    1258,
+    1205,
+    97378,
+    98233,
+    1166,
+    1168,
+    1169,
+    1170,
+    1171,
+    1172,
+    1173
+  ],
+  "newQuestRecords": 14,
+  "fieldSlots": 70,
+  "sourcedFields": 66,
+  "enabledFields": 65,
+  "unavailableFields": [
+    {
+      "id": 1260,
+      "field": "progress"
+    },
+    {
+      "id": 1170,
+      "field": "progress"
+    },
+    {
+      "id": 1171,
+      "field": "progress"
+    },
+    {
+      "id": 1173,
+      "field": "progress"
+    }
+  ],
+  "formalHolds": [
+    {
+      "id": 1168,
+      "field": "objective",
+      "reason": "Both explicit installed Scouts10/current15 count discrepancy and proseGuards/tableScalebane target discrepancy; distinct installedGuard255965 not treated as alias."
+    }
+  ],
+  "groups": [
+    {
+      "ids": [
+        1177,
+        1260,
+        1204,
+        1258,
+        1205,
+        97378,
+        98233
+      ],
+      "separateFullEnglishMyanmarReread": "complete after editorial, then affected Ogre/Crocolisk/Crawler identity fields reread"
+    },
+    {
+      "ids": [
+        1166,
+        1168,
+        1169,
+        1170,
+        1171,
+        1172,
+        1173
+      ],
+      "separateFullEnglishMyanmarReread": "complete after editorial, then affected Ogre race identity fields reread"
+    }
+  ],
+  "routes": [
+    "Hungry! northern Dustwallow neutral task",
+    "Alliance Morgan Stern1260→1204→1258 culinary route to Swamp of Sorrows",
+    "Horde Deadmire1205→Mirrorscale97378 level50 Feralas finale",
+    "Alliance Sword in the Slime98233",
+    "Horde Brackenwall1166/1168 and1169→1170→1171→1172→1173 Brood of Onyxia stages"
+  ],
+  "scopeClaim": "Geographic chapters with connected subchains; not one chain and not all quests in a level band. Mirrorscale Feralas level50 is explicit. ID81570 not selected, translated or counted.",
+  "checks": {
+    "linguisticLint": "PASS",
+    "buildReleaseValidateFields": "PASS",
+    "actualScopedRootValidator": "PASS",
+    "identityContracts": 14,
+    "numericTargetBindings": 6,
+    "actionContracts": 20,
+    "directionBindings": 3,
+    "orderedContracts": 2,
+    "negativeControlsRejected": 46,
+    "paragraphMarkers": "PASS enabled65",
+    "sourceReparseAndRawProvenance": "PASS actual scoped validator,66 genuine DeepL texts in4 calls"
+  },
+  "genuineDeepL": "DeepL Free; all66 current available source fields including full-held1168objective have original tool request/response/index and hashes. Context ignored by plan as recorded, no cloud glossary applied (requires Pro). Maintained6468 editorial map preserved; proposed additions pending native review.",
+  "upstreamReference": {
+    "repository": "sysrover/UA_Forever",
+    "version": "1.2.1",
+    "commit": "27557a5e2f7aafe077ce7b72928d4a0ac6e9142f",
+    "checkedAt": "2026-12-08T20:33:15.852601+00:00",
+    "releaseURL": "https://github.com/sysrover/UA_Forever/releases/tag/1.2.1",
+    "publishedAtUTC": "2026-12-04T18:53:00Z",
+    "assetURL": "https://github.com/sysrover/UA_Forever/releases/download/1.2.1/UA_Forever-1.2.1.zip",
+    "assetSHA256": "15095dd85d2ab733e431aba9aa9b583e235978d35a5f75fccd41d3218d072db7",
+    "catalogSHA256": "7397afe7f1f8fd69514d7cf7d2c9bd667fb0fe85ec09273a870aadf36111fc85"
+  },
+  "metadataReference": {
+    "version": "1.1.10",
+    "tocSHA256": "e7343e2fa153dd8405649610e42d2981f17596b2185d793e8fd0c1772a549712",
+    "decodedCatalogSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "questCount": 6098,
+    "decodedInstalledRecordsSHA256": "28e74f4c98fef321d0a83b6c9bb4338fd6ba0491df1d71d844f145eaa932b077",
+    "summaryMetadataSHA256": "498002ef34a019dd66aa5be3b14f8a3123e5a3101b75e18bf25eee65d95f6e05",
+    "normalization": "Full decoded records retained; S title-only lists normalized to one-based keys, without invented levels."
+  },
+  "nativeMyanmarProofreading": "pending",
+  "newPronunciationApproval": "pending",
+  "currentLiveVerification": "not tested",
+  "controllerVerification": "not tested",
+  "freshIndependentReview": "pending",
+  "releaseStatus": "Author evidence only; package/integration/publication owned by root."
+}

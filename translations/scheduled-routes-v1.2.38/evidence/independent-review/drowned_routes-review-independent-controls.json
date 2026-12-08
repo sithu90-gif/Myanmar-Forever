@@ -1,0 +1,140 @@
+{
+  "result": "PASS",
+  "cases": [
+    {
+      "case": "Cobra hood absence must not become presence",
+      "id": 95775,
+      "field": "complete",
+      "requiredSourceBoundMyanmar": [
+        "ပါးပျဉ်းလည်း မရှိဘူး",
+        "ရေယက်တွေလည်း မရှိဘူး"
+      ],
+      "badBefore": "ပါးပျဉ်းလည်း မရှိဘူး",
+      "badAfter": "ပါးပျဉ်းလည်း ရှိတယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "Rumored truesilver use must remain reported",
+      "id": 96774,
+      "field": "detail",
+      "requiredSourceBoundMyanmar": [
+        "သတင်းထွက်တယ်"
+      ],
+      "badBefore": "သတင်းထွက်တယ်",
+      "badAfter": "ငါသေချာသိတယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "Secret transaction must remain between speaker and player",
+      "id": 96774,
+      "field": "complete",
+      "requiredSourceBoundMyanmar": [
+        "ငါတို့ကြားမှာပဲ"
+      ],
+      "badBefore": "ငါတို့ကြားမှာပဲ",
+      "badAfter": "လူတိုင်းသိအောင်",
+      "result": "rejected"
+    },
+    {
+      "case": "Dibbs discovery remains conditional on research",
+      "id": 95787,
+      "field": "detail",
+      "requiredSourceBoundMyanmar": [
+        "သုတေသနသာ မှန်ရင်"
+      ],
+      "badBefore": "သုတေသနသာ မှန်ရင်",
+      "badAfter": "သုတေသနမမှန်ရင်",
+      "result": "rejected"
+    },
+    {
+      "case": "Karnik does not specialize in trolls",
+      "id": 95799,
+      "field": "complete",
+      "requiredSourceBoundMyanmar": [
+        "အထူးပြုတာ မဟုတ်ပေမယ့်"
+      ],
+      "badBefore": "အထူးပြုတာ မဟုတ်ပေမယ့်",
+      "badAfter": "အထူးပြုတာဖြစ်လို့",
+      "result": "rejected"
+    },
+    {
+      "case": "Dibbs is not a mage",
+      "id": 95788,
+      "field": "complete",
+      "requiredSourceBoundMyanmar": [
+        "တစ်ယောက် မဟုတ်ဘူး"
+      ],
+      "badBefore": "တစ်ယောက် မဟုတ်ဘူး",
+      "badAfter": "တစ်ယောက်ဖြစ်တယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "New loa discovery remains possible",
+      "id": 95787,
+      "field": "complete",
+      "requiredSourceBoundMyanmar": [
+        "ဖြစ်နိုင်တယ်"
+      ],
+      "badBefore": "ဖြစ်နိုင်တယ်",
+      "badAfter": "သေချာပေါက်ဖြစ်တယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "Whole population rather than part",
+      "id": 97130,
+      "field": "progress",
+      "requiredSourceBoundMyanmar": [
+        "သူတို့လူထုတစ်ရပ်လုံးကို"
+      ],
+      "badBefore": "သူတို့လူထုတစ်ရပ်လုံးကို",
+      "badAfter": "သူတို့လူထုတချို့ကို",
+      "result": "rejected"
+    },
+    {
+      "case": "Tablet completion quantity cannot decrease",
+      "id": 95787,
+      "field": "complete",
+      "requiredSourceBoundMyanmar": [
+        "လေးချပ်"
+      ],
+      "badBefore": "လေးချပ်",
+      "badAfter": "သုံးချပ်",
+      "result": "rejected"
+    },
+    {
+      "case": "Scroll collector remains possible",
+      "id": 95385,
+      "field": "detail",
+      "requiredSourceBoundMyanmar": [
+        "ရှိကောင်းရှိနိုင်တယ်"
+      ],
+      "badBefore": "ရှိကောင်းရှိနိုင်တယ်",
+      "badAfter": "သေချာပေါက်ရှိတယ်",
+      "result": "rejected"
+    },
+    {
+      "case": "Oral tradition must not become written tradition",
+      "id": 96078,
+      "field": "detail",
+      "requiredSourceBoundMyanmar": [
+        "ပါးစပ်ရာဇဝင် ပြောပြရင်း"
+      ],
+      "badBefore": "ပါးစပ်ရာဇဝင် ပြောပြရင်း",
+      "badAfter": "စာရေးမှတ်တမ်းတင်ရင်း",
+      "result": "rejected"
+    },
+    {
+      "case": "Captain target cannot replace coroner quantity binding",
+      "id": 95791,
+      "field": "objective",
+      "requiredSourceBoundMyanmar": [
+        "Saltseer Coroners (ဆော့လ်တ်စီးယာ ကော်ရိုနာဇ်) 3"
+      ],
+      "badBefore": "Saltseer Coroners (ဆော့လ်တ်စီးယာ ကော်ရိုနာဇ်) 3",
+      "badAfter": "Captain Dreadrise (ခက်ပ်တန် ဒရက်ဒ်ရိုက်ဇ်) 3",
+      "result": "rejected"
+    }
+  ],
+  "negativeCaseCount": 12,
+  "claim": "Supplementary explicit source meaning controls; full 65-slot bilingual reread performed separately."
+}
